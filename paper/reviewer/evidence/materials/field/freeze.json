@@ -1,0 +1,73 @@
+{
+  "allowed_campaign_error": 0.05,
+  "auxiliary": 20,
+  "binary_control": {
+    "computed": 0.7125,
+    "exhaustive": 0.7125
+  },
+  "binding": {
+    "availability": "8149ce5229a03a058fb2c4e5b631345765cf46986d56c3e5ecabf5812a933611",
+    "inputs": {
+      "bee-ids-lock.json": "cbec0fc56773545543736ed0e262e208adba90d31a6b8aa80224560438fb08b7",
+      "bee-lock.json": "dd72ad6e9782e258d9f9fb108f5de010c3dabae681a25a1d98536700d981cea7",
+      "cerqueira-a-lock.json": "e64c5c4594b9b028b549c72405653c422aa2b1c28f21095ebb0ef63c867b3a9d",
+      "cerqueira-lock.json": "dd090f239ac73ff9a7cd88883331ad3e8e05f5fae958206f1de89f3143fec88b",
+      "nims-lock.json": "e27ec55477fb4c02132f15abdfcfd1371dc165e0ddfa434fc4af64bf99c9eea5"
+    },
+    "member_locks": {
+      "members-a.csv": "2348c9d1bb60880e67431466302e80f2b836f9da2079c59e17379e0602ec8249",
+      "members.csv": "2ade0e338b2543cd0f0a4cf751e14b71aaf0d8da270b0d47584f702c378e195f",
+      "solver-members.csv": "bb936471dd930466130e58b58b6397d793d6b9cf2af35a68fa0ff721b0ef81c3"
+    },
+    "python": "3.11.14",
+    "rc3": "648aca884ec71e1e5ed0b33ab78b350ad8229b44",
+    "roster": "92994906e5f353045e209c653d7208aeb5322a5ec2f89ba56b80d2a664dc637d",
+    "scientific_protocol": "c59c0090c4460dbabb193d40c92b02353a337f4848ef6abe81dc77022b153197",
+    "source": {
+      "census.py": "9bfb5671bcfbefd825440aabec281bff001088382fd08cfdf1a2679a006ac572",
+      "composition_model.py": "1e71cad85084acbcab50a4b4c6367a395f980cb2836149eaed0b1f2abc2c8ab2",
+      "dispatch.py": "b93e61c92f1f7e4f74fa91e0729c454e268ccec9d219ff66a31dbe613050a4f3",
+      "field_source.py": "6bdcf03ca41c75a5bb7c2cc2c78d1de469838a0037533f9dc3f3b650f8c6a3c5",
+      "multifidelity.py": "62611f1f72e2892ef477abb04e4b4b3e635d385304140c10db7eed75b049a672",
+      "native.py": "95cc4d7c781b1c693d644ddd4b9235c2792d26b43f31f56241dff5a7e89afe73",
+      "policies.py": "5268da6e4e145070e80d588bd5ad221e858c3a01894d6c6ba46d3f32ef46a71b",
+      "protocol.md": "c4e937dfc7e45492ed2b4aa7ebcf7d540ef0d3ccc3c48a32b7eafd705c01c288",
+      "sources.py": "f18fa8421a219e9401abab8cfb89fb666f78c21e0e70a2612a2a2e30800dd144",
+      "study.py": "300c621a66e6c612ee2877f07a89f8cb845e5c57fc6f39a43fc9319978038929"
+    },
+    "versions": {
+      "gemmi": "0.7.3",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "spglib": "2.6.0",
+      "torch": "2.13.0+cpu"
+    }
+  },
+  "calibration": "f5fd670c19ee81ba7d5be4b3f33e5741b98106905c23a79f59ac7b61e854c23b",
+  "challenger": "mf-ens",
+  "clock": "archive replay; nominations precede score",
+  "confidence": 0.95,
+  "development": "0624697a1b3db8410488eef72a70f9c1181c5fec0f1c6d837922bbbcd00047cb",
+  "fit_and_selection_cpu_s": 41.975080554,
+  "fit_and_selection_wall_s": 42.07364296610467,
+  "gate": "strictly greater than 5 K",
+  "graph": "26128be1315a3a9e280b41db9463318e79233a1a23b97054325047d6f8bab049",
+  "maximum_finite_roster_wrong": 0,
+  "precision": {
+    "mf-ens": {
+      "development_groups": 44,
+      "held_groups": 18,
+      "mean": 0.022727272727272728,
+      "projected_se": 0.035533452725935076
+    },
+    "one-level": {
+      "development_groups": 44,
+      "held_groups": 18,
+      "mean": 0.06818181818181818,
+      "projected_se": 0.10660035817780522
+    }
+  },
+  "proposed_margin": 1,
+  "terminal": 10,
+  "training": "4fbe88804f6235274f874fd63d288adc51c74278c6131605ba0ba2da7e9ff3f2"
+}

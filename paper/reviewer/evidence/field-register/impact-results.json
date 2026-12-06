@@ -1,0 +1,251 @@
+{
+  "rdkit": "2024.09.6",
+  "input_sha256": {
+    "paluch-nih.zip": "62dd22eb0f8e01669875cc8ac19bb6d8f16636e8a8f9ead0503aaf70ebd0bbdb",
+    "free.txt": "2d13f095713bc39b85f85dd7b4e5483fbb12fc694bf253bb1d92a4c4d484f260",
+    "cm.zip": "c9c5dec12a945a82e8bb4446589d7fb3cc057b5e5d81fa1a12e25ee9912ad3b2",
+    "crop.txt": "4bd1cce6a703c30277829654d21fa8fe6cf70691def91bcdbc4455897e234f7e",
+    "programmes/foundations/measurement-and-response/records/thermal-rc-response-roots.csv": "badc550d75b3680a5a5837527cb18a45f30d82726dba9dc30f74de7fd9ddc0bc"
+  },
+  "hydration": {
+    "compounds": 642,
+    "different_reference_values": 256,
+    "original_freesolv": {
+      "mean_absolute_errors": {
+        "continuum": 0.9665436137071651,
+        "explicit": 1.1135202492211838,
+        "oracle": 0.5874158878504673
+      },
+      "tolerances": {
+        "0.5": {
+          "both": 91,
+          "only_continuum": 190,
+          "only_explicit": 105,
+          "neither": 256
+        },
+        "1": {
+          "both": 233,
+          "only_continuum": 190,
+          "only_explicit": 105,
+          "neither": 114
+        },
+        "2": {
+          "both": 526,
+          "only_continuum": 48,
+          "only_explicit": 45,
+          "neither": 23
+        }
+      }
+    },
+    "paluch_reference": {
+      "mean_absolute_errors": {
+        "continuum": 0.9657710280373831,
+        "explicit": 1.107165109034268,
+        "oracle": 0.5876464174454828
+      },
+      "tolerances": {
+        "0.5": {
+          "both": 91,
+          "only_continuum": 191,
+          "only_explicit": 100,
+          "neither": 260
+        },
+        "1": {
+          "both": 236,
+          "only_continuum": 187,
+          "only_explicit": 103,
+          "neither": 116
+        },
+        "2": {
+          "both": 530,
+          "only_continuum": 46,
+          "only_explicit": 45,
+          "neither": 21
+        }
+      }
+    }
+  },
+  "engines": {
+    "FD001": {
+      "training_engines": 100,
+      "test_engines": 100,
+      "horizons": {
+        "15": {
+          "true_negative": 90,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 10,
+          "unsupported": 0
+        },
+        "30": {
+          "true_negative": 73,
+          "true_positive": 7,
+          "false_positive": 2,
+          "false_negative": 18,
+          "unsupported": 0
+        },
+        "60": {
+          "true_negative": 44,
+          "true_positive": 29,
+          "false_positive": 17,
+          "false_negative": 10,
+          "unsupported": 0
+        }
+      }
+    },
+    "FD002": {
+      "training_engines": 260,
+      "test_engines": 259,
+      "horizons": {
+        "15": {
+          "true_negative": 213,
+          "true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 45,
+          "unsupported": 0
+        },
+        "30": {
+          "true_negative": 193,
+          "true_positive": 8,
+          "false_positive": 5,
+          "false_negative": 53,
+          "unsupported": 0
+        },
+        "60": {
+          "true_negative": 115,
+          "true_positive": 81,
+          "false_positive": 42,
+          "false_negative": 21,
+          "unsupported": 0
+        }
+      }
+    },
+    "FD003": {
+      "training_engines": 100,
+      "test_engines": 100,
+      "horizons": {
+        "15": {
+          "true_negative": 90,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 10,
+          "unsupported": 0
+        },
+        "30": {
+          "true_negative": 80,
+          "true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 19,
+          "unsupported": 0
+        },
+        "60": {
+          "true_negative": 53,
+          "true_positive": 12,
+          "false_positive": 6,
+          "false_negative": 29,
+          "unsupported": 0
+        }
+      }
+    },
+    "FD004": {
+      "training_engines": 249,
+      "test_engines": 248,
+      "horizons": {
+        "15": {
+          "true_negative": 210,
+          "true_positive": 0,
+          "false_positive": 2,
+          "false_negative": 36,
+          "unsupported": 0
+        },
+        "30": {
+          "true_negative": 189,
+          "true_positive": 3,
+          "false_positive": 6,
+          "false_negative": 50,
+          "unsupported": 0
+        },
+        "60": {
+          "true_negative": 130,
+          "true_positive": 35,
+          "false_positive": 27,
+          "false_negative": 56,
+          "unsupported": 0
+        }
+      }
+    }
+  },
+  "circuits": {
+    "roots": 1024,
+    "best_present": 74,
+    "issued_filter": 0
+  },
+  "crops": {
+    "2024_reference_usd": {
+      "rice": 3335202000,
+      "upland_lint": 4244576000
+    },
+    "joint_reference_usd": 7579778000,
+    "gross_output_sensitivity_usd": {
+      "1": "757977.8",
+      "10": "7579778",
+      "100": "75797780"
+    },
+    "annual_cost_for_switching_value_2024_usd": 1000000,
+    "output_increase_pct_to_cover_annual_cost": "0.013193"
+  },
+  "finite_workload": {
+    "evaluations": 2373,
+    "additional_hydration_passes_with_perfect_selection": 105,
+    "engine_errors_avoidable_vs_age_only": 153,
+    "engine_decisions_by_horizon": {
+      "15": {
+        "true_negative": 603,
+        "true_positive": 1,
+        "false_positive": 2,
+        "false_negative": 101,
+        "unsupported": 0
+      },
+      "30": {
+        "true_negative": 535,
+        "true_positive": 19,
+        "false_positive": 13,
+        "false_negative": 140,
+        "unsupported": 0
+      },
+      "60": {
+        "true_negative": 342,
+        "true_positive": 157,
+        "false_positive": 92,
+        "false_negative": 116,
+        "unsupported": 0
+      }
+    },
+    "rc_sign_errors_corrected_by_existing_filter": 74,
+    "rc_additional_sign_corrections_possible_vs_existing_filter": 0
+  },
+  "mdcath_design_sensitivity": {
+    "original_trajectories": 134950,
+    "omit_one_replica_at_each_temperature": 26990,
+    "omit_one_temperature_with_all_replicas": 26990,
+    "overlap": 5398,
+    "omitted_if_both_qualify": 48582
+  },
+  "whole_portfolio_break_even": {
+    "upfront_real_aud": 1000000,
+    "years": 5,
+    "annual_real_aud_by_discount_pct": {
+      "3": "218354.57",
+      "7": "243890.69",
+      "10": "263797.48"
+    },
+    "nsw_2025_aud_per_residential_unserved_kwh": "39.99",
+    "aud_per_1mw_five_minute_residential_outage_avoided": "3332.50",
+    "npv_at_seven_pct_by_annual_events": {
+      "0": "-1000000.00",
+      "50": "-316804.60",
+      "74": "11129.19",
+      "100": "366390.80"
+    }
+  }
+}

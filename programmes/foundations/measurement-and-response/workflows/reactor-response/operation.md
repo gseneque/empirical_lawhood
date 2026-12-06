@@ -111,7 +111,7 @@ At each handoff, insert your reviewed acts.
 Export `REPO`, `PROFILE`, `AUTHORING`, `CONTROL` and `TRUST`. From any working directory, use this supported launcher:
 
 ```sh
-uv run --project "$REPO" --no-sync python "$REPO/scripts/run_operator.py" "$CONTROL/operator.py"
+uv run --project "$REPO" --no-sync python "$REPO/scripts/maintain.py" example external-recipe "$CONTROL/operator.py"
 ```
 
 The launcher makes this checkout's helpers importable and fixes the single-thread
@@ -120,7 +120,7 @@ whose explicit review prerequisites have been completed. For an interactive
 session from `REPO`, first import and call
 `empirical_lawhood.cli.entry.enforce_single_thread_environment` before any other
 project or numerical imports. The helper
-[operator_records.py](../../../../../scripts/operator_records.py) adapts the parent
+[Operator handoff API](../../../../../src/empirical_lawhood/api/operator_handoff.py) adapts the parent
 project's durable-store operations. It supplies no standing grant, signing key,
 passing decision or native launch. These helpers and adapter constructors are
 checkout recipes. `empirical_lawhood.api` is the public application boundary.
@@ -145,7 +145,7 @@ from empirical_lawhood.science.identity.authority import AuthorityAction
 from empirical_lawhood.storage.study_issue import (
     PROGRAMME_ISSUE_GRANTEE_ID, PROGRAMME_EXECUTION_GRANTEE_ID, PROGRAMME_REVEAL_GRANTEE_ID,
 )
-from scripts.operator_records import (
+from empirical_lawhood.api.operator_handoff import (
     read_record, export_record, identity, open_stores, publish_reviewed_authority,
     freeze_for_review, authorize_reviewed,
 )

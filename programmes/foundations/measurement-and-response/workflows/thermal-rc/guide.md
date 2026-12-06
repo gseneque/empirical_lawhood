@@ -15,3 +15,6 @@ uv run --no-sync python -m empirical_lawhood.api.path_ensembles read --workspace
 Select `smoke.json` for the smaller exposed control. Numerical acquisition runs through the recursive investigation service. Development supplies a frozen assessment before evaluation starts on disjoint root IDs. Every acquisition has an original typed product and an authenticated binary array companion. The final reader reports original population and batch receipts. Use `recover` on the same workspace after an interruption. Source, numerical implementation, allocation, and parent identities are bound to the authored investigation.
 
 The [correlation precision panel](correlation-precision.json) selects a fresh cohort and the same phase-specific finite-lag and zero-lag assessments. It acquires the three voltages at the six exact lags and their common origin. Select that definition in a separate workspace when measuring the statistical precision of the correlation estimator. The complete definition also measures the physical reverse path and voltage memory. Both definitions produce source-bound numerical development evidence under EL.
+
+Use the [finite intervention response guide](response-guide.md) for the separate prefix-to-response experiment.
+Its definition leaves the released dissipation study unchanged.

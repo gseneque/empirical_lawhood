@@ -108,7 +108,7 @@ The example has one pure operation.
 Authenticate and copy the original source:
 
 ```sh
-uv run --no-sync python scripts/examples/mass_forecast_upgrade.py \
+uv run --no-sync python examples/mass_forecast_upgrade.py \
   --authoring-directory "$EL_ORIGINAL_RUN" --project-root "$EL_REVISION_SOURCE" \
   --operator-profile "$EL_REVISION_PROFILE" --source-operator-profile "$EL_ORIGINAL_PROFILE" \
   --output-directory "$EL_REVISION_INPUTS"
@@ -185,7 +185,7 @@ Run the disclosed revision fixture:
 
 ```sh
 uv run --no-sync python -m empirical_lawhood.cli.extension_conformance \
-  --fixture scripts/examples/mass_forecast_conformance.py --project-root "$EL_REVISION_SOURCE" \
+  --fixture examples/mass_forecast_conformance.py --project-root "$EL_REVISION_SOURCE" \
   --output-dir /absolute/external/checks/new-record-revision-conformance
 ```
 

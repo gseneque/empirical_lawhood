@@ -1,8 +1,14 @@
-# Preserve, validate and optionally build preprint edition 0.60
+# Verify the October paper and use the shared PDF builder
 
 SPDX-License-Identifier: CC-BY-4.0
 
-The primary reader asset is the verified [published preprint PDF](../../paper/editions/v0.60-deposit/Empirical_Lawhood_Manuscript_v0.60.pdf), edition **0.60**. The separately supplied source-bundle [Markdown](../../paper/manuscript.md), [PDF](../../paper/manuscript.pdf), [evidence and provenance](../../paper/revision-and-evidence-notes.md), [companion PDF](../../paper/revision-and-evidence-notes.pdf), and six figure assets retain the exact supplied bytes. The [selected-source ZIP](../../paper/editions/Empirical_Lawhood_v0.60_Selected_Source.zip), [paper inventory](../../paper/README.md), [member map](../../paper/source/canonical-inputs.json) and [preservation receipt](../../paper/source/source-preservation.json) bind this selection. The curated ZIP contains 17 unchanged current-edition source members. The complete 40-member original source ZIP remains byte-exact in external provenance custody; it is not the public ZIP. Only edition 0.60 publication assets are selected here. No navigation edits were made.
+RC3 supplies the October deposit and its source files.
+Use the shared builder below for an October derivative.
+Use the [reviewer guide](../../paper/reviewer/README.md) to check the selected study evidence.
+
+## October edition
+
+The October reader asset is the verified [published preprint PDF](../../paper/editions/v0.60-deposit/Empirical_Lawhood_Manuscript_v0.60.pdf), edition **0.60**. The separately supplied source-bundle [Markdown](../../paper/manuscript.md), [PDF](../../paper/manuscript.pdf), [evidence and provenance](../../paper/revision-and-evidence-notes.md), [companion PDF](../../paper/revision-and-evidence-notes.pdf), and six figure assets retain the exact supplied bytes. The [selected-source ZIP](../../paper/editions/Empirical_Lawhood_v0.60_Selected_Source.zip), [paper inventory](../../paper/README.md), [member map](../../paper/source/canonical-inputs.json) and [preservation receipt](../../paper/source/source-preservation.json) bind this selection. The curated ZIP contains 17 unchanged current-edition source members. The complete 40-member original source ZIP remains byte-exact in external provenance custody; it is not the public ZIP. The October preservation inventory covers edition 0.60 and retains its original navigation.
 
 ## Validate the selected original
 

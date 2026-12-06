@@ -4,6 +4,21 @@ SPDX-License-Identifier: CC-BY-4.0
 
 ## 1.0.0 (unreleased)
 
+### RC3 study operations and reviewer evidence
+
+- Added specification-driven study operations, grouped checkout maintenance and a single native Quake operator. [Study guide](docs/using/study-operators.md)
+- Added seven offline reviewer checks and their inputs alongside the deposited October preprint. [Paper and reviewer evidence](paper/README.md)
+- Registered prospective Gym–TORAX plasma-current and direct TORAX heating comparisons. Their outcomes and versioned evidence deposits follow the public source tag. [Rerun register](docs/release/rc3-reruns.md)
+
+### RC3 foundations-to-Rubisco candidate
+
+- Added the exact thermal circuit finite-response investigation, independent conditional references, causal prediction stages and simultaneous response/sampler checks.
+- Added source-bound molecular surface, population, fate/time and joint kinetic assessments, with native acquisition and original-return readers using the existing owners.
+- Added causal local-exposure assessment and the conditional precursor fate/time investigation.
+- Added a measured equal-service comparison with policy-specific information, original cost custody, dependence-aware repeated use and explicit unknown costs.
+- Regenerated public workflow, configuration and registry projections. The [thermal RC response guide](programmes/foundations/measurement-and-response/workflows/thermal-rc/response-guide.md) describes the exact experiment.
+- Completed the [24 November circuit evaluation](programmes/foundations/measurement-and-response/records/thermal-rc-response.md) on 1,024 fresh roots. The present-only loss was 0.0302223 RMS, with a 97.5% interval of [0.0287940, 0.0317940]. Software verification covered focused checks. New molecular acquisition remains open.
+
 The [v1.0 release notes](docs/release/1.0.0.md) describe contributor interfaces, source migration and preservation boundaries.
 
 - Established complete public guides and working starters for investigations, reusable calculations and domains.

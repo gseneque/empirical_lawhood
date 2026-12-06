@@ -388,13 +388,13 @@ The independent preparation is the numerical model, not its two solvers or three
 
 Use the independent circuit equation `dV/dt = 1 - 2V`, with `V(0)=0`.
 It gives `V(t)=(1-exp(-2t))/2` and DC voltage 0.5 V.
-The [selected-file verifier](../../scripts/check_worked_rc_extension.py) executes your saved module and records its absolute path and SHA-256.
+The [selected-file verifier](../../tools/release/worked_extension.py) executes your saved module and records its absolute path and SHA-256.
 It prepares the model once, reconstructs canonical study/panel records, and compares both solver views with the independent equation.
 Zero capacitance refuses before a solver. A tighter frozen voltage tolerance produces a negative numerical result.
 Do not use an output from the solver as its own scientific oracle.
 
 ```sh
-uv run --no-sync python scripts/check_worked_rc_extension.py \
+uv run --no-sync python scripts/maintain.py check extension \
   --module /absolute/disposable/local_rc_extension.py \
   --output-dir /absolute/disposable/new-verification
 ```
@@ -432,7 +432,7 @@ A recursive experiment can use the declarations and shared lifecycle described a
 The RC trace below illustrates an existing family-specific integration; it is not a requirement to add another CLI selector:
 
 1. Scientific records, native implementation and independent falsifiers under the adapter owner.
-2. Source `extension_bundle.py` and `executable_binding.py`, with exact provider factory, codec roster and complete ports.
+2. One source `extension.py` declaration with its provider factory, record types and required ports.
 3. Separate method descriptor/binding, input schemas, result contract and evaluator/reducer.
 4. Family composition and strict authoring exports, candidate/source/resource/plan projections and bounded external input declarations.
 5. API runtime binding and the existing experiment lifecycle. Add a family-specific CLI verb only when the operation needs a distinct public interface.
@@ -450,8 +450,8 @@ The two solver views and receiver clocks are nested observations.
 |---|---|
 | Source records and scientific clock | [contracts.py](../../src/empirical_lawhood/domains/circuits/rc_ladder/contracts.py) owns `ResistorCapacitorLadderModelConfig`, `ResistorCapacitorLadderStudyConfig` and `ResistorCapacitorLadderNativePanel`. Components use SI units. Preparation, ordered action segments and output times validate before calculation. |
 | Bounded native implementation and falsifier | [campaign.py](../../src/empirical_lawhood/domains/circuits/rc_ladder/campaign.py) supplies `run_native_view` and `check_native_views`. These use the declared matrix-exponential and backward-Euler views. [Independent circuit checks](../../tests/test_resistor_capacitor_native_science.py) test the analytic one-cell transient, charge balance and source impedance. |
-| Static source contribution | [extension_bundle.py](../../src/empirical_lawhood/adapters/simulators/rc_ladder_response/extension.py) exports `EXTENSION_BUNDLE_CONTRIBUTION`. It declares the capability, conformance obligations and evidence ceiling. Registration supplies no native result. |
-| Executable source and codec roster | The [source binding](../../src/empirical_lawhood/adapters/simulators/rc_ladder_response/extension.py) exports `EXECUTABLE_BINDING_CONTRIBUTION` and `EXECUTABLE_RECORD_TYPES=(ResistorCapacitorLadderStudyConfig,)`. `EXECUTABLE_BINDING_FACTORIES` contains `ResistorCapacitorLadderNativeFactory`. Its complete platform-port set is empty. [runtime_provider.py](../../src/empirical_lawhood/adapters/simulators/rc_ladder_response/runtime_provider.py) supplies two exact native runners and bounded study/view inputs. |
+| Static source contribution | [extension.py](../../src/empirical_lawhood/adapters/simulators/rc_ladder_response/extension.py) exports `EXTENSION`. Its `discovery` field supplies the contribution. It declares the capability, conformance obligations and evidence ceiling. Registration supplies no native result. |
+| Executable source and codec roster | The [source binding](../../src/empirical_lawhood/adapters/simulators/rc_ladder_response/extension.py) declares `ResistorCapacitorLadderStudyConfig` in `EXTENSION.record_types` and its `ResistorCapacitorLadderNativeFactory` in `EXTENSION.factories`. Its complete platform-port set is empty. [runtime_provider.py](../../src/empirical_lawhood/adapters/simulators/rc_ladder_response/runtime_provider.py) supplies two exact native runners and bounded study/view inputs. |
 | Method input, result and evaluator | The [method contracts](../../src/empirical_lawhood/domains/circuits/rc_ladder_numerical_comparison/contracts.py) own `ResistorCapacitorLadderEvaluationConfig`. The [provider](../../src/empirical_lawhood/domains/circuits/rc_ladder_numerical_comparison/provider.py) consumes both sealed panels and that config. It returns `ResistorCapacitorLadderNumericalCheck` and `ScientificAdjudicationRecord`. The [binding](../../src/empirical_lawhood/domains/circuits/rc_ladder_numerical_comparison/extension.py) exports `ResistorCapacitorLadderNumericalFactory`, the evaluator codec roster and an empty platform-port set. |
 | Scientific composition and candidate | [authoring.py](../../src/empirical_lawhood/domains/circuits/rc_ladder/authoring/authoring.py) owns `build_rc_authoring`, `RCLadderResponseAuthoringBundle` and `ResistorCapacitorCandidateContextProvider`. Both source tasks supply the numerical evaluator. Authoring retains exact payloads, decoder registrations, source, resources and pure plan projections. |
 | Application loader and public command | [fresh_authoring.py](../../src/empirical_lawhood/adapters/composition/rc_ladder_response/fresh_authoring.py) owns `FreshRCProfile` and `load_fresh_rc_bundle`. [api/composition.py](../../src/empirical_lawhood/api/composition.py) binds installed services. `campaign circuit-author` emits the closed directory selected by `--circuit-authoring-dir`. Readiness proves the exact three runners without execution. |
@@ -533,7 +533,7 @@ Add protocol and public discovery tuples to that same declaration when needed.
 Routine extensions require no separate executable descriptor or manual registry census.
 
 ```sh
-uv run --no-sync python scripts/generate_extension_projections.py --json
+uv run --no-sync python scripts/maintain.py generate projections --json
 ```
 
 The ordered generator projects the existing extension and executable aggregates, API bindings, CLI reference, workflow catalogue, configuration schemas and installation manifests.

@@ -1,0 +1,22 @@
+{
+  "files": {
+    "ezquake/src/el_bridge.c": {
+      "base": "33ea8f31faa1b1564de6a624beaef4279d0cb5cf17a89f1fa1931eb46003a987",
+      "source": "4a6d26bc7882c22aad572f321c0110c8b90bda339fac669a95d688e2686cbf1a"
+    },
+    "mvdsv/src/el_guard.c": {
+      "base": "fe810692858ec83dfa8d3e0b3d4e9a276fe52acbf65d507fbe2a6641fec0be27",
+      "source": "05f3ffe57778fb1d42cce26dba1c475c7851887234d2620890ddb7c22dc94519"
+    },
+    "mvdsv/src/el_guard.h": {
+      "base": "2569a82d020e5f20b24212e976dc1303064794ecf699c11f4bd43f373877c2c5",
+      "source": "3314102ddd1a2658c35b69cd246c1f93b957859873352f4f0abfae497206ef9e"
+    },
+    "mvdsv/src/sv_user.c": {
+      "base": "8a7686784f2536732e4d79c3f9af03cc797fc7a06c39ecc0b4ba933302ebb563",
+      "source": "4f47e08eca5c0d95187093212f2869a2843c86c9624d004de19fe808711be9f7"
+    }
+  },
+  "patch": "cbe66522f72c657f62ed01b906604edf3b8f8e69c317343b025556ca84b96fa6",
+  "schema": "el.quake.receipt-clocks.v1"
+}

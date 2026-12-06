@@ -1,0 +1,366 @@
+[
+  {
+    "name": "bercx-Table_A.csv",
+    "urls": [
+      "https://archive.materialscloud.org/records/0kqen-w8h90/files/Table_A.csv?download=1",
+      "https://archive.materialscloud.org/api/records/0kqen-w8h90/files/Table_A.csv/content"
+    ],
+    "reference": "10.24435/materialscloud:x2-ap",
+    "md5": "95bf5522d7c529ad80ad1b18bba0875f"
+  },
+  {
+    "name": "bercx-Table_B.csv",
+    "urls": [
+      "https://archive.materialscloud.org/records/0kqen-w8h90/files/Table_B.csv?download=1",
+      "https://archive.materialscloud.org/api/records/0kqen-w8h90/files/Table_B.csv/content"
+    ],
+    "reference": "10.24435/materialscloud:x2-ap",
+    "md5": "2e23d81129ff4aef2874523eacffab4f"
+  },
+  {
+    "name": "bercx-Table_C.csv",
+    "urls": [
+      "https://archive.materialscloud.org/records/0kqen-w8h90/files/Table_C.csv?download=1",
+      "https://archive.materialscloud.org/api/records/0kqen-w8h90/files/Table_C.csv/content"
+    ],
+    "reference": "10.24435/materialscloud:x2-ap",
+    "md5": "c52f34193ac32801a0eb012594ff485e"
+  },
+  {
+    "name": "bercx-Table_D.csv",
+    "urls": [
+      "https://archive.materialscloud.org/records/0kqen-w8h90/files/Table_D.csv?download=1",
+      "https://archive.materialscloud.org/api/records/0kqen-w8h90/files/Table_D.csv/content"
+    ],
+    "reference": "10.24435/materialscloud:x2-ap",
+    "md5": "687e55231ad73ded033381c60c15478d"
+  },
+  {
+    "name": "bercx-sensitivity-analysis.zip",
+    "urls": [
+      "https://archive.materialscloud.org/records/0kqen-w8h90/files/sensitivity-analysis.zip?download=1",
+      "https://archive.materialscloud.org/api/records/0kqen-w8h90/files/sensitivity-analysis.zip/content"
+    ],
+    "reference": "10.24435/materialscloud:x2-ap",
+    "md5": "9d06c88bfd38fc6d69d01eff83e00f24"
+  },
+  {
+    "name": "bercx-README.md",
+    "urls": [
+      "https://archive.materialscloud.org/records/0kqen-w8h90/files/README.md?download=1",
+      "https://archive.materialscloud.org/api/records/0kqen-w8h90/files/README.md/content"
+    ],
+    "reference": "10.24435/materialscloud:x2-ap",
+    "md5": "57c5c2ef290197ab4035051e52fcc5d1"
+  },
+  {
+    "name": "bercx-bab2-analysis.zip",
+    "urls": [
+      "https://archive.materialscloud.org/records/0kqen-w8h90/files/bab2-analysis.zip?download=1",
+      "https://archive.materialscloud.org/api/records/0kqen-w8h90/files/bab2-analysis.zip/content"
+    ],
+    "reference": "10.24435/materialscloud:x2-ap",
+    "md5": "a63a59c6c913b4cab7d5050eb0f1710c"
+  },
+  {
+    "name": "bercx-manual-anistropic.zip",
+    "urls": [
+      "https://archive.materialscloud.org/records/0wv1s-yqg46/files/manual-anistropic.zip?download=1"
+    ],
+    "reference": "10.24435/materialscloud:c8-gs",
+    "md5": "0f350ad9b39cd6bbfadeb90dd605489c"
+  },
+  {
+    "name": "jarvis-epc.zip",
+    "urls": [
+      "https://ndownloader.figshare.com/files/38307921",
+      "https://figshare.com/ndownloader/files/38307921"
+    ],
+    "reference": "10.6084/m9.figshare.21370572"
+  },
+  {
+    "name": "3dsc-collection.json",
+    "urls": [
+      "https://api.figshare.com/v2/collections/6914407/articles"
+    ],
+    "reference": "10.6084/m9.figshare.c.6914407.v1"
+  },
+  {
+    "name": "3dsc-revision.json",
+    "urls": [
+      "https://api.github.com/repos/aimat-lab/3DSC/commits/main"
+    ],
+    "reference": "aimat-lab/3DSC"
+  },
+  {
+    "name": "epw-tutorial.html",
+    "urls": [
+      "https://docs.epw-code.org/tutorials/tutorial_04/index.html"
+    ],
+    "reference": "EPW Developers tutorial 04"
+  },
+  {
+    "name": "errea-2015.pdf",
+    "urls": [
+      "https://arxiv.org/pdf/1502.02832",
+      "https://export.arxiv.org/pdf/1502.02832"
+    ],
+    "reference": "arXiv:1502.02832"
+  },
+  {
+    "name": "errea-2016.pdf",
+    "urls": [
+      "https://arxiv.org/pdf/1512.02933",
+      "https://export.arxiv.org/pdf/1512.02933"
+    ],
+    "reference": "arXiv:1512.02933"
+  },
+  {
+    "name": "errea-lah10.pdf",
+    "urls": [
+      "https://arxiv.org/pdf/1907.11916",
+      "https://export.arxiv.org/pdf/1907.11916"
+    ],
+    "reference": "arXiv:1907.11916"
+  },
+  {
+    "name": "drozdov-lah10.pdf",
+    "urls": [
+      "https://arxiv.org/pdf/1812.01561",
+      "https://export.arxiv.org/pdf/1812.01561"
+    ],
+    "reference": "arXiv:1812.01561"
+  },
+  {
+    "name": "gonnelli-mgb2.pdf",
+    "urls": [
+      "https://arxiv.org/pdf/cond-mat/0208060",
+      "https://export.arxiv.org/pdf/cond-mat/0208060"
+    ],
+    "reference": "arXiv:cond-mat/0208060"
+  },
+  {
+    "name": "gonnelli-temperature.pdf",
+    "urls": [
+      "https://arxiv.org/pdf/cond-mat/0305560",
+      "https://export.arxiv.org/pdf/cond-mat/0305560"
+    ],
+    "reference": "arXiv:cond-mat/0305560"
+  },
+  {
+    "name": "choudhary-2022.pdf",
+    "urls": [
+      "https://arxiv.org/pdf/2205.00060",
+      "https://export.arxiv.org/pdf/2205.00060"
+    ],
+    "reference": "arXiv:2205.00060"
+  },
+  {
+    "name": "3dsc-article.xml",
+    "urls": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10663493/fullTextXML"
+    ],
+    "reference": "10.1038/s41597-023-02721-y"
+  },
+  {
+    "name": "einaga-diffraction.xml",
+    "urls": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5446087/fullTextXML"
+    ],
+    "reference": "Einaga et al., 2016, crystal structure of the superconducting phase of sulfur hydride"
+  },
+  {
+    "name": "3dsc-mp-deposit.json",
+    "urls": [
+      "https://api.figshare.com/v2/articles/24499930/versions/1"
+    ],
+    "reference": "10.6084/m9.figshare.24499930.v1"
+  },
+  {
+    "name": "3dsc-icsd-deposit.json",
+    "urls": [
+      "https://api.figshare.com/v2/articles/24499924/versions/1"
+    ],
+    "reference": "10.6084/m9.figshare.24499924.v1"
+  },
+  {
+    "name": "3dsc-tree.json",
+    "urls": [
+      "https://api.github.com/repos/aimat-lab/3DSC/git/trees/8d69ca9c94b83d387378549225d3b7c3af85ca42?recursive=1"
+    ],
+    "reference": "aimat-lab/3DSC 8d69ca9c94b83d387378549225d3b7c3af85ca42"
+  },
+  {
+    "name": "jarvis-2021.zip",
+    "urls": [
+      "https://ndownloader.figshare.com/files/29204826",
+      "https://figshare.com/ndownloader/files/29204826"
+    ],
+    "reference": "10.6084/m9.figshare.6815699, 18 August 2021 release"
+  },
+  {
+    "name": "bercx-paper.pdf",
+    "urls": [
+      "https://harvest.aps.org/v2/journals/articles/10.1103/sb28-fjc9/fulltext",
+      "https://www.dora.lib4ri.ch/psi/islandora/object/psi%3A83020/datastream/PDF/Bercx-2025-Charting_the_landscape_of_Bardeen-Cooper-Schrieffer-%28published_version%29.pdf"
+    ],
+    "reference": "10.1103/sb28-fjc9"
+  },
+  {
+    "name": "bercx-preprint-with-supplement.pdf",
+    "urls": [
+      "https://arxiv.org/pdf/2503.10943"
+    ],
+    "reference": "arXiv:2503.10943, author manuscript and supplementary materials"
+  },
+  {
+    "name": "mgb2-cavity.xml",
+    "urls": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11648876/fullTextXML"
+    ],
+    "reference": "MgB2 cavity source data, bare control"
+  },
+  {
+    "name": "epw-school-folder.html",
+    "urls": [
+      "https://drive.google.com/drive/folders/1LZiO1c1LX4UVhvl7wWpoZzxwfiYiSw8l"
+    ],
+    "reference": "EPW Developers tutorial 04 files"
+  },
+  {
+    "name": "3DSC_MP.tar.gz",
+    "urls": [
+      "https://ndownloader.figshare.com/files/43042882"
+    ],
+    "reference": "10.6084/m9.figshare.24499930.v1",
+    "md5": "56f4d0bcfa85cff9b161a2328d249edf"
+  },
+  {
+    "name": "3DSC_ICSD_only_IDs.csv",
+    "urls": [
+      "https://ndownloader.figshare.com/files/43042909"
+    ],
+    "reference": "10.6084/m9.figshare.24499924.v1",
+    "md5": "afc7ac9110bbcf2ccc7076539f9559da"
+  },
+  {
+    "name": "supercon-2018.csv",
+    "urls": [
+      "https://raw.githubusercontent.com/aimat-lab/3DSC/8d69ca9c94b83d387378549225d3b7c3af85ca42/superconductors_3D/data/source/SuperCon/raw/Supercon_data_by_2018_Stanev.csv"
+    ],
+    "reference": "3DSC source copy of Stanev et al. SuperCon release"
+  },
+  {
+    "name": "supercon-original-2018.pdf",
+    "urls": [
+      "https://arxiv.org/pdf/1709.02727"
+    ],
+    "reference": "Stanev et al., 10.1038/s41524-018-0085-8"
+  },
+  {
+    "name": "hsu-fese.pdf",
+    "urls": [
+      "https://arxiv.org/pdf/0807.2369",
+      "https://www.phys.sinica.edu.tw/files/research_22_1223950428.pdf"
+    ],
+    "reference": "10.1073/pnas.0807325105"
+  },
+  {
+    "name": "zou-nbn.xml",
+    "urls": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4770320/fullTextXML"
+    ],
+    "reference": "10.1038/srep22330"
+  },
+  {
+    "name": "epw-mgb2-folder.html",
+    "urls": [
+      "https://drive.google.com/drive/folders/1RK-cA6Xz1-4Dc0T0uH2_ZS7IokbHz-PG"
+    ],
+    "reference": "EPW Developers tutorial 04 exercise 2"
+  },
+  {
+    "name": "jarvis-deposit.json",
+    "urls": [
+      "https://api.figshare.com/v2/articles/21370572"
+    ],
+    "reference": "10.6084/m9.figshare.21370572"
+  },
+  {
+    "name": "drozdov-h3s.pdf",
+    "urls": [
+      "https://arxiv.org/pdf/1506.08190"
+    ],
+    "reference": "10.1038/nature14964"
+  },
+  {
+    "name": "tin-experiment.pdf",
+    "urls": [
+      "https://arxiv.org/pdf/2501.17451"
+    ],
+    "reference": "Misaki Sasaki et al., tin films and bulk tin under pressure, arXiv:2501.17451v2"
+  },
+  {
+    "name": "cod-9012005.cif",
+    "urls": [
+      "https://www.crystallography.net/cod/9012005.cif",
+      "https://qiserver.ugr.es/cod/9012005.cif"
+    ],
+    "reference": "Crystallography Open Database 9012005, Sn"
+  },
+  {
+    "name": "epw-mgb2-epw3.html",
+    "urls": [
+      "https://drive.google.com/drive/folders/1p0Ycjpo51MDPsOzj8W-8F350r2_MMJYi"
+    ],
+    "reference": "EPW developers exercise 2, Eliashberg reference"
+  },
+  {
+    "name": "epw-mgb2-epw2.html",
+    "urls": [
+      "https://drive.google.com/drive/folders/1vBeHk20D9FWYqbpbK1u3HkuTKa_JQ8GZ"
+    ],
+    "reference": "EPW developers exercise 2, electron-phonon input"
+  },
+  {
+    "name": "cod-9012005-r212581.cif",
+    "urls": ["https://www.crystallography.net/cod/9012005.cif@212581","https://qiserver.ugr.es/cod/9012005.cif@212581"],
+    "reference": "COD 9012005, exact source version in the Materials Cloud StructureData provenance"
+  },
+  {
+    "name": "jarvis-edos-2021.zip",
+    "md5": "b6005174c1ea87c12958658a533bf28f",
+    "urls": ["https://ndownloader.figshare.com/files/29216859","https://figshare.com/ndownloader/files/29216859"],
+    "reference": "JARVIS interpolated spin-up electronic DOS and elastic data 18 August 2021, file 29216859, doi:10.6084/m9.figshare.14745327"
+  },
+  {
+    "name": "jarvis-edos-2021-deposit.json",
+    "urls": ["https://api.figshare.com/v2/articles/14745327"],
+    "reference": "JARVIS DOS data dictionary and author-supplied checksums"
+  },
+  {
+    "name": "jarvis-elastic-source.py",
+    "urls": ["https://raw.githubusercontent.com/usnistgov/jarvis/master/jarvis/analysis/elastic/tensor.py"],
+    "reference": "Authors' ElasticTensor.debye_temperature and Voigt-Reuss-Hill equation implementation, byte-locked"
+  },
+  {
+    "name": "jarvis-edos-method.pdf",
+    "urls": ["https://arxiv.org/pdf/2201.08348"],
+    "reference": "Kaundinya, Choudhary and Kalidindi, published DOS grid and valence normalization, arXiv:2201.08348"
+  },
+  {
+    "name": "nist-scf-JVASP-1151.zip",
+    "urls": ["https://ndownloader.figshare.com/files/23127482"],
+    "reference": "2021 JARVIS DFT-SCF native DOS, MgB2, link in JVASP-1151 raw_files"
+  },
+  {
+    "name": "nist-scf-JVASP-16897.zip",
+    "urls": ["https://ndownloader.figshare.com/files/23245784"],
+    "reference": "2021 JARVIS DFT-SCF native DOS, MoN, link in JVASP-16897 raw_files"
+  },
+  {
+    "name": "nist-scf-JVASP-20082.zip",
+    "urls": ["https://ndownloader.figshare.com/files/23280884"],
+    "reference": "2021 JARVIS DFT-SCF native DOS, TaB2, link in JVASP-20082 raw_files"
+  }
+]

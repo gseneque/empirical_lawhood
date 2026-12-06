@@ -185,7 +185,7 @@ Actual allocation, observation/return checks and spending supervision must prece
 
 ## Use the maintained operator recipe
 
-Use [the operator recipe](../../../../../scripts/operate_preparation_response.py) from the selected checkout or source distribution.
+Use [the operator recipe](../../../../../src/empirical_lawhood/api/domain_composition/rubisco_response/preparation_operations.py) from the selected checkout or source distribution.
 It calls the domain preparers and shared inquiry services in the order above.
 It performs no native entry, allocation, financial supervision or recovery.
 The versioned records and existing APIs remain the application boundary.
@@ -217,7 +217,7 @@ Changing a copied design requires a distinct prospective selection through the s
 Keep an already frozen design and all earlier decisions unchanged.
 
 ```sh
-uv run --no-sync python scripts/operate_preparation_response.py prepare-prefix \
+uv run --no-sync empirical-lawhood study rubisco.preparation prepare-prefix \
   --context /selected/inputs/context.json \
   --operator-profile /selected/operator-profile.json \
   --request /selected/inputs/prefix-request.json
@@ -286,7 +286,7 @@ At least one member must retain an interrupted attempt.
 An already completed member supplies its original evaluations with zero new molecular calls.
 
 ```sh
-uv run --no-sync python scripts/operate_preparation_response.py continue-prefix \
+uv run --no-sync empirical-lawhood study rubisco.preparation continue-prefix \
   --context /selected/inputs/context.json \
   --operator-profile /selected/operator-profile.json \
   --request /selected/inputs/continuation-request.json

@@ -17,7 +17,7 @@ from empirical_lawhood.storage.repository_identity import _descriptor_identity, 
 from empirical_lawhood.storage.source_policy import CHECKOUT_GIT_TIMEOUT_SECONDS, CheckoutSourceAdmission, InstalledSourceAdmission, SourcePolicyError, inspect_checkout_source, is_work_plan_path, require_unchanged_source_admission
 from empirical_lawhood.design.study_issue import ImplementationSourceClosure, SelectedSourceManifest, SelectedSourceManifestMember, SourceClosureKind
 
-_SOURCE_ROOTS = ("src/empirical_lawhood", "scripts")
+_SOURCE_ROOTS = ("src/empirical_lawhood", "scripts", "tools", "examples")
 
 
 @dataclass(frozen=True, slots=True)
@@ -250,6 +250,8 @@ def _source_path_census(root):
     names = set()
     for directory in _SOURCE_ROOTS:
         selected = root / directory
+        if directory in ("tools", "examples") and not selected.exists() and not selected.is_symlink():
+            continue
         if selected.is_symlink() or not selected.is_dir():
             raise SourcePolicyError("selected executable source root is absent or symbolic")
         for path in selected.rglob("*"):

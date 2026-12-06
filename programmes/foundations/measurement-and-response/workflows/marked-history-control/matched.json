@@ -1,0 +1,20 @@
+{
+  "schema": "marked-history-control.definition.v1",
+  "first_root": 615020000,
+  "development_roots": 512,
+  "evaluation_roots": 2048,
+  "batch_size": 128,
+  "parameters": {
+    "control": "matched",
+    "horizon": "2",
+    "clock": "model-time",
+    "event_cap": 96,
+    "quadrature": 16,
+    "ridge": "0.01",
+    "minimum_exposure": "8",
+    "family_alpha": "0.05",
+    "kernel_margin": "0.02",
+    "epsilon": "0.02",
+    "preparation": "prepared"
+  }
+}

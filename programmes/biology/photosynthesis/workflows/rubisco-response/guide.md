@@ -242,7 +242,7 @@ access and recovery.
 
 The public Python surface is `load_experiment_specification`,
 `load_experiment_inputs` and `ExperimentProgrammeService`.
-The [example generator](../../../../../scripts/generate_rubisco_response_experiment.py)
+The [example generator](../../../../../tools/generation/rubisco_examples.py)
 owns the disclosed input projections. Its `--check` checks their exact bytes.
 The [original conditional kinetic guide](../rubisco-kinetic-join/guide.md)
 remains available for its historical single-context supplied-constant contract.

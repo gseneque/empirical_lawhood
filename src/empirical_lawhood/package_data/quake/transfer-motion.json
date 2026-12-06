@@ -1,0 +1,18 @@
+{
+  "files": {
+    "src/el_guard.c": {
+      "base": "5486365157ca3b43cfe4e3da6773d4b580e20ec9f84c96f8dc8c9424df9d86c6",
+      "source": "fe810692858ec83dfa8d3e0b3d4e9a276fe52acbf65d507fbe2a6641fec0be27"
+    },
+    "src/el_guard.h": {
+      "base": "f2ebf2edc41d64a3b82a0bdf36d3db5cab630fff90829a9157fac82645091df8",
+      "source": "2569a82d020e5f20b24212e976dc1303064794ecf699c11f4bd43f373877c2c5"
+    },
+    "src/sv_user.c": {
+      "base": "9322fb8b857f68e5c58ccfb746e7013185ce309e97b56aba19f798152b7bb759",
+      "source": "8a7686784f2536732e4d79c3f9af03cc797fc7a06c39ecc0b4ba933302ebb563"
+    }
+  },
+  "patch": "f0def5f0790395dd518fca00fc98b7155ead2e9027fd61f00af3be0c14683ece",
+  "schema": "el.native-motion.v1"
+}

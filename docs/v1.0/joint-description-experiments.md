@@ -116,23 +116,23 @@ or method owners. Select a new workspace outside the checkout.
 ```sh
 uv sync --locked --python 3.11.14
 
-uv run --no-sync python scripts/examples/joint_description_experiments.py new \
+uv run --no-sync empirical-lawhood study joint-description.families new \
   --family R01 --recipe /absolute/work/r01.json
 
 # Edit the question, cohorts, candidate descriptions and economic assumptions.
-uv run --no-sync python scripts/examples/joint_description_experiments.py prepare \
+uv run --no-sync empirical-lawhood study joint-description.families prepare \
   --project-root /absolute/EL --workspace /absolute/work/r01-study \
   --recipe /absolute/work/r01.json --device cpu
 
-uv run --no-sync python scripts/examples/joint_description_experiments.py author \
+uv run --no-sync empirical-lawhood study joint-description.families author \
   --project-root /absolute/EL --workspace /absolute/work/r01-study
 
 # The following operations are for the in-repository execution/review pass.
-uv run --no-sync python scripts/examples/joint_description_experiments.py run \
+uv run --no-sync empirical-lawhood study joint-description.families run \
   --project-root /absolute/EL --workspace /absolute/work/r01-study
-uv run --no-sync python scripts/examples/joint_description_experiments.py read \
+uv run --no-sync empirical-lawhood study joint-description.families read \
   --project-root /absolute/EL --workspace /absolute/work/r01-study
-uv run --no-sync python scripts/examples/joint_description_experiments.py recover \
+uv run --no-sync empirical-lawhood study joint-description.families recover \
   --project-root /absolute/EL --workspace /absolute/work/r01-study
 ```
 

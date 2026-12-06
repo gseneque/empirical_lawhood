@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use Empirical Lawhood in your work, please cite this software and the published preprint."
+message: "Cite the exact software tag or commit you used. RC3 includes the offline reviewer evidence. The DOI below identifies the October 0.60 preprint."
 title: "Empirical Lawhood"
 type: software
 version: "1.0.0"

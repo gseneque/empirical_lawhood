@@ -18,6 +18,7 @@ LOCAL_PLAN_NAME = "WTF.md"
 # never supported researcher inputs. Keep this inventory explicit so a newly
 # introduced root Markdown file needs a deliberate release classification.
 ROOT_WORK_PLAN_NAMES = frozenset({
+    "1.0.0-LOCAL-CHECKLIST.md",
     "POSTRELEASE.md",  # Consolidated local post-release work queue.
     "EL-v0.3.0-REPOSITORY-AUDIT-2026-11-03.md",  # Local repository remediation plan.
     "DOCSTRUCTCONSOL.md",  # Local approved documentation consolidation ledger.
@@ -68,8 +69,8 @@ MAINTAINED_ROOT_MARKDOWN = frozenset({
     "AGENTS.md", "CHANGELOG.md", "CITATION.md", "CONTRIBUTING.md", "README.md",
     "REPRODUCIBILITY.md",
 })
-WORK_PLAN_DIRECTORIES = ("docs/plans", "PROREVIEW")
-RELEASE_EXCLUDED_DIRECTORIES = (*WORK_PLAN_DIRECTORIES, "frontend/ui-v2-prototype")
+WORK_PLAN_DIRECTORIES = ("docs/plans", "PROREVIEW", "handoff")
+RELEASE_EXCLUDED_DIRECTORIES = (*WORK_PLAN_DIRECTORIES, "docs/blog", "paper/private", "paper-drafts", "paper-igus", "notes", "frontend/ui-v2-prototype")
 RETIRED_AUDIT_FILES = frozenset({
     "docs/development/v1-completion-fusion.json",
     "docs/development/v1-completion-researcher-controls.json",

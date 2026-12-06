@@ -65,6 +65,7 @@ class PathSpecification(CanonicalRecord):
     design: PathDesign
     FAMILY: ClassVar[str]
     ISSUED_FORECAST: ClassVar[bool] = False
+    FITTED_FORECAST: ClassVar[bool] = True
 
     @classmethod
     def definition_schema_id(cls) -> str:
@@ -75,7 +76,7 @@ class PathSpecification(CanonicalRecord):
             raise ValueError("path design belongs to another physical source")
         self.design.__post_init__()
         self.validate_parameters(self.design.parameters)
-        if self.ISSUED_FORECAST:
+        if self.ISSUED_FORECAST and self.FITTED_FORECAST:
             splits = self.design.parameters["splits"]
             if sum(splits.values()) != self.design.development_roots:
                 raise ValueError(

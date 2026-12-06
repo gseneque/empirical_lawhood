@@ -15,7 +15,7 @@ from empirical_lawhood.adapters.rubisco.rubisco_response.molprobity_projection i
 from empirical_lawhood.domains.rubisco.rubisco_response.gp_initial_topology import MODEL_NAMES
 from empirical_lawhood.api.domain_composition.rubisco_response.molprobity_read import COMPONENTS, assess_model
 from empirical_lawhood.adapters.rubisco.rubisco_response.molprobity_driver import atom_census
-from scripts.validate_gp_molprobity import original_export, review_batch
+from empirical_lawhood.api.domain_composition.rubisco_response.molprobity_validation import original_export, review_batch
 
 
 def tiny_mapping():
@@ -393,7 +393,7 @@ def test_structural_critical_scope_terminal_segments_and_periodic_neighbors():
 
 def test_original_material_pin_shape_and_crossed_parent_restart_refused():
     from empirical_lawhood.science.identity.provenance import ObjectIdentity
-    from scripts.validate_gp_molprobity import original_material_pins
+    from empirical_lawhood.api.domain_composition.rubisco_response.molprobity_validation import original_material_pins
     def identity(key, schema):
         return ObjectIdentity(key, schema, "1.0.0", "a"*64).to_document()
     source = identity("source.control","empirical-lawhood/rubisco-response/gp-geometry-repair-input")

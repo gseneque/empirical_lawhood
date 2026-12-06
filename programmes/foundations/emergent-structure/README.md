@@ -8,6 +8,8 @@ Choose a study below before selecting a run guide.
 
 Recompute the five published preparation and reuse experiments with the [R23–R27 reproduction workflow](workflows/preparation-and-reuse/guide.md).
 
+Select the published workflow by name or JSON specification. [Study operator guide](../../../docs/using/study-operators.md)
+
 ## Scientific question
 
 When does an organised structure support useful response prediction, and can preparation extend that use?

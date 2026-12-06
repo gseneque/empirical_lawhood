@@ -14,7 +14,7 @@ Use it to find a workflow, its source checks and its first honest stop.
 
 ## Scope and operation
 
-Reactor, analytical RC and the matrix paper-study routes define the current bounded integration scope.
+The original bounded integration covered reactor, analytical RC and matrix paper-study routes. The [workflow catalogue](workflows.md) identifies the current registered workflows. The [RC3 register](../release/rc3-reruns.md) gives each study’s source, evidence and access requirements.
 Other unfinished integrations retain their stated stops.
 Checked development workflows remain available at their stated ceilings.
 Prospective physical RC, inverter, building-control and external electron-material routes were removed from this release scope.

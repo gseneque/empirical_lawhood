@@ -91,7 +91,7 @@ Preserve the external root's custody policy.
 Do not copy held records, keys or private paths into public artifacts.
 
 `selected_source` retains the selected manifest's complete source object without field substitutions.
-The current [runner](../../scripts/release_check.py) emits these source fields:
+The current [runner](../../tools/release/committed.py) emits these source fields:
 
 - `commit`, `tree_object`, `tree_inventory_sha256` and `archive_sha256`.
 - `tracked_files`, `selected_paths` and `selected_inventory`.
@@ -243,7 +243,7 @@ The [scientific integrity guide](../reference/scientific-integrity.md) gives the
 
 ## References and research
 
-The [release runner](../../scripts/release_check.py) owns the immutable software snapshot fields.
+The [release runner](../../tools/release/committed.py) owns the immutable software snapshot fields.
 The [artifact guide](release-artifacts.md) owns artifact construction and installed verification.
 The [operator lifecycle](../../programmes/foundations/measurement-and-response/workflows/reactor-response/operation.md) owns separately authorized execution and adjudication.
 Use the [support route](../development/compatibility.md#report-a-defect) to request permitted access to the external packet.

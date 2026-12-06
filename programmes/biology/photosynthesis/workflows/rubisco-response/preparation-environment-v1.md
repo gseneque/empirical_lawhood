@@ -79,7 +79,7 @@ A dynamical object would require its own mathematical and physical contract.
 Use the maintained operator recipe before `prepare-prefix`:
 
 ```sh
-uv run --no-sync python scripts/operate_preparation_response.py prepare-environment-design \
+uv run --no-sync empirical-lawhood study rubisco.preparation prepare-environment-design \
   --context /absolute/path/to/application-context.json \
   --request /absolute/path/to/environment-design-request.json \
   --operator-profile /absolute/path/to/operator-profile.json

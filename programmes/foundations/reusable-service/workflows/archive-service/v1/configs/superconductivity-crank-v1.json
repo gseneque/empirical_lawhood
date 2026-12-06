@@ -1,0 +1,373 @@
+{
+  "schema": "el.archive-crank.v1",
+  "domain": "superconductivity",
+  "exposure": "public, development-visible retrospective",
+  "volume_uuid": "75f13dbb-18e0-4d6b-8470-78eecc5dcaa2",
+  "provider_fee_AUD": 0,
+  "turns": [
+    {
+      "id": "S1a",
+      "parent": "screening",
+      "question": "Which stage accounts for a fixed shortlist's hit yield?",
+      "unit": "JARVIS material within a held chemical family",
+      "rule": "Count stable and above-gate selections at unchanged family allocations. A rate conditional on stability needs a positive denominator.",
+      "parameters": {
+        "thresholds_K": [
+          5,
+          10
+        ],
+        "total_slots": 92
+      },
+      "inputs": [
+        "ranks",
+        "jarvis"
+      ],
+      "methods": [],
+      "requires": [],
+      "linked_returns": [],
+      "predicate": "A material is stable by the source label and above the temperature threshold. Count this on the selected slots for policy yield."
+    },
+    {
+      "id": "S1b",
+      "parent": "screening",
+      "question": "Does the physical shortlist still win when bounded below-range materials return?",
+      "unit": "Bercx material and held chemical family",
+      "rule": "Freeze absolute family slots from the bracketed-only baseline. For a strict gate of at least 1 K, <1 K is a negative binary label.",
+      "parameters": {
+        "thresholds_K": [
+          5,
+          10
+        ],
+        "upper_bound_K": 1,
+        "total_slots": 27
+      },
+      "inputs": [
+        "endpoints",
+        "bercx",
+        "family_budget"
+      ],
+      "methods": [],
+      "requires": [],
+      "linked_returns": [],
+      "predicate": "The receiving strategy selects this material within its unchanged family allocation."
+    },
+    {
+      "id": "S2a",
+      "parent": "specimen-identity",
+      "question": "Which specimens need another experimental report, structure check, or both?",
+      "unit": "MP formula group and its admissible crystal links",
+      "rule": "A spread crosses h when min <= h < max. Separate catalogue values and structure-dependent forecasts. Project candidate forecasts to formula using the deposited weights.",
+      "parameters": {
+        "thresholds_K": [
+          1,
+          5,
+          10,
+          20,
+          77
+        ],
+        "weight_tolerance": 1e-05
+      },
+      "inputs": [
+        "groups",
+        "structure",
+        "effects"
+      ],
+      "methods": [
+        "projection"
+      ],
+      "requires": [],
+      "linked_returns": [],
+      "predicate": "The strict threshold splits the recorded source temperatures (forward) or the admissible held-system structure forecasts (return)."
+    },
+    {
+      "id": "S2b",
+      "parent": "specimen-identity",
+      "question": "Can a structure be rejected from its own CIF declarations?",
+      "unit": "one source CIF and its recorded link",
+      "rule": "Check raw symmetry operators against the supplied metric and site multiplicities, occupancy and group. Flag definite metric contradictions at the coarse tolerance. Preserve insufficient declarations.",
+      "parameters": {
+        "relative_metric_tolerances": [
+          0.0001,
+          0.001,
+          0.01
+        ],
+        "fractional_site_tolerance": 0.0001,
+        "occupancy_tolerance": 0.01
+      },
+      "inputs": [
+        "old_tin",
+        "new_tin",
+        "structure",
+        "mp_tar",
+        "gemmi"
+      ],
+      "methods": [],
+      "requires": [],
+      "linked_returns": [],
+      "predicate": "At least one declared metric, multiplicity, occupancy, composition or identifiable group fails the configured consistency test."
+    },
+    {
+      "id": "S3a",
+      "parent": "hydride-pressure",
+      "question": "Can a common admissible Coulomb parameter match both isotopes?",
+      "unit": "phase, isotope and pressure",
+      "rule": "Intersect the inverse McMillan parameter intervals at 200 GPa. Carry the admitted H interval to D and H at 250 GPa. Use a positive denominator.",
+      "parameters": {
+        "context_halfwidths_K": [
+          0.5,
+          5,
+          10
+        ],
+        "comparison_gate_K": 200,
+        "reference_mu": 0.16
+      },
+      "inputs": [
+        "sulfur"
+      ],
+      "methods": [],
+      "requires": [],
+      "linked_returns": [],
+      "predicate": "A common physically admissible parameter interval covers both cited isotope targets at this tolerance."
+    },
+    {
+      "id": "S3b",
+      "parent": "hydride-pressure",
+      "question": "What precision would separate two theories on one quantum lattice?",
+      "unit": "isotope and phase at a tabulated pressure",
+      "rule": "Require disjoint prediction intervals including pressure variation. Touching ends remain unresolved. Interpolate only within the same isotope and tabulated support.",
+      "parameters": {
+        "temperature_halfwidths_K": [
+          1,
+          5,
+          10
+        ],
+        "pressure_halfwidths_GPa": [
+          0,
+          5,
+          10
+        ],
+        "experiment_pressure_GPa": 170
+      },
+      "inputs": [
+        "lanthanum"
+      ],
+      "methods": [],
+      "requires": [],
+      "linked_returns": [],
+      "predicate": "The two prediction intervals are strictly disjoint over supported pressure and temperature tolerance."
+    },
+    {
+      "id": "S4a",
+      "parent": "resolved-gap",
+      "question": "Does a second edge calibration improve resolvable error?",
+      "unit": "one junction with paired edges at held temperatures",
+      "rule": "Fit only the first temperature. Carry both models to held edges. Use printed errors, digitisation sensitivity and shared support; both eligible when indistinguishable.",
+      "parameters": {
+        "calibration_K": 4.6,
+        "windows_eV": [
+          0.025,
+          0.01,
+          0.05
+        ],
+        "digitisation_meV": 0.03,
+        "resolution_meV": 0.2,
+        "reference_Tc_K": 38.2
+      },
+      "inputs": [
+        "gap",
+        "edges",
+        "branches"
+      ],
+      "methods": [
+        "equivalence"
+      ],
+      "requires": [],
+      "linked_returns": [],
+      "predicate": "Two scale factors reduce held equal-edge absolute error by more than the energy margin even under the returned uncertainty."
+    },
+    {
+      "id": "S4b",
+      "parent": "resolved-gap",
+      "question": "Does the frozen junction calibration transfer across directional contacts?",
+      "unit": "published junction series and edge",
+      "rule": "Use frozen primary-window calibration. Transfer within shared reduced temperature support. Keep missing fit errors, overlap and contact reuse visible.",
+      "parameters": {
+        "digitisation_meV": 0.1,
+        "resolution_meV": 0.2,
+        "reference_Tc_K": 38.2
+      },
+      "inputs": [
+        "gap_pdf",
+        "branches",
+        "gap",
+        "edges"
+      ],
+      "methods": [
+        "equivalence"
+      ],
+      "requires": [
+        "S4a"
+      ],
+      "linked_returns": [],
+      "predicate": "The two-factor transfer residual and its available uncertainty lie within the signed resolution margin."
+    },
+    {
+      "id": "S5a",
+      "parent": "mesh-stopping",
+      "question": "Which cheap escalation margins recover above-gate terminal results?",
+      "unit": "source accession and decision time",
+      "rule": "Escalate if score >h-margin. Retain failures and uncovered cases in sharp bounds. Compare budgets at the same decision time and hold out the receiving family.",
+      "parameters": {
+        "thresholds_K": [
+          5,
+          10
+        ],
+        "margins_K": [
+          0,
+          0.5,
+          1,
+          2,
+          5
+        ],
+        "extra_call_budget": 10
+      },
+      "inputs": [
+        "endpoints",
+        "supplement"
+      ],
+      "methods": [],
+      "requires": [],
+      "linked_returns": [
+        "S5b"
+      ],
+      "predicate": "Escalate this material at this decision stage. A separate terminal label scores the value of that decision."
+    },
+    {
+      "id": "S5b",
+      "parent": "mesh-stopping",
+      "question": "Which refinements could be skipped using only pre-dispatch evidence?",
+      "unit": "one material at its stop opportunity",
+      "rule": "Use only completed, distinct grids already available. Require the native last-two tolerance, a minimum of three grids and distance from the 5 K boundary; score only later independent returns.",
+      "parameters": {
+        "threshold_K": 5,
+        "minimum_meshes": 3,
+        "gate_distances_K": [
+          0,
+          0.5,
+          1,
+          2
+        ],
+        "discrepancy_K": 1
+      },
+      "inputs": [
+        "jobs",
+        "early_stops",
+        "database",
+        "mesh_controls"
+      ],
+      "methods": [
+        "equivalence"
+      ],
+      "requires": [],
+      "linked_returns": [],
+      "predicate": "All archive-available subsequent finer returns support this stop with no gate reversal and no above-margin discrepancy."
+    },
+    {
+      "id": "S5c",
+      "parent": "mesh-stopping",
+      "question": "Does a cheap-screen miss have same-phase experimental evidence above 5 K?",
+      "unit": "original source accession and original specimen",
+      "rule": "Preserve deposited reported values separately. Only adjudicated primary-source phase, pressure, sample and measurement-floor evidence can decide the specimen predicate.",
+      "parameters": {
+        "threshold_K": 5,
+        "pressure_scope": "reported ambient",
+        "include_external_curation": true,
+        "primary_reports": [
+          {
+            "accession": "ICSD:617229",
+            "input": "yang",
+            "source": "https://arxiv.org/abs/2204.04863",
+            "sample": "Yang et al., polycrystalline TlBi2 batch, Figures 1\u20134",
+            "space_group": 191,
+            "pressure": "reported ambient",
+            "pressure_note": "ordinary zero-field measurement without applied pressure; barometric pressure unspecified",
+            "temperature_K": 6.2,
+            "measurement_floor_K": 2,
+            "probe": "resistivity, magnetic susceptibility and heat capacity",
+            "anchors": [
+              "6.2 K",
+              "191",
+              "2 K"
+            ]
+          },
+          {
+            "accession": "MPDS:S1921345",
+            "input": "babi",
+            "source": "https://arxiv.org/abs/1406.2956",
+            "sample": "Haldolaarachchige et al., BaBi3 single crystals, Figures 1\u20134",
+            "space_group": 123,
+            "pressure": "reported ambient",
+            "pressure_note": "zero-field heat-capacity run without applied pressure; barometric pressure unspecified",
+            "temperature_K": 5.82,
+            "measurement_floor_K": 0.4,
+            "probe": "heat-capacity anomaly; diffraction on crushed crystals",
+            "anchors": [
+              "5.82 K",
+              "P4/mmm",
+              "0.4"
+            ]
+          }
+        ]
+      },
+      "inputs": [
+        "endpoints",
+        "supplement",
+        "yang",
+        "babi"
+      ],
+      "methods": [],
+      "requires": [],
+      "linked_returns": [
+        "S5a"
+      ],
+      "predicate": "There is a phase-matched measured transition above threshold on a traceable specimen for this terminal-positive accession."
+    },
+    {
+      "id": "SH0",
+      "parent": "mesh-stopping",
+      "question": "Can an evidence-choice policy recover phase-supported hits at fixed resources?",
+      "unit": "chemical family and accession",
+      "rule": "Compare available action histories on common support. Charge unobserved actions and missing resource prices as unknown. Independent prospective yield is a distinct endpoint.",
+      "parameters": {
+        "threshold_K": 5,
+        "uses": 1,
+        "solver_call_budget": 2,
+        "curation_read_budget": 1
+      },
+      "inputs": [
+        "endpoints",
+        "supplement",
+        "early_stops",
+        "jobs",
+        "database",
+        "mesh_controls"
+      ],
+      "methods": [
+        "cost"
+      ],
+      "requires": [
+        "S5b",
+        "S5a",
+        "S5c"
+      ],
+      "linked_returns": [],
+      "predicate": "The staged action path recovers a phase-supported hit under the declared calls and reads on the common observed support."
+    }
+  ],
+  "promotion": {
+    "independent_prospective_uses": 0,
+    "proved_field_method_limit": false,
+    "current_ceiling": "exposed archive or supplied-law control",
+    "end_state_status": "requires additional observations"
+  }
+}

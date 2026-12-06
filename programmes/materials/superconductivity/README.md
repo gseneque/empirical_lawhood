@@ -46,3 +46,7 @@ and the selected guide's environment, input and storage requirements.
 Static discovery supplies no missing source, execution permission or scientific qualification.
 
 [All programmes](../../README.md) · [Workflow catalogue](../../../docs/reference/workflows.md) · [Results and failures](../../../docs/using/results-and-failures.md)
+
+## Recursive archive search
+
+The two-batch materials comparison records phase qualification, the paid observations and all assigned returns at the strict 5 K gate. [Protocol](workflows/recursive-search/protocol.md) · [Reproduction](workflows/recursive-search/guide.md)

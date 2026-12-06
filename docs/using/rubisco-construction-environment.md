@@ -38,7 +38,7 @@ No maintainer-specific mount is required by the installer.
 Select a fresh destination beneath `.venv/native`:
 
 ```sh
-uv run --no-sync python scripts/install_native_closure.py \
+uv run --no-sync python scripts/maintain.py environment restore-closure \
   --manifest configs/native/ambertools24-linux-x86_64.json \
   --source /absolute/path/to/retained-amber-closure \
   --destination /absolute/path/to/checkout/.venv/native/ambertools24 \
@@ -94,9 +94,9 @@ installation, run the second command with its actual prefix.
 
 ```sh
 manifest=configs/native/sander-24.8-3ob-linux-x86_64.json
-uv run --no-sync python scripts/install_native_closure.py \
+uv run --no-sync python scripts/maintain.py environment restore-closure \
   --manifest "$manifest" --source "$sander_source" --destination "$sander_prefix"
-uv run --no-sync python scripts/install_native_closure.py \
+uv run --no-sync python scripts/maintain.py environment restore-closure \
   --manifest "$manifest" --verify-installed "$sander_prefix" \
   --manifest-sha256 6de2dbf6d89b0d4cee444c0964127cbed23c1116d7aa67af7ab61e637faab68f
 ```

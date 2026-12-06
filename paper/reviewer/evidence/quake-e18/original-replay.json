@@ -1,0 +1,118 @@
+{
+  "S001-coop-retained": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 6080
+  },
+  "S001-coop-fresh": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 6070
+  },
+  "S001-tdm-compared": {
+    "status": "interrupted"
+  },
+  "S001-ffa-open": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 5570
+  },
+  "S002-coop-retained": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 6075
+  },
+  "S002-ffa-open": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 5534
+  },
+  "S002-coop-fresh": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 6097
+  },
+  "S002-tdm-compared": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 5637
+  },
+  "S003-coop-retained": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 6126
+  },
+  "S003-ffa-open": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 5564
+  },
+  "S003-coop-fresh": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 6078
+  },
+  "S003-tdm-compared": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 5660
+  },
+  "S004-ffa-open": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 5527
+  },
+  "S004-tdm-compared": {
+    "status": "interrupted"
+  },
+  "S004-coop-retained": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 6046
+  },
+  "S004-coop-fresh": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 6074
+  },
+  "S005-coop-fresh": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 6071
+  },
+  "S005-coop-retained": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 6062
+  },
+  "S005-ffa-open": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 5557
+  },
+  "S005-tdm-compared": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 5674
+  },
+  "S006-coop-retained": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 6090
+  },
+  "S006-coop-fresh": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 6097
+  },
+  "S006-tdm-compared": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 5681
+  },
+  "S006-ffa-open": {
+    "status": "closed",
+    "choices": 2880,
+    "ordinary_records": 5542
+  }
+}

@@ -36,13 +36,13 @@ _CONFIGURATIONS = (ConfigurationDeclaration(
     schema_id='empirical-lawhood/rubisco-response/preparation-response-design',
     record_module='empirical_lawhood.domains.rubisco.rubisco_response.preparation_response_design',
     record_name='PreparationResponseDesign', disposition='editable', maximum_bytes=2**20,
-    requires_canonical=True, command='scripts/operate_preparation_response.py prepare-prefix',
+    requires_canonical=True, command='empirical-lawhood study rubisco.preparation prepare-prefix',
     owner='PreparationResponseDesign', supplied_inputs=()), ConfigurationDeclaration(
     consumer='rubisco-preparation-environment-design',
     schema_id='empirical-lawhood/rubisco-response/preparation-environment-design',
     record_module='empirical_lawhood.domains.rubisco.rubisco_response.preparation_response_design',
     record_name='EnvironmentalPreparationResponseDesign', disposition='editable', maximum_bytes=64 * 2**20,
-    requires_canonical=True, command='scripts/operate_preparation_response.py prepare-prefix',
+    requires_canonical=True, command='empirical-lawhood study rubisco.preparation prepare-prefix',
     owner='EnvironmentalPreparationResponseDesign', supplied_inputs=()),)
 
 

@@ -19,10 +19,10 @@ Select a new catalogue path beneath B's guarded scratch root.
 Stop if a required mount is unavailable.
 Profiles and directory choices are operational selections; they change no scientific identity.
 
-The [public example](../../scripts/examples/portable_knowledge_store.py) composes existing application storage, certificate verification, replica recovery and catalogue services:
+The [public example](../../examples/portable_knowledge_store.py) composes existing application storage, certificate verification, replica recovery and catalogue services:
 
 ```sh
-uv run --no-sync python scripts/examples/portable_knowledge_store.py \
+uv run --no-sync python examples/portable_knowledge_store.py \
   --project-root /selected/checkout \
   --source-operator-profile /work/original-retained-access.json \
   --store-a-operator-profile /work/store-a-profile.json \

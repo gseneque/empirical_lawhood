@@ -1,0 +1,85 @@
+{
+  "changed_cells": 11,
+  "changed_orderings": 140,
+  "corrected_specificities": 9,
+  "crossed_Kc": 2,
+  "donor_assignments": 3024,
+  "donors": [
+    "sphaeroides_2_Jordan_1981",
+    "gallionella_liu_2022",
+    "rubrum_Iñiguez_2021",
+    "rubrum_Jordan_1981",
+    "rubrum_Mueller-Cajar_2007",
+    "denitrificans_2_Hernandez_1996"
+  ],
+  "model_grid": [
+    {
+      "IAc": 0,
+      "II": 63,
+      "assigned": 63,
+      "both_loss": 0,
+      "max_difference": 1.7696623369002458,
+      "min_difference": 0.0071014448796435075,
+      "model": "gross",
+      "temp": 0
+    },
+    {
+      "IAc": 4,
+      "II": 53,
+      "assigned": 63,
+      "both_loss": 6,
+      "max_difference": 1.7696623369002458,
+      "min_difference": -0.08035350931013208,
+      "model": "canonical-net",
+      "temp": 0
+    },
+    {
+      "IAc": 0,
+      "II": 63,
+      "assigned": 63,
+      "both_loss": 0,
+      "max_difference": 11.584126234419095,
+      "min_difference": 0.031688971338287096,
+      "model": "gross",
+      "temp": 25
+    },
+    {
+      "IAc": 6,
+      "II": 47,
+      "assigned": 63,
+      "both_loss": 10,
+      "max_difference": 11.584126234419095,
+      "min_difference": -0.6832421783192133,
+      "model": "canonical-net",
+      "temp": 25
+    }
+  ],
+  "sensitivity_unit": "one grid coordinate and comparator; grid points are dependent",
+  "source_rows": 1454,
+  "sources": [
+    {
+      "bytes": 5515324,
+      "file": "aem.00604-25-s0001.docx",
+      "locator": "Tables S3–S6",
+      "sha256": "806db42a11c7f9e0e272004f22b01796b91b9241691532bcdfa29e2da1c77b26"
+    },
+    {
+      "bytes": 122469,
+      "file": "harrison-f3.jpg",
+      "locator": "Figure 3",
+      "sha256": "cdc77fa26176a88c26abd99be05188ec499a96a7fdb1ae717e667d600435d602"
+    },
+    {
+      "bytes": 32149,
+      "file": "tsai-table.xml",
+      "locator": "corrected Table 1",
+      "sha256": "9a391a3e4693a3172fe6d9daaad7d8ca2591a8d4f3ddafb1dd10fca7a8a74fe7"
+    },
+    {
+      "bytes": 276894,
+      "file": "rbcmodel.csv",
+      "locator": "nine stable identifiers",
+      "sha256": "df2a55d8f527c6837eacf7cdb2085284eae0d5d8ecd1d53a40617999e79e791e"
+    }
+  ]
+}

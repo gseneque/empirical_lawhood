@@ -1,0 +1,36 @@
+{
+  "reviewer_files": [
+    "NOTICES.md",
+    "README.md",
+    "evidence/README.md",
+    "evidence/brine/rate-sensitivity.csv",
+    "evidence/brine/verify.py",
+    "evidence/materials/verify.py",
+    "evidence/quake-e15/replay.py",
+    "evidence/quake-e19/reproduce.py",
+    "evidence/source-manifest.json",
+    "evidence/verify.py",
+    "tables/gallium.csv",
+    "tables/rubisco.csv",
+    "tables/screening.csv",
+    "tables/select_evidence.py",
+    "tables/selection.json",
+    "tables/successor-test-record.json",
+    "verify.py"
+  ],
+  "repository_files": [
+    "LICENSE",
+    "LICENSES/CC-BY-4.0.txt",
+    "LICENSES/CC0-1.0.txt",
+    "LICENSES/GPL-2.0-or-later.txt",
+    "LICENSES/MPL-2.0.txt",
+    "configs/quake/native/PROVENANCE.md",
+    "docs/reference/licensing.md",
+    "docs/release/rc3-reruns.md",
+    "docs/using/environments.md",
+    "paper/editions/v0.60-deposit/Empirical_Lawhood_Manuscript_v0.60.pdf",
+    "programmes/energy/fusion/prospective-control.md",
+    "programmes/foundations/emergent-structure/records/matrix-sci01-matched-accounting-v1.md",
+    "src/empirical_lawhood/package_data/experiment-names.tsv"
+  ]
+}

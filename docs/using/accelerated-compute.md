@@ -91,7 +91,7 @@ UV_CACHE_DIR=/absolute/cache TMPDIR=/absolute/tmp UV_PROJECT_ENVIRONMENT=/absolu
 After environment selection, use `uv run --no-sync` or the selected interpreter directly.
 The controller pins SkyPilot `1.0.0.dev20261103`, commit `796c5bcc8041a9dcf92c1182fabbafd9a5ab9ed2`.
 Its selected on-demand Runpod implementation uses REST v2.
-The [offline control](../../scripts/check_skypilot_runpod.py) verifies the actual installed parser and request construction without provider contact.
+The [offline control](../../tools/environment/skypilot.py) verifies the actual installed parser and request construction without provider contact.
 Mocked responses establish no actual access, allocation or spend.
 
 Runpod's pod-list response can omit direct SSH details for a running pod.

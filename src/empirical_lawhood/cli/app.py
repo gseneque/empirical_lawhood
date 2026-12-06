@@ -10,6 +10,7 @@ import typer
 from empirical_lawhood.cli.configuration import config_app
 from empirical_lawhood.cli.accelerated_deployment import deployment_app
 from empirical_lawhood.cli.workflows import workflow_app
+from empirical_lawhood.cli.studies import study
 from empirical_lawhood.cli.attempts import ATTEMPT_DIRECTORY_OPTION, ATTEMPT_OUTPUT_OPTION, attempt_input, AttemptGroup, attempt_stage, retain_development_report, retained_command
 
 from empirical_lawhood.cli.platform import OutputFormat, admission_app, atlas_app, authority_app, campaign_app, capability_app, catalog_app, control_app, dataset_app, db_app, doctor_command, law_app, set_cli_inputs, source_app, system_app
@@ -26,6 +27,7 @@ app = typer.Typer(
     help="Current denominator-local response-law authoring and execution workflow.",
 )
 register_progress_command(app)
+app.command("study", context_settings={"allow_extra_args": True, "ignore_unknown_options": True, "allow_interspersed_args": False})(study)
 app.add_typer(system_app, name="system")
 app.add_typer(campaign_app, name="campaign")
 app.add_typer(capability_app, name="capability")

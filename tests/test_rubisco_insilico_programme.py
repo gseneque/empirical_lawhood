@@ -1,9 +1,7 @@
 # SPDX-License-Identifier: MPL-2.0
 """Cold entry and exact closed-nomination intake guards."""
 from hashlib import sha256
-import importlib.util
 import json
-from pathlib import Path
 import subprocess
 import sys
 from types import SimpleNamespace
@@ -11,36 +9,23 @@ from types import SimpleNamespace
 import pytest
 
 
-def controller():
-    path = Path(__file__).resolve().parents[1] / 'scripts/run_applied_el_rubisco_insilico.py'
-    spec = importlib.util.spec_from_file_location('exposed_rubisco_insilico_programme', path)
-    module = importlib.util.module_from_spec(spec)
-    previous = list(sys.path)
-    try:
-        sys.path.insert(0, str(path.parent))
-        spec.loader.exec_module(module)
-    finally:
-        sys.path[:] = previous
-    return module
+from empirical_lawhood.api.applied_programmes import rubisco_insilico
 
 
 def test_import_and_help_do_not_construct_custody_or_import_native():
-    path = Path(__file__).resolve().parents[1] / 'scripts/run_applied_el_rubisco_insilico.py'
     probe = '''
-import importlib.abc,runpy,sys
+import importlib.abc,sys
 class RefuseNative(importlib.abc.MetaPathFinder):
     def find_spec(self,fullname,path=None,target=None):
         if fullname.split('.')[0] in ('openmm','pybamm','pyscf'):
             raise AssertionError('cold controller imported native')
 sys.meta_path.insert(0,RefuseNative())
-sys.path.insert(0,sys.argv[1])
-import run_applied_el_broad_programme as broad
+from empirical_lawhood.api.applied_programmes import custody as broad
 broad.SelectedProgramme=lambda *a: (_ for _ in ()).throw(AssertionError('cold custody entry'))
-path=sys.argv[2]
-sys.argv=[path,'--help']
-runpy.run_path(path,run_name='__main__')
+from empirical_lawhood.api.applied_programmes import rubisco_insilico
+rubisco_insilico.main(sys.argv[1:])
 '''
-    result = subprocess.run([sys.executable, '-c', probe, str(path.parent), str(path)], capture_output=True, text=True)
+    result = subprocess.run([sys.executable, '-c', probe, '--help'], capture_output=True, text=True)
     assert result.returncode == 0, result.stderr
     assert '--run-selected-insilico-question' in result.stdout
 
@@ -49,7 +34,7 @@ runpy.run_path(path,run_name='__main__')
     'domain', 'missing-prior-science', 'new-native', 'copy-unverified', 'member-count',
     'member-bytes', 'cost-native', 'short-cpu', 'short-wall', 'nonfinite-cpu'))
 def test_actual_nomination_intake_refuses_incomplete_or_substituted_history(tmp_path, damage):
-    module = controller()
+    module = rubisco_insilico
     report = {'status': 'SELECTED_TEST_NOMINATION_PACKET_PREPARED',
         'domain': 'rubisco-nomination-preparation-terminal', 'prior_completed_nomination_operations': 1,
         'new_registered_operations': 0, 'native_contacts': 0,
@@ -96,7 +81,7 @@ def test_actual_nomination_intake_refuses_incomplete_or_substituted_history(tmp_
 
 
 def test_source_selection_must_be_exact_member_of_producing_archive(tmp_path):
-    module = controller()
+    module = rubisco_insilico
     project = tmp_path / 'project'
     project.mkdir()
     selected = project / 'selected-source.json'

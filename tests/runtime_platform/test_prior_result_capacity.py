@@ -7,7 +7,7 @@ import pytest
 
 from empirical_lawhood.science.records.decoding import decode_canonical_bytes
 from empirical_lawhood.execution.recursive_qualified_parents import PRIOR_RECORD_ID_FIELDS, RecursivePriorExecutionBinding, inspect_prior_execution_bindings, prior_result_capacity, require_prior_execution_bindings
-from scripts.examples.prior_result_capacity import disclosed_locator
+from examples.prior_result_capacity import disclosed_locator
 
 
 def test_two_original_groups_keep_all_432_native_and_eight_companion_references():

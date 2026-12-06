@@ -30,7 +30,7 @@ FROZEN_SHA256 = {
 
 @pytest.fixture(scope="module")
 def generated_examples():
-    generator = runpy.run_path(str(ROOT / "scripts/generate_recursive_examples.py"))
+    generator = runpy.run_path(str(ROOT / "tools/generation/recursive_examples.py"))
     return generator["examples"]()
 
 

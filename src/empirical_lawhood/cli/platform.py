@@ -1542,6 +1542,61 @@ def campaign_gym_torax_native_check(
     emit_development_report(report)
 
 
+@campaign_app.command("fusion-control-run")
+@retained_command("campaign fusion-control-run", closed_output=True, native=True)
+def campaign_fusion_control_run(
+    study: Annotated[str, typer.Option("--study", help="Public name of the registered fusion experiment.")],
+    workspace: Annotated[Path, typer.Option("--workspace", help="Fresh external workspace or its original completed contacts.")],
+    expected_commit: Annotated[str, typer.Option("--expected-commit", help="Full public producing commit.")],
+    project_root: Annotated[Path, typer.Option("--project-root", help="Clean checkout of the producing source.")] = Path("."),
+    attempt_dir: Annotated[Path | None, ATTEMPT_DIRECTORY_OPTION] = None,
+) -> None:
+    """Measure, qualify, commit and evaluate a prospective fusion control study."""
+    from empirical_lawhood.api.fusion_control import fusion_study, report_summary
+    try:
+        attempt_stage("prospective_fusion_control", native_contact="unknown")
+        report = fusion_study(study, workspace, project_root, expected_commit, acquire=True)
+    except (ValueError, TypeError, OSError, RuntimeError, ImportError) as error:
+        typer.echo(str(error), err=True)
+        raise typer.Exit(code=3) from error
+    typer.echo(json.dumps(report_summary(report), sort_keys=True))
+
+
+@campaign_app.command("fusion-control-read")
+@retained_command("campaign fusion-control-read", closed_output=True, native=False)
+def campaign_fusion_control_read(
+    study: Annotated[str, typer.Option("--study", help="Registered study name.")],
+    expected_commit: Annotated[str, typer.Option("--expected-commit", help="Full commit identified by the evidence bundle.")],
+    workspace: Annotated[Path | None, typer.Option("--workspace", help="Original external workspace with its operator-storage.json.")] = None,
+    report_file: Annotated[Path | None, typer.Option("--report-file",help="Published canonical report from the evidence bundle.")] = None,
+    report_sha256: Annotated[str | None, typer.Option("--report-sha256",help="Expected digest in the public release selection.")] = None,
+    project_root: Annotated[Path, typer.Option("--project-root", help="Source root for resolving custody.")] = Path("."),
+    full: Annotated[bool, typer.Option("--full", help="Include assignments, forecasts, costs, original identities and native readouts.")] = False,
+    verify_originals: Annotated[bool, typer.Option("--verify-originals", help="Also verify all retained native contacts and controller publications.")] = False,
+    attempt_dir: Annotated[Path | None, ATTEMPT_DIRECTORY_OPTION] = None,
+) -> None:
+    """Verify and read a completed fusion report from original custody or a published file."""
+    from empirical_lawhood.api.fusion_control import fusion_study, read_fusion_report, report_summary
+    try:
+        if (workspace is None) == (report_file is None):
+            raise ValueError("select exactly one of --workspace and --report-file")
+        if report_file is not None:
+            if verify_originals:
+                raise ValueError("--verify-originals requires the original native workspace")
+            report = read_fusion_report(report_file, study, expected_commit, report_sha256)
+        else:
+            if report_sha256 is not None:
+                raise ValueError("--report-sha256 belongs to the downloaded --report-file")
+            report = fusion_study(study, workspace, project_root, expected_commit, acquire=False, verify_originals=verify_originals)
+    except (ValueError, TypeError, OSError, RuntimeError) as error:
+        typer.echo(str(error), err=True)
+        raise typer.Exit(code=3) from error
+    if full:
+        typer.echo(report.canonical_bytes().decode(), nl=False)
+    else:
+        typer.echo(json.dumps(report_summary(report), sort_keys=True))
+
+
 @campaign_app.command("torax-native-check")
 @retained_command("campaign torax-native-check", closed_output=False, native=True)
 def campaign_torax_native_check(

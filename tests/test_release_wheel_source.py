@@ -13,7 +13,7 @@ import pytest
 
 @pytest.fixture
 def wheel_source_case(tmp_path, monkeypatch):
-    script = Path(__file__).resolve().parents[1] / "scripts/release_check.py"
+    script = Path(__file__).resolve().parents[1] / "tools/release/committed.py"
     spec = importlib.util.spec_from_file_location("wheel_source_release_owner", script)
     release = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(release)

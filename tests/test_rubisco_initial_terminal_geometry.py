@@ -4,6 +4,7 @@
 from hashlib import sha256
 from decimal import Decimal
 import json
+import sys
 from types import SimpleNamespace
 
 import pytest
@@ -26,7 +27,7 @@ from empirical_lawhood.domains.rubisco.rubisco_response.gp_terminal_geometry imp
 from empirical_lawhood.science.identity.provenance import ObjectIdentity
 from empirical_lawhood.science.inquiry.recursive_requirements import AssessmentDisposition
 from empirical_lawhood.science.records.decoding import decode_canonical_bytes
-from scripts.operate_gp_construction import FIELDS, validate_request
+from empirical_lawhood.api.domain_composition.rubisco_response.construction_operations import FIELDS, validate_request
 
 
 def two_alanines(*, first_cb_z=1, second_ca_y=-1, component="ALA"):
@@ -135,6 +136,9 @@ def test_scoped_native_call_retains_failed_gate_before_full_amber(tmp_path, monk
                             construction_platform="CPU", construction_threads=1, numeric_engine=None).items():
         object.__setattr__(selected, name, value)
     monkeypatch.setattr(native, "authenticate_numeric_engine", lambda *args, **kwargs: None)
+    # The fixture supplies initialized coordinates. Any use of the OpenMM API
+    # before their recorded rejection must fail even in a native environment.
+    monkeypatch.setitem(sys.modules, "openmm", SimpleNamespace(app=object(), unit=object()))
     monkeypatch.setattr(native, "parameter_files", lambda source: {})
     monkeypatch.setattr(amber, "_leap_script", lambda *args: "check model\n")
     def forbidden(*args, **kwargs):

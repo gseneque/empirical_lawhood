@@ -146,7 +146,7 @@ def test_combined_primary_and_additional_pool_obeys_the_existing_closed_capacity
 
 def test_current_recursive_codec_has_one_exact_unbounded_owner():
     from empirical_lawhood.methods.recursive_scientific_authoring import extension
-    from scripts.generate_executable_binding_aggregate import LoadedExecutableDescriptor, _codec_registrations
+    from tools.generation.bindings import LoadedExecutableDescriptor, _codec_registrations
     descriptor = LoadedExecutableDescriptor(Path(extension.__file__), extension.__name__,
         extension.EXTENSION.executable, extension.EXTENSION.factories, extension.EXTENSION.record_types)
     bindings = descriptor.contribution.bindings

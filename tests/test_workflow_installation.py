@@ -20,8 +20,8 @@ from empirical_lawhood.api.results import OperationStatus
 from empirical_lawhood.cli.app import app
 from empirical_lawhood.execution.resources.environment_probe import inspect_interpreter_metadata
 from empirical_lawhood.execution.installation_descriptors import ExternalSoftware, WorkerEnvironment, WorkflowInstallationDeclaration
-from scripts.generate_workflow_installations import parse_requirements
-from scripts.export_workflow_requirements import export_requirements
+from tools.generation.installations import parse_requirements
+from tools.environment.requirements import export_requirements
 
 
 def _requirements(raw):

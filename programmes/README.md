@@ -19,6 +19,7 @@ The five foundations synthesis studies ask when information lost from an observa
 | Energy | [Buildings](energy/buildings/README.md) | When does knowledge of a building improve comfort and energy decisions? |
 | [Biology](biology/README.md) | [Photosynthesis — Rubisco](biology/photosynthesis/README.md) | Can an enzyme change improve carbon fixation while preserving discrimination against oxygen? |
 | Biology | [Cell responses](biology/cell-responses/README.md) | Which observations support useful interventions in a new biological context? |
+| Interactive | [Quake encounter](interactive/quake/README.md) | What does the inherited EL organisation actually do in a continuing ordinary-player world? |
 
 ## Read a programme
 
@@ -46,6 +47,8 @@ The shared [recursive inquiry procedure](../docs/using/recursive-inquiry.md)
 uses RC, battery and materials inputs from their respective programmes.
 [Shared records](shared-records/README.md) preserve dated reports involving several programmes.
 
+Search the experiment catalogue by public name or original label. Each entry gives its programme, title and scientific source. [Experiment catalogue](../src/empirical_lawhood/package_data/experiment-names.tsv) · [Lookup and citation](../docs/using/study-operators.md#name-an-experiment-and-cite-a-run)
+
 ## Use the engine
 
 Follow the [researcher procedure](../docs/using/designing-and-running-an-experiment.md#researcher-procedure)
@@ -56,3 +59,5 @@ workflow IDs and the [capability register](../docs/reference/capabilities.md)
 for retained routes and their missing prerequisites.
 The [paper source register](../paper/SOURCES.md) maps all twenty-two preprint
 study families to current software and original evidence availability.
+
+The RC3 rerun register maps the original paper, December studies and installed workflow guides to their inputs and accessible operations. [Rerun register](../docs/release/rc3-reruns.md)

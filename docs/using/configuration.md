@@ -93,6 +93,8 @@ authoring authenticates the existing portable parent; domain custody validation
 joins typed manifests to original sidecar bytes and rechecks the original
 UNKNOWN state. Preparation does not read the large supplier payload.
 
+Published study operations also accept named JSON requests. [Operate a registered study](study-operators.md)
+
 ## Operational artifact verification
 
 The public workflow defaults to `artifact_verification: reduced`.
@@ -446,13 +448,13 @@ are `validate_configuration(Path(...), consumer=...)` and
 [configuration.py](../../src/empirical_lawhood/api/configuration.py).
 
 Maintainers change the closed registry/type owners, regenerate with
-`python scripts/generate_config_schemas.py`, and check drift with
-`python scripts/generate_config_schemas.py --check`. Unsupported annotations fail
+`python scripts/maintain.py generate schemas`, and check drift with
+`python scripts/maintain.py generate schemas --check`. Unsupported annotations fail
 generation; they never become unconstrained schemas. The schema acceptance
 tests use an offline Draft 2020-12 validator from the development environment.
 
 The [recursive inquiry examples](recursive-inquiry.md) are
-owned by `scripts/generate_recursive_examples.py`. It reconstructs the original
+owned by `tools/generation/recursive_examples.py`. It reconstructs the original
 RC protocol and two separately frozen revisions, checks their exact scientific
 fingerprints, and projects their explicit operation drafts. It also supplies the
 partial materials programme and exposed battery supplier investigation. These

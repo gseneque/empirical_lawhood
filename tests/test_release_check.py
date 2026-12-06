@@ -19,7 +19,7 @@ import pytest
 
 @pytest.fixture
 def release_runner(monkeypatch):
-    path = Path(__file__).resolve().parents[1] / "scripts/release_check.py"
+    path = Path(__file__).resolve().parents[1] / "tools/release/committed.py"
     spec = importlib.util.spec_from_file_location("release_runner_under_test", path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
@@ -46,7 +46,7 @@ def test_native_rubisco_profile_owns_construction_and_prediction_cases(release_r
 
 def invoke(runner, monkeypatch, packet, child):
     monkeypatch.setattr(runner.subprocess, "run", child)
-    monkeypatch.setattr(runner.sys, "argv", ["release_check.py", "--profile", "native-open",
+    monkeypatch.setattr(runner.sys, "argv", ["maintain.py", "--profile", "native-open",
                                             "--output-dir", str(packet), "--offline"])
     runner.main()
 
@@ -133,7 +133,7 @@ def test_gate_reuses_sole_checkout_and_seals_archive_before_fresh_environment(re
 
     monkeypatch.setattr(release_runner, "preserve_source_archive", archive)
     monkeypatch.setattr(release_runner.subprocess, "run", child)
-    monkeypatch.setattr(release_runner.sys, "argv", ["release_check.py", "--profile", profile,
+    monkeypatch.setattr(release_runner.sys, "argv", ["maintain.py", "--profile", profile,
                                                     "--output-dir", str(packet)])
     release_runner.main()
     manifest = read_packet(packet)
@@ -255,15 +255,15 @@ def test_uv_prerequisite_interrupt_creates_no_unfinalized_packet(release_runner,
 
 
 @pytest.mark.parametrize(("script", "check_name"), (
-    ("scripts/generate_extension_projections.py", "generated-extension_projections"),
-    ("scripts/generate_integration_examples.py", "generated-integration_examples"),
-    ("scripts/generate_matrix_experiment_examples.py", "generated-matrix_experiment_examples"),
-    ("scripts/generate_rubisco_response_experiment.py", "generated-rubisco_response_experiment"),
-    ("scripts/check_frozen_rc_inputs.py", "frozen-rc-numerical-inputs"),
+    ("projections", "generated-projections"),
+    ("integration-examples", "generated-integration-examples"),
+    ("matrix-examples", "generated-matrix-examples"),
+    ("rubisco-examples", "generated-rubisco-examples"),
+    ("frozen-inputs", "frozen-rc-numerical-inputs"),
 ))
 def test_source_drift_refuses_before_portable_suite(release_runner, monkeypatch, tmp_path, script, check_name):
     packet = tmp_path / "packet"
-    monkeypatch.setattr(release_runner.sys, "argv", ["release_check.py", "--profile", "portable",
+    monkeypatch.setattr(release_runner.sys, "argv", ["maintain.py", "--profile", "portable",
                                                     "--output-dir", str(packet)])
 
     def child(command, **kwargs):
@@ -298,7 +298,7 @@ def test_setup_failure_finalizes_created_packet(release_runner, monkeypatch, tmp
         return result
 
     monkeypatch.setattr(Path, "mkdir", mkdir)
-    monkeypatch.setattr(release_runner.sys, "argv", ["release_check.py", "--profile", "native-open",
+    monkeypatch.setattr(release_runner.sys, "argv", ["maintain.py", "--profile", "native-open",
                                                     "--output-dir", str(packet),
                                                     "--environment-root", str(environment_root)])
     monkeypatch.setattr(release_runner.subprocess, "run", lambda *args, **kwargs: pytest.fail("unexpected child"))
@@ -404,7 +404,7 @@ def test_release_destinations_refuse_aliases_before_child_effects(release_runner
     else:
         selected = tmp_path / "never-created" / ".." / "must-not-exist"
     packet = selected if target == "packet" else tmp_path / "ordinary-packet"
-    args = ["release_check.py", "--profile", "native-open", "--output-dir", str(packet)]
+    args = ["maintain.py", "--profile", "native-open", "--output-dir", str(packet)]
     if target == "environment":
         args += ["--environment-root", str(selected)]
     monkeypatch.setattr(release_runner.sys, "argv", args)
@@ -498,7 +498,7 @@ def test_release_keeps_passed_and_failed_fixture_evidence_in_its_packet(
 
     monkeypatch.setattr(release_runner.subprocess, "run", child)
     monkeypatch.setattr(release_runner.sys, "argv",
-        ["release_check.py", "--profile", profile, "--output-dir", str(packet)])
+        ["maintain.py", "--profile", profile, "--output-dir", str(packet)])
     with pytest.raises(RuntimeError, match="tests failed"):
         release_runner.main()
     assert len(selections) == 1
@@ -513,7 +513,7 @@ def test_release_keeps_passed_and_failed_fixture_evidence_in_its_packet(
 
 
 def test_portable_partitions_and_module_shards_preserve_the_complete_census():
-    from scripts import test_profiles as profiles
+    from tools.release import profiles
 
     ci = sorted(profiles.CI_FILES)[0]
     scale = sorted(profiles.SCALE_FILES)[0]
@@ -537,7 +537,7 @@ def test_portable_partitions_and_module_shards_preserve_the_complete_census():
 
 
 def test_test_profile_refuses_invalid_shards_and_missing_or_overlapping_declarations(monkeypatch, tmp_path):
-    from scripts import test_profiles as profiles
+    from tools.release import profiles
 
     for name, index, count in (("ci", 1, 2), ("portable", 0, 2), ("integration", -1, 2),
                                ("scale", 2, 2), ("scale", 0, 0), ("integration", False, 1)):
@@ -558,7 +558,7 @@ def test_test_profile_refuses_invalid_shards_and_missing_or_overlapping_declarat
 
 def test_portable_partition_hook_excludes_native_and_held_after_marker_selection(tmp_path):
     """Actual collection verifies plugin ordering without executing any fixture."""
-    from scripts import test_profiles as profiles
+    from tools.release import profiles
 
     root = tmp_path / "partition-fixture"
     root.mkdir()
@@ -599,7 +599,7 @@ def test_portable_partition_hook_excludes_native_and_held_after_marker_selection
 
 
 def test_ci_recursive_contract_floor_requires_selected_success_and_refusal_cases():
-    from scripts import test_profiles as profiles
+    from tools.release import profiles
 
     nodes = sorted(profiles.CI_REQUIRED_CASES)
     record = profiles.selection_record(nodes, "ci")
@@ -628,14 +628,14 @@ def test_partitioned_release_retains_failed_selection_and_does_not_run_coverage(
 
     monkeypatch.setattr(release_runner.subprocess, "run", child)
     index, count = (0, 1) if profile == "ci" else (2, 4)
-    monkeypatch.setattr(release_runner.sys, "argv", ["release_check.py", "--profile", profile,
+    monkeypatch.setattr(release_runner.sys, "argv", ["maintain.py", "--profile", profile,
         "--shard-index", str(index), "--shard-count", str(count), "--output-dir", str(packet)])
     with pytest.raises(RuntimeError, match="tests failed"):
         release_runner.main()
     manifest = read_packet(packet)
     assert manifest["test_shard"] == {"index": index, "count": count}
     assert manifest["test_selection"]["sha256"] == hashlib.sha256((packet / "test-selection.json").read_bytes()).hexdigest()
-    assert not any("coverage" in command or command[:2] == ["uv", "build"] for command in commands)
+    assert not any(("-m" in command and command[command.index("-m") + 1] == "coverage") or command[:2] == ["uv", "build"] for command in commands)
     if profile == "ci":
         assert "no complete portable coverage claim" in manifest["software_scope"]
         assert any("scripts/check_documentation.py" in command for command in commands)

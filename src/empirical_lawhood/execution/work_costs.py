@@ -146,6 +146,9 @@ class CostQuantity(StrEnum):
     ELAPSED_SECONDS = "ELAPSED_SECONDS"
     RETAINED_BYTES = "RETAINED_BYTES"
     PEAK_RSS_BYTES = "PEAK_RSS_BYTES"
+    TRANSFER_BYTES = "TRANSFER_BYTES"
+    HUMAN_SECONDS = "HUMAN_SECONDS"
+    IDLE_SECONDS = "IDLE_SECONDS"
 
 
 class CostCoverage(StrEnum):
@@ -173,7 +176,7 @@ class WorkCostMeasurement(CanonicalRecord):
         _number(self.value)
         _pointer(self.value_pointer, self.value)
         _text(self.scope_description, "measurement scope")
-        if self.quantity in (CostQuantity.RETAINED_BYTES, CostQuantity.PEAK_RSS_BYTES) and (
+        if self.quantity in (CostQuantity.RETAINED_BYTES, CostQuantity.PEAK_RSS_BYTES, CostQuantity.TRANSFER_BYTES) and (
                 self.value is not None and self.value != self.value.to_integral_value()):
             raise ValueError("measured bytes require a whole number of bytes")
 
@@ -385,6 +388,11 @@ def summarize_work_cost(account: WorkCostAccount) -> dict:
     quantities = {}
     for quantity in CostQuantity:
         observations = tuple(row for row in account.measurements if row.quantity is quantity)
+        # These optional quantities extend measured accounts without changing
+        # the authenticated summary bytes of an original RC2 account.
+        if quantity in (CostQuantity.TRANSFER_BYTES, CostQuantity.HUMAN_SECONDS,
+                        CostQuantity.IDLE_SECONDS) and not observations:
+            continue
         by_coverage = {}
         for row in observations:
             covered = _coverage(masks, row)
@@ -395,7 +403,8 @@ def summarize_work_cost(account: WorkCostAccount) -> dict:
                 by_coverage[covered] = row
         selected,covered = _disjoint_observations(by_coverage)
         missing = [row.scope_id for index,row in enumerate(account.work) if not covered & (1 << index)]
-        additive = quantity in (CostQuantity.CPU_SECONDS, CostQuantity.RETAINED_BYTES)
+        additive = quantity in (CostQuantity.CPU_SECONDS, CostQuantity.RETAINED_BYTES,
+                                CostQuantity.TRANSFER_BYTES, CostQuantity.HUMAN_SECONDS)
         if additive:
             for outer,parent in by_coverage.items():
                 components,component_mask = _disjoint_observations({scope:row for scope,row in by_coverage.items()

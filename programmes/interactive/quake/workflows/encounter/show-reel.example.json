@@ -1,0 +1,56 @@
+{
+  "schema": "el.quake.reel-recipe.v1",
+  "title": "How did a forecast guide the next contact?",
+  "sources": {
+    "e07": {
+      "label": "Encounter-07",
+      "config": "quake.json",
+      "demo": {
+        "sealed_blocks": 10
+      },
+      "map": "dm6",
+      "slot": 0,
+      "player": "EL-IGUS"
+    }
+  },
+  "documents": [],
+  "chapters": [
+    {
+      "question": "Did the participant use a height forecast to choose another test?",
+      "finding": "In body 410, the IGUS forecast entry near height 256.031, observed that height and selected its downstream jump.",
+      "scope": "A matched passive descent reached the same height. Existing downward motion can account for the entry.",
+      "scenes": [
+        {
+          "id": "height-entry",
+          "source": "e07",
+          "title": "A forecast gates a jump",
+          "observation": "The server integrated 52 of the requested 64 ms on the first jump. The later observation gave zero vertical velocity at the required height.",
+          "evidence": [
+            {
+              "request": "el.3666"
+            },
+            {
+              "request": "el.3667"
+            }
+          ],
+          "lead_ms": 2500,
+          "frames": 180,
+          "cues": [
+            {
+              "frame": 0,
+              "text": "Body 410 is descending toward the forecast height."
+            },
+            {
+              "witness": 0,
+              "text": "The server records the first jump input."
+            },
+            {
+              "witness": 1,
+              "text": "After observing entry, the participant selects and receives the downstream jump."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

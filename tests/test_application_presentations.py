@@ -151,7 +151,7 @@ def test_draft_bound_and_exact_domain_refuse_before_scientific_read(monkeypatch)
 
 
 def test_generator_uses_closed_owned_modules_and_refuses_duplicate_panels(boundary, monkeypatch):
-    from scripts import generate_extension_bundle_aggregate as generator
+    from tools.generation import extensions as generator
     _, _, _, descriptor = boundary
     paths = (Path("first.py"), Path("second.py"))
     monkeypatch.setattr(generator, "_discover_descriptors", lambda **k: paths)

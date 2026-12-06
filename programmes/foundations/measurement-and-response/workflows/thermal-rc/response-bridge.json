@@ -1,0 +1,20 @@
+{
+  "schema": "thermal-rc-response.definition.v1",
+  "first_root": 624112400,
+  "development_roots": 128,
+  "evaluation_roots": 1024,
+  "batch_size": 64,
+  "parameters": {
+    "hidden_rate": "4",
+    "pulse_rate": "2",
+    "history_lag": "0.25",
+    "pulse_duration": "0.25",
+    "horizon": "0.25",
+    "additive_force": "1",
+    "response_margin": "0.01",
+    "numerical_tolerance": "1e-10",
+    "family_alpha": "0.05",
+    "loss_alpha": "0.025",
+    "future_draws": 256
+  }
+}

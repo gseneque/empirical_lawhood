@@ -1,0 +1,932 @@
+{
+  "$defs": {
+    "Bounds_03970de9ef58": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/rubisco-foundations/bounds"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "lower": {
+              "additionalProperties": false,
+              "description": "lower; constructor checks semantics and units.",
+              "properties": {
+                "decimal": {
+                  "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "decimal"
+              ],
+              "type": "object"
+            },
+            "upper": {
+              "anyOf": [
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "decimal": {
+                      "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "decimal"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "upper; constructor checks semantics and units."
+            }
+          },
+          "required": [
+            "lower",
+            "upper"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    },
+    "FateAuditRow_06bbe9768bbd": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/rubisco-foundations/fate-audit-row"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "assignment_id": {
+              "description": "assignment id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "clock_id": {
+              "description": "clock id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "inclusion_probability": {
+              "additionalProperties": false,
+              "description": "inclusion probability; constructor checks semantics and units.",
+              "properties": {
+                "decimal": {
+                  "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "decimal"
+              ],
+              "type": "object"
+            },
+            "independent_parent_id": {
+              "description": "independent parent id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "input_available_seconds": {
+              "additionalProperties": false,
+              "description": "input available seconds; constructor checks semantics and units.",
+              "properties": {
+                "decimal": {
+                  "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "decimal"
+              ],
+              "type": "object",
+              "x-unit": "s"
+            },
+            "issue_seconds": {
+              "additionalProperties": false,
+              "description": "issue seconds; constructor checks semantics and units.",
+              "properties": {
+                "decimal": {
+                  "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "decimal"
+              ],
+              "type": "object",
+              "x-unit": "s"
+            },
+            "observed_cycle_seconds": {
+              "additionalProperties": false,
+              "description": "observed cycle seconds; constructor checks semantics and units.",
+              "properties": {
+                "decimal": {
+                  "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "decimal"
+              ],
+              "type": "object",
+              "x-unit": "s"
+            },
+            "outcome": {
+              "description": "outcome; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "outcome_available_seconds": {
+              "additionalProperties": false,
+              "description": "outcome available seconds; constructor checks semantics and units.",
+              "properties": {
+                "decimal": {
+                  "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "decimal"
+              ],
+              "type": "object",
+              "x-unit": "s"
+            },
+            "outcome_source": {
+              "$ref": "#/$defs/ObjectIdentity_1e3d5e7bc67c",
+              "description": "outcome source; constructor checks semantics and units."
+            },
+            "physical_admission": {
+              "$ref": "#/$defs/ObjectIdentity_1e3d5e7bc67c",
+              "description": "physical admission; constructor checks semantics and units."
+            },
+            "predicted_cycle_seconds": {
+              "additionalProperties": false,
+              "description": "predicted cycle seconds; constructor checks semantics and units.",
+              "properties": {
+                "decimal": {
+                  "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "decimal"
+              ],
+              "type": "object",
+              "x-unit": "s"
+            },
+            "prediction_source": {
+              "$ref": "#/$defs/ObjectIdentity_1e3d5e7bc67c",
+              "description": "prediction source; constructor checks semantics and units."
+            },
+            "probabilities": {
+              "description": "probabilities; constructor checks semantics and units.",
+              "items": false,
+              "maxItems": 4,
+              "minItems": 4,
+              "prefixItems": [
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "decimal": {
+                      "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "decimal"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "decimal": {
+                      "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "decimal"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "decimal": {
+                      "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "decimal"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "decimal": {
+                      "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "decimal"
+                  ],
+                  "type": "object"
+                }
+              ],
+              "type": "array"
+            },
+            "remaining_time_upper_seconds": {
+              "anyOf": [
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "decimal": {
+                      "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "decimal"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "remaining time upper seconds; constructor checks semantics and units.",
+              "x-unit": "s"
+            },
+            "selected_for_audit": {
+              "description": "selected for audit; constructor checks semantics and units.",
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "assignment_id",
+            "independent_parent_id",
+            "prediction_source",
+            "outcome_source",
+            "clock_id",
+            "input_available_seconds",
+            "issue_seconds",
+            "outcome_available_seconds",
+            "inclusion_probability",
+            "selected_for_audit",
+            "probabilities",
+            "predicted_cycle_seconds",
+            "outcome",
+            "observed_cycle_seconds",
+            "remaining_time_upper_seconds",
+            "physical_admission"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    },
+    "KineticMaterial_7f0e37700868": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/rubisco-foundations/kinetic-material"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "alternative_id": {
+              "description": "alternative id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "dependence_group_id": {
+              "description": "dependence group id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "genotype": {
+              "description": "genotype; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "material_id": {
+              "description": "material id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "processing_view": {
+              "description": "processing view; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "realization_id": {
+              "description": "realization id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "row_id": {
+              "description": "row id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "saturated_carboxylation_per_active_site_per_second": {
+              "$ref": "#/$defs/Bounds_03970de9ef58",
+              "description": "saturated carboxylation per active site per second; constructor checks semantics and units."
+            },
+            "source": {
+              "$ref": "#/$defs/ObjectIdentity_1e3d5e7bc67c",
+              "description": "source; constructor checks semantics and units."
+            },
+            "specificity": {
+              "$ref": "#/$defs/Bounds_03970de9ef58",
+              "description": "specificity; constructor checks semantics and units."
+            },
+            "support_kind": {
+              "description": "support kind; constructor checks semantics and units.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "row_id",
+            "material_id",
+            "processing_view",
+            "genotype",
+            "alternative_id",
+            "realization_id",
+            "dependence_group_id",
+            "saturated_carboxylation_per_active_site_per_second",
+            "specificity",
+            "source",
+            "support_kind"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    },
+    "MolecularStageConfig_873502b4b149": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/rubisco-foundations/stage-config"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "alternative_policy": {
+              "description": "alternative policy; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "audit_alpha": {
+              "additionalProperties": false,
+              "description": "audit alpha; constructor checks semantics and units.",
+              "properties": {
+                "decimal": {
+                  "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "decimal"
+              ],
+              "type": "object"
+            },
+            "audit_sampling": {
+              "description": "audit sampling; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "energy_tolerance_hartree": {
+              "additionalProperties": false,
+              "description": "energy tolerance hartree; constructor checks semantics and units.",
+              "properties": {
+                "decimal": {
+                  "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "decimal"
+              ],
+              "type": "object"
+            },
+            "expected_alternative_ids": {
+              "description": "expected alternative ids; constructor checks semantics and units.",
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "expected_assignment_ids": {
+              "description": "expected assignment ids; constructor checks semantics and units.",
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "fate_rows": {
+              "description": "fate rows; constructor checks semantics and units.",
+              "items": {
+                "$ref": "#/$defs/FateAuditRow_06bbe9768bbd"
+              },
+              "type": "array"
+            },
+            "force_tolerance_hartree_per_bohr": {
+              "additionalProperties": false,
+              "description": "force tolerance hartree per bohr; constructor checks semantics and units.",
+              "properties": {
+                "decimal": {
+                  "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "decimal"
+              ],
+              "type": "object"
+            },
+            "independent_parent_ids": {
+              "description": "independent parent ids; constructor checks semantics and units.",
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "kinetics": {
+              "description": "kinetics; constructor checks semantics and units.",
+              "items": {
+                "$ref": "#/$defs/KineticMaterial_7f0e37700868"
+              },
+              "type": "array"
+            },
+            "maximum_brier_score": {
+              "additionalProperties": false,
+              "description": "maximum brier score; constructor checks semantics and units.",
+              "properties": {
+                "decimal": {
+                  "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "decimal"
+              ],
+              "type": "object"
+            },
+            "maximum_time_absolute_error_seconds": {
+              "anyOf": [
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "decimal": {
+                      "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "decimal"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "maximum time absolute error seconds; constructor checks semantics and units.",
+              "x-unit": "s"
+            },
+            "population_modes": {
+              "description": "population modes; constructor checks semantics and units.",
+              "items": {
+                "$ref": "#/$defs/PopulationMode_3498081334f9"
+              },
+              "type": "array"
+            },
+            "record_id": {
+              "description": "record id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "scope": {
+              "description": "scope; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "source_records": {
+              "description": "source records; constructor checks semantics and units.",
+              "items": {
+                "$ref": "#/$defs/ObjectIdentity_1e3d5e7bc67c"
+              },
+              "type": "array"
+            },
+            "stage": {
+              "description": "stage; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "surfaces": {
+              "description": "surfaces; constructor checks semantics and units.",
+              "items": {
+                "$ref": "#/$defs/SurfaceObservation_e3a6601d638d"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "record_id",
+            "stage",
+            "independent_parent_ids",
+            "source_records",
+            "expected_assignment_ids",
+            "surfaces",
+            "population_modes",
+            "fate_rows",
+            "kinetics",
+            "energy_tolerance_hartree",
+            "force_tolerance_hartree_per_bohr",
+            "maximum_brier_score",
+            "maximum_time_absolute_error_seconds",
+            "audit_sampling",
+            "audit_alpha",
+            "alternative_policy",
+            "expected_alternative_ids",
+            "scope"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    },
+    "ObjectIdentity_1e3d5e7bc67c": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/kernel/object-identity"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "object_fingerprint": {
+              "description": "object fingerprint; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "object_id": {
+              "description": "object id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "object_schema": {
+              "description": "object schema; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "object_version": {
+              "description": "object version; constructor checks semantics and units.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "object_id",
+            "object_schema",
+            "object_version",
+            "object_fingerprint"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    },
+    "PopulationMode_3498081334f9": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/rubisco-foundations/population-mode"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "carbon_arrival_per_activity_per_second": {
+              "$ref": "#/$defs/Bounds_03970de9ef58",
+              "description": "carbon arrival per activity per second; constructor checks semantics and units."
+            },
+            "carbon_commitment": {
+              "$ref": "#/$defs/Bounds_03970de9ef58",
+              "description": "carbon commitment; constructor checks semantics and units."
+            },
+            "independent_parent_id": {
+              "description": "independent parent id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "material_id": {
+              "description": "material id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "mode_id": {
+              "description": "mode id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "occupancy": {
+              "$ref": "#/$defs/Bounds_03970de9ef58",
+              "description": "occupancy; constructor checks semantics and units."
+            },
+            "oxygen_arrival_per_activity_per_second": {
+              "$ref": "#/$defs/Bounds_03970de9ef58",
+              "description": "oxygen arrival per activity per second; constructor checks semantics and units."
+            },
+            "oxygen_commitment": {
+              "$ref": "#/$defs/Bounds_03970de9ef58",
+              "description": "oxygen commitment; constructor checks semantics and units."
+            },
+            "source": {
+              "$ref": "#/$defs/ObjectIdentity_1e3d5e7bc67c",
+              "description": "source; constructor checks semantics and units."
+            },
+            "support": {
+              "description": "support; constructor checks semantics and units.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "mode_id",
+            "material_id",
+            "independent_parent_id",
+            "occupancy",
+            "carbon_arrival_per_activity_per_second",
+            "oxygen_arrival_per_activity_per_second",
+            "carbon_commitment",
+            "oxygen_commitment",
+            "source",
+            "support"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    },
+    "SurfaceObservation_e3a6601d638d": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/rubisco-foundations/surface-observation"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "charge": {
+              "description": "charge; constructor checks semantics and units.",
+              "type": "integer"
+            },
+            "composition_id": {
+              "description": "composition id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "converged": {
+              "description": "converged; constructor checks semantics and units.",
+              "type": "boolean"
+            },
+            "coordinates_sha256": {
+              "description": "coordinates sha256; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "derivative_audit": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/ObjectIdentity_1e3d5e7bc67c"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "derivative audit; constructor checks semantics and units."
+            },
+            "energy_hartree": {
+              "anyOf": [
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "decimal": {
+                      "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "decimal"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "energy hartree; constructor checks semantics and units."
+            },
+            "environment_sha256": {
+              "description": "environment sha256; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "force_his302_hartree_per_bohr": {
+              "anyOf": [
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "decimal": {
+                      "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "decimal"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "force his302 hartree per bohr; constructor checks semantics and units."
+            },
+            "force_kcx_hartree_per_bohr": {
+              "anyOf": [
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "decimal": {
+                      "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "decimal"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "force kcx hartree per bohr; constructor checks semantics and units."
+            },
+            "geometry_id": {
+              "description": "geometry id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "gradient_check_error_hartree_per_bohr": {
+              "anyOf": [
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "decimal": {
+                      "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "decimal"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "gradient check error hartree per bohr; constructor checks semantics and units."
+            },
+            "gradient_unit": {
+              "description": "gradient unit; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "his302_direction": {
+              "$ref": "#/$defs/ObjectIdentity_1e3d5e7bc67c",
+              "description": "his302 direction; constructor checks semantics and units."
+            },
+            "independent_parent_id": {
+              "description": "independent parent id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "initialization_id": {
+              "description": "initialization id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "kcx_direction": {
+              "$ref": "#/$defs/ObjectIdentity_1e3d5e7bc67c",
+              "description": "kcx direction; constructor checks semantics and units."
+            },
+            "material_id": {
+              "description": "material id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "observation_id": {
+              "description": "observation id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "proton_map_sha256": {
+              "description": "proton map sha256; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "role": {
+              "description": "role; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "settings": {
+              "$ref": "#/$defs/ObjectIdentity_1e3d5e7bc67c",
+              "description": "settings; constructor checks semantics and units."
+            },
+            "source": {
+              "$ref": "#/$defs/ObjectIdentity_1e3d5e7bc67c",
+              "description": "source; constructor checks semantics and units."
+            },
+            "spin": {
+              "description": "spin; constructor checks semantics and units.",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "observation_id",
+            "material_id",
+            "independent_parent_id",
+            "geometry_id",
+            "coordinates_sha256",
+            "environment_sha256",
+            "proton_map_sha256",
+            "composition_id",
+            "charge",
+            "spin",
+            "role",
+            "settings",
+            "initialization_id",
+            "source",
+            "converged",
+            "energy_hartree",
+            "force_kcx_hartree_per_bohr",
+            "force_his302_hartree_per_bohr",
+            "gradient_check_error_hartree_per_bohr",
+            "kcx_direction",
+            "his302_direction",
+            "derivative_audit",
+            "gradient_unit"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "urn:empirical-lawhood:configuration:rubisco-foundations-evidence",
+  "$ref": "#/$defs/MolecularStageConfig_873502b4b149",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "Structural projection only. Typed owner decides lexical/semantic acceptance; no external prerequisites or authority are checked.",
+  "title": "Rubisco Foundations Evidence",
+  "x-consumer": "rubisco-foundations-evidence",
+  "x-consumer-maximum-bytes": 67108864,
+  "x-disposition": "editable",
+  "x-preparation-allowed": true
+}

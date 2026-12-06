@@ -11,7 +11,7 @@ import subprocess
 import pytest
 
 from empirical_lawhood.adapters.rubisco.rubisco_response.kcx_backbone_driver import signed_angle, target_backbones
-from scripts.assess_gp_kcx_backbone import assess_supplement, compare, native_ramalyze
+from empirical_lawhood.api.domain_composition.rubisco_response.kcx_backbone_read import assess_supplement, compare, native_ramalyze
 
 
 def exposed_table():

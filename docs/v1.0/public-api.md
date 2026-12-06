@@ -62,6 +62,40 @@ The [progress guide](../using/progress.md) gives lifecycle usage, units, unknown
 denominators, bounded terminal summaries and native callback boundaries.
 Pure scientific contracts retain callback interfaces independent of telemetry.
 
+## Continuing Quake encounter and passive viewer
+
+The Quake composition is `empirical_lawhood.api.quake_encounter`.
+Use `scripts/operate_quake.py` for `initialize`, `commission`, `run`, `recover`,
+`status`, `read`, `export` and `stop`.
+The same operator provides `native` installation and playback preparation, `pair` setup and readout, `rolling-role`, and `series` preparation, admission and archive reading for E15–E19. Use `series STUDY --help` for the chosen study. A bound series starts with its generated `launch` command. [Native and series guide](../../programmes/interactive/quake/workflows/encounter/native-setup.md)
+The [programme guide](../../programmes/interactive/quake/README.md) gives exact arguments and the startup audit.
+These are ordinary operational effects and records, not fabricated scientific investigations.
+The initial organisation has no question-initiation mechanism.
+
+`execution.operational_encounter` owns the persistent actor and original request frontier.
+`storage.operational_encounter` composes the existing immutable artifact plane.
+`adapters.quake.client_bridge` owns native transport.
+`domains.quake.native_contracts` owns the ordinary request representation.
+Unknown native effects are available for read-only reconciliation and never automatic replay.
+
+`post-encounter` reads the original publications through an explicit sealed block or loose checkpoint.
+`post-encounter-verify` authenticates the resulting report and checks its scientific denominators.
+The [post-encounter workflow](../../programmes/interactive/quake/workflows/encounter/post-encounter.md) describes both commands and the evidence database.
+
+Use `empirical_lawhood.api.quake_reel.plan_reel(recipe, output, *, scratch=None)` to resolve a recorded encounter film.
+Use `render_reel(plan_dir, playback, output, *, scratch=None)` to publish the film and its frame evidence.
+The operator commands are `reel-plan` and `reel-render`.
+The [show-reel guide](../../programmes/interactive/quake/workflows/encounter/show-reel.md) describes the recipe, playback build, outputs and failure conditions.
+
+The read-only viewer uses `api.live_view` for bounded source-bound presentation snapshots.
+`workbench.live_viewer` serves only the prepared cache and installed assets.
+It exposes `/rubisco` and `/quake` without an experiment-control route.
+The [viewer guide](../using/live-viewer.md) gives source selection, publication, serving and recovery commands.
+
+`science.models.time.assess_availability_interval` gives conservative cutoff admission for bounded availability.
+`ClockProjection.bounds()` preserves the selected transport's tolerance and unavailable alignment.
+The [encounter-time guide](../development/encounter-time.md) defines these meanings and their focused checks.
+
 ## New finite joint-description experiments
 
 Import these names from `empirical_lawhood.api.joint_description`:
@@ -159,8 +193,8 @@ The function returns exactly the declared output names mapped to their exact can
 `calculation.operation` exposes the existing recursive operation declaration for registration.
 
 No filesystem writer, scheduler, source session or recovery implementation is part of a pure calculation.
-The [complete method example](../../scripts/examples/v1_method.py) is the executable minimal contract.
-The [domain example](../../scripts/examples/v1_domain.py) composes it with narrower unit and physical checks.
+The [complete method example](../../examples/v1_method.py) is the executable minimal contract.
+The [domain example](../../examples/v1_domain.py) composes it with narrower unit and physical checks.
 
 ## One extension declaration
 

@@ -80,7 +80,7 @@ uv run --no-sync empirical-lawhood \
 The Python surface is `load_experiment_specification` → `load_experiment_inputs`
 → `ExperimentProgrammeService.prepare/explain/author/run/read/recover`. Completed
 recovery reuses original receipts; uncertain contact retains its refusal.
-The [high-level projection generator](../../../../../scripts/generate_rubisco_kinetic_experiment.py)
+The [high-level projection generator](../../../../../tools/generation/rubisco_examples.py)
 owns the three new example files. Its `--check` verifies drift without acquisition
 and refuses replacing changed scientific inputs under the same identity.
 
@@ -106,7 +106,7 @@ The exact copied inputs are [draft](draft.json), [kinetic supply](supply.json),
 [assay query](query.json), [conditional references](comparison.json) and the
 informational [disclosed assumptions](assumptions.json). The assumptions record
 is a source witness inside this exposed example, not a measured preparation.
-The [generator](../../../../../scripts/generate_rubisco_kinetic_example.py) owns their
+The [generator](../../../../../tools/generation/rubisco_examples.py) owns their
 original bytes and refuses replacing a changed input under the same identity.
 Its `--check` mode performs no acquisition. For a different scientific design,
 prepare a separately identified exact typed supply/query/comparison and lower

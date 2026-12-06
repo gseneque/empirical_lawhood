@@ -1,7 +1,6 @@
 # SPDX-License-Identifier: MPL-2.0
 """Scoped CLI authoring and instrumentation; services are explicit software mocks."""
 from hashlib import sha256
-import importlib.util
 import json
 from pathlib import Path
 from types import SimpleNamespace
@@ -9,12 +8,10 @@ from types import SimpleNamespace
 import pytest
 
 
-def load_cli():
-    path=Path(__file__).parents[1]/'scripts/examples/model_free_matrix.py'
-    spec=importlib.util.spec_from_file_location('model_free_cli_control',path)
-    module=importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module,path
+from empirical_lawhood.cli.study_commands import matrix_model_free as module
+
+
+CHECKOUT = Path(__file__).resolve().parents[1]
 
 
 def workspace_fixture(module,tmp_path,monkeypatch):
@@ -29,7 +26,7 @@ def workspace_fixture(module,tmp_path,monkeypatch):
 @pytest.mark.parametrize('operation,creator', [('confirm','create_successor_inputs'),('reanalyse','create_reanalysis_inputs'),
     ('deploy-population', 'create_population_deployment_inputs')])
 def test_prepare_only_authenticates_and_authors_successor_without_execution(tmp_path,monkeypatch,operation,creator):
-    module,path=load_cli(); root,scratch=workspace_fixture(module,tmp_path,monkeypatch)
+    root,scratch=workspace_fixture(module,tmp_path,monkeypatch)
     observed=[]
     def make_inputs(**kwargs):
         observed.append(('authenticated_parent',kwargs['parent_directory']))
@@ -43,7 +40,7 @@ def test_prepare_only_authenticates_and_authors_successor_without_execution(tmp_
     monkeypatch.setattr(module,creator,make_inputs)
     monkeypatch.setattr(module,'create_investigation_service',lambda **kwargs:service)
     metrics=tmp_path/'metrics'/f'{operation}.json'
-    assert module.main(['--operation',operation,'--prepare-only','--project-root',str(path.parents[2]),
+    assert module.main(['--operation',operation,'--prepare-only','--project-root',str(CHECKOUT),
         '--workspace',str(root),'--definition',str(tmp_path/'definition.json'),'--parent-workspace',str(tmp_path/'parent'),
         '--metrics-json',str(metrics),'--no-progress'])==0
     assert [r[0] for r in observed]==['authenticated_parent','author']
@@ -57,7 +54,7 @@ def test_prepare_only_authenticates_and_authors_successor_without_execution(tmp_
 
 @pytest.mark.parametrize('operation', ('read','execute','recover'))
 def test_metrics_hash_exact_existing_readout_without_repeated_scientific_read(tmp_path,monkeypatch,operation):
-    module,path=load_cli(); root,scratch=workspace_fixture(module,tmp_path,monkeypatch)
+    root,scratch=workspace_fixture(module,tmp_path,monkeypatch)
     calls=[]
     scientific={'unicode':'μ','scientific_completion':'COMPLETED','nested':[1,.5]}
     def selected(**kwargs):
@@ -69,7 +66,7 @@ def test_metrics_hash_exact_existing_readout_without_repeated_scientific_read(tm
         run=selected if operation=='execute' else unexpected,recover=selected if operation=='recover' else unexpected)
     monkeypatch.setattr(module,'create_investigation_service',lambda **kwargs:service)
     report_path=tmp_path/'metrics.json'
-    assert module.main(['--operation',operation,'--project-root',str(path.parents[2]),'--workspace',str(root),
+    assert module.main(['--operation',operation,'--project-root',str(CHECKOUT),'--workspace',str(root),
         '--metrics-json',str(report_path),'--no-progress'])==0
     assert calls==[operation]
     report=json.loads(report_path.read_text())
@@ -83,9 +80,8 @@ def test_metrics_hash_exact_existing_readout_without_repeated_scientific_read(tm
 
 
 def test_metrics_requires_a_fresh_absolute_path_before_workspace_or_service_contact(tmp_path,monkeypatch):
-    module,path=load_cli()
     monkeypatch.setattr(module,'create_investigation_service',lambda **kwargs:pytest.fail('invalid metrics path contacted the service'))
-    options=['--operation','read','--project-root',str(path.parents[2]),'--workspace',str(tmp_path/'selected')]
+    options=['--operation','read','--project-root',str(CHECKOUT),'--workspace',str(tmp_path/'selected')]
     with pytest.raises(SystemExit):
         module.main(options+['--metrics-json','relative.json'])
     used=tmp_path/'used.json'; used.write_text('original')

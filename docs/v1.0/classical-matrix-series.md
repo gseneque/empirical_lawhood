@@ -46,7 +46,7 @@ historical run required for this exposed numerical series.
 ```sh
 uv sync --locked --python 3.11.14 --group dev --group build --group reactor-example
 MATRIX_RUNS="$(dirname "$(pwd -P)")/el-classical-runs"
-uv run --no-sync python scripts/examples/classical_matrix_series.py \
+uv run --no-sync empirical-lawhood study matrix.classical \
   --project-root . \
   --workspace "$MATRIX_RUNS/smoke" \
   --definition programmes/foundations/emergent-structure/workflows/classical-series/smoke.json \
@@ -56,7 +56,7 @@ uv run --no-sync python scripts/examples/classical_matrix_series.py \
 After this succeeds, author the full experiment without performing native work:
 
 ```sh
-uv run --no-sync python scripts/examples/classical_matrix_series.py \
+uv run --no-sync empirical-lawhood study matrix.classical \
   --project-root . \
   --workspace "$MATRIX_RUNS/production" \
   --definition programmes/foundations/emergent-structure/workflows/classical-series/experiment.json \
@@ -69,7 +69,7 @@ task assignments and resource requirements. Do not hand-edit the derived plan,
 records, artifact hashes or execution receipts. Then execute that exact plan:
 
 ```sh
-uv run --no-sync python scripts/examples/classical_matrix_series.py \
+uv run --no-sync empirical-lawhood study matrix.classical \
   --project-root . \
   --workspace "$MATRIX_RUNS/production" \
   --operation execute
@@ -104,14 +104,14 @@ Reading authenticates retained products and presents their original analysis.
 It does not call the simulator, recompute the scientific readouts or refit models:
 
 ```sh
-uv run --no-sync python scripts/examples/classical_matrix_series.py \
+uv run --no-sync empirical-lawhood study matrix.classical \
   --project-root . --workspace "$MATRIX_RUNS/production" --operation read
 ```
 
 For an interrupted run, use the shared recovery service:
 
 ```sh
-uv run --no-sync python scripts/examples/classical_matrix_series.py \
+uv run --no-sync empirical-lawhood study matrix.classical \
   --project-root . --workspace "$MATRIX_RUNS/production" --operation recover
 ```
 
@@ -154,7 +154,7 @@ To add analyses to a completed population, keep the same rosters and numerical
 settings, select the desired `phases`, and create a retained reanalysis:
 
 ```sh
-uv run --no-sync python scripts/examples/classical_matrix_series.py \
+uv run --no-sync empirical-lawhood study matrix.classical \
   --project-root . \
   --workspace "$MATRIX_RUNS/reanalysis" \
   --parent-workspace "$MATRIX_RUNS/production" \
@@ -220,7 +220,7 @@ and [scientific component guide](scientific-components.md). The method package
 does not acquire native data, start workers, grant authority or manage storage.
 
 Keep historical source comparisons separate from new scientific evidence.
-`scripts/check_classical_matrix_migration.py` compares selected native kernels
+`uv run --no-sync python scripts/maintain.py check matrix-migration` compares selected native kernels
 against a separately supplied original checkout in isolated import processes.
 Agreement is a migration control; it does not replay the historical populations
 or supersede their retained custody.

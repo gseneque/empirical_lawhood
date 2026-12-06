@@ -11,10 +11,10 @@ Use the locked six-matrix environment on Linux x86-64 with CPython 3.11.14 and N
 ```bash
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
 export OPENBLAS_CORETYPE=HASWELL NPY_DISABLE_CPU_FEATURES=X86_V4,AVX512_ICL,AVX512_SPR
-uv run --no-sync python scripts/reproduce_preparation_and_reuse.py --output-directory "$RESULTS"
+uv run --no-sync empirical-lawhood study matrix.preparation-reuse --output-directory "$RESULTS"
 ```
 
-The command writes one JSON report per study. A second invocation accepts an identical existing report and refuses a different one. Select one with `--study r23` through `--study r27`. Each report retains the complete root roster and the original scientific scope. The output records an exposed numerical reproduction with zero new acquisitions. [Checkout command](../../../../../scripts/reproduce_preparation_and_reuse.py)
+The command writes one JSON report per study. A second invocation accepts an identical existing report and refuses a different one. Select one with `--study r23` through `--study r27`. Each report retains the complete root roster and the original scientific scope. The output records an exposed numerical reproduction with zero new acquisitions. [Checkout command](../../../../../src/empirical_lawhood/cli/study_commands/matrix_reproduction.py)
 
 | Study | Starting operands and computation | Published checks |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ The command writes one JSON report per study. A second invocation accepts an ide
 ### Rebuild the R24 readout from both original sealed cohorts
 
 ```bash
-uv run --no-sync python scripts/reproduce_preparation_and_reuse.py \
+uv run --no-sync empirical-lawhood study matrix.preparation-reuse \
   --study r24 --from-seals --workers 8 --output-directory "$RESULTS"
 ```
 
@@ -38,9 +38,9 @@ This run starts one step earlier. RC2 reads each of the 128 original sealed cont
 R23 and R24 accept a complete published cohort or a single zero-based root index. Each worker starts from the original physical seed, carries the native checkpoints forward, and checks the actual panel identity. R23 verifies the prefix, parents and final matched assay against the original sealed choice. R24 checks the original task identity for every paired HDF5 result, including its arrays, checkpoints and native delivery. Results have their own filenames and record the number of new numerical acquisitions.
 
 ```bash
-uv run --no-sync python scripts/reproduce_preparation_and_reuse.py \
+uv run --no-sync empirical-lawhood study matrix.preparation-reuse \
   --study r23 --native-cohort E --root-index 0 --output-directory "$RESULTS"
-uv run --no-sync python scripts/reproduce_preparation_and_reuse.py \
+uv run --no-sync empirical-lawhood study matrix.preparation-reuse \
   --study r24 --native-cohort retained --workers 8 --output-directory "$RESULTS"
 ```
 
@@ -52,7 +52,7 @@ Both use the ordinary recursive investigation service. The export includes the a
 
 The offline readout above uses the operands shipped with RC2. Native replay of R25 or R26 also requires the original producer commit listed below. The squashed release has RC1 as its sole parent. Obtain the producer history from a retained repository before using a fresh release clone for native replay.
 
-Set `RC2` to the release checkout and `PRODUCER_REPOSITORY` to the repository holding the listed revisions. These can be the same repository. Select new directories for the frozen source (`PRODUCER`), inputs (`INPUTS`) and native workspace (`REPLICA`).
+From the release checkout, set `PRODUCER_REPOSITORY` to a repository containing the original revisions. Select directories for the resulting worktree (`PRODUCER`), exported inputs (`INPUTS`) and new replica (`REPLICA`). Set `PRODUCER_PYTHON` to the Python interpreter installed with the producer's dependency lock.
 
 | Study | Producer revision | Original authored directory under the study artifact root |
 | --- | --- | --- |
@@ -61,27 +61,21 @@ Set `RC2` to the release checkout and `PRODUCER_REPOSITORY` to the repository ho
 
 ```bash
 git -C "$PRODUCER_REPOSITORY" worktree add --detach "$PRODUCER" "$REVISION"
-uv run --no-sync python "$RC2/scripts/reproduce_preparation_and_reuse.py" \
-  --study "$STUDY" --export-recursive-inputs --output-directory "$INPUTS"
-cd "$PRODUCER"
-export PYTHONPATH="$PRODUCER/src:$PRODUCER"
-uv run --no-sync python "$RC2/scripts/replay_preparation_reuse_recursive.py" "$STUDY" prepare \
-  --producer-checkout "$PRODUCER" --inputs "$INPUTS" --workspace "$REPLICA" --workers 8
-uv run --no-sync python "$RC2/scripts/replay_preparation_reuse_recursive.py" "$STUDY" run \
-  --producer-checkout "$PRODUCER" --workspace "$REPLICA" --workers 8
-uv run --no-sync python "$RC2/scripts/replay_preparation_reuse_recursive.py" "$STUDY" read \
-  --producer-checkout "$PRODUCER" --workspace "$REPLICA"
+uv run --no-sync empirical-lawhood study matrix.preparation-reuse --study "$STUDY" --export-recursive-inputs --output-directory "$INPUTS"
+uv run --no-sync empirical-lawhood study matrix.producer-replay "$STUDY" prepare --producer-checkout "$PRODUCER" --producer-python "$PRODUCER_PYTHON" --inputs "$INPUTS" --workspace "$REPLICA" --workers 8
+uv run --no-sync empirical-lawhood study matrix.producer-replay "$STUDY" run --producer-checkout "$PRODUCER" --producer-python "$PRODUCER_PYTHON" --workspace "$REPLICA" --workers 8
+uv run --no-sync empirical-lawhood study matrix.producer-replay "$STUDY" read --producer-checkout "$PRODUCER" --producer-python "$PRODUCER_PYTHON" --workspace "$REPLICA"
 ```
 
 Select the locked environment for the frozen checkout before running those commands. The `recover` operation resumes through the same service on a settled interrupted replica. The scientific assignments have already been exposed. The local execution produces its own run identity and timings. Eligibility for the original protected continuation remains the original decision. [Waveform design](../../records/matrix-waveform-preparation.md) · [Handoff-entry design](../../records/matrix-handoff-entry.md)
 
 ### Recompute after an original analytical preflight refusal
 
-R25 and R26 completed the assigned acquisitions. Each original terminal then retained a pre-calculation source-check timeout and a dependent blocked reduction. An operator with the original guarded store and its current access profile can repeat the full independent assessment. Select `PROFILE`, the original `AUTHORED` directory, and a new `REDUCTION` directory. Run in the corresponding frozen checkout with its imports as above. For relocated evidence, supply the frozen storage contract with `--artifact-root-contract`.
+R25 and R26 completed the assigned acquisitions. Each original terminal then retained a pre-calculation source-check timeout and a dependent blocked reduction. An operator with the original guarded store and its current access profile can repeat the full independent assessment. Select `PROFILE`, the original `AUTHORED` directory, and a new `REDUCTION` directory. Use the same producer checkout and locked interpreter as above. For relocated evidence, supply the frozen storage contract with `--artifact-root-contract`.
 
 ```bash
-uv run --no-sync python "$RC2/src/empirical_lawhood/api/closed_matrix_panels.py" "$STUDY" \
-  --project-root "$PRODUCER" --expected-git "$REVISION" --profile "$PROFILE" \
+uv run --no-sync empirical-lawhood study matrix.closed-reduction "$STUDY" \
+  --producer-checkout "$PRODUCER" --producer-python "$PRODUCER_PYTHON" --profile "$PROFILE" \
   --authored-directory "$AUTHORED" --output-directory "$REDUCTION"
 ```
 
@@ -92,7 +86,7 @@ The reader checks the complete settled task and receipt census, the worker prefl
 The five ZIP files contain the original disclosed bytes. Their neighbouring JSON manifests identify each member and its source. The manifests use relative locations in the preparation-and-reuse series and the historical Tier 2 store. To reconstruct the archives from a copy of those files, select both original directories and a new output directory.
 
 ```bash
-uv run --no-sync python scripts/reproduce_preparation_and_reuse.py --rebuild-archives \
+uv run --no-sync empirical-lawhood study matrix.preparation-reuse --rebuild-archives \
   --series-directory "$SERIES" --tier2-directory "$TIER2" --output-directory "$ARCHIVES"
 ```
 

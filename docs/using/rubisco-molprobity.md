@@ -7,7 +7,7 @@ Validate the relaxed, solvated M1-WT, M1-I95M, V1-WT and V1-I95M constructions i
 Use `export-parent` on the original completed library-repair authoring wave. This selects the single inhibited M1-WT 1BWV reference parent. The parent has retained CAP (CABP), carbamylated lysine, Mg, and original waters. Its coordinates come from the original full, double-precision `final-coordinates-nm.npy`, converted once to Å and joined to `dry.prmtop`, the exact selection and original atom-origin records. The rounded heavy-atom PDB cannot supply this coordinate array. The parent physically has no periodic box. The reader uses an isolated P1 box with side lengths equal to the Cartesian spans plus 40 Å so CCTBX can process the unchanged Cartesian coordinates. The atom map records both the null physical cell and this explicitly computational cell. Protected site labels join the eight distinct original KCX/CAP/Mg triples by their pre-repair geometry; this association describes placement, not a measured Mg bond.
 
 ```bash
-uv run --no-sync python scripts/validate_gp_molprobity.py export-parent \
+uv run --no-sync empirical-lawhood study rubisco.geometry export-parent \
   --context "$context" --operator-profile "$profile" \
   --authoring-directory "$repair_authoring" --output-directory "$parent_validation_export"
 ```
@@ -19,7 +19,7 @@ Use the `run` and `assess` commands below with that export directory, its SHA an
 Use the [local construction workflow](rubisco-construction-environment.md) to select the original application context, operator profile, published scaffold directory and recursive Amber authoring directory. Each output directory below must be a fresh absolute path under that application storage profile. The caller retains its returned SHA-256 independently with the original request or evidence record. The local reader refuses stale, swapped or truncated material when a supplied pin disagrees. Hashes identify bytes; the original storage and handoff provide their custody.
 
 ```bash
-uv run --no-sync python scripts/validate_gp_molprobity.py export \
+uv run --no-sync empirical-lawhood study rubisco.geometry export \
   --context "$context" --operator-profile "$profile" \
   --authoring-directory "$amber_authoring" --scaffold-directory "$scaffolds" \
   --output-directory "$validation_export"
@@ -36,7 +36,7 @@ The prepared scaffold chain/position identifies each validation residue. It is d
 Use the [repository installation and verification guide](rubisco-molprobity-environment.md) to select the Linux CCTBX distribution with its version-matched monomer, geometry and rotamer data and exact installation receipt. The normal application interpreter remains in the project environment. The following command launches the selected validator's own Python inside its own prefix. A valid prefix may be selected by its absolute location. Every material has an explicit positive elapsed-time ceiling in seconds. The wrapper runs the cases serially, checks the installation before and after the batch, reads original coordinates again, and retains the native log, full result rows and component failures. Four assigned constructions do not require four simultaneous high-memory contact calculations.
 
 ```bash
-uv run --no-sync python scripts/validate_gp_molprobity.py run \
+uv run --no-sync empirical-lawhood study rubisco.geometry run \
   --context "$context" --operator-profile "$profile" \
   --export-directory "$validation_export" --export-sha256 "$export_sha256" \
   --runtime-prefix "$molprobity_prefix" --runtime-receipt-sha256 "$runtime_sha256" \
@@ -50,7 +50,7 @@ The CCTBX driver re-joins every parsed atom, element and coordinate to its nativ
 ## Read the original result independently
 
 ```bash
-uv run --no-sync python scripts/validate_gp_molprobity.py assess \
+uv run --no-sync empirical-lawhood study rubisco.geometry assess \
   --context "$context" --operator-profile "$profile" \
   --export-directory "$validation_export" --export-sha256 "$export_sha256" \
   --run-directory "$native_validation" --run-sha256 "$run_sha256" \

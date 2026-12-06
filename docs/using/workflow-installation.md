@@ -107,7 +107,7 @@ Create the controller environment, then export the selected requirements:
 
 ```sh
 uv venv --python 3.11.14 "$EL_CONTROLLER_ENV"
-"$EL_CONTROLLER_ENV/bin/python" "$EL_SOURCE/scripts/export_workflow_requirements.py" \
+"$EL_CONTROLLER_ENV/bin/python" "$EL_SOURCE/scripts/maintain.py" environment requirements \
   --wheel "$EL_WHEEL" --wheel-sha256 "$EL_WHEEL_SHA256" \
   --workflow mass-balance-starter --profile standard \
   --output-directory "$EL_SOFTWARE_EXPORT"

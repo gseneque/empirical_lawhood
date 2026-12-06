@@ -83,6 +83,10 @@ The workbench's bundled Inter font retains its SIL Open Font License 1.1.
 The [asset provenance](../../src/empirical_lawhood/workbench/assets/PROVENANCE.md)
 identifies the unchanged font, project logo and retained licence text.
 
+The native Quake bridge C/header files use GPL-2.0-or-later and compile into separately acquired upstream GPL programs.
+Their [source provenance](../../configs/quake/native/PROVENANCE.md) identifies the exact native sources, modifications and retained GPL text.
+Proprietary game assets are operator-supplied and are not included in this repository.
+
 The former template-only evidence directory is not a primary-results deposit.
 The template and plotted-value CC0 notices retain their original scope.
 Private custody records and third-party inputs are

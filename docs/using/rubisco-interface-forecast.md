@@ -22,11 +22,11 @@ The selected case compares matched small-subunit variants on held-out large-subu
 Use the [construction environment](rubisco-construction-environment.md) for OpenMM, Amber and the structural profiles. For the fit use the [locked Rubisco prediction profile](environments.md). The selected evidence directory supplies the design commitment, structure assemblies, engineered sequence recipes and native primary tables. The separate input archive supplies the Wilson panel, potato source and complete target sequences. Each command writes its own fresh output.
 
 ```bash
-uv run --no-sync python scripts/measure_gp_transfer.py geometry --evidence "$evidence" --reference "$dry_reference_zip" --output "$evidence/geometry.json"
-uv run --no-sync python scripts/measure_gp_transfer.py predict --evidence "$evidence" --archive "$source_archive" --output "$evidence/forecast.json"
+uv run --no-sync empirical-lawhood study rubisco.transfer geometry --evidence "$evidence" --reference "$dry_reference_zip" --output "$evidence/geometry.json"
+uv run --no-sync empirical-lawhood study rubisco.transfer predict --evidence "$evidence" --archive "$source_archive" --output "$evidence/forecast.json"
 (cd "$evidence" && sha256sum forecast.json transfer-design.json geometry.json hybrid-recipes.json > frozen-inputs.sha256)
-uv run --no-sync python scripts/measure_gp_transfer.py score --evidence "$evidence" --archive "$source_archive" --output "$evidence/evaluation.json"
-uv run --no-sync python scripts/measure_gp_transfer.py recursive --evidence "$evidence" --project-root "$PWD" --workspace "$fresh_workspace" --output "$evidence/recursive-reconstruction.json"
+uv run --no-sync empirical-lawhood study rubisco.transfer score --evidence "$evidence" --archive "$source_archive" --output "$evidence/evaluation.json"
+uv run --no-sync empirical-lawhood study rubisco.transfer recursive --evidence "$evidence" --project-root "$PWD" --workspace "$fresh_workspace" --output "$evidence/recursive-reconstruction.json"
 ```
 
 Freeze numeric predictions before opening held-out labels. The retrospective recursive reconstruction imports only the original design's feature rows, training responses and outcome-free queries. It fits one through-origin two-output ridge, reads the saved result and compares the full roster against the frozen forecast. Supplies with different designs, observations or biological units require their own versioned selection. Missing assays and per-mass rates have explicit dispositions in the scoring return.
@@ -34,11 +34,11 @@ Freeze numeric predictions before opening held-out labels. The retrospective rec
 For a selected observed-core material, the caller supplies the authenticated Amber and numerical engine, six parameter sources, starting 1BWV pH 8 PDB, Met1 donor 1IWA mmCIF and keto-RuBP component. The cut LSU uses charged Amber termini. The charged-cut model and initial 75 fs of dynamics describe one structural starting assumption. Source paths in a selection may be absolute or relative to the selection file. Use a fresh directory for each build, conditioning attempt and full-coordinate validation.
 
 ```bash
-uv run --no-sync python scripts/prepare_gp_forecast.py build --selection "$selection" --case M1-WT --output "$build"
-taskset -c "$physical_cpus" uv run --no-sync python scripts/prepare_gp_forecast.py condition --build "$build" --protocol "$protocol" --output "$condition"
-uv run --no-sync python scripts/prepare_gp_forecast.py read --build "$build" --condition "$condition"
-taskset -c "$physical_cpus" uv run --no-sync python scripts/prepare_gp_forecast.py force --build "$build" --condition "$condition" --threads 8
-uv run --no-sync python scripts/prepare_gp_forecast.py validate --build "$build" --condition "$condition" --output "$geometry_review" --runtime-prefix "$molprobity_root" --runtime-receipt-sha256 "$receipt_digest"
+uv run --no-sync empirical-lawhood study rubisco.forecast build --selection "$selection" --case M1-WT --output "$build"
+taskset -c "$physical_cpus" uv run --no-sync empirical-lawhood study rubisco.forecast condition --build "$build" --protocol "$protocol" --output "$condition"
+uv run --no-sync empirical-lawhood study rubisco.forecast read --build "$build" --condition "$condition"
+taskset -c "$physical_cpus" uv run --no-sync empirical-lawhood study rubisco.forecast force --build "$build" --condition "$condition" --threads 8
+uv run --no-sync empirical-lawhood study rubisco.forecast validate --build "$build" --condition "$condition" --output "$geometry_review" --runtime-prefix "$molprobity_root" --runtime-receipt-sha256 "$receipt_digest"
 ```
 
 Choose eight different package/core pairs for the matched protocol and set secondary numerical thread pools to one. The retained final snapshot contains every particle coordinate, velocity, force and periodic vector. Chemical states, full-length transfer, steady-state equilibration and reactive discrimination require separate observations. [Independent CCTBX component scopes](rubisco-molprobity.md) · [KCX backbone supplement](rubisco-kcx-backbone.md)
@@ -46,7 +46,7 @@ Choose eight different package/core pairs for the matched protocol and set secon
 The complete four-material assessor rejoins each native topology, trajectory endpoint, seven component results and the KCX supplement. It preserves superseded attempts and their available resource measurements.
 
 ```bash
-uv run --no-sync python scripts/read_gp_forecast_returns.py --native-root "$native_root" --evidence "$evidence" --output "$review"
+uv run --no-sync empirical-lawhood study rubisco.forecast-returns --native-root "$native_root" --evidence "$evidence" --output "$review"
 ```
 
 
@@ -55,7 +55,7 @@ uv run --no-sync python scripts/read_gp_forecast_returns.py --native-root "$nati
 Select the original cost ledger and its independent SHA-256. Select its native job directory and the reference input directory named by the material selections. Use the versioned SANDER installation manifest and its reviewed digest.
 
 ```sh
-uv run --no-sync python scripts/prepare_gp_forecast.py read-sander \
+uv run --no-sync empirical-lawhood study rubisco.forecast read-sander \
     --ledger "$ledger" --ledger-sha256 "$ledger_sha256" \
     --native-root "$native_root" --reference-root "$reference_root" \
     --installation "$installed_sander" --installation-manifest "$installation_manifest" \
@@ -120,7 +120,7 @@ QM/MM cuts for the chosen material. Its output identifies the engine and
 host coordinates and reports one independent assembly.
 
 ```sh
-PYTHONDONTWRITEBYTECODE=1 uv run --no-sync python scripts/prepare_gp_forecast.py inspect-periodic-core \
+PYTHONDONTWRITEBYTECODE=1 uv run --no-sync empirical-lawhood study rubisco.forecast inspect-periodic-core \
     --native-root "$original_return" --manifest-sha256 "$original_manifest_sha256" \
     --material V1-WT --site-packages "$site_packages" --interpreter "$real_interpreter"
 ```
@@ -145,7 +145,7 @@ Four of the published structures contain the bound 2-phosphoglycolate and
 probability of product release requires separate observations.
 
 ```sh
-uv run --no-sync python scripts/prepare_gp_forecast.py read-oxygen-products \
+uv run --no-sync empirical-lawhood study rubisco.forecast read-oxygen-products \
     --original-pdf "$oxygen_pdf" --extracted-text "$oxygen_text"
 ```
 
@@ -225,7 +225,7 @@ Run it with the PySCF environment and an allocation of at least four CPUs.
 
 ```sh
 OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 MKL_NUM_THREADS=4 \
-    uv run --no-sync python scripts/prepare_gp_forecast.py read-crossing-orbitals \
+    uv run --no-sync empirical-lawhood study rubisco.forecast read-crossing-orbitals \
     --native-root "$original_return" --manifest-sha256 "$original_manifest_sha256"
 ```
 

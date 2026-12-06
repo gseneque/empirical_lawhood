@@ -1,0 +1,126 @@
+{
+  "parents": {
+    "hydride-pressure": {
+      "path": "hydride-pressure/20261201-archive-01/cold-read.json",
+      "sha256": "f253c8d30cb54c9ff457f6867e0a30d91a91b1e73597ac7976b67421b791369f"
+    },
+    "mesh-stopping": {
+      "path": "mesh-stopping/20261201-archive-01/same-grid/eigenvalue-check/cold-read.json",
+      "sha256": "962e06469aa18918bb55b5159e7f3ad361c686381a5923bf1233480ea750aed9"
+    },
+    "resolved-gap": {
+      "path": "resolved-gap/20261201-archive-01/cold-read.json",
+      "sha256": "de2383f8e72a22107d404b864264a6a0c43be7e662ba08aa170aa5a2be5498f6"
+    },
+    "screening": {
+      "path": "screening/20261201-archive-02/cold-read.json",
+      "sha256": "165eeb8bacc805cb3309a305cb9773f5c0b1a5e3c12073448570022f3400b5b8"
+    },
+    "specimen-identity": {
+      "path": "specimen-identity/20261201-archive-01/source-history/cold-read.json",
+      "sha256": "d534f4d556a2cb7b401da47bd84b7467ac90da72b34551e631e20a441e6fd685"
+    }
+  },
+  "sources": {
+    "babi": {
+      "path": "crank/software/haldolaarachchige-1406.2956-babi3.pdf",
+      "sha256": "5d15cd038e12b3749a763fa63780afdc7d5120fd5e8982a49735839cb20e15cb"
+    },
+    "bercx": {
+      "path": "screening/20261201-archive-02/bercx-source-roster.csv",
+      "sha256": "95454d63d9b1665e036c2e71163e010d4cb7d756a3eca94eae49032398a47cbe"
+    },
+    "branches": {
+      "path": "resolved-gap/20261201-archive-01/mgb2-gap-branches.csv",
+      "sha256": "031cf7c41002856e6e0430211c0a943628d649136b452d1d2aa7048425a30723"
+    },
+    "database": {
+      "path": "sources/20261201/aiida-EPW/db.sqlite3",
+      "sha256": "e75ca7748da0be168dab69d5391d0a234d9108dfadf45546051fdd28f26f435d"
+    },
+    "early_stops": {
+      "path": "mesh-stopping/20261201-archive-01/early-stop-checks.csv",
+      "sha256": "c8defa36c91270b7cfb2aea3119788346d4cb94d7709e236f2c6baa3537840f2"
+    },
+    "edges": {
+      "path": "resolved-gap/20261201-archive-01/gonnelli-figure5c.csv",
+      "sha256": "08abce5c8111ad31f8dc9a01a7f4d285e9aab33642001ddba128a0b95cd7f8e2"
+    },
+    "effects": {
+      "path": "specimen-identity/20261201-archive-01/family-held-structure-effects.csv",
+      "sha256": "c874e4af2e1e5b72cd336b85d81912cad3831a114912ed1fe022190f3bd7a18b"
+    },
+    "endpoints": {
+      "path": "eigenvalue-audit/20261201/temperature-endpoints.csv",
+      "sha256": "9bafc675035e837a0a8fe74417c0d8623beaf7a3b23e229473f2fc659aa80e46"
+    },
+    "family_budget": {
+      "path": "eigenvalue-audit/20261201/qualified-fixed-budget-families.csv",
+      "sha256": "cb4f878e93cfaa09890a39703f3fcb461511778e7a4b59ed9d9725c920005aa2"
+    },
+    "gap": {
+      "path": "resolved-gap/20261201-archive-01/held-temperature-comparison.csv",
+      "sha256": "38f17f16e886da69505f9d8ea1a9424b450b07e4bc9164e51f2cabdd8f9cad01"
+    },
+    "gap_pdf": {
+      "path": "sources/20261201/gonnelli-mgb2.pdf",
+      "sha256": "7de08a235108491931cafd8892f1dfc97a05cbb730e83624c29b4fcb4e34fcfd"
+    },
+    "gemmi": {
+      "path": "crank/software/gemmi-0.7.3-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "sha256": "9c9c81629ab847851dfc163b41725acd77955213aca6c976c4bcc830547b4547"
+    },
+    "groups": {
+      "path": "specimen-identity/20261201-archive-01/formula-groups.csv",
+      "sha256": "03d0510bc66eefd2db3c8cf6991d2d3b51abeb1548299ac79b77bb193496935e"
+    },
+    "jarvis": {
+      "path": "screening/20261201-archive-02/jarvis-source-roster.csv",
+      "sha256": "f36494b81dc1170b34929c24f297b86c3f8dd678efe78a665662d73f2293e349"
+    },
+    "jobs": {
+      "path": "mesh-stopping/20261201-archive-01/interpolation-attempts.csv",
+      "sha256": "fb21986249812cf99e3bc6cfe6d00e3a8c8e7dd5bf66e8ef3b1c88c06a1699f7"
+    },
+    "lanthanum": {
+      "path": "hydride-pressure/20261201-archive-01/lanthanum-transfer.csv",
+      "sha256": "bdac50fb77346495bce9699d163ccc10a0e3b1de80b480e3bbf1d720d3cc9c6d"
+    },
+    "mesh_controls": {
+      "path": "mesh-stopping/20261201-archive-01/QE-q-and-smear.csv",
+      "sha256": "5bdbd29152b293b5fe97c43f0bd8c7ac883af517d78884c3866c94f86868aec1"
+    },
+    "mp_tar": {
+      "path": "sources/20261201/3DSC_MP.tar.gz",
+      "sha256": "df2575280064e9c477dac4d73280416f5c8bf063b5bf6509e8e3fc9f1dcb1650"
+    },
+    "new_tin": {
+      "path": "sources/20261201/cod-9012005.cif",
+      "sha256": "fdbe8b4e76b8ad67a9e73593dcb18dd2c7f0e414f487a1d22a3830c70fab0837"
+    },
+    "old_tin": {
+      "path": "sources/20261201/cod-9012005-r212581.cif",
+      "sha256": "44664f52fb670255f2958b0f906ff27aece0350dc7a1ac608e4002c1d9ee76a9"
+    },
+    "ranks": {
+      "path": "screening/20261201-archive-02/fixed-budget-materials.csv",
+      "sha256": "c01bd3000657303cdcf39dba5a95a9e33fb38bcd8780fc1ac131dcc28c8458bb"
+    },
+    "structure": {
+      "path": "specimen-identity/20261201-archive-01/structure-links.csv",
+      "sha256": "76581ca3217ac26e2419097deeb1edfae082dd19dd753b06643c04e13bb15aba"
+    },
+    "sulfur": {
+      "path": "hydride-pressure/20261201-archive-01/sulfur-matched-pressures.csv",
+      "sha256": "0b7367a39ff2672e2d6a4f9cfd4f636b3bd27a36c33fce580808c72650c3681b"
+    },
+    "supplement": {
+      "path": "sources/20261201/bercx-preprint-with-supplement.pdf",
+      "sha256": "b84cb9f54870bcbd786dfc1968f25cd001a300ddeb7734c2be4aa3fb078a972f"
+    },
+    "yang": {
+      "path": "crank/software/yang-2204.04863-tlbi2.pdf",
+      "sha256": "29d4022f179e6a68913aa39108435ba589fa7c985394c4574f75a0711626715e"
+    }
+  }
+}

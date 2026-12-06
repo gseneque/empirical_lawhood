@@ -28,7 +28,7 @@ from empirical_lawhood.domains.rubisco.rubisco_response.molecular_quality import
 from empirical_lawhood.science.identity.provenance import ObjectIdentity
 from empirical_lawhood.science.inquiry.recursive_requirements import AssessmentDisposition
 from empirical_lawhood.science.records.decoding import decode_canonical_bytes
-from scripts.operate_gp_construction import FIELDS, validate_request
+from empirical_lawhood.api.domain_composition.rubisco_response.construction_operations import FIELDS, validate_request
 from tests.test_rubisco_preparation_integrity import amber_text, topology
 
 

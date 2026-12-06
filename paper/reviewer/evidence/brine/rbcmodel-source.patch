@@ -1,0 +1,62 @@
+--- a/inst/extdata/Rubisco_kinetics_25C.csv
++++ b/inst/extdata/Rubisco_kinetics_25C.csv
+@@ -19,7 +19,7 @@
+ ferrooxidans_Holuigue_1987,Acidithiobacillus,ferrooxidans,Torma,FALSE,,TRUE,FALSE,,,,28,30,7.2,,,,,,,,,6.35,1Ac,,Gammaproteobacteria,Bacteria,,Holuigue 1987,1987
+ ferrooxidans_schulz_2022,Acidithiobacillus,ferrooxidans,,FALSE,,TRUE,E. coli,,,,,,,,,,17.9,,8.1,25,8,6.25,2,,Acidithiobacillia,Bacteria,2 pKa model; Kane method for Sc/o so no pKa needed,Schulz 2022,2022
+ ferrooxidans_tsai_2025,Acidithiobacillus,ferrooxidans,,FALSE,,TRUE,E. coli,17.1,,,282,,,,,,16.4,,8.3,25,8,6.25,2,,Acidithiobacillia,Bacteria,2 pKa model used; accession number WP_012537012.1,Tsai 2025,2025
+-ferrooxidans_davidi_2020_corrected,Acidithiobacillus,ferrooxidans,,FALSE,,TRUE,E. coli,15.1,,,239,,,,,,63,,8.3,25,8,6.25,2,,Acidithiobacillia,Bacteria,Corrected values from Davidi 2020; 2 pKa model used; accession number WP_012537012.1,Tsai 2025,2025
++ferrooxidans_davidi_2020_corrected,Acidithiobacillus,ferrooxidans,,FALSE,,TRUE,E. coli,15.1,,,239,,,,,,,,8.3,25,8,6.25,2,,Acidithiobacillia,Bacteria,Corrected values from Davidi 2020; 2 pKa model used; accession number WP_012537012.1,Tsai 2025,2025
+ glacialis_Yeoh_1981,Aciphylla,glacialis,alpine,FALSE,,TRUE,FALSE,,,,15,25,8.0,,,,,,,,,6.37,1B,canon,C3 plants,Plants,alpine,Yeoh 1981,1981
+ arcta_Iñiguez_2019,Acrosiphonia,arcta,,FALSE,,TRUE,FALSE,5.08,,,52.8,,,,,,,,,25,8.1,6.11,1B,canon,Macroalgae,Algae,,Iñiguez 2019,2019
+ subtropicus_de_pins_2024,Actinoplanes,subtropicus,,FALSE,,TRUE,E. coli,1.9,30,8,,,,,,,,,,,,na,1Aq,,Actinomycetes,Bacteria,Accession number WP_030436772.1,de Pins 2024,2024
+@@ -475,7 +475,7 @@
+ marinus_Iac_Hayashi_1998,Hydrogenovibrio,marinus,MH-110,FALSE,,TRUE,FALSE,2.9796,,7.5,,,,,,,33.1,,8,30,,6.1,1Ac,canon,Gammaproteobacteria,Bacteria,Assuming they used the correct equation for pKa not the wrong one in Yaguchi,Hayashi 1998,1998
+ marinus_Iaq_Hayashi_1998,Hydrogenovibrio,marinus,MH-110,FALSE,,TRUE,FALSE,1.3752,,7.5,,,,,,,26.6,,8,30,,6.1,1Aq,canon,Gammaproteobacteria,Bacteria,Assuming they used the correct equation for pKa not the wrong one in Yaguchi,Hayashi 1998,1998
+ marinus_tsai_2025,Hydrogenovibrio,marinus,,FALSE,,TRUE,E. coli,25.1,,,196,,,,,,20.7,,8.3,25,8,6.25,2,,Gammaproteobacteria,Bacteria,2 pKa model used; accession number WP_029912625.1,Tsai 2025,2025
+-marinus_davidi_2020_corrected,Hydrogenovibrio,marinus,,FALSE,,TRUE,E. coli,24,,,162,,,,,,148,,8.3,25,8,6.25,2,,Gammaproteobacteria,Bacteria,Corrected values from Davidi 2020; 2 pKa model used; accession number WP_029912625.1,Tsai 2025,2025
++marinus_davidi_2020_corrected,Hydrogenovibrio,marinus,,FALSE,,TRUE,E. coli,24,,,162,,,,,,,,8.3,25,8,6.25,2,,Gammaproteobacteria,Bacteria,Corrected values from Davidi 2020; 2 pKa model used; accession number WP_029912625.1,Tsai 2025,2025
+ polysperma_Yeoh_1981,Hygrophila,polysperma,,FALSE,,TRUE,FALSE,,,,36,25,8.0,,,,,,,,,6.37,1B,canon,C3 plants,Plants,,Yeoh 1981,1981
+ balearicum_Galmés_2005,Hypericum,balearicum,,FALSE,,TRUE,FALSE,,,,,,,,,,93.6,25,8.2,,,6.2,1B,canon,C3 plants,Plants,"Cites Parry 1989 for method, so assumed pKa from that study",Galmés 2005,2005
+ mertensii_sakata_2024,Ilex,mertensii,,FALSE,,TRUE,FALSE,,,,,,,,,,123.8,,,35,na,na,1B,canon,C3 plants,Plants,in vivo,Sakata 2024,2024
+@@ -928,7 +928,7 @@
+ rubrum_M330L_Terzaghi_1986,Rhodospirillum,rubrum,,TRUE,M330L,TRUE,E. coli,,,,2.35E+03,,,6000,,,7.7,,,30,8,6.33,2,,Alphaproteobacteria,Bacteria,S taken at 2 mM RuBP,Terzaghi 1986,1986
+ rubrum_Terzaghi_1986,Rhodospirillum,rubrum,,FALSE,,TRUE,E. coli,,,,159,,,167,,,7.2,,,30,8,6.33,2,,Alphaproteobacteria,Bacteria,S taken at 2 mM RuBP,Terzaghi 1986,1986
+ rubrum_tsai_2025,Rhodospirillum,rubrum,,FALSE,,TRUE,E. coli,12.3,,,130,,,,,,12.5,,8.3,25,8,6.25,2,,Alphaproteobacteria,Bacteria,2 pKa model used,Tsai 2025,2025
+-rubrum_davidi_2020_corrected,Rhodospirillum,rubrum,,FALSE,,TRUE,E. coli,11,,,109,,,,,,101,,8.3,25,8,6.25,2,,Alphaproteobacteria,Bacteria,Corrected values from Davidi 2020; 2 pKa model used,Tsai 2025,2025
++rubrum_davidi_2020_corrected,Rhodospirillum,rubrum,,FALSE,,TRUE,E. coli,11,,,109,,,,,,,,8.3,25,8,6.25,2,,Alphaproteobacteria,Bacteria,Corrected values from Davidi 2020; 2 pKa model used,Tsai 2025,2025
+ rhodovulum_mb263_davidi_2020,Rhodovulum,sp,MB263,FALSE,,TRUE,E. coli,7.9,30,8,,,,,,,,,,,,na,2,,Alphaproteobacteria,Bacteria,Spectroscopic; accession number WP_080615823.1,Davidi 2020,2020
+ rhodovulum_p5_davidi_2020,Rhodovulum,sp,P5,FALSE,,TRUE,E. coli,7.5,30,8,,,,,,,,,,,,na,2,,Alphaproteobacteria,Bacteria,Spectroscopic; accession number WP_081534969.1,Davidi 2020,2020
+ rhodovulum_mb263_de_pins_2025,Rhodovulum,sp,MB263,FALSE,,FALSE,E. coli,18.7370560528789,30,8,,,,,,,,,,,,na,2,,Alphaproteobacteria,Bacteria,Accession number WP_080615823.1,de Pins 2025,2025
+@@ -1028,7 +1028,7 @@
+ nivalis_de_pins_2025,Sulfuriferula,nivalis,,FALSE,,FALSE,E. coli,14.0527920396592,30,8,,,,,,,,,,,,na,1Ac,,Betaproteobacteria,Bacteria,Accession number WP_162085967.1,de Pins 2025,2025
+ caldicuralii_de_pins_2025,Sulfurivirga,caldicuralii,,FALSE,,FALSE,E. coli,23.2083989745887,30,8,,,,,,,,,,,,na,2,,Gammaproteobacteria,Bacteria,Accession number WP_074200542.1,de Pins 2025,2025
+ caldicuralii_tsai_2025,Sulfurivirga,caldicuralii,,FALSE,,TRUE,E. coli,21.4,,,161,,,,,,13.5,,8.3,25,8,6.25,2,,Gammaproteobacteria,Bacteria,2 pKa model used; accession number WP_074200542.1,Tsai 2025,2025
+-caldicuralii_davidi_2020_corrected,Sulfurivirga,caldicuralii,,FALSE,,TRUE,E. coli,23.2,,,143,,,,,,144,,8.3,25,8,6.25,2,,Gammaproteobacteria,Bacteria,Corrected values from Davidi 2020; 2 pKa model used; accession number WP_074200542.1,Tsai 2025,2025
++caldicuralii_davidi_2020_corrected,Sulfurivirga,caldicuralii,,FALSE,,TRUE,E. coli,23.2,,,143,,,,,,,,8.3,25,8,6.25,2,,Gammaproteobacteria,Bacteria,Corrected values from Davidi 2020; 2 pKa model used; accession number WP_074200542.1,Tsai 2025,2025
+ symbiodinium_1_davidi_2020,Symbiodinium,sp,,FALSE,,TRUE,E. coli,5.9,30,8,,,,,,,,,,,,na,2,,Dinoflagellates,Algae,Spectroscopic; accession number AAG37859.1,Davidi 2020,2020
+ symbiodinium_2_davidi_2020,Symbiodinium,sp,,FALSE,,TRUE,E. coli,5.3,30,8,,,,,,,,,,,,na,2,,Dinoflagellates,Algae,Spectroscopic; accession number Q41407.1,Davidi 2020,2020
+ symbiodinium_de_pins_2025,Symbiodinium,sp,,FALSE,,FALSE,E. coli,13.2011076736192,30,8,,,,,,,,,,,,na,2,,Dinoflagellates,Algae,Accession number AAG37859.1,de Pins 2025,2025
+@@ -1106,7 +1106,7 @@
+ elongatus_schulz_2022,Synechococcus,elongatus,6301,FALSE,,TRUE,E. coli,,,,,,,,,,45.7,,8.1,25,8,6.25,1Bc,canon,Cyanobacteria,Bacteria,2 pKa model; Kane method for Sc/o so no pKa needed,Schulz 2022,2022
+ elongatus_Shih_2016,Synechococcus,elongatus,6301,FALSE,,TRUE,E. coli,9.78,,,152,,,1230,,,50.3,,,25,8,6.11,1Bc,canon,Cyanobacteria,Bacteria,pKa from Iniguez et al. 2021,Shih 2016,2016
+ elongatus_tsai_2025,Synechococcus,elongatus,PCC 6301,FALSE,,TRUE,E. coli,14.2,,,156,,,,,,42.7,,8.3,25,8,6.25,1Bc,canon,Cyanobacteria,Bacteria,2 pKa model used,Tsai 2025,2025
+-elongatus_davidi_2020_corrected,Synechococcus,elongatus,PCC 6301,FALSE,,TRUE,E. coli,16.4,,,130,,,,,,162,,8.3,25,8,6.25,1Bc,canon,Cyanobacteria,Bacteria,Corrected values from Davidi 2020; 2 pKa model used,Tsai 2025,2025
++elongatus_davidi_2020_corrected,Synechococcus,elongatus,PCC 6301,FALSE,,TRUE,E. coli,16.4,,,200,,,,,,,,8.3,25,8,6.25,1Bc,canon,Cyanobacteria,Bacteria,Corrected values from Davidi 2020; 2 pKa model used,Tsai 2025,2025
+ elongatus_Wang_2001,Synechococcus,elongatus,6301,FALSE,,TRUE,E. coli,,,,117,,,,,,5.1,,,25,8,6.12,1Bc,canon,Cyanobacteria,Bacteria,,Wang 2001,2001
+ elongatus_Whitehead_2014,Synechococcus,elongatus,6301,FALSE,,TRUE,FALSE,14.4,,,169.2,,,,,,,,,25,8,6.251,1Bc,canon,Cyanobacteria,Bacteria,Cite Whitney & Sharwood 2007 for methods,Whitehead 2014,2014
+ elongatus_Whitney_and_Sharwood_2007,Synechococcus,elongatus,6301,FALSE,,TRUE,E. coli,6.1,,,240,,,,,,40.6,,8.3,25,8,6.251,1Bc,canon,Cyanobacteria,Bacteria,,Whitney and Sharwood 2007,2007
+@@ -1411,10 +1411,10 @@
+ unknown_cg1_02_49_23_tsai_2025,Unknown,sp,CG1_02_49_23,FALSE,,TRUE,E. coli,29.2,,,281,,,,,,12.5,,8.3,25,8,6.25,2,,Mariprofundia,Metagenome,Accession number cg1_0.2_scaffold_945_c_30; 2 pKa model used; called Zetaproteobacteria bacterium CG1_02_49_23 on NCBI,Tsai 2025,2025
+ unknown_tsai_2025,Unknown,sp,,FALSE,,TRUE,E. coli,19.7,,,166,,,,,,4.8,,8.3,25,8,6.25,2,,Actinomycetes,Bacteria,"2 pKa model used; accession number WP_052580230.1; originally listed as “unknown organism”, from suppressed record for Actinosporangium sp. NRRL B-3428; highest BLAST match is to Streptomyces",Tsai 2025,2025
+ unknown_cg_mariprof_03_tsai_2025,Unknown,sp,CG_Mariprof_03,FALSE,,TRUE,E. coli,26.9,,,300,,,,,,13.9,,8.3,25,8,6.25,2,,Mariprofundia,Metagenome,Accession number cg1_0.2_scaffold_4987_c_3; 2 pKa model used,Tsai 2025,2025
+-unknown_gwa2_54_124_davidi_2020_corrected,Unknown,sp,GWA2_54_124,FALSE,,TRUE,E. coli,26.4,,,276,,,,,,96,,8.3,25,8,6.25,2,,Betaproteobacteria,Metagenome,Corrected values from Davidi 2020; 2 pKa model used; accession number OGS68397.1,Tsai 2025,2025
+-unknown_cg1_02_49_23_davidi_2020_corrected,Unknown,sp,CG1_02_49_23,FALSE,,TRUE,E. coli,27.3,,,261,,,,,,105,,8.3,25,8,6.25,2,,Mariprofundia,Metagenome,Corrected value from Davidi 2020; accession number cg1_0.2_scaffold_945_c_30; 2 pKa model used; called Zetaproteobacteria bacterium CG1_02_49_23 on NCBI,Tsai 2025,2025
+-unknown_davidi_2020_corrected,Unknown,sp,,FALSE,,TRUE,E. coli,21,,,200,,,,,,82,,8.3,25,8,6.25,2,,Actinomycetes,Bacteria,"Corrected values from Davidi 2020; 2 pKa model used; Accession number WP_052580230.1; originally listed as “unknown organism”, from suppressed record for Actinosporangium sp. NRRL B-3428; highest BLAST match is to Streptomyces",Tsai 2025,2025
+-unknown_cg_mariprof_03_davidi_2020_corrected,Unknown,sp,CG_Mariprof_03,FALSE,,TRUE,E. coli,26.7,,,284,,,,,,94,,8.3,25,8,6.25,2,,Mariprofundia,Metagenome,Corrected values from Davidi 2020; accession number cg1_0.2_scaffold_4987_c_3; 2 pKa model used,Tsai 2025,2025
++unknown_gwa2_54_124_davidi_2020_corrected,Unknown,sp,GWA2_54_124,FALSE,,TRUE,E. coli,26.4,,,276,,,,,,,,8.3,25,8,6.25,2,,Betaproteobacteria,Metagenome,Corrected values from Davidi 2020; 2 pKa model used; accession number OGS68397.1,Tsai 2025,2025
++unknown_cg1_02_49_23_davidi_2020_corrected,Unknown,sp,CG1_02_49_23,FALSE,,TRUE,E. coli,27.3,,,261,,,,,,,,8.3,25,8,6.25,2,,Mariprofundia,Metagenome,Corrected value from Davidi 2020; accession number cg1_0.2_scaffold_945_c_30; 2 pKa model used; called Zetaproteobacteria bacterium CG1_02_49_23 on NCBI,Tsai 2025,2025
++unknown_davidi_2020_corrected,Unknown,sp,,FALSE,,TRUE,E. coli,21,,,130,,,,,,,,8.3,25,8,6.25,2,,Actinomycetes,Bacteria,"Corrected values from Davidi 2020; 2 pKa model used; Accession number WP_052580230.1; originally listed as “unknown organism”, from suppressed record for Actinosporangium sp. NRRL B-3428; highest BLAST match is to Streptomyces",Tsai 2025,2025
++unknown_cg_mariprof_03_davidi_2020_corrected,Unknown,sp,CG_Mariprof_03,FALSE,,TRUE,E. coli,26.7,,,284,,,,,,,,8.3,25,8,6.25,2,,Mariprofundia,Metagenome,Corrected values from Davidi 2020; accession number cg1_0.2_scaffold_4987_c_3; 2 pKa model used,Tsai 2025,2025
+ mosambicensis_Sharwood_2016b,Urochloa,mosambicensis,,FALSE,,TRUE,FALSE,5.7,,,14.8,,,464,,,82.5,,,25,8.16,6.25,1B,canon,C4 plants,Plants,pKa not needed for Sc/o; pKa from Iniguez et al. 2021,Sharwood 2016b,2016
+ panicoides_Sharwood_2016b,Urochloa,panicoides,,FALSE,,TRUE,FALSE,5.6,,,15.4,,,444,,,78.3,,,25,8.16,6.25,1B,canon,C4 plants,Plants,pKa not needed for Sc/o; pKa from Iniguez et al. 2021,Sharwood 2016b,2016
+ atrovirens_Galmés_2005,Urtica,atrovirens,bianorii,FALSE,,TRUE,FALSE,,,,,,,,,,90.2,25,8.2,,,6.2,1B,canon,C3 plants,Plants,"Cites Parry 1989 for method, so assumed pKa from that study",Galmés 2005,2005

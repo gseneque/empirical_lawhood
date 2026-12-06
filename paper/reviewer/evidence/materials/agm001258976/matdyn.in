@@ -1,0 +1,11 @@
+&input
+ la2F = .true.,
+ asr='simple',  
+ flfrc='qe.fc', 
+ flfrq='qe.freq'
+ q_in_cryst_coord=.true.,
+ dos = .true.
+ nk1 = 32
+ nk2 = 32
+ nk3 = 40
+/

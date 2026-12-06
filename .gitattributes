@@ -20,3 +20,6 @@
 tests/fixtures/rubisco/amber-templates/*.prepi -text
 tests/fixtures/rubisco/amber-templates/*.frcmod -text whitespace=-blank-at-eof
 tests/fixtures/rubisco/gas-topology/*.prmtop -text whitespace=-blank-at-eol
+
+# Keep the exact CSV bytes exported by the held-out circuit audit.
+programmes/foundations/measurement-and-response/records/thermal-rc-response-roots.csv -text whitespace=cr-at-eol

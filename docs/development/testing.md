@@ -6,10 +6,14 @@ This guide gives the bounded CI, portable, integration, scale, native and held-i
 It separates software conformance from scientific qualification.
 Use it to select existing checks for a change or release claim.
 
+## External scratch for path-ensemble recovery
+
+Set `EL_PATH_ENSEMBLE_TEST_STORAGE` to an existing writable POSIX scratch directory outside the checkout before the complete portable gate. The seven interruption-and-recovery cases create independent workspaces there and remove them on exit. Run them against the same clean checkout selected by the gate. This variable is separate from the mount selected by tests using `EL_TEST_EXTERNAL_MOUNT`.
+
 ## Verification purpose and execution profile
 
 Verification purpose is independent of runtime cost, execution environment and
-access to original inputs. The `scripts.test_purposes` pytest plugin, loaded by
+access to original inputs. The `tools.release.purposes` pytest plugin, loaded by
 the repository test configuration for ordinary focused pytest runs as well as
 all release profiles, assigns each collected case one purpose:
 
@@ -39,7 +43,7 @@ rectangles. Each case names its specific reference at the assertion's owner.
 For example:
 
 ```sh
-uv run --no-sync python -m pytest --fail-on-skip -p scripts.test_purposes tests -m 'numerical and not native and not held'
+uv run --no-sync python -m pytest --fail-on-skip -p tools.release.purposes tests -m 'numerical and not native and not held'
 ```
 
 The `ci`, `integration` and `scale` profiles retain their complete portable
@@ -69,7 +73,7 @@ The focused lifecycle tests in `runtime_platform/`, `api/` and their support
 modules were adapted from the historical response-law source project. They retain its issue,
 approval, scheduler, artifact and recovery behavior while using this package's
 namespace and strict source-origin contract. The target reference campaign is
-rebuilt by `scripts/generate_test_fixture.py`. It is not a copied historical
+rebuilt by `scripts/maintain.py generate reference-fixture`. It is not a copied historical
 approval or qualification packet. Keep fixture signatures confined to tests.
 
 `test_reactor_public_lifecycle.py` uses the selected checkout, an isolated
@@ -178,7 +182,7 @@ After required census closure, disposable passed fixtures follow their declared 
 | `held-reactor` | `REACTOR_HELD_SOURCE_ROOT`, `REACTOR_LOCAL_DISCOVERY` | Explicitly selected authentic reactor preflight, ports and native development checks |
 | `held-response` | Held source, matching plans, design packets, exposure files and route model banks listed below | Selected prepared-response, information-response, causal-response and finite-input contracts, no implicit qualification |
 
-The [profile selector](../../scripts/test_profiles.py) partitions portable cases into `ci`, `integration` and `scale`.
+The [profile selector](../../tools/release/profiles.py) partitions portable cases into `ci`, `integration` and `scale`.
 
 For `native-rubisco`, set `EL_AMBER_TERMINAL_TEST_PREFIX` to the installed Amber closure and `EL_MOLPROBITY_TEST_PREFIX` to the installed CCTBX prefix. Set `EL_MOLPROBITY_TEST_RECEIPT_SHA256` to the digest recorded in the CCTBX installation return. The controls authenticate the Amber files against the repository manifest and the CCTBX files against the selected receipt. [Amber installation](../using/rubisco-construction-environment.md) · [CCTBX installation](../using/rubisco-molprobity-environment.md)
 
@@ -221,7 +225,7 @@ In-memory checks can use the selected interpreter with bytecode, pytest cache,
 faulthandler temporary files and disk capture disabled.
 Inspect the selected fixtures because PURE/non-native checks can still write artifacts.
 
-The existing-environment candidate runner, `scripts/release_candidate_check.py`,
+The existing-environment candidate runner, `scripts/maintain.py release candidate`,
 retains all successful and failed pytest temporary artifacts in its new packet's
 `test-artifacts` directory. Its portable selection includes software controls
 that acquire disclosed native fixtures. Preserve those bodies for the exposure
@@ -263,11 +267,11 @@ After actual storage checks, run a selected profile from its
 frozen committed checkout:
 
 ```sh
-uv run --no-sync python scripts/release_check.py --profile ci --output-dir /path/to/new-ci-packet
-uv run --no-sync python scripts/release_check.py --profile integration --shard-index 0 --shard-count 4 --output-dir /path/to/new-integration-shard-0
-uv run --no-sync python scripts/release_check.py --profile scale --shard-index 0 --shard-count 4 --output-dir /path/to/new-scale-shard-0
-uv run --no-sync python scripts/release_check.py --profile portable --output-dir /path/to/new-release-packet
-uv run --no-sync python scripts/release_check.py --profile native-open --output-dir /path/to/new-native-check-packet
+uv run --no-sync python scripts/maintain.py release committed --profile ci --output-dir /path/to/new-ci-packet
+uv run --no-sync python scripts/maintain.py release committed --profile integration --shard-index 0 --shard-count 4 --output-dir /path/to/new-integration-shard-0
+uv run --no-sync python scripts/maintain.py release committed --profile scale --shard-index 0 --shard-count 4 --output-dir /path/to/new-scale-shard-0
+uv run --no-sync python scripts/maintain.py release committed --profile portable --output-dir /path/to/new-release-packet
+uv run --no-sync python scripts/maintain.py release committed --profile native-open --output-dir /path/to/new-native-check-packet
 ```
 
 Run the other three shard indices to complete each four-shard profile.
@@ -378,7 +382,7 @@ exposure and keep its streams separate from scientific allocations.
 Use the maintained RC benchmark to compare a selected software repair:
 
 ```sh
-uv run --no-sync python scripts/benchmark_recursive_workflow.py \
+uv run --no-sync python scripts/maintain.py benchmark recursive-workflow \
   --repo /absolute/selected/checkout \
   --operator-profile /absolute/operator-storage.json \
   --output-dir /external/selected/checks/new-rc-benchmark \
@@ -529,7 +533,7 @@ These controls inject a disclosed small numerical fixture; complete enzyme prepa
 Do not count a skip or an unsupported-device refusal as numerical acceptance.
 Use `--fail-on-skip` for every selected profile.
 
-The pinned controller can run `scripts/check_skypilot_runpod.py --task /absolute/prepared/task.yaml --output-file /absolute/check/result.json`.
+The pinned controller can run `python scripts/maintain.py environment check-skypilot --task /absolute/prepared/task.yaml --output-file /absolute/check/result.json`.
 This offline control uses the installed upstream parser and mocked REST v2 responses.
 It covers persistent-volume request construction, cursor pagination and refusal after an unknown POST response.
 It establishes no real provider access or allocation.
@@ -662,7 +666,7 @@ The [program source register](../../paper/SOURCES.md) identifies bounded histori
 
 ## Repeatable retained-custody measurements
 
-`scripts/benchmark_retained_custody.py` measures preparation, publication,
+`scripts/maintain.py benchmark retained-custody` measures preparation, publication,
 metadata access and complete retained verification separately for four small
 members, a 128-member census, and two 4 MiB bodies. It uses three consumers per
 invocation and records exact deep-validation and final-byte-hash work in a
@@ -670,7 +674,7 @@ separate instrumented pass. Another separate pass measures Python heap, so
 profiling does not contaminate the ordinary timing observations.
 
 ```sh
-uv run --no-sync python scripts/benchmark_retained_custody.py --output /selected/new-custody-measurements --repeats 3
+uv run --no-sync python scripts/maintain.py benchmark retained-custody --output /selected/new-custody-measurements --repeats 3
 ```
 
 The output directory must be new. Measurements retain original payload-census

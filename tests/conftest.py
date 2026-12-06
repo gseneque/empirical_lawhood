@@ -12,7 +12,7 @@ import os
 
 import pytest
 
-pytest_plugins = ("scripts.test_purposes",)
+pytest_plugins = ("tools.release.purposes",)
 
 
 def pytest_sessionstart(session: pytest.Session) -> None:

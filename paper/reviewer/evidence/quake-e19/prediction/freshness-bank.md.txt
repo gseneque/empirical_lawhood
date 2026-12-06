@@ -1,0 +1,7 @@
+# E19 · The receiver’s stored observations
+
+SPDX-License-Identifier: CC-BY-4.0
+
+**Supplementary comparison specified after reconstructing the receipt census and before inspecting the held-out scores.** The ordinary input stream contains observations between choices. E19 keeps up to eight samples acquired at choices in a separate bank. A receiver might retain a timing cue there even when its letter mapping is silent.
+
+Read all occupied bank slots in the same body strictly before the incoming print. For each slot, encode whether its sampled level on the current visible entity agrees or disagrees with the current local reading, and its receiver-client age clipped at four seconds. Use eight positions, newest first. Use zeros for unavailable readings. Compare the current level and letter plus the bank, and those inputs plus the retained counts and prior forecast. Keep the same 32-feature budget, original folds, precision, ridge calibration, targets and original current-input/state feature draw. Give the bank columns one fixed draw with seed 56. Score each comparison on the cases in the [original specification](freshness-protocol.md). The complete bank was stored by the participant. Its actual choice rule projects particular slots according to its organization. [Bounded participant](../../../src/empirical_lawhood/methods/present_igus.py)

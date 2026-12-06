@@ -33,7 +33,7 @@ An application may bind providers, but an inward contract must not import applic
 7. Retain the source, complete check census and limitations with the result.
 
 ```sh
-uv run --no-sync python scripts/generate_extension_projections.py --json
+uv run --no-sync python scripts/maintain.py generate projections --json
 uv run --no-sync python scripts/check_documentation.py
 ```
 

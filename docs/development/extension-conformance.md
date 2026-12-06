@@ -15,7 +15,7 @@ Do not select real protected inputs, external services or scientific acquisition
 
 Prepare a trusted local Python file with a `CONFORMANCE_SELECTION` value.
 Use `ExtensionConformanceSelection` from `empirical_lawhood.execution.extension_conformance`.
-The [editable codec example](../../scripts/examples/extension_conformance.py) supplies a small first fixture.
+The [editable codec example](../../examples/extension_conformance.py) supplies a small first fixture.
 Copy it to an explicit working path before editing it.
 Its unavailable calculation refuses.
 Use the [complete development starter](mass-balance-starter.md) for installed author/run/read/recover acceptance.
@@ -110,7 +110,7 @@ The additional service profiles require positive and expected-refusal cases for 
 | `knowledge-store-contracts` | Bounded dependency order, complete selected roots, exact type descriptors and their callback signatures |
 
 A codec round trip alone cannot satisfy these profiles.
-Use the [source fixture](../../scripts/examples/continuing_source_conformance.py), [dependent-assessment fixture](../../scripts/examples/dependent_assessment_conformance.py) or [store fixture](../../scripts/examples/knowledge_store_conformance.py).
+Use the [source fixture](../../examples/continuing_source_conformance.py), [dependent-assessment fixture](../../examples/dependent_assessment_conformance.py) or [store fixture](../../examples/knowledge_store_conformance.py).
 Pass that fixture to the same bounded command.
 Their disclosed operands supply no source grant, producing receipt or scientific qualification.
 The dependent example retains an unevaluable joined finding within its complete assigned census.
@@ -120,7 +120,7 @@ For an actual certificate, first retain its [original verification report](porta
 Prepare a new fixture from that exact report:
 
 ```sh
-uv run --no-sync python scripts/examples/portable_certificate_conformance.py \
+uv run --no-sync python examples/portable_certificate_conformance.py \
   --project-root /selected/source \
   --operator-profile /selected/operator-storage.json \
   --expected-report /selected/original-certificate-report.json \

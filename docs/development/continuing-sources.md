@@ -23,10 +23,10 @@ Supply the selected `ExternalArtifactPlane`, relative custody root, clock, packa
 Keep this context outside the lifetime of a browser or application request.
 The composition does not launch the source or infer scientific identities.
 
-For the exposed software example, run the [counter recipe](../../scripts/examples/continuing_source.py):
+For the exposed software example, run the [counter recipe](../../examples/continuing_source.py):
 
 ```sh
-uv run --no-sync python scripts/examples/continuing_source.py \
+uv run --no-sync python examples/continuing_source.py \
   --project-root /absolute/path/to/selected/source \
   --operator-profile /absolute/path/to/operator-storage.json \
   --output-directory /selected/artifact/root/continuing-counter-01

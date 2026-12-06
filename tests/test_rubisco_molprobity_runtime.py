@@ -50,7 +50,7 @@ def test_runtime_reauthenticates_scoring_tables_program_and_complete_inventory(t
 
 
 def test_installer_selects_required_links_and_dictionaries_for_both_chemical_states():
-    from scripts.prepare_molprobity_runtime import chemistry_member
+    from tools.environment.molprobity import chemistry_member
     assert chemistry_member("site-packages/chem_data/geostd/rna_dna/chain_link_rna2p.cif")
     for comp in ("KCX", "RUB", "CAP", "ILE", "MET"):
         assert chemistry_member(f"site-packages/chem_data/geostd/{comp[0].lower()}/data_{comp}.cif")

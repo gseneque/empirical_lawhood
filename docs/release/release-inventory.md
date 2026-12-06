@@ -10,7 +10,7 @@ Use it to locate a file owner and the limit on its advertised operation.
 
 Package metadata selects software version 1.0.0 for the release candidate.
 The first public schema baseline is 1.0.0.
-The selected published preprint edition is 0.60.
+The October preprint was deposited as edition 0.60. RC3 also supplies an independent reviewer packet.
 These identities have separate meanings.
 The [external selection contract](release-status.md) owns exact source, artifact, review and qualification bindings.
 A version string or historical tag alone selects none of those records.
@@ -32,8 +32,9 @@ Final review, any separately selected fresh qualification and software publicati
 | Scientific programmes and workflow inputs | [programmes](../../programmes/README.md) | Scientific records, guides and colocated editable inputs grouped by research question. Development examples carry no standing authority |
 | Shared deployment templates | [configs](../../configs) | Operator/storage selections and provenance template. Programme source declarations live with their workflows. No private keys or held outcomes |
 | Public starters | [Three contributor jobs](../v1.0/README.md) | Exposed recursive mass-balance lifecycle, independently callable pure calculation and a domain transformation. No scientific qualification |
-| Maintainer tooling | [Contributing](../../CONTRIBUTING.md) | Registry/reference generators, operator launcher and exact-source release runner. No additional installed command |
-| Paper | [Published preprint](../../paper/editions/v0.60-deposit/Empirical_Lawhood_Manuscript_v0.60.pdf), [supplied manuscript](../../paper/manuscript.md), [revision and evidence notes](../../paper/revision-and-evidence-notes.md), [source register](../../paper/SOURCES.md) | Published edition 0.60 PDF, separately supplied manuscript and companion Markdown/PDF inputs, three figures in six PDF/PNG assets, summary operands and preservation tools |
+| Maintainer tooling | [Contributing](../../CONTRIBUTING.md) | The checkout command `scripts/maintain.py` groups administrative tasks. The installed `study` command accepts scientific requests. [Operator guide](../using/study-operators.md) |
+| RC3 reviewer evidence | [Reviewer instructions and offline checks](../../paper/reviewer/README.md) | Selected source records, archived comparison tables, seven offline reviewer checks and the registered production reruns. [Rerun register](rc3-reruns.md) |
+| October preprint | [Published preprint](../../paper/editions/v0.60-deposit/Empirical_Lawhood_Manuscript_v0.60.pdf), [supplied manuscript](../../paper/manuscript.md), [revision and evidence notes](../../paper/revision-and-evidence-notes.md), [source register](../../paper/SOURCES.md) | Published edition 0.60 PDF, separately supplied manuscript and companion Markdown/PDF inputs, three figures in six PDF/PNG assets, summary operands and preservation tools |
 | Evidence template | [evidence-provenance.yaml](../../configs/templates/evidence-provenance.yaml) | Template only. Historical native trajectories, receipts and adjudications are not deposited |
 
 The software packet retains three distinct member inventories.

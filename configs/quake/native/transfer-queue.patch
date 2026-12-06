@@ -1,0 +1,59 @@
+--- a/src/el_bridge.c
++++ b/src/el_bridge.c
+@@ -18,12 +18,13 @@
+ 
+ #define EL_SCHEMA "el.quake.client.v1"
+ #define EL_MAX 262144
+-#define EL_QUEUE_PACKETS 256
+-#define EL_QUEUE_BYTES (2 * 1024 * 1024)
++#define EL_QUEUE_PACKETS 4096
++#define EL_QUEUE_BYTES (8 * 1024 * 1024)
+ struct el_packet { char *data; size_t length; };
+ static struct el_packet outbound[EL_QUEUE_PACKETS];
+ static size_t queued_bytes;
+-static unsigned queue_head, queued;
++static unsigned queue_head, queued, peak_queued, queue_limit = EL_QUEUE_PACKETS;
++static size_t peak_queued_bytes;
+ static int listener = -1, peer = -1, initialized = 0, enabled = 0;
+ static unsigned long sequence = 0, dropped = 0;
+ static int world_generation = 0, connection_generation = 0, body_generation = 0;
+@@ -181,7 +182,7 @@
+         int result = queued ? 0 : EL_TryPacket(data, length);
+         if (result < 0) EL_Disconnect("record send failed", errno, 1);
+         else if (!result) {
+-            if (queued == EL_QUEUE_PACKETS || queued_bytes + length > EL_QUEUE_BYTES)
++            if (queued == queue_limit || queued_bytes + length > EL_QUEUE_BYTES)
+                 EL_Disconnect("ordered send queue full", 0, 1);
+             else {
+                 struct el_packet *packet = &outbound[(queue_head + queued) % EL_QUEUE_PACKETS];
+@@ -189,6 +190,8 @@
+                 packet->length = length;
+                 ++queued;
+                 queued_bytes += length;
++                if (queued > peak_queued) peak_queued = queued;
++                if (queued_bytes > peak_queued_bytes) peak_queued_bytes = queued_bytes;
+                 data = NULL;
+             }
+         }
+@@ -314,6 +317,11 @@
+         if (peer < 0) return;
+         if (fcntl(peer, F_SETFL, O_NONBLOCK) < 0) { EL_Disconnect("peer nonblocking setup failed", errno, 0); return; }
+         EL_ReannounceLatest();
++        {
++            const char *test = getenv("EL_TRANSFER_TEST_QUEUE");
++            long value = test ? strtol(test, NULL, 10) : 0;
++            queue_limit = value > 0 && value < EL_QUEUE_PACKETS ? (unsigned)value : EL_QUEUE_PACKETS;
++        }
+         record = EL_Record("hello");
+         json_object_set_new(record, "last_request_sequence", json_integer(last_request));
+         json_object_set_new(record, "dropped_records", json_integer(dropped));
+@@ -380,6 +388,9 @@
+         last_state_body = body_generation;
+         record = EL_Record("observation");
+         json_object_set_new(record, "channel", json_string("client_state"));
++        json_object_set_new(record, "transfer_native_queue", json_pack("{s:i,s:I,s:i,s:i}",
++            "peak_records", (int)peak_queued, "peak_bytes", (json_int_t)peak_queued_bytes,
++            "maximum_records", (int)queue_limit, "maximum_bytes", EL_QUEUE_BYTES));
+         json_object_set_new(record, "position", json_pack("[fff]", (double)cl.simorg[0], (double)cl.simorg[1], (double)cl.simorg[2]));
+         json_object_set_new(record, "velocity", json_pack("[fff]", (double)cl.simvel[0], (double)cl.simvel[1], (double)cl.simvel[2]));
+         json_object_set_new(record, "view_angles", json_pack("[fff]", (double)cl.simangles[0], (double)cl.simangles[1], (double)cl.simangles[2]));

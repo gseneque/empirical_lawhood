@@ -83,7 +83,7 @@ jobs:
               change_args=(--bounded-changes-since "$base")
             fi
           fi
-          uv run --locked --python 3.11.14 --group build --group reactor-example python scripts/release_check.py --profile ci "${change_args[@]}" --output-dir "$RUNNER_TEMP/portable-packet"
+          uv run --locked --python 3.11.14 --group build --group reactor-example python scripts/maintain.py release committed --profile ci "${change_args[@]}" --output-dir "$RUNNER_TEMP/portable-packet"
       - name: Retain selection, fixtures, logs and exact builds
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
@@ -125,7 +125,7 @@ jobs:
       - uses: astral-sh/setup-uv@bec219d24cd3e171d82865faccec33120bb574f4
         with: {version: '0.11.28', enable-cache: true, cache-dependency-glob: uv.lock}
       - name: Run selected module shard
-        run: uv run --locked --python 3.11.14 --group build --group reactor-example python scripts/release_check.py --profile "$SELECTED_PROFILE" --shard-index "$SELECTED_SHARD" --shard-count 4 --output-dir "$RUNNER_TEMP/extended-packet"
+        run: uv run --locked --python 3.11.14 --group build --group reactor-example python scripts/maintain.py release committed --profile "$SELECTED_PROFILE" --shard-index "$SELECTED_SHARD" --shard-count 4 --output-dir "$RUNNER_TEMP/extended-packet"
       - name: Retain shard evidence and disclosed fixtures
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -153,7 +153,7 @@ jobs:
         with: {fetch-depth: 0, persist-credentials: false}
       - uses: astral-sh/setup-uv@bec219d24cd3e171d82865faccec33120bb574f4
         with: {version: '0.11.28', enable-cache: true, cache-dependency-glob: uv.lock}
-      - run: uv run --locked --python 3.11.14 --group build --group reactor-example python scripts/release_check.py --profile "$SELECTED_PROFILE" --output-dir "$RUNNER_TEMP/native-packet"
+      - run: uv run --locked --python 3.11.14 --group build --group reactor-example python scripts/maintain.py release committed --profile "$SELECTED_PROFILE" --output-dir "$RUNNER_TEMP/native-packet"
       - if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
@@ -179,6 +179,6 @@ jobs:
         with: {fetch-depth: 0, persist-credentials: false}
       - uses: astral-sh/setup-uv@bec219d24cd3e171d82865faccec33120bb574f4
         with: {version: '0.11.28', enable-cache: false}
-      - run: uv run --locked --python 3.11.14 --group build --group reactor-example python scripts/release_check.py --profile "$SELECTED_PROFILE" --output-dir "$RUNNER_TEMP/held-packet-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+      - run: uv run --locked --python 3.11.14 --group build --group reactor-example python scripts/maintain.py release committed --profile "$SELECTED_PROFILE" --output-dir "$RUNNER_TEMP/held-packet-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
       # Held logs stay on the permitted runner. Upload only deliberately reviewed
       # derivatives; private paths and source material are not public CI artifacts.

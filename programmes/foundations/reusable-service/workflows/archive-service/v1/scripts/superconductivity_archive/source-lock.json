@@ -1,0 +1,252 @@
+{
+  "3DSC_ICSD_only_IDs.csv": {
+    "bytes": 3432596,
+    "md5": "afc7ac9110bbcf2ccc7076539f9559da",
+    "sha256": "5418d596e167725005b2abbc6d948a39a394ed8e63ab47f1851c91c9ffd5ba7d"
+  },
+  "3DSC_MP.tar.gz": {
+    "bytes": 4521898,
+    "md5": "56f4d0bcfa85cff9b161a2328d249edf",
+    "sha256": "df2575280064e9c477dac4d73280416f5c8bf063b5bf6509e8e3fc9f1dcb1650"
+  },
+  "3dsc-article.xml": {
+    "bytes": 140157,
+    "md5": "e0d96b9e4a22347a5630054350651d7d",
+    "sha256": "b56428e33737484c324bfcab2a6acee94e8fcb2e7ff86a48b1db38f6aa53fad8"
+  },
+  "3dsc-collection.json": {
+    "bytes": 1583,
+    "md5": "6ad9ca2e503d3efc19dffaea0737ae99",
+    "sha256": "52f7ee98804a8ff3191e232ad23be90fa1e650f79e06b64afbf556656276a9f1"
+  },
+  "3dsc-icsd-deposit.json": {
+    "bytes": 3423,
+    "md5": "3334947d7ea6198e15f99ddf847643c8",
+    "sha256": "d2f375dec686db311c9bc0bf4319dd3a86a9a0a8c6dfe737400d650ed61ed749"
+  },
+  "3dsc-mp-deposit.json": {
+    "bytes": 3191,
+    "md5": "03c13e86b34d1201a07001aa1aa2b2e1",
+    "sha256": "c6658917dff788ca90fdc2049970a2ebabf99f012913c3eeae6361282828514d"
+  },
+  "3dsc-revision.json": {
+    "bytes": 4262,
+    "md5": "c204f0a382c3f94cebabedba332c2bce",
+    "sha256": "776e16468f11a55cee1a48a98f4969262bc22b5c96c2d5c296839a602b1b420e"
+  },
+  "3dsc-tree.json": {
+    "bytes": 4343244,
+    "md5": "379591e37f35dea7627f133348fb4048",
+    "sha256": "f172931a0663023bde8c41bfe2f27359af37abaa19042d3370764b0cc86adaa5"
+  },
+  "bercx-README.md": {
+    "bytes": 8819,
+    "md5": "57c5c2ef290197ab4035051e52fcc5d1",
+    "sha256": "e4cb5cc8995701125a73bb860ee5d90553d7defc88cbc7f399e6c82df9ae127d"
+  },
+  "bercx-Table_A.csv": {
+    "bytes": 896325,
+    "md5": "95bf5522d7c529ad80ad1b18bba0875f",
+    "sha256": "a6f17a63e66a32aab9dc5fcc6c0b8e05ff01a780052ff7191abcc237d673c527"
+  },
+  "bercx-Table_B.csv": {
+    "bytes": 396981,
+    "md5": "2e23d81129ff4aef2874523eacffab4f",
+    "sha256": "ddd52d0222a02b3a26509ea49ce1dcc5a9c3c0b31be912cdfa789b1eb0180723"
+  },
+  "bercx-Table_C.csv": {
+    "bytes": 139447,
+    "md5": "c52f34193ac32801a0eb012594ff485e",
+    "sha256": "5ae45b4ec7035d6b6639d5ade6c60427cbe884ff1fcd1009f4286c7bf5665b04"
+  },
+  "bercx-Table_D.csv": {
+    "bytes": 82402,
+    "md5": "687e55231ad73ded033381c60c15478d",
+    "sha256": "7b943b53c6ba66b651ac0b04e543f598e7cfa2c1c654f9002caf4909931a98cb"
+  },
+  "bercx-bab2-analysis.zip": {
+    "bytes": 28310115,
+    "md5": "a63a59c6c913b4cab7d5050eb0f1710c",
+    "sha256": "f87b3205487af7e17f48ca852984477b0ddf33cb53228bf2fc4ddefc09b8d7f1"
+  },
+  "bercx-manual-anistropic.zip": {
+    "bytes": 2381952,
+    "md5": "0f350ad9b39cd6bbfadeb90dd605489c",
+    "sha256": "87cdef97948d692dccce42401c8b2c10c87669d4565eab66c5eb057557cce45f"
+  },
+  "bercx-paper.pdf": {
+    "bytes": 3217444,
+    "md5": "d9a0641222f74f26c4bdc0069de50333",
+    "sha256": "849f97d473cd0014d747859343753ce9dbbb35795379c5c5e799cf05c3896c7a"
+  },
+  "bercx-preprint-with-supplement.pdf": {
+    "bytes": 19820452,
+    "md5": "0f14252b344807c256a556038e3d37d8",
+    "sha256": "b84cb9f54870bcbd786dfc1968f25cd001a300ddeb7734c2be4aa3fb078a972f"
+  },
+  "bercx-sensitivity-analysis.zip": {
+    "bytes": 7634458,
+    "md5": "9d06c88bfd38fc6d69d01eff83e00f24",
+    "sha256": "19cb23196612584f43deadd7ce121563b373a63bf5a420d2e6f8961f946be741"
+  },
+  "choudhary-2022.pdf": {
+    "bytes": 1379559,
+    "md5": "52b20ff2bfa1459801b0e2a5735df9ac",
+    "sha256": "a8439e57bbc3f9b6b43be3a23d9e7a4a61d748b0ff83e0de3eef6052a33ae7a2"
+  },
+  "cod-9012005-r212581.cif": {
+    "bytes": 5556,
+    "md5": "4c9f65813f2803e0284cc778bd19893e",
+    "sha256": "44664f52fb670255f2958b0f906ff27aece0350dc7a1ac608e4002c1d9ee76a9"
+  },
+  "cod-9012005.cif": {
+    "bytes": 4053,
+    "md5": "7787645a70740b0109ffed133801e1e7",
+    "sha256": "fdbe8b4e76b8ad67a9e73593dcb18dd2c7f0e414f487a1d22a3830c70fab0837"
+  },
+  "drozdov-h3s.pdf": {
+    "bytes": 1708879,
+    "md5": "da8ee1100edf010b57e1aac30c83c600",
+    "sha256": "5437fe7cf6597c60d2e695e46491e32cc75364f8ffd042f8b1dcffa6fa0acd0a"
+  },
+  "drozdov-lah10.pdf": {
+    "bytes": 3980950,
+    "md5": "b281daa674db33d213c46c6565d14f2f",
+    "sha256": "d0d09eb1b59ccb51be464971c8b04d517b3d51714f9221053543659a979faea8"
+  },
+  "einaga-diffraction.xml": {
+    "bytes": 48432,
+    "md5": "862ab5c0ddd80d8b3edbe585ea3d41bf",
+    "sha256": "90184b97dba0cdc74da72cac28c5dd06390edc7432fd936a192c6684b1bdf1f6"
+  },
+  "epw-mgb2-epw2.html": {
+    "bytes": 313981,
+    "md5": "08b2d58dffbf7584578434947edae957",
+    "sha256": "b29369b1f6e63c9ed2b379017813ba700186507fcbd813f649ff32ddf1549dbe"
+  },
+  "epw-mgb2-epw3.html": {
+    "bytes": 314132,
+    "md5": "5dc15dcfc2e003bda99f758fdba00673",
+    "sha256": "0a4ff0accf6d73ca31b4267121ddb83fdfeb19123e7147b514a54692c7014e7d"
+  },
+  "epw-mgb2-folder.html": {
+    "bytes": 340634,
+    "md5": "a799f3877dc35d4515df625c833f8721",
+    "sha256": "c425d8e2bd91013a2eaf37865f4f4fd5d6bd2e174b9fa1980c1c117005ad0ae8"
+  },
+  "epw-school-folder.html": {
+    "bytes": 340241,
+    "md5": "66a85bab8afa3687acaf7b0f9b16a49a",
+    "sha256": "807c5469eed6f09ce80b7987b6ed43558cc1de57d426d7d14083742be30d3794"
+  },
+  "epw-tutorial.html": {
+    "bytes": 130511,
+    "md5": "af156eb4261ee9441ab630bd28b70e14",
+    "sha256": "c6301f5d84493743bfbd252646b0b341eac4f478047fa1847e6c30c7454f39c6"
+  },
+  "errea-2015.pdf": {
+    "bytes": 1698152,
+    "md5": "0738d339de7f2564652a5809600ae900",
+    "sha256": "587d6185da8a6708a1c48d5c1e29d072af361b1b57fdaafecd931d91a5657336"
+  },
+  "errea-2016.pdf": {
+    "bytes": 2590168,
+    "md5": "cd8d8aa632099ebbd49a0ab34f457b9a",
+    "sha256": "00a37a1ce2891729a02b9664b891d781584d1c43ced4d0bce9715fba2b42cd67"
+  },
+  "errea-lah10.pdf": {
+    "bytes": 3667042,
+    "md5": "8ce472e87123f144f973eb829a1e6044",
+    "sha256": "5ec05581e7ea71074a80afee8b4c4dafdc524938e830b849143ec35e7726c07f"
+  },
+  "gonnelli-mgb2.pdf": {
+    "bytes": 1498291,
+    "md5": "506cc468faec71112fc411ad044d8de9",
+    "sha256": "7de08a235108491931cafd8892f1dfc97a05cbb730e83624c29b4fcb4e34fcfd"
+  },
+  "gonnelli-temperature.pdf": {
+    "bytes": 164595,
+    "md5": "35c3e95a3bfae03a8294e6252939c65e",
+    "sha256": "61ffdaf3e48e4714c5a9b78d6e5caad121496f1544c53af2ef465aef782d529a"
+  },
+  "hsu-fese.pdf": {
+    "bytes": 676369,
+    "md5": "a543edef2a2f35d65801ae466f45ee81",
+    "sha256": "568ebbc8b65d4b5c5d67893c63e17783b19c14943b00f911a464045b0e340150"
+  },
+  "jarvis-2021.zip": {
+    "bytes": 31911815,
+    "md5": "8f619035a2cd8030de1ce38ce8b561b2",
+    "sha256": "03e5af365067117d97c73b83fc74b86f79cdba4cc592b346f5aa2209a24c3925"
+  },
+  "jarvis-deposit.json": {
+    "bytes": 4494,
+    "md5": "cc880a8d0428d0fee73884abd18da91e",
+    "sha256": "3b0d98540854da1ad8a1cde7049f3a825129cb0f527b4424a0ee896c40a33aa1"
+  },
+  "jarvis-edos-2021-deposit.json": {
+    "bytes": 3282,
+    "md5": "b8e3e9437e1414e62e54707fffb78d4c",
+    "sha256": "1d47f2eaea733877047a7eca25fe5b0fa7f5f9fdaab1b39455350faaf60ccf55"
+  },
+  "jarvis-edos-2021.zip": {
+    "bytes": 154538553,
+    "md5": "b6005174c1ea87c12958658a533bf28f",
+    "sha256": "151592ed0502ec956f6ce7bcb1eee6435287cac7248e1549e78d7e1a9aeddcc4"
+  },
+  "jarvis-edos-method.pdf": {
+    "bytes": 2145464,
+    "md5": "8f77c68f290712eeb77a9994555cfa53",
+    "sha256": "a3fa511573b388899a57eafa26b3d94bb3b4aca5474c7ed46750d503fb14067b"
+  },
+  "jarvis-elastic-source.py": {
+    "bytes": 6602,
+    "md5": "e10ed6da3d6fffb412ddc488443c5b43",
+    "sha256": "b22952c2ff1c44e82686625e64172d477e0af7efecb58c210095fac5669cc059"
+  },
+  "jarvis-epc.zip": {
+    "bytes": 8828364,
+    "md5": "bb4a91e899458f34cbb3b9bf03e9bd56",
+    "sha256": "4213651cee9b4c13a376dd74ac1f8d3bd9efcd451f1b8da615255c8df0e1487f"
+  },
+  "mgb2-cavity.xml": {
+    "bytes": 237865,
+    "md5": "3f52ca547218c02e8de0c6bd19e4b911",
+    "sha256": "07b3acd0a380bb01ec7b9ee16278af42c876c13b3b13109b3221afe3fdb2ecc1"
+  },
+  "nist-scf-JVASP-1151.zip": {
+    "bytes": 1504027,
+    "md5": "d0e9cc28b0883eac2bcd3726714171f5",
+    "sha256": "2994c9752463ccf10a71df8304527af503a16dc489fe4033254c0b750a4af57f"
+  },
+  "nist-scf-JVASP-16897.zip": {
+    "bytes": 3504806,
+    "md5": "009ac234e1b619d994119c017dd8e995",
+    "sha256": "2eb6a13b44b35c3ff496dc16aa3fc95adde052c1219cccb9f6787620298f1f73"
+  },
+  "nist-scf-JVASP-20082.zip": {
+    "bytes": 1673386,
+    "md5": "09796e2dd39041a8ff8edd8c92a6b1fd",
+    "sha256": "881c93e8e293c674641aa5b866c65616dbbc6f797ed3d5b2ef681bc208bd8eca"
+  },
+  "supercon-2018.csv": {
+    "bytes": 357918,
+    "md5": "47f1142ba0c47771a44225daa4378654",
+    "sha256": "b34a955cc59f7a1556bc92c4b9db559bfd634c03227b7e95337a2e5d69227dd6"
+  },
+  "supercon-original-2018.pdf": {
+    "bytes": 2913461,
+    "md5": "83ddeba22685c25ef6265fba73bd1c31",
+    "sha256": "b5b2d941ab57e3290d97b317933efe57945134815e5507f8890c41a4016436e7"
+  },
+  "tin-experiment.pdf": {
+    "bytes": 1910192,
+    "md5": "3fc411ab094bccb7e35e93f59eba6e0e",
+    "sha256": "8f951e448a72fa25b9969a912188d32499ccd64b92d227138b4cde6c98b7cc69"
+  },
+  "zou-nbn.xml": {
+    "bytes": 99311,
+    "md5": "57b9ae3d2a4ad9f9a2d4896d5a62d965",
+    "sha256": "a6ff773160a123543713a316c97a07cf35f1dece8ab048cc6ea41daf3ab098ce"
+  }
+}

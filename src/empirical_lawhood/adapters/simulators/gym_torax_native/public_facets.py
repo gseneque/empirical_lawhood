@@ -7,33 +7,33 @@ from empirical_lawhood.execution.installation_descriptors import ExternalSoftwar
 
 WORKFLOW_DECLARATIONS = (WorkflowDeclaration(workflow=Workflow(workflow_id='tokamak-control-response',
                                        title='Tokamak control response',
-                                       kind='native development',
+                                       kind='native development and prospective control',
                                        substrates=('Gym-TORAX tokamak',),
-                                       methods=('paired selected-action control',),
+                                       methods=('paired selected-action control', 'held-out current-word qualification', 'finite controller compilation'),
                                        environment='open-simulators',
                                        operations=(WorkflowOperation(command='campaign '
                                                                              'gym-torax-native-check',
                                                                      boundary='development',
-                                                                     inputs=('programmes/energy/fusion/workflows/tokamak-control-response/config.json',)),),
+                                                                     inputs=('programmes/energy/fusion/workflows/tokamak-control-response/config.json',)),
+                                                   WorkflowOperation(command='campaign fusion-control-run', boundary='prospective simulator study', inputs=()),
+                                                   WorkflowOperation(command='campaign fusion-control-read', boundary='retained read', inputs=())),
                                        inputs=(WorkflowInput(path='programmes/energy/fusion/workflows/tokamak-control-response/config.json',
                                                              role='native development or import config',
                                                              schema_id='empirical-lawhood/simulators/gym-torax-native/gym-torax-native-quickstart'),),
                                        input_availability='Public quickstart; optional stack and selected '
                                                           'source checkout required.',
-                                       scientific_ceiling='Two nested 120-request episodes of one '
-                                                          'preparation; fixed canary limits.',
-                                       first_missing_prerequisite='Controlled snapshot/provider integration '
-                                                                  'remains unavailable.',
+                                       scientific_ceiling='Quickstart development or a fresh paired simulator result conditional on held-out qualification.',
+                                       first_missing_prerequisite='Install Gym-TORAX 1.1.1 CPU float64 and qualify its metadata source.',
                                        guide='programmes/energy/fusion/workflows/tokamak-control-response/guide.md',
                                        verification_owners=('tests/test_gym_torax_native_quickstart.py',
-                                                            'tests/test_gym_torax_native_contract.py'),
+                                                            'tests/test_gym_torax_native_contract.py', 'tests/test_fusion_prospective_control.py'),
                                        output_retention="See each command's current effects and guide for "
                                                         'explicit development export or closed authoring '
                                                         'outputs. Discovery writes nothing.',
                                        resources='Guide and input paths belong to the selected source '
                                                  'checkout/distribution, not the installed wheel. No current '
                                                  'directory is assumed.'),
-                     display_state='🟡 Development check',
+                     display_state='Prospective simulator study',
                      descriptor_version='1.0.0',
                      operations_available=True,
                      catalogue_order=33),)
@@ -56,7 +56,6 @@ WORKFLOW_INSTALLATIONS = (WorkflowInstallationDeclaration(workflow_id='tokamak-c
                                  controller_environment='open-simulators',
                                  workers=(),
                                  external_software=(),
-                                 source_prerequisites=('Controlled snapshot/provider integration remains '
-                                                       'unavailable.',),
+                                 source_prerequisites=('Install Gym-TORAX 1.1.1 CPU float64 and qualify its metadata source.',),
                                  continuing_source_prerequisites=(),
                                  descriptor_version='1.0.0'),)

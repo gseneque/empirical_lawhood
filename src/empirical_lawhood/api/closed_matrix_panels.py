@@ -5,7 +5,6 @@ This evaluator never dispatches a worker or writes a receipt to the original stu
 An original blocked task retains its original terminal status in the exported census.
 """
 
-from argparse import ArgumentParser
 from hashlib import sha256
 from contextlib import ExitStack
 from io import BytesIO
@@ -402,21 +401,7 @@ def reduce_closed_matrix_panel(
     return retained
 
 
-def main():
-    parser = ArgumentParser(description=__doc__)
-    parser.add_argument("study", choices=("r25", "r26"))
-    parser.add_argument("--project-root", type=Path, required=True, help="Original clean producing checkout")
-    parser.add_argument(
-        "--profile", type=Path, required=True, help="Selected current access profile for the original store"
-    )
-    parser.add_argument(
-        "--artifact-root-contract", type=Path, help="Frozen storage contract for a relocated access profile"
-    )
-    parser.add_argument("--authored-directory", type=Path, required=True)
-    parser.add_argument("--expected-git", required=True)
-    parser.add_argument("--exposed-complete-control", action="store_true")
-    parser.add_argument("--output-directory", type=Path, required=True)
-    args = parser.parse_args()
+def write_reduction(args):
     if args.output_directory.exists() or args.output_directory.is_symlink():
         raise FileExistsError(args.output_directory)
     service = create_investigation_service(
@@ -441,4 +426,11 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    from argparse import Namespace
+    import sys
+
+    fields = json.load(sys.stdin)
+    for name in ("project_root", "profile", "authored_directory", "output_directory", "artifact_root_contract"):
+        if fields[name] is not None:
+            fields[name] = Path(fields[name])
+    write_reduction(Namespace(**fields))

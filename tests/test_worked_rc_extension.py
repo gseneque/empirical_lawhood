@@ -153,25 +153,29 @@ def local_study():
     selected = tmp_path / "actual_contributor_file.py"
     selected.write_text(source)
     output = tmp_path / "selected-results"
-    result = subprocess.run([sys.executable, str(ROOT / "scripts/check_worked_rc_extension.py"),
-                             "--module", str(selected), "--output-dir", str(output)],
-                            cwd=ROOT, capture_output=True, text=True)
-    report = json.loads((output / "verification.json").read_text())
+    result = subprocess.run(
+        [sys.executable, str(ROOT / "scripts/maintain.py"), "check", "extension",
+         "--module", str(selected), "--output-dir", str(output)],
+        cwd=tmp_path, capture_output=True, text=True,
+    )
+    assert result.returncode == (1 if broken else 0), result.stderr
+    report_file = output / "verification.json"
+    assert report_file.is_file(), result.stderr
+    report = json.loads(report_file.read_text())
     assert report["module_path"] == str(selected)
     assert report["module_sha256"] == sha256(selected.read_bytes()).hexdigest()
     assert report["model_preparation_calls"] == 1
     assert not (tmp_path / "__pycache__").exists()
     if broken:
-        assert result.returncode == 1 and report["status"] == "FAILED"
+        assert report["status"] == "FAILED"
         assert "independent circuit equation" in report["error"]["message"]
     else:
-        assert result.returncode == 0, result.stderr
         assert report["status"] == "PASSED" and report["independent_unit_count"] == 1
         assert (output / "method-check.json").is_file() and (output / "negative-check.json").is_file()
 
 
 def test_selected_file_verifier_disables_native_calls_during_evaluation(local_boundary, tmp_path, monkeypatch):
-    from scripts import check_worked_rc_extension as verifier
+    from tools.release import worked_extension as verifier
 
     original, _, _, _ = local_boundary
     selected = original / "local_rc_extension.py"

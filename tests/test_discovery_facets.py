@@ -15,8 +15,8 @@ from empirical_lawhood.api.configuration_registry import CONSUMERS
 from empirical_lawhood.api.environment import EnvironmentRoute, environment_by_id, environment_routes
 from empirical_lawhood.cli.app import app
 from empirical_lawhood.execution.discovery_descriptors import ConfigurationDeclaration, EnvironmentDeclaration
-from scripts import generate_extension_bundle_aggregate as aggregate
-from scripts import generate_extension_projections as projections
+from tools.generation import extensions as aggregate
+from tools.generation import projections
 
 
 def test_public_descriptor_discovery_excludes_its_own_projection():
@@ -105,7 +105,7 @@ def test_explicitly_unavailable_workflow_keeps_its_honest_stop():
 
 @pytest.mark.parametrize("path,allowed_modules,constructors", (
     (aggregate.WORKFLOW_OUTPUT, {"empirical_lawhood.execution.workflow_descriptors"},
-     {"Workflow", "WorkflowDeclaration", "WorkflowInput", "WorkflowOperation"}),
+     {"RetainedManifestInput", "Workflow", "WorkflowDeclaration", "WorkflowInput", "WorkflowOperation"}),
     (aggregate.PUBLIC_FACET_OUTPUT, {"empirical_lawhood.execution.discovery_descriptors", "empirical_lawhood.execution.installation_descriptors"},
      {"ConfigurationDeclaration", "EnvironmentDeclaration", "ExternalSoftware", "WorkerEnvironment", "WorkflowInstallationDeclaration"}),
 ))

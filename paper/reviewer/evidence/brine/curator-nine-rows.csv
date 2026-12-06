@@ -1,0 +1,10 @@
+identifier,native_organism,old_Kc_uM,corrected_Kc_uM,old_specificity,corrected_specificity,measured_efficiency_s_inv_mM_inv,table_source,assay_specificity,original_Ko_uM
+ferrooxidans_davidi_2020_corrected,A. ferrooxidans,239,239,63,,63,"Tsai corrected Table 1, Davidi corrected columns 2, 4, 6",unreported in this table,
+marinus_davidi_2020_corrected,H. marinus,162,162,148,,148,"Tsai corrected Table 1, Davidi corrected columns 2, 4, 6",unreported in this table,
+rubrum_davidi_2020_corrected,R. rubrum,109,109,101,,101,"Tsai corrected Table 1, Davidi corrected columns 2, 4, 6",unreported in this table,
+caldicuralii_davidi_2020_corrected,Sulfurivirga,143,143,144,,144,"Tsai corrected Table 1, Davidi corrected columns 2, 4, 6",unreported in this table,
+elongatus_davidi_2020_corrected,S. elongatus,130,200,162,,82,"Tsai corrected Table 1, Davidi corrected columns 2, 4, 6",unreported in this table,
+unknown_gwa2_54_124_davidi_2020_corrected,Gallionella,276,276,96,,96,"Tsai corrected Table 1, Davidi corrected columns 2, 4, 6",unreported in this table,
+unknown_cg1_02_49_23_davidi_2020_corrected,Zetaproteobacterium,261,261,105,,105,"Tsai corrected Table 1, Davidi corrected columns 2, 4, 6",unreported in this table,
+unknown_davidi_2020_corrected,Unknown organism (Actinosporangium),200,130,82,,162,"Tsai corrected Table 1, Davidi corrected columns 2, 4, 6",unreported in this table,
+unknown_cg_mariprof_03_davidi_2020_corrected,Zetaproteobacteria_53_45,284,284,94,,94,"Tsai corrected Table 1, Davidi corrected columns 2, 4, 6",unreported in this table,

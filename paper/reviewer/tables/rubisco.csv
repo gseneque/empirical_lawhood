@@ -1,0 +1,15 @@
+temperature_c,co2_uM,oxygen_uM,model,donor,substitution,form_II,form_IAc,difference_C_per_site_s,ordering,published_ordering,changed
+0,5,250,canonical-net,S3,published,0.043217101458131825,0.01922768622268226,0.023989415235449566,II,II,0
+0,5,250,canonical-net,sphaeroides_2_Jordan_1981,Ko-and-specificity-from-same-record,-0.028653968191801528,0.01922768622268226,-0.04788165441448379,IAc,II,1
+0,5,250,canonical-net,gallionella_liu_2022,Ko-and-specificity-from-same-record,0.015913376891833156,0.01922768622268226,-0.003314309330849103,IAc,II,1
+0,5,250,canonical-net,rubrum_Iñiguez_2021,Ko-and-specificity-from-same-record,-0.008302061795920503,0.01922768622268226,-0.02752974801860276,IAc,II,1
+0,5,250,canonical-net,rubrum_Jordan_1981,Ko-and-specificity-from-same-record,0.01863358853876085,0.01922768622268226,-0.0005940976839214074,IAc,II,1
+0,5,250,canonical-net,rubrum_Mueller-Cajar_2007,Ko-and-specificity-from-same-record,-0.022400093569376573,0.01922768622268226,-0.04162777979205883,IAc,II,1
+0,5,250,canonical-net,denitrificans_2_Hernandez_1996,Ko-and-specificity-from-same-record,0.008562500928927018,0.01922768622268226,-0.010665185293755241,IAc,II,1
+0,10,500,canonical-net,S3,published,0.052427425685644,0.025963881150388723,0.026463544535255276,II,II,0
+0,10,500,canonical-net,sphaeroides_2_Jordan_1981,Ko-and-specificity-from-same-record,-0.03253980419618802,0.025963881150388723,-0.058503685346576746,IAc,II,1
+0,10,500,canonical-net,gallionella_liu_2022,Ko-and-specificity-from-same-record,0.01691721987636028,0.025963881150388723,-0.009046661274028443,IAc,II,1
+0,10,500,canonical-net,rubrum_Iñiguez_2021,Ko-and-specificity-from-same-record,-0.009519380257243653,0.025963881150388723,-0.035483261407632374,IAc,II,1
+0,10,500,canonical-net,rubrum_Jordan_1981,Ko-and-specificity-from-same-record,0.022700145199819315,0.025963881150388723,-0.003263735950569408,IAc,II,1
+0,10,500,canonical-net,rubrum_Mueller-Cajar_2007,Ko-and-specificity-from-same-record,-0.024706558439001977,0.025963881150388723,-0.0506704395893907,IAc,II,1
+0,10,500,canonical-net,denitrificans_2_Hernandez_1996,Ko-and-specificity-from-same-record,0.011047352028039727,0.025963881150388723,-0.014916529122348997,IAc,II,1

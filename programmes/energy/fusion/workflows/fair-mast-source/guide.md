@@ -11,7 +11,7 @@ Select the [environment](../../../../../docs/using/environments.md) and preview 
 ## Source and first action
 
 
-[`fair-mast-level2.json`](fair-mast-level2.json) selects public shot 30421, campaign M9, `summary/time`, its Zarr v3 array metadata and first compressed chunk. This is a bounded source sample, not the complete shot or a scientific observation panel. The declaration follows the [MAST Data Catalog's Level 2 access guide](https://mastapp.site/level2-data.html) and [REST API guide](https://mastapp.site/rest_api.html). [UKAEA](https://www.ukaea.org/service/fair-mast/) identifies the public JSON and S3 services and the archive data license, CC BY-SA 4.0. Software and data have separate licenses.
+The [released selection](fair-mast-level2.json) binds shot 30421, campaign M9, and the Level 2 `summary/time` Zarr metadata and first compressed chunk. It also requires shot metadata from the original REST catalogue. UKAEA retired that catalogue during its refresh. The Level 2 arrays remain available under CC BY-SA 4.0. [UKAEA service status](https://www.ukaea.org/service/fair-mast/) · [Level 2 access guide](https://ukaea.github.io/fair-mast/level2-data.html)
 
 From the selected source root, preview without network contact:
 
@@ -19,7 +19,7 @@ From the selected source root, preview without network contact:
 uv run --no-sync empirical-lawhood source preview --source-config programmes/energy/fusion/workflows/fair-mast-source/fair-mast-level2.json
 ```
 
-For live acquisition, use the selected checkout's tracked package and tested Python environment.
+Live acquisition of the complete selection is blocked while the bound REST member is unavailable. The storage and authority steps below apply when its declared original inputs are available. An alternative catalogue requires a separate source declaration. A retained receipt can still be bound to its original acquisition.
 Supply a strict `OperatorStorageProfile` for the guarded external mount.
 Install separate typed `SOURCE_ACQUISITION` and `CUSTODY_PUBLICATION` records in its authority store. The two records must bind the exact selection, grantee, storage root and relative custody scope. They are researcher supplied. `--yes` confirms the already authorized effect. No owner key, mount or grant is installed by this package.
 

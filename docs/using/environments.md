@@ -41,6 +41,8 @@ is not a numerical qualification.
 | Release packaging | `dev`, `build`, `reactor-example`. Hatchling 1.32.4 and its transitive dependencies in `uv.lock` | Builds and tests software artifacts. No scientific requalification |
 | Paper preservation and optional derivatives | Separate locked `paper` group, CPython 3.11.14; PyMuPDF and the declared plotting/document dependencies | Validates original selected publication assets. Pandoc, XeLaTeX and fonts are additional prerequisites only for a separately selected derivative; see [paper validation](../development/paper-build.md) |
 
+The [Quake show-reel guide](../../programmes/interactive/quake/workflows/encounter/show-reel.md) gives the locked `quake-reel` group and Linux media prerequisites.
+
 ## Optional accelerated environments
 
 Optional GPU work uses the separate [accelerated compute environments](accelerated-compute.md#select-the-environments).
@@ -57,7 +59,7 @@ On an AVX2/FMA host, select this profile before NumPy import:
 ```sh
 export OPENBLAS_CORETYPE=HASWELL
 export NPY_DISABLE_CPU_FEATURES=X86_V4,AVX512_ICL,AVX512_SPR
-uv run --no-sync python scripts/check_frozen_rc_inputs.py
+uv run --no-sync python scripts/maintain.py check frozen-inputs
 ```
 
 The portable CI job selects these variables before its first numerical import.
@@ -134,7 +136,7 @@ a locally versioned wheel with its license and notices, and a receipt binding
 the original wheel, compiler, patched source, linked libraries and final wheel.
 
 ```sh
-uv run --no-sync python scripts/build_periodic_pyscf_wheel.py \
+uv run --no-sync python scripts/maintain.py environment pyscf-wheel \
     --upstream-wheel "$upstream_wheel" --scratch "$scratch" \
     --destination "$environment/native/pyscf-cvhf-2.14.0"
 uv pip install --offline --no-deps --reinstall --python "$environment/bin/python" \

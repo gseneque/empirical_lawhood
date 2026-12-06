@@ -1,6 +1,5 @@
 # SPDX-License-Identifier: MPL-2.0
 """Operational custody selection guards; no scientific or native entry."""
-import importlib.util
 from pathlib import Path
 import subprocess
 import sys
@@ -9,16 +8,7 @@ from types import SimpleNamespace
 import pytest
 
 
-def launcher():
-    path = Path(__file__).resolve().parents[1] / 'scripts/run_applied_el_broad_programme.py'
-    spec = importlib.util.spec_from_file_location('selected_programme_locations', path)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
-
-
-def selected_locations():
-    return launcher().selected_locations
+from empirical_lawhood.api.applied_programmes.custody import SelectedProgramme, selected_locations
 
 
 def explicit(tmp_path):
@@ -42,13 +32,13 @@ def test_new_invocation_requires_every_location_before_creating_outputs(tmp_path
         setattr(args, missing, None)
     before = set(tmp_path.rglob('*'))
     with pytest.raises(ValueError, match='requires all'):
-        launcher().SelectedProgramme(args)
+        SelectedProgramme(args)
     assert set(tmp_path.rglob('*')) == before
 
 
 def test_explicit_filesystem_selection_is_cold_and_exact(tmp_path):
     args = explicit(tmp_path)
-    assert selected_locations()(args) == (
+    assert selected_locations(args) == (
         args.working_root, args.logs_root, args.durable_root, args.custody_mount,
         ('vfat',), args.custody_profile)
     assert list(tmp_path.iterdir()) == []
@@ -87,36 +77,36 @@ def test_bad_selection_refused_before_outputs_are_created(tmp_path, damage):
         args.custody_profile = ''
     before = set(tmp_path.rglob('*'))
     with pytest.raises(ValueError):
-        selected_locations()(args)
+        selected_locations(args)
     assert set(tmp_path.rglob('*')) == before
 
 
-@pytest.mark.parametrize('name', ('broad_programme', 'rubisco_nomination',
-    'rubisco_nomination_terminal', 'battery_precision_diagnostic', 'battery_refined_programme'))
+@pytest.mark.parametrize('name', ('battery.continuation', 'rubisco.continuation', 'rubisco.nomination',
+    'rubisco.nomination-return', 'battery.precision', 'battery.refined', 'rubisco.in-silico', 'rubisco.model-preparation'))
 @pytest.mark.parametrize('help_selected', (False, True))
 def test_cli_locations_and_help_refuse_before_sdk_import_or_directory_creation(name, help_selected):
-    path = Path(__file__).resolve().parents[1] / ('scripts/run_applied_el_' + name + '.py')
     probe = '''
 import importlib.abc, pathlib, runpy, sys
 class NoScientificImports(importlib.abc.MetaPathFinder):
     def find_spec(self, fullname, path=None, target=None):
-        if fullname.split('.')[0] in ('empirical_lawhood', 'pybamm', 'numpy', 'scipy'):
+        if fullname.split('.')[0] in ('pybamm', 'scipy') or fullname.startswith('empirical_lawhood.adapters.'):
             raise AssertionError('argument handling imported science: ' + fullname)
 sys.meta_path.insert(0, NoScientificImports())
 def no_directory(*args, **kwargs):
     raise AssertionError('argument handling created a directory')
 pathlib.Path.mkdir = no_directory
-path, help_selected = pathlib.Path(sys.argv[1]), sys.argv[2] == 'True'
-sys.path.insert(0, str(path.parent))
-sys.argv = [str(path), '--help'] if help_selected else [str(path)]
+from importlib import import_module
+from empirical_lawhood.cli.studies import STUDIES
+name, help_selected = sys.argv[1], sys.argv[2] == 'True'
+module, function = STUDIES[name][1].split(':')
 try:
-    runpy.run_path(str(path), run_name='__main__')
+    getattr(import_module(module), function)(['--help'] if help_selected else [])
 except SystemExit as error:
     assert error.code == (0 if help_selected else 2), error.code
 else:
     raise AssertionError('argument handling unexpectedly returned')
 '''
-    completed = subprocess.run([sys.executable, '-B', '-c', probe, str(path), str(help_selected)],
+    completed = subprocess.run([sys.executable, '-B', '-c', probe, name, str(help_selected)],
         capture_output=True, text=True, check=True)
     text = (completed.stdout if help_selected else
             completed.stderr.split('error: the following arguments are required:', 1)[1])

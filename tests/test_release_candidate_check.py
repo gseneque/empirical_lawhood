@@ -8,7 +8,7 @@ import sys
 
 import pytest
 
-from scripts import release_candidate_check as gate
+from tools.release import candidate as gate
 
 
 @pytest.mark.parametrize("suite_exit", [0, 1, None])
@@ -53,7 +53,7 @@ def test_candidate_gate_invokes_suite_once_and_preserves_precommit_attribution(t
             Path(command[-1]).write_text('{"files": {}}')
         return SimpleNamespace(returncode=suite_exit if "pytest" in command else 0)
     monkeypatch.setattr(gate.subprocess, "run", process)
-    monkeypatch.setattr(sys, "argv", ["release_candidate_check.py", "--output-dir", str(packet)])
+    monkeypatch.setattr(sys, "argv", ["maintain.py", "--output-dir", str(packet)])
     if suite_exit is None:
         with pytest.raises(KeyboardInterrupt, match="interrupted boundary"):
             gate.main()
@@ -73,7 +73,7 @@ def test_candidate_gate_invokes_suite_once_and_preserves_precommit_attribution(t
     assert retained["full_suite_invocations"] == 1
     assert retained["test_environment_policy"] == gate.portable_test_environment_policy(packet, root)
     expected_command = ["uv", "run", "--no-sync", "python", "-m", "coverage", "run", "-m", "pytest",
-                            "-q", "-ra", "--fail-on-skip", "-p", "scripts.test_purposes", *gate.retained_test_options(packet),
+                            "-q", "-ra", "--fail-on-skip", "-p", "tools.release.purposes", *gate.retained_test_options(packet),
                         "tests", "-m", "not native and not held"]
     assert suites[0] == expected_command
     assert "not a clean-commit" in retained["attribution"]
@@ -88,7 +88,7 @@ def test_candidate_gate_invokes_suite_once_and_preserves_precommit_attribution(t
         assert retained["failure_type"] == "KeyboardInterrupt"
 
 
-@pytest.mark.parametrize("generator", ("extension_projections", "integration_examples", "matrix_experiment_examples", "rubisco_response_experiment"))
+@pytest.mark.parametrize("generator", ("projections", "integration-examples", "matrix-examples", "rubisco-examples"))
 def test_stale_shipped_examples_stop_before_the_full_suite(tmp_path, monkeypatch, generator):
     root = tmp_path / "source"
     root.mkdir()
@@ -106,13 +106,13 @@ def test_stale_shipped_examples_stop_before_the_full_suite(tmp_path, monkeypatch
 
     def process(command, **kwargs):
         commands.append(command)
-        stale = f"scripts/generate_{generator}.py" in command
+        stale = "scripts/maintain.py" in command and generator in command
         if stream := kwargs.get("stdout"):
             stream.write(b"historical examples differ\n" if stale else b"checked\n")
         return SimpleNamespace(returncode=1 if stale else 0)
 
     monkeypatch.setattr(gate.subprocess, "run", process)
-    monkeypatch.setattr(sys, "argv", ["release_candidate_check.py", "--output-dir", str(packet)])
+    monkeypatch.setattr(sys, "argv", ["maintain.py", "--output-dir", str(packet)])
     with pytest.raises(RuntimeError, match=f"generated-{generator} failed"):
         gate.main()
     assert not any("pytest" in command for command in commands)

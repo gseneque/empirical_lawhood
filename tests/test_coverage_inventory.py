@@ -10,7 +10,7 @@ import pytest
 
 @pytest.fixture
 def inventory():
-    path = Path(__file__).resolve().parents[1] / "scripts/check_coverage_inventory.py"
+    path = Path(__file__).resolve().parents[1] / "tools/release/coverage_inventory.py"
     spec = importlib.util.spec_from_file_location("coverage_inventory_under_test", path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)

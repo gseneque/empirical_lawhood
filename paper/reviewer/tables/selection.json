@@ -1,0 +1,35 @@
+{
+  "portfolio_revision": "b47c6820ef146a06d6f9f53719f999d50f06ddb7",
+  "portfolio_run": "rc3-full-b47c6820e-01",
+  "rubisco": {
+    "table": "rubisco-portfolio/historical-substitution/20261201-archive-01/form-ordering.csv",
+    "table_sha256": "aad9be71accb75bff36bd52c68842a6f91539f2890bd77a77f811a0ead2a23a6",
+    "units": "carbon per active site per second",
+    "target": [
+      0,
+      5,
+      250
+    ],
+    "proxy": [
+      0,
+      10,
+      500
+    ],
+    "error_per_rate": 0.001,
+    "six_minimum": 0,
+    "seven_minimum": 1,
+    "target_paired_sign_guaranteed": false,
+    "proxy_paired_sign_guaranteed": true,
+    "target_calibrated_II_guaranteed": true,
+    "calibration": "frozen Harrison S3 and six paired donor substitutions"
+  },
+  "screening": {
+    "table": "superconductivity-portfolio/eigenvalue-audit/20261201/temperature-endpoints.csv",
+    "table_sha256": "9bafc675035e837a0a8fe74417c0d8623beaf7a3b23e229473f2fc659aa80e46",
+    "object_sha256": "cf9ba54f970dc9726f7730678f420d7a9b1912eb6cd2d30552e4c882a29dd2d3",
+    "workchain_uuid": "0048c3c0-1135-4603-9b3d-28d37a8bce22",
+    "material": "ICSD:43539",
+    "formula": "Ga2",
+    "crossing_K": 8.96471476333297
+  }
+}

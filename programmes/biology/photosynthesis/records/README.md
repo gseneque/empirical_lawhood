@@ -12,6 +12,8 @@ Historical source paths identify original custody, not new executable selections
 
 | Record | Role |
 |---|---|
+| [Doob retained-source selection](doob-retained-source-selection.json) | Positive source/member selection, construction decisions and missing physical suppliers for the [conditional and retrospective studies](../workflows/rubisco-conditional-hidden-response/retained-controls.md) |
+| [24 November computational-testing addendum](2026-11-24-computational-testing.md) | Four original material bindings and the open joint receiver following FTR-01 |
 | [Gas-free Galdieria precursor release](gp-precursor-release.md) | Matched WT/I95M and Met1/Val1 results, per-path measurements and native costs |
 | [Implemented Rubisco extension state](architecture-state.md) | Finding, assessment or retained checkpoint |
 | [Exposed Rubisco source and combination assessments](assessment-protocol.md) | Study design / selected contract |

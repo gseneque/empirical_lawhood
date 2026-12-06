@@ -1,0 +1,8 @@
+{
+  "schema": "el.quake.native-pins.v1",
+  "platform": "Linux x86_64, CMake, SDL2/OpenGL",
+  "mvdsv": {"url": "https://github.com/QW-Group/mvdsv.git", "commit": "c1f9a5eff8c3dc4890207863719292eceb510daa", "license": "GPL-2.0-or-later"},
+  "ktx": {"url": "https://github.com/QW-Group/ktx.git", "commit": "b1b23a985dc2f1452ea2a6286760deada739de1b", "license": "GPL-2.0-or-later"},
+  "ezquake": {"url": "https://github.com/QW-Group/ezquake-source.git", "commit": "f45e596cf063801b2b053692fac368d1eccec51f", "license": "GPL-2.0-or-later"},
+  "assets": "Operator supplies legitimate Quake id1/pak0.pak and pak1.pak; DM6 is registered-game content. No game assets are redistributed."
+}

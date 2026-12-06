@@ -15,7 +15,7 @@ from empirical_lawhood.cli.app import app
 from empirical_lawhood.cli.introspection import canonical_click_tree
 from empirical_lawhood.cli.metadata import COMMAND_METADATA, GROUP_METADATA
 from empirical_lawhood.cli.reference_contract import CliReferenceContractError, join_command_metadata
-from scripts.generate_cli_reference import render
+from tools.generation.cli_reference import render
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -54,11 +54,11 @@ def test_native_status_pair_refuses_both_missing_directions_and_empty_fields(nat
         join_command_metadata(canonical_click_tree(get_command(app)), GROUP_METADATA, commands)
 
 
-@pytest.mark.parametrize("script", ("generate_extension_bundle_aggregate.py", "generate_executable_binding_aggregate.py"))
+@pytest.mark.parametrize("script", ("extensions", "bindings"))
 @pytest.mark.parametrize("elsewhere", (False, True))
 def test_generator_check_from_checkout_and_unrelated_directory(tmp_path, script, elsewhere):
     completed = subprocess.run(
-        [sys.executable, str(ROOT / "scripts" / script), "--check"],
+        [sys.executable, str(ROOT / "scripts/maintain.py"), "generate", script, "--check"],
         cwd=tmp_path if elsewhere else ROOT,
         capture_output=True,
         text=True,

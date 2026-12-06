@@ -68,4 +68,12 @@ env/
 # Local research plans, review material and notes; preserve their original bytes.
 /PROREVIEW/
 /docs/plans/
+/handoff/
 /notes/
+/paper-igus/
+
+# Private release planning, draft editions and blog workspace.
+/1.0.0-LOCAL-CHECKLIST.md
+/paper-drafts/
+/paper/private/
+/docs/blog/

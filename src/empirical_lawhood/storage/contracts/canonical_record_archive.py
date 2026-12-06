@@ -31,9 +31,14 @@ class CanonicalRecordArchive(CanonicalRecord):
     @classmethod
     def pack(cls, object_id: str, record: CanonicalRecord) -> 'CanonicalRecordArchive':
         raw = record.canonical_bytes()
-        compressed = zlib.compress(raw, level=6)
+        return cls.pack_bytes(object_id, record.SCHEMA, record.VERSION, raw)
+
+    @classmethod
+    def pack_bytes(cls, object_id: str, schema: str, version: str, raw: bytes, *, level: int = 6) -> 'CanonicalRecordArchive':
+        """Archive bytes from a canonical encoder, binding their original identity."""
+        compressed = zlib.compress(raw, level=level)
         return cls(
-            ObjectIdentity.from_record(object_id, record),
+            ObjectIdentity(object_id, schema, version, sha256(raw).hexdigest()),
             len(raw),
             sha256(compressed).hexdigest(),
             base64.b64encode(compressed).decode(),

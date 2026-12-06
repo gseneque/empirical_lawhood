@@ -890,6 +890,9 @@ paper = [
     { name = "pymupdf" },
     { name = "pypandoc-binary" },
 ]
+quake-reel = [
+    { name = "pillow" },
+]
 reaction-response-simulators = [
     { name = "cantera" },
     { name = "fipy" },
@@ -988,6 +991,7 @@ paper = [
     { name = "pymupdf", specifier = "==1.28.2" },
     { name = "pypandoc-binary", specifier = "==1.17" },
 ]
+quake-reel = [{ name = "pillow", specifier = "==12.3.0" }]
 reaction-response-simulators = [
     { name = "cantera", specifier = "==3.2.0" },
     { name = "fipy", specifier = "==4.0.3" },

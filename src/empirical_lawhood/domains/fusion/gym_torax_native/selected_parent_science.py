@@ -1060,6 +1060,19 @@ def _validate_episode_and_q(
         != _identity(request.schedule.action_word.word_id, request.schedule.action_word)
     ):
         raise ValueError(f"Gym-TORAX episode lineage differs:{cell.cell_id}")
+    return validated_measurement_q(request, episode, field_metadata_manifest, label=cell.cell_id)
+
+
+def validated_measurement_q(request, episode, field_metadata_manifest, *, label=None) -> np.ndarray:
+    """Validate exact native measurement custody, every delivery stage and the Q receiver."""
+    label = label or request.request_id
+    if (episode.request != _identity(request.request_id, request)
+            or episode.preparation != _identity(request.preparation.preparation_id, request.preparation)
+            or episode.numerical_member != _identity(request.numerical_member.member_id, request.numerical_member)
+            or episode.action_word != _identity(request.schedule.action_word.word_id, request.schedule.action_word)
+            or episode.field_metadata_manifest != _identity(field_metadata_manifest.manifest_id, field_metadata_manifest)
+            or episode.extraction_manifest != request.extraction_manifest):
+        raise ValueError(f"Gym-TORAX episode lineage differs:{label}")
     if (
         episode.state_clocks != tuple(range(121))
         or episode.missing_required_state_clocks
@@ -1073,11 +1086,11 @@ def _validate_episode_and_q(
         or episode.evidence_ceiling is not EvidenceCeiling.MEASUREMENT
     ):
         raise ValueError(
-            f"Gym-TORAX episode is not complete valid measurement evidence:{cell.cell_id}"
+            f"Gym-TORAX episode is not complete valid measurement evidence:{label}"
         )
     deliveries = {value.request_clock: value for value in episode.deliveries}
     if set(deliveries) != set(range(120)):
-        raise ValueError(f"Gym-TORAX delivery clock roster differs:{cell.cell_id}")
+        raise ValueError(f"Gym-TORAX delivery clock roster differs:{label}")
     for expected_row in request.schedule.rows:
         delivery = deliveries[expected_row.request_clock]
         if (
@@ -1092,14 +1105,14 @@ def _validate_episode_and_q(
             or not _action_close(delivery.applied, expected_row.action)
             or not _action_close(delivery.realized, expected_row.action)
         ):
-            raise ValueError(f"Gym-TORAX four-stage delivery differs:{cell.cell_id}")
+            raise ValueError(f"Gym-TORAX four-stage delivery differs:{label}")
     q_blocks = tuple(
         value
         for value in episode.blocks
         if value.category == "source-scalar" and value.native_field_id == "Q_fusion"
     )
     if len(q_blocks) != 1:
-        raise ValueError(f"Gym-TORAX episode lacks one Q_fusion block:{cell.cell_id}")
+        raise ValueError(f"Gym-TORAX episode lacks one Q_fusion block:{label}")
     q_block = q_blocks[0]
     q_metadata = field_metadata_manifest.by_key()[("scalars", "Q_fusion")]
     q = q_block.array()
@@ -1112,7 +1125,7 @@ def _validate_episode_and_q(
         or q.shape != (121, 1)
         or not np.isfinite(q).all()
     ):
-        raise ValueError(f"Gym-TORAX source assessment_fusion metadata/shape differs:{cell.cell_id}")
+        raise ValueError(f"Gym-TORAX source assessment_fusion metadata/shape differs:{label}")
     return np.asarray(q[:, 0], dtype=np.float64)
 
 def _precutoff_equal(

@@ -41,7 +41,7 @@ A changed candidate requires its affected checks and an exact final artifact bin
 After source settles and actual storage checks pass, run:
 
 ```sh
-uv run --no-sync python scripts/release_check.py --profile portable --output-dir /path/to/new-release-packet
+uv run --no-sync python scripts/maintain.py release committed --profile portable --output-dir /path/to/new-release-packet
 ```
 
 The output directory must not already exist.
@@ -84,7 +84,7 @@ After a focused correction, bind affected checks separately; do not relabel an e
 
 ## What the runner produces
 
-For a once-only precommit portable gate, settle and stage the intended source, then run `uv run --no-sync python scripts/release_candidate_check.py --output-dir /absolute/new-candidate-packet`. It records actual loaded bytes and executable modes, the staged tree, exact environment, one complete portable selection with required-skip checks, sealed logs and coverage. It refuses changes to selected release inputs and records the local plan separately. The candidate checker retains passed and failed pytest fixture bodies in its explicit `test-artifacts` directory.
+For a once-only precommit portable gate, settle and stage the intended source, then run `uv run --no-sync python scripts/maintain.py release candidate --output-dir /absolute/new-candidate-packet`. It records actual loaded bytes and executable modes, the staged tree, exact environment, one complete portable selection with required-skip checks, sealed logs and coverage. It refuses changes to selected release inputs and records the local plan separately. The candidate checker retains passed and failed pytest fixture bodies in its explicit `test-artifacts` directory.
 This supports the required exposure census.
 Later disposable-fixture retirement follows the declared retention policy after required census closure.
 Without reused portable evidence, the release runner retains passed and failed fixture bodies in its own explicit packet directory.
@@ -103,7 +103,7 @@ A catchable interruption records `INTERRUPTED` with an unobserved exit code.
 An abrupt termination can leave `RUNNING` evidence.
 Neither state permits artifact-gate reuse.
 
-The [release runner](../../scripts/release_check.py) verifies the selected committed
+The [release runner](../../tools/release/committed.py) verifies the selected committed
 source in the frozen root checkout and retains its independently verified source
 bundle in the new packet. It records raw checkout status and the local plan
 separately from admission of exact committed release inputs. It uses this sole
@@ -228,7 +228,7 @@ The external selection binds those later acts without changing the qualified sou
 
 ## References and research
 
-The [release runner](../../scripts/release_check.py) owns the packet and artifact construction.
+The [release runner](../../tools/release/committed.py) owns the packet and artifact construction.
 The [environment guide](../using/environments.md) and [test profiles](../development/testing.md) own their actual prerequisites.
 The [release selection contract](release-status.md) owns the final evidence join and stage conditions.
 The [paper build guide](../development/paper-build.md) owns publication-asset consistency and visual review.

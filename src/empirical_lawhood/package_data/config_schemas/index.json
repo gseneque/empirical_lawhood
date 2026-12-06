@@ -122,7 +122,7 @@
     },
     {
       "authoring_maximum_bytes": 262144,
-      "command": "scripts/generate_operator_examples.py",
+      "command": "tools/generation/operator_examples.py",
       "consumer": "exposed-inventory",
       "consumer_loader": "documentary helper; no runner loader",
       "consumer_maximum_bytes": 65536,
@@ -1199,7 +1199,7 @@
     },
     {
       "authoring_maximum_bytes": 134217728,
-      "command": "scripts/operate_preparation_response.py prepare-prefix",
+      "command": "empirical-lawhood study rubisco.preparation prepare-prefix",
       "consumer": "rubisco-preparation-environment-design",
       "consumer_loader": "kernel.decoding.decode_canonical_bytes",
       "consumer_maximum_bytes": 67108864,
@@ -1213,7 +1213,7 @@
     },
     {
       "authoring_maximum_bytes": 4194304,
-      "command": "scripts/operate_preparation_response.py prepare-prefix",
+      "command": "empirical-lawhood study rubisco.preparation prepare-prefix",
       "consumer": "rubisco-preparation-response-design",
       "consumer_loader": "kernel.decoding.decode_canonical_bytes",
       "consumer_maximum_bytes": 1048576,
@@ -1332,6 +1332,48 @@
       "supplied_inputs": []
     },
     {
+      "authoring_maximum_bytes": null,
+      "command": "campaign experiment-prepare",
+      "consumer": "driven-rotor-history-experiment",
+      "consumer_loader": "kernel.decoding.decode_canonical_bytes",
+      "consumer_maximum_bytes": null,
+      "consumer_requires_canonical": true,
+      "disposition": "editable",
+      "owner": "Specification",
+      "preparation_allowed": true,
+      "schema_id": "empirical-lawhood/driven-rotor-history/specification",
+      "schema_resource": "driven-rotor-history-experiment.schema.json",
+      "supplied_inputs": []
+    },
+    {
+      "authoring_maximum_bytes": null,
+      "command": "campaign experiment-prepare",
+      "consumer": "driven-rotor-experiment",
+      "consumer_loader": "kernel.decoding.decode_canonical_bytes",
+      "consumer_maximum_bytes": null,
+      "consumer_requires_canonical": true,
+      "disposition": "editable",
+      "owner": "Specification",
+      "preparation_allowed": true,
+      "schema_id": "empirical-lawhood/driven-rotor/specification",
+      "schema_resource": "driven-rotor-experiment.schema.json",
+      "supplied_inputs": []
+    },
+    {
+      "authoring_maximum_bytes": 134217728,
+      "command": "campaign experiment-prepare",
+      "consumer": "equal-service-experiment",
+      "consumer_loader": "kernel.decoding.decode_canonical_bytes",
+      "consumer_maximum_bytes": 33554432,
+      "consumer_requires_canonical": true,
+      "disposition": "editable",
+      "owner": "ComparisonSpecification",
+      "preparation_allowed": true,
+      "schema_id": "empirical-lawhood/equal-service/specification",
+      "schema_resource": "equal-service-experiment.schema.json",
+      "supplied_inputs": []
+    },
+    {
       "authoring_maximum_bytes": 8388608,
       "command": "campaign experiment-prepare",
       "consumer": "isolated-native-starter-experiment",
@@ -1371,6 +1413,20 @@
       "preparation_allowed": true,
       "schema_id": "empirical-lawhood/marked-event-response/specification",
       "schema_resource": "marked-event-response-experiment.schema.json",
+      "supplied_inputs": []
+    },
+    {
+      "authoring_maximum_bytes": null,
+      "command": "campaign experiment-prepare",
+      "consumer": "marked-history-control-experiment",
+      "consumer_loader": "kernel.decoding.decode_canonical_bytes",
+      "consumer_maximum_bytes": null,
+      "consumer_requires_canonical": true,
+      "disposition": "editable",
+      "owner": "Specification",
+      "preparation_allowed": true,
+      "schema_id": "empirical-lawhood/marked-history-control/specification",
+      "schema_resource": "marked-history-control-experiment.schema.json",
       "supplied_inputs": []
     },
     {
@@ -2216,6 +2272,62 @@
       "supplied_inputs": []
     },
     {
+      "authoring_maximum_bytes": null,
+      "command": "campaign experiment-prepare",
+      "consumer": "precursor-fate-experiment",
+      "consumer_loader": "kernel.decoding.decode_canonical_bytes",
+      "consumer_maximum_bytes": null,
+      "consumer_requires_canonical": true,
+      "disposition": "editable",
+      "owner": "Specification",
+      "preparation_allowed": true,
+      "schema_id": "empirical-lawhood/precursor-fate/specification",
+      "schema_resource": "precursor-fate-experiment.schema.json",
+      "supplied_inputs": []
+    },
+    {
+      "authoring_maximum_bytes": 134217728,
+      "command": "campaign experiment-prepare",
+      "consumer": "rubisco-boundary-experiment",
+      "consumer_loader": "kernel.decoding.decode_canonical_bytes",
+      "consumer_maximum_bytes": 67108864,
+      "consumer_requires_canonical": true,
+      "disposition": "editable",
+      "owner": "BoundarySpecification",
+      "preparation_allowed": true,
+      "schema_id": "empirical-lawhood/rubisco-boundary/specification",
+      "schema_resource": "rubisco-boundary-experiment.schema.json",
+      "supplied_inputs": []
+    },
+    {
+      "authoring_maximum_bytes": null,
+      "command": "campaign experiment-prepare",
+      "consumer": "rubisco-conditional-hidden-response-experiment",
+      "consumer_loader": "kernel.decoding.decode_canonical_bytes",
+      "consumer_maximum_bytes": null,
+      "consumer_requires_canonical": true,
+      "disposition": "editable",
+      "owner": "Specification",
+      "preparation_allowed": true,
+      "schema_id": "empirical-lawhood/rubisco-conditional-hidden-response/specification",
+      "schema_resource": "rubisco-conditional-hidden-response-experiment.schema.json",
+      "supplied_inputs": []
+    },
+    {
+      "authoring_maximum_bytes": 134217728,
+      "command": "campaign experiment-prepare",
+      "consumer": "rubisco-foundations-experiment",
+      "consumer_loader": "kernel.decoding.decode_canonical_bytes",
+      "consumer_maximum_bytes": 67108864,
+      "consumer_requires_canonical": true,
+      "disposition": "editable",
+      "owner": "MolecularSpecification",
+      "preparation_allowed": true,
+      "schema_id": "empirical-lawhood/rubisco-foundations/experiment-specification",
+      "schema_resource": "rubisco-foundations-experiment.schema.json",
+      "supplied_inputs": []
+    },
+    {
       "authoring_maximum_bytes": 4194304,
       "command": "campaign experiment-prepare",
       "consumer": "rubisco-initial-root-experiment",
@@ -2227,6 +2339,20 @@
       "preparation_allowed": true,
       "schema_id": "empirical-lawhood/rubisco-response/initial-root-experiment-specification",
       "schema_resource": "rubisco-initial-root-experiment.schema.json",
+      "supplied_inputs": []
+    },
+    {
+      "authoring_maximum_bytes": 16384,
+      "command": "campaign experiment-prepare",
+      "consumer": "rubisco-mutant-comparisons-experiment",
+      "consumer_loader": "kernel.decoding.decode_canonical_bytes",
+      "consumer_maximum_bytes": 4096,
+      "consumer_requires_canonical": true,
+      "disposition": "editable",
+      "owner": "Selection",
+      "preparation_allowed": true,
+      "schema_id": "empirical-lawhood/rubisco-mutant-comparisons/selection",
+      "schema_resource": "rubisco-mutant-comparisons-experiment.schema.json",
       "supplied_inputs": []
     },
     {
@@ -2264,6 +2390,20 @@
     {
       "authoring_maximum_bytes": null,
       "command": "campaign experiment-prepare",
+      "consumer": "thermal-rc-response-experiment",
+      "consumer_loader": "kernel.decoding.decode_canonical_bytes",
+      "consumer_maximum_bytes": null,
+      "consumer_requires_canonical": true,
+      "disposition": "editable",
+      "owner": "Specification",
+      "preparation_allowed": true,
+      "schema_id": "empirical-lawhood/thermal-rc-response/specification",
+      "schema_resource": "thermal-rc-response-experiment.schema.json",
+      "supplied_inputs": []
+    },
+    {
+      "authoring_maximum_bytes": null,
+      "command": "campaign experiment-prepare",
       "consumer": "thermal-rc-experiment",
       "consumer_loader": "kernel.decoding.decode_canonical_bytes",
       "consumer_maximum_bytes": null,
@@ -2273,6 +2413,20 @@
       "preparation_allowed": true,
       "schema_id": "empirical-lawhood/thermal-rc/specification",
       "schema_resource": "thermal-rc-experiment.schema.json",
+      "supplied_inputs": []
+    },
+    {
+      "authoring_maximum_bytes": 134217728,
+      "command": "campaign experiment-prepare --sources",
+      "consumer": "equal-service-analysis",
+      "consumer_loader": "api.codecs.load_registered_authoring",
+      "consumer_maximum_bytes": 33554432,
+      "consumer_requires_canonical": false,
+      "disposition": "editable",
+      "owner": "ComparisonConfig",
+      "preparation_allowed": true,
+      "schema_id": "empirical-lawhood/equal-service/comparison-config",
+      "schema_resource": "equal-service-analysis.schema.json",
       "supplied_inputs": []
     },
     {
@@ -2954,6 +3108,34 @@
       "preparation_allowed": true,
       "schema_id": "empirical-lawhood/matrix-source/prepared-retained-e3-assembly-request",
       "schema_resource": "matrix-prepared-retained-e3-assembly-request.schema.json",
+      "supplied_inputs": []
+    },
+    {
+      "authoring_maximum_bytes": 134217728,
+      "command": "campaign experiment-prepare --sources",
+      "consumer": "rubisco-boundary-evidence",
+      "consumer_loader": "api.codecs.load_registered_authoring",
+      "consumer_maximum_bytes": 67108864,
+      "consumer_requires_canonical": false,
+      "disposition": "editable",
+      "owner": "BoundaryEvidence",
+      "preparation_allowed": true,
+      "schema_id": "empirical-lawhood/rubisco-boundary/evidence",
+      "schema_resource": "rubisco-boundary-evidence.schema.json",
+      "supplied_inputs": []
+    },
+    {
+      "authoring_maximum_bytes": 134217728,
+      "command": "campaign experiment-prepare --sources",
+      "consumer": "rubisco-foundations-evidence",
+      "consumer_loader": "api.codecs.load_registered_authoring",
+      "consumer_maximum_bytes": 67108864,
+      "consumer_requires_canonical": false,
+      "disposition": "editable",
+      "owner": "MolecularStageConfig",
+      "preparation_allowed": true,
+      "schema_id": "empirical-lawhood/rubisco-foundations/stage-config",
+      "schema_resource": "rubisco-foundations-evidence.schema.json",
       "supplied_inputs": []
     },
     {

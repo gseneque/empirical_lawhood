@@ -21,6 +21,8 @@ Shared infrastructure changes follow [framework maintenance](docs/v1.0/framework
 Retired Python paths are removed in v1.0; do not add aliases or compatibility wrappers.
 Historical scientific records retain their versioned readers and original identities.
 
+The installed study command owns researcher selections. The checkout maintenance command groups generator, verification, environment and release tasks. [Commands and ownership](docs/using/study-operators.md)
+
 ## Documentation policy
 
 The technical writing standard is [ASD-STE100 Issue 9](https://www.asd-ste100.org/assets/files/ASD-STE100_ISSUE9.pdf), dated 15 January 2025.
@@ -172,8 +174,8 @@ Run the affected focused tests with the already-selected locked environment:
 
 ```sh
 uv run --no-sync pytest -m 'not native and not held' --fail-on-skip tests/test_workflow_discovery.py tests/test_worked_rc_extension.py
-uv run --no-sync python scripts/generate_workflow_index.py --check
-uv run --no-sync python scripts/generate_config_schemas.py --check
+uv run --no-sync python scripts/maintain.py generate workflows --check
+uv run --no-sync python scripts/maintain.py generate schemas --check
 uv run --no-sync python scripts/check_documentation.py
 ```
 
@@ -197,17 +199,17 @@ shell in the checkout:
 ```sh
 uv sync --locked --python 3.11.14 --group reactor-example
 uv run --no-sync ruff check src tests scripts
-uv run --no-sync python scripts/generate_extension_bundle_aggregate.py --check
-uv run --no-sync python scripts/generate_executable_binding_aggregate.py --check
-uv run --no-sync python scripts/generate_cli_reference.py --check
-uv run --no-sync python scripts/generate_test_fixture.py --check
-uv run --no-sync python scripts/generate_operator_examples.py --check
-uv run --no-sync python scripts/generate_workflow_index.py --check
-uv run --no-sync python scripts/generate_config_schemas.py --check
-uv run --no-sync python scripts/generate_integration_examples.py --check
-uv run --no-sync python scripts/generate_recursive_examples.py --check
-uv run --no-sync python scripts/generate_matrix_experiment_examples.py --check
-uv run --no-sync python scripts/generate_rubisco_response_experiment.py --check
+uv run --no-sync python scripts/maintain.py generate extensions --check
+uv run --no-sync python scripts/maintain.py generate bindings --check
+uv run --no-sync python scripts/maintain.py generate cli-reference --check
+uv run --no-sync python scripts/maintain.py generate reference-fixture --check
+uv run --no-sync python scripts/maintain.py generate operator-examples --check
+uv run --no-sync python scripts/maintain.py generate workflows --check
+uv run --no-sync python scripts/maintain.py generate schemas --check
+uv run --no-sync python scripts/maintain.py generate integration-examples --check
+uv run --no-sync python scripts/maintain.py generate recursive-examples --check
+uv run --no-sync python scripts/maintain.py generate matrix-examples --check
+uv run --no-sync python scripts/maintain.py generate rubisco-examples --check
 uv run --no-sync python scripts/check_documentation.py
 ```
 
@@ -216,7 +218,7 @@ For a single precommit portable suite, settle and stage the reviewed source.
 Run the candidate checker before the final commit:
 
 ```sh
-uv run --no-sync python scripts/release_candidate_check.py --output-dir /path/to/new-candidate-packet
+uv run --no-sync python scripts/maintain.py release candidate --output-dir /path/to/new-candidate-packet
 ```
 
 Require passing tests, coverage and unchanged candidate bytes.
@@ -231,7 +233,7 @@ Verify their actual filesystem, write access and capacity before the gate.
 Use the [environment and storage guide](docs/using/environments.md#select-storage-and-reuse-an-environment) when selecting those destinations.
 
 ```sh
-uv run --no-sync python scripts/release_check.py --profile portable \
+uv run --no-sync python scripts/maintain.py release committed --profile portable \
   --portable-evidence /path/to/new-candidate-packet/precommit-portable-evidence.json \
   --output-dir /path/to/new-release-packet
 ```
@@ -306,25 +308,25 @@ See the [licensing and provenance policy](docs/reference/licensing.md).
 
 ## Registry and reference generators
 
-The first two tools regenerate installed static registries from the package's closed adapter descriptor roots.
+The first two tools generate installed registries from the declarations under `methods/`, `domains/` and `adapters/`.
 They need no external scientific input or service.
 Install the Python dependencies declared in `pyproject.toml`.
 From the target source checkout, use these commands:
 
 ```sh
-uv run --no-sync python scripts/generate_extension_bundle_aggregate.py
-uv run --no-sync python scripts/generate_executable_binding_aggregate.py
+uv run --no-sync python scripts/maintain.py generate extensions
+uv run --no-sync python scripts/maintain.py generate bindings
 ```
 
 Use that order.
-The first tool reads allowed `extension_bundle.py` files and writes `src/empirical_lawhood/adapters/composition/generated_extension_bundles.py`.
-The second reads allowed `executable_binding.py` files and the first aggregate.
+The first tool reads the `EXTENSION` declarations in `extension.py` and writes `src/empirical_lawhood/execution/generated_extension_bundles.py`.
+The second reads the executable declarations from those modules and the discovery aggregate.
 It writes `src/empirical_lawhood/adapters/composition/generated_executable_bindings.py`.
 For a drift check without writes, use:
 
 ```sh
-uv run --no-sync python scripts/generate_extension_bundle_aggregate.py --check
-uv run --no-sync python scripts/generate_executable_binding_aggregate.py --check
+uv run --no-sync python scripts/maintain.py generate extensions --check
+uv run --no-sync python scripts/maintain.py generate bindings --check
 ```
 
 The CLI reference generator reads the installed Click tree and exact metadata.
@@ -334,19 +336,19 @@ It needs no external scientific data or service.
 Use:
 
 ```sh
-uv run --no-sync python scripts/generate_cli_reference.py
-uv run --no-sync python scripts/generate_cli_reference.py --check
+uv run --no-sync python scripts/maintain.py generate cli-reference
+uv run --no-sync python scripts/maintain.py generate cli-reference --check
 ```
 
-`scripts/generate_test_fixture.py` regenerates the synthetic target reference campaign.
+`uv run --no-sync python scripts/maintain.py generate reference-fixture` regenerates the synthetic target reference campaign.
 Its `--check` option compares the existing fixture.
 The generator uses target typed constructors and test-only approvals.
 `scripts/check_documentation.py` validates local Markdown and HTML destinations against shipped files.
-It also validates the unactivated-shell convention.
+It checks checkout imports, the public maintenance command and the unactivated-shell convention.
 It checks maintained local Markdown anchors.
 External URLs and PDF viewer fragments require separate review.
 
-`generate_operator_examples.py --check` verifies the four inert, explicitly
+`python scripts/maintain.py generate operator-examples --check` verifies the four inert, explicitly
 exposed [input examples](docs/reference/input-contracts.md).
 The workflow and configuration-schema generators own their public projections.
 Generate those projections before integration examples: the latter bind the
@@ -356,7 +358,7 @@ Their scientific operands and effective streams remain unchanged; regeneration
 creates no fresh units. Preserve any retained scientific inputs separately in
 their original custody. The generator needs no historical input chain or
 succession manifests.
-`generate_recursive_examples.py --check` verifies the recursive inquiry fixtures.
-`operator_records.py` supplies the reviewed-record persistence and replay
+`python scripts/maintain.py generate recursive-examples --check` verifies the recursive inquiry fixtures.
+`api.operator_handoff` supplies the reviewed-record persistence and replay
 helpers used by the [operator walkthrough](programmes/foundations/measurement-and-response/workflows/reactor-response/operation.md).
 It supplies no authority decision, signing key, or automatic native execution.

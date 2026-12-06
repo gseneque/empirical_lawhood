@@ -13,7 +13,7 @@ from empirical_lawhood.api import recursive_operations as operations
 def test_generated_selection_preserves_complete_registrations_codecs_and_registry():
     from empirical_lawhood.api.recursive_operation_index import operation_registry, operation_record_codecs, operation_storage_codecs, selected_factories
     from empirical_lawhood.storage.contracts.recursive_storage_codecs import storage_codec_census
-    from scripts.generate_executable_binding_aggregate import RECURSIVE_OUTPUT, discover_descriptors, render_recursive_index
+    from tools.generation.bindings import RECURSIVE_OUTPUT, discover_descriptors, render_recursive_index
 
     registrations, registry, codecs = operations.operation_catalog()
     selected = selected_factories(row.selection.selection_id for row in registrations)
@@ -184,7 +184,7 @@ def test_custom_catalog_and_factory_composition_keep_their_eager_contract(monkey
 
 
 def test_generator_refuses_conflicting_output_schema_types(monkeypatch):
-    from scripts import generate_executable_binding_aggregate as generator
+    from tools.generation import bindings as generator
     from empirical_lawhood.execution.recursive_provider import RecursiveOperationProviderFactory
     descriptors = generator.load_descriptors(generator.discover_descriptors())
     owner = next(row for row in descriptors if 'battery_recursive_construction' in row.module_name)

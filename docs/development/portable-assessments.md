@@ -17,7 +17,7 @@ It needs that domain's registered contribution description and exact claim asses
 It performs no new acquisition or task execution.
 
 ```sh
-uv run --no-sync python scripts/examples/assigned_opportunity_certificate.py produce \
+uv run --no-sync python examples/assigned_opportunity_certificate.py produce \
   --project-root /selected/checkout \
   --operator-profile /work/operator-profile.json \
   --authoring-directory /selected/artifact-root/opportunity-positive/wave \
@@ -29,7 +29,7 @@ Preserve the complete directory, including its contribution custody.
 Do not copy only the certificate envelope.
 
 ```sh
-uv run --no-sync python scripts/examples/assigned_opportunity_certificate.py verify \
+uv run --no-sync python examples/assigned_opportunity_certificate.py verify \
   --project-root /selected/checkout \
   --operator-profile /work/operator-profile.json \
   --certificate-directory /selected/artifact-root/certificate-positive

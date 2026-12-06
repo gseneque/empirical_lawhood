@@ -333,6 +333,77 @@ class ClockCoordinate(CanonicalRecord):
         validate_nonempty(self.coordinate_frame, field_name="coordinate_frame")
 
 
+class IntervalCutoffStatus(StrEnum):
+    """Conservative admission of a closed availability interval."""
+
+    ADMITTED = "ADMITTED"
+    AFTER_CUTOFF = "AFTER_CUTOFF"
+    UNRESOLVED = "UNRESOLVED"
+    INELIGIBLE = "INELIGIBLE"
+
+
+def assess_availability_interval(
+    cutoff: InformationCutoff,
+    *,
+    earliest: ClockCoordinate | None,
+    latest: ClockCoordinate | None,
+    clock: ClockSpec,
+    phase: CausalPhase,
+    outcome_access: OutcomeAccess,
+) -> IntervalCutoffStatus:
+    """Admit only information certainly available by the declared cutoff.
+
+    The caller supplies the *availability* interval, not occurrence or sampling
+    time. Both endpoints must use the selected clock, units, frame and origin.
+    Generation changes need distinct clock/frame identities. An unknown mapping
+    supplies two ``None`` endpoints. This does not extend the exact-only live
+    scheduler or retrospectively alter a retained decision.
+
+    Time and causal phase are independent requirements here: an earlier phase
+    cannot admit a late delivery. A bounded interval that straddles the cutoff
+    remains unresolved. Its midpoint is never substituted for its upper bound.
+    """
+
+    _require_enum_instance(phase, CausalPhase, field_name="phase")
+    _require_enum_instance(outcome_access, OutcomeAccess, field_name="outcome_access")
+    if cutoff.clock_id != clock.clock_id:
+        raise ValueError("cutoff does not match the selected clock")
+    if (earliest is None) != (latest is None):
+        raise ValueError("availability requires both endpoints or neither endpoint")
+    if earliest is not None and latest is not None:
+        for endpoint in (earliest, latest):
+            if (
+                endpoint.clock_id != clock.clock_id
+                or endpoint.time_unit != clock.time_unit
+                or endpoint.coordinate_frame != clock.coordinate_frame
+            ):
+                raise ValueError("availability endpoint does not match selected clock semantics")
+        if earliest.origin is not latest.origin:
+            raise ValueError("availability endpoints have different origins")
+        if earliest.coordinate > latest.coordinate:
+            raise ValueError("availability interval is reversed")
+    if outcome_access in {
+        OutcomeAccess.EVALUATION_SEALED,
+        OutcomeAccess.EVALUATOR_REVEAL,
+        OutcomeAccess.EVALUATION_REVEALED,
+        OutcomeAccess.PRIVILEGED_TRUTH,
+    } or not phase.precedes_or_equals(cutoff.phase):
+        return IntervalCutoffStatus.INELIGIBLE
+    if earliest is None or latest is None or cutoff.coordinate is None:
+        return IntervalCutoffStatus.UNRESOLVED
+    if cutoff.includes_coordinate:
+        if latest.coordinate <= cutoff.coordinate:
+            return IntervalCutoffStatus.ADMITTED
+        if earliest.coordinate > cutoff.coordinate:
+            return IntervalCutoffStatus.AFTER_CUTOFF
+    else:
+        if latest.coordinate < cutoff.coordinate:
+            return IntervalCutoffStatus.ADMITTED
+        if earliest.coordinate >= cutoff.coordinate:
+            return IntervalCutoffStatus.AFTER_CUTOFF
+    return IntervalCutoffStatus.UNRESOLVED
+
+
 @dataclass(frozen=True, slots=True)
 class ClockTransport(CanonicalRecord):
     """Directioned, domain-qualified current clock-coordinate transport.
@@ -517,6 +588,23 @@ class ClockProjection(CanonicalRecord):
         if self.target is None:
             raise ValueError("clock transport is unavailable at the requested coordinate")
         return self.target
+
+    def bounds(self) -> tuple[ClockCoordinate | None, ClockCoordinate | None]:
+        """Return the closed target interval, preserving unavailable alignment."""
+
+        target = self.target
+        if target is None:
+            return None, None
+        return tuple(
+            ClockCoordinate(
+                clock_id=target.clock_id,
+                coordinate=target.coordinate + offset,
+                time_unit=target.time_unit,
+                coordinate_frame=target.coordinate_frame,
+                origin=target.origin,
+            )
+            for offset in (-self.transport.tolerance, self.transport.tolerance)
+        )
 
     def matches(self, observed: ClockCoordinate) -> bool:
         target = self.target

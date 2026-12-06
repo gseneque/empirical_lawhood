@@ -8,6 +8,7 @@ import pytest
 from scripts.check_documentation import (
     FINITE_SCIENCE_DOCUMENT,
     FINITE_SCIENCE_LEGACY_TARGET,
+    checkout_command_errors,
     frozen_scientific_link_targets,
     local_anchor_errors,
     markdown_anchors,
@@ -29,6 +30,18 @@ def _copy_frozen_science_documents(root: Path, destination: Path) -> None:
 def test_heading_ids_skip_examples_and_preserve_duplicates_and_explicit_ids():
     text = "# First `run`\n# First run\n```md\n# Not a heading\n```\n## Edit input {#editable}\n<a id='legacy'></a>\n"
     assert markdown_anchors(text) == {"first-run", "first-run-1", "edit-input", "editable", "legacy"}
+
+
+def test_checkout_instructions_use_shipped_imports_and_the_public_launcher():
+    inventory = {"scripts/maintain.py", "scripts/check_documentation.py", "tools/environment/requirements.py"}
+    valid = "from scripts.check_documentation import main\npython scripts/maintain.py environment requirements"
+    assert checkout_command_errors("guide.md", valid, inventory) == []
+    stale = 'from scripts.removed import example\npytest -p scripts.missing\n"$ENV/bin/python" "$ROOT/tools/environment/requirements.py"'
+    errors = checkout_command_errors("guide.md", stale, inventory)
+    assert [error.split(": ", 1)[1] for error in errors] == [
+        "missing checkout module scripts.removed", "missing checkout module scripts.missing",
+        "use scripts/maintain.py for tools/environment/requirements.py",
+    ]
 
 
 def test_link_to_existing_markdown_still_refuses_stale_fragment(tmp_path):

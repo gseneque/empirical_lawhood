@@ -11,7 +11,7 @@ import pytest
 
 
 def test_ordinary_pytest_loads_purpose_classification(request):
-    assert request.config.pluginmanager.hasplugin("scripts.test_purposes")
+    assert request.config.pluginmanager.hasplugin("tools.release.purposes")
     assert request.config._el_test_purposes[request.node.nodeid] == {
         "purpose": "conformance", "oracle": None}
     assert request.node.get_closest_marker("conformance") is not None
@@ -19,7 +19,7 @@ def test_ordinary_pytest_loads_purpose_classification(request):
 
 def collect(tmp_path, body, expression):
     (tmp_path / "purpose_fixture.py").write_bytes(
-        (Path(__file__).resolve().parents[1] / "scripts/test_purposes.py").read_bytes())
+        (Path(__file__).resolve().parents[1] / "tools/release/purposes.py").read_bytes())
     (tmp_path / "test_controls.py").write_text("import pytest\n" + body)
     output = tmp_path / "purposes.json"
     (tmp_path / "report_purposes.py").write_text(
@@ -73,7 +73,7 @@ def test_native_input_boundary_is_independent_of_numerical_purpose(tmp_path):
 
 
 def test_ci_cannot_silently_demote_a_required_numerical_reference():
-    from scripts import test_profiles
+    from tools.release import profiles as test_profiles
 
     record = test_profiles.selection_record(sorted(test_profiles.CI_REQUIRED_CASES), "ci")
     record["verification_purposes"] = {node: {"purpose": "numerical", "oracle": "Independent reference"}

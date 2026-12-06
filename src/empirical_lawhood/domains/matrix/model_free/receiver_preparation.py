@@ -32,7 +32,7 @@ ORIGINAL_IDENTITY = {
 
 def instrument_operands(selection):
     if type(selection) is not dict:
-        raise ValueError("Bind the original assay with model_free_receiver_inputs.py before authoring")
+        raise ValueError("Bind the original assay with empirical-lawhood study matrix.receivers before authoring")
     return _decode_instrument(json.dumps(selection, sort_keys=True, separators=(",", ":"), allow_nan=False))
 
 

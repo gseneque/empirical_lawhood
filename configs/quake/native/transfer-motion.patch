@@ -1,0 +1,77 @@
+--- a/src/el_guard.c
++++ b/src/el_guard.c
+@@ -5,6 +5,8 @@
+ #include "el_guard.h"
+ #include "el_commands.h"
+ #include <math.h>
++#include <stdint.h>
++#include <stdlib.h>
+ #include <stdio.h>
+ 
+ struct el_guard_state {
+@@ -165,3 +167,38 @@
+        The actor transport never accepts these as ordinary action requests. */
+     return true;
+ }
++
++/* Observer-only record of one actual invocation of player physics. No actor input. */
++void EL_ObserveMove(client_t *client, const usercmd_t *cmd, const vec3_t before, const vec3_t velocity, int blocked)
++{
++    static FILE *out;
++    static int32_t ordinal;
++    struct el_guard_state *s;
++    int32_t id[6], flags[10], contacts = 0;
++    double stamp = sv.time;
++    int i;
++    const char *path = getenv("EL_TRANSFER_MOTION");
++    if (!path || !*path || !EL_GuardEnabled(client)) return;
++    if (!out) {
++        uint32_t endian = 0x12345678;
++        out = fopen(path, "wbx");
++        if (!out || fwrite("ELMOVE1\n", 8, 1, out) != 1 || fwrite(&endian, 4, 1, out) != 1)
++            Sys_Error("EL native motion observer cannot open its new file");
++    }
++    EL_BootIdentity();
++    s = EL_State(client);
++    id[0] = ++ordinal; id[1] = s->world; id[2] = s->userid;
++    id[3] = (int)(client - svs.clients); id[4] = s->body; id[5] = 0;
++    if (s->enabled_command && s->body == s->admitted_body && s->command_sequence == client->netchan.incoming_sequence && sv.time <= s->expires)
++        id[5] = s->request_sequence;
++    for (i = 0; i < pmove.numtouch; ++i)
++        if (pmove.touchindex[i] != 0) ++contacts;
++    flags[0]=cmd->msec; flags[1]=cmd->forwardmove; flags[2]=cmd->sidemove; flags[3]=cmd->upmove;
++    flags[4]=cmd->buttons; flags[5]=blocked; flags[6]=pmove.pm_type == PM_NORMAL;
++    flags[7]=pmove.onground && pmove.groundent==0; flags[8]=contacts; flags[9]=pmove.waterlevel;
++    if (fwrite(boot_id,32,1,out)!=1 || fwrite(id,sizeof(id),1,out)!=1 ||
++        fwrite(&stamp,sizeof(stamp),1,out)!=1 || fwrite(flags,sizeof(flags),1,out)!=1 ||
++        fwrite(before,sizeof(float),3,out)!=3 || fwrite(pmove.origin,sizeof(float),3,out)!=3 ||
++        fwrite(velocity,sizeof(float),3,out)!=3 || fwrite(pmove.velocity,sizeof(float),3,out)!=3 ||
++        ((ordinal % 64)==0 && fflush(out))) Sys_Error("EL native motion observer write failed");
++}
+--- a/src/el_guard.h
++++ b/src/el_guard.h
+@@ -8,4 +8,5 @@
+ void EL_GuardMove(client_t *client, usercmd_t *command);
+ void EL_GuardIntent(client_t *client, const usercmd_t *command);
+ void EL_GuardApplied(client_t *client, const usercmd_t *command);
++void EL_ObserveMove(client_t *client, const usercmd_t *cmd, const vec3_t before, const vec3_t velocity, int blocked);
+ #endif
+--- a/src/sv_user.c
++++ b/src/sv_user.c
+@@ -3936,8 +3936,14 @@
+ 	movevars.rampjump = ((int)pm_rampjump.value != 0);
+ 
+ 	// do the move
+-	blocked = PM_PlayerMove ();
+-	EL_GuardApplied(sv_client, ucmd);
++	{
++        vec3_t before, velocity;
++        VectorCopy(pmove.origin, before);
++        VectorCopy(pmove.velocity, velocity);
++        blocked = PM_PlayerMove ();
++        EL_GuardApplied(sv_client, ucmd);
++        EL_ObserveMove(sv_client, ucmd, before, velocity, blocked);
++    }
+ 
+ #ifdef USE_PR2
+ 	// This is a temporary hack for Frogbots, who adjust after bumping into things

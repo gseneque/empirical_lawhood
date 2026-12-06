@@ -7,31 +7,31 @@ from empirical_lawhood.execution.installation_descriptors import ExternalSoftwar
 
 WORKFLOW_DECLARATIONS = (WorkflowDeclaration(workflow=Workflow(workflow_id='tokamak-heat-response',
                                        title='Tokamak heat response',
-                                       kind='native development',
+                                       kind='native development and prospective control',
                                        substrates=('TORAX tokamak',),
-                                       methods=('bounded heat response',),
+                                       methods=('bounded heat response', 'minimum-energy temperature targeting', 'finite controller compilation'),
                                        environment='open-simulators',
                                        operations=(WorkflowOperation(command='campaign torax-native-check',
                                                                      boundary='development',
-                                                                     inputs=('programmes/energy/fusion/workflows/tokamak-heat-response/config.json',)),),
+                                                                     inputs=('programmes/energy/fusion/workflows/tokamak-heat-response/config.json',)),
+                                                   WorkflowOperation(command='campaign fusion-control-run', boundary='prospective simulator study', inputs=('programmes/energy/fusion/workflows/tokamak-heat-response/config.json',)),
+                                                   WorkflowOperation(command='campaign fusion-control-read', boundary='retained read', inputs=())),
                                        inputs=(WorkflowInput(path='programmes/energy/fusion/workflows/tokamak-heat-response/config.json',
                                                              role='native development or import config',
                                                              schema_id='empirical-lawhood/simulators/torax-native/native-torax-quickstart'),),
                                        input_availability='Public bounded heat config; optional TORAX stack '
                                                           'required.',
-                                       scientific_ceiling='One preparation and two nested 40 ms actions; no '
-                                                          'qualified source.',
-                                       first_missing_prerequisite='Candidate/source qualification is not '
-                                                                  'supplied.',
+                                       scientific_ceiling='Quickstart development or a fresh paired simulator result conditional on held-out qualification.',
+                                       first_missing_prerequisite='Install TORAX 1.4.2 CPU float64 and select external custody.',
                                        guide='programmes/energy/fusion/workflows/tokamak-heat-response/guide.md',
-                                       verification_owners=('tests/test_torax_native_quickstart.py',),
+                                       verification_owners=('tests/test_torax_native_quickstart.py', 'tests/test_fusion_prospective_control.py'),
                                        output_retention="See each command's current effects and guide for "
                                                         'explicit development export or closed authoring '
                                                         'outputs. Discovery writes nothing.',
                                        resources='Guide and input paths belong to the selected source '
                                                  'checkout/distribution, not the installed wheel. No current '
                                                  'directory is assumed.'),
-                     display_state='🟡 Development check',
+                     display_state='Prospective simulator study',
                      descriptor_version='1.0.0',
                      operations_available=True,
                      catalogue_order=32),)
@@ -54,6 +54,6 @@ WORKFLOW_INSTALLATIONS = (WorkflowInstallationDeclaration(workflow_id='tokamak-h
                                  controller_environment='open-simulators',
                                  workers=(),
                                  external_software=(),
-                                 source_prerequisites=('Candidate/source qualification is not supplied.',),
+                                 source_prerequisites=('Install TORAX 1.4.2 CPU float64 and select external custody.',),
                                  continuing_source_prerequisites=(),
                                  descriptor_version='1.0.0'),)

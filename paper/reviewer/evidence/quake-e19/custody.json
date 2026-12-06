@@ -1,0 +1,52 @@
+{
+  "bound_files": 288,
+  "prefix": {
+    "H006-tdm-fresh": {
+      "choices": {
+        "A": 189,
+        "B": 52
+      },
+      "events": {
+        "administrative-respawn": 21,
+        "body-reference": 12,
+        "cancelled": 5,
+        "channel": 26,
+        "choice": 241,
+        "dispatch": 235,
+        "echo": 26,
+        "entry": 2,
+        "epoch-start": 1,
+        "motor-return": 27,
+        "print": 26,
+        "stock-admission": 134
+      },
+      "outcomes": {
+        "explore_True": 17,
+        "prepare_True": 6,
+        "test_True": 4
+      },
+      "reason": {
+        "error": "OSError('assigned E19 local or world reserve reached; retain prefix')"
+      },
+      "seconds_between_first_last_choice": 72.950588444
+    }
+  },
+  "readout": "095daf94656527a88730c172ca44d49f7122dfb8cc6072282f897b74bbfc66bd",
+  "release": "910cdc8f6d6161594e64acd6b9927ba8a971f07acc0dfb5d6e31883e7a0153f1",
+  "revision": "e5229aea6a569e4083e63f9311752162e9b53408",
+  "series_sha256": "49b300ab246d3a00d61125de7779afdc76fcb2f8ad1362bf5030e7359fe9eb79",
+  "totals": {
+    "body_spans": 1312,
+    "choices": 54738,
+    "files": 5521,
+    "original_bytes": 1190120493,
+    "post_readout_native_rows": 1956,
+    "replayed_gallery_choices": 34693,
+    "states": 1530646,
+    "stored_bytes": 528081622,
+    "verified_motor_endpoints": 4171,
+    "verified_prints": 17103,
+    "wire_records": 3489784
+  },
+  "worlds": 175
+}

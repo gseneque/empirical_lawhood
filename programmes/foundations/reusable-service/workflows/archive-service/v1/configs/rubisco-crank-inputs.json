@@ -1,0 +1,138 @@
+{
+  "parents": {
+    "historical-substitution": {
+      "path": "historical-substitution/20261201-archive-01/cold-read.json",
+      "sha256": "4e0086ce1b1ef19f5534db98bfb9883c9ac1a71be1b348116392af1c849df0f7"
+    },
+    "host-transfer": {
+      "path": "host-transfer/20261201-archive-01/cold-read.json",
+      "sha256": "62ae4d3ab7324ddd760f655ad2cd7d10374067636ddbfed17b3653bf554deb4b"
+    },
+    "hot-cotton": {
+      "path": "hot-cotton/20261201-archive-01/isotope-return/cold-read.json",
+      "sha256": "3e0b489fa2ca03290bbffa1b94a804c9b9899bc7154685a22cdb65736a702cd0"
+    },
+    "lineage-search": {
+      "path": "lineage-search/20261201-archive-01/cold-read.json",
+      "sha256": "ddfc33597c1638c5cc7b7af956f2834844f73b07ecd7c00c9f0d32d2a52f3a13"
+    },
+    "specificity": {
+      "path": "specificity/20261201-archive-01/cold-read.json",
+      "sha256": "ac3c5c695da08b903bbf4dbdd0a404e6c9aa7ab60fbfbd3f15b5338b26a9da0a"
+    }
+  },
+  "runtimes": {
+    "curator-r": {
+      "directory": "rubisco-portfolio/20261201-archive-01/curator-r",
+      "files": {
+        "packages.json": "31ed8e89e297b829232839537227940394f9f8763bce92697746cef7fdbac2ae",
+        "root/usr/lib/R/bin/R": "dbe7fb47ec4929e9b598f0577d6e67f964c9339e24ef3b1fa66faada34be2d33",
+        "root/usr/lib/R/bin/exec/R": "ae42491174fc8f2c01e8bee318d3d2445e9ca4eeb58068a9a9e86a46ad9ff4a5",
+        "root/usr/lib/R/lib/libR.so": "d1720c5b967bbcdc4240fbce0f8a132c355be68993461b281d56a386c2be1f4e",
+        "root/usr/lib/R/library/base/R/base.rdb": "26156d7eed5d8f3e7c8ad9171fb01c6f50121e78e7259240bb10d781c4aa51a2",
+        "root/usr/lib/R/library/base/R/base.rdx": "3c0e726e5a9d7a0f9ace62e75fe96fa9539e7be85c06ce0526e9bd7495740a88"
+      }
+    },
+    "r-env": {
+      "directory": "rubisco-portfolio/20261201-archive-01/r-env",
+      "files": {
+        "Rlib/plantecophys/DESCRIPTION": "76383cc20a914646e616e757f10a559904e7150d54604c3f363bca567bddfe2d",
+        "Rlib/plantecophys/R/plantecophys": "2fb8b16be23c820daf2e51b7ddfef61ca4978e561b1d228d546d1b356041f79e",
+        "Rlib/plantecophys/R/plantecophys.rdb": "294d3b61c761423476481941209ef74cbccc1549ee5212b7dcce2a1f75d61d2a",
+        "Rlib/plantecophys/R/plantecophys.rdx": "972c7be47acbe642abda01654c5149910910d829fc4fe53307b56b3952061bb8",
+        "packages.json": "9bd8e932ccd0cc37939fcf9dcadfc80685a35396454270d227213579b31c18e2",
+        "root/usr/lib/R/bin/R": "44d2e344393a0902949bd5520821f00c1046b0b89c0728d97ac5a1217d94bdb8",
+        "root/usr/lib/R/bin/exec/R": "ae42491174fc8f2c01e8bee318d3d2445e9ca4eeb58068a9a9e86a46ad9ff4a5",
+        "root/usr/lib/R/lib/libR.so": "d1720c5b967bbcdc4240fbce0f8a132c355be68993461b281d56a386c2be1f4e",
+        "root/usr/lib/R/library/base/R/base.rdb": "26156d7eed5d8f3e7c8ad9171fb01c6f50121e78e7259240bb10d781c4aa51a2",
+        "root/usr/lib/R/library/base/R/base.rdx": "3c0e726e5a9d7a0f9ace62e75fe96fa9539e7be85c06ce0526e9bd7495740a88"
+      }
+    }
+  },
+  "sources": {
+    "alignment": {
+      "path": "sources/2026-11-30/public-cache/data/all_rbc_with_anc_al.aln",
+      "sha256": "db18e9c670a768eef402ef6e38733e3c7daaaf8c7acf3aa1f8fa8c8675a06f3c"
+    },
+    "cells": {
+      "path": "hot-cotton/20261201-archive-01/cotton-original-cells.csv",
+      "sha256": "3072879ab4fcb98d60faf2700e4690658d8b3c328ffad2609f069682a6f457a1"
+    },
+    "corrected_rda": {
+      "path": "historical-substitution/20261201-archive-01/sysdata.rda",
+      "sha256": "6baa8aa623520184b585efce28f42a9238743a4c29db7b97227bb44adddbb01b"
+    },
+    "cotton": {
+      "path": "hot-cotton/20261201-archive-01/cotton-uptake-predictions.csv",
+      "sha256": "e00c148c0211eff6f5b67855c08803ea6c6e20909cf72789acf4d2d59aa140f5"
+    },
+    "cotton_margin": {
+      "path": "hot-cotton/20261201-archive-01/cotton-resolution-and-return.csv",
+      "sha256": "43b5b497d4ceb9b8be74d319382633c1247c389c3ffbbfe595e2ed96f7fd40f2"
+    },
+    "cotton_roster": {
+      "path": "hot-cotton/20261201-archive-01/cotton-worksheet-roster.csv",
+      "sha256": "be0fa5c086441dd4bfd2f4f3c5f2376f64c4b0a43a52a99a6f353de3d44d3d15"
+    },
+    "cran": {
+      "path": "sources/2026-11-30/public-cache/rbcmodel_1.0.1.tar.gz",
+      "sha256": "25f0eb4d54c961ff9078b928e14fa262b22ff3d0c9f1a0ce823a2024bbf4ffcd"
+    },
+    "curator_rows": {
+      "path": "historical-substitution/20261201-archive-01/curator-nine-rows.csv",
+      "sha256": "e35f8a7bcf8afc29ee39a1251a9ac96a807721a3d98e92b5de4dbde2264c8f9b"
+    },
+    "host": {
+      "path": "host-transfer/20261201-archive-01/host-line-decisions.csv",
+      "sha256": "2d33839e51c3a4395c18aced2c100d77c235f3af78d4e0439741d726ec909800"
+    },
+    "lineage": {
+      "path": "lineage-search/20261201-archive-01/assay-stage-roster.csv",
+      "sha256": "e8bd926fbc19bed647330e59b02d690e14f01f0e84e7588448eb1d3dea11c834"
+    },
+    "lineage_summary": {
+      "path": "lineage-search/20261201-archive-01/lineage-summary.json",
+      "sha256": "9da8dafc76bf408b9b6bdb98b7d7f76fa0b9049e1466c5d486f6b3538cfa8d45"
+    },
+    "lines": {
+      "path": "host-transfer/20261201-archive-01/mao-native-kinetics-leaf.csv",
+      "sha256": "d91868952d7d43d653978938c70082d5f4cafd457bb99e57b332da0bc30141a5"
+    },
+    "mao": {
+      "path": "sources/2026-11-30/articles/mao-accepted.pdf",
+      "sha256": "15f5666f04e2883601eb4be8edb894122b3a5d074e0cbe49ece9bacde37e7f03"
+    },
+    "ordering": {
+      "path": "historical-substitution/20261201-archive-01/form-ordering.csv",
+      "sha256": "aad9be71accb75bff36bd52c68842a6f91539f2890bd77a77f811a0ead2a23a6"
+    },
+    "oxygen_summary": {
+      "path": "specificity/20261201-archive-01/specificity-summary.json",
+      "sha256": "1906af5d2a3f5dcb1c1cc03f833d80a5d27fe7a3ac109e77dc7b32fdd4850e39"
+    },
+    "potato": {
+      "path": "host-transfer/20261201-archive-01/potato-control.json",
+      "sha256": "4fd7b029ddf89c6e6097a7cbae63a99d16afa7c2772aa013e2b1bddf18f194cc"
+    },
+    "product_controls": {
+      "path": "specificity/20261201-archive-01/product-observation-controls.csv",
+      "sha256": "eb6a10327804ec10b9cc0300015bffe276f79448e75a446a6faa6dec8ad9a393"
+    },
+    "raw_assays": {
+      "path": "lineage-search/20261201-archive-01/raw-assays.csv",
+      "sha256": "ac0e1d91bce1fe20046851947600ec6315cd7794fab4dc6c6bf75fe92e6d820f"
+    },
+    "specificity": {
+      "path": "specificity/20261201-archive-01/specificity-decisions.csv",
+      "sha256": "ce87246fc8d2dab843bf8bf4268cb93232f132b4e1e0315356df48835d9f0376"
+    },
+    "stress_book": {
+      "path": "sources/2026-11-30/supplements/NPH-252-1799-s001.xlsx",
+      "sha256": "b5948d5aeffb5d67841d273c1d6e180800def396ace1c0a9fd7126977e8d3f41"
+    },
+    "temperature_book": {
+      "path": "sources/2026-11-30/supplements/NPH-252-1799-s003.xlsx",
+      "sha256": "d9f7d184b952bc510340fc6ccd3f30461f7ee5458571b1617cfa02adff9bf630"
+    }
+  }
+}

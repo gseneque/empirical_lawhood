@@ -502,9 +502,10 @@ profile, original worker count and an explicit disjoint output directory:
 
 ```sh
 uv run --no-sync empirical-lawhood --project-root "$PROJECT_ROOT" --operator-profile "$OPERATOR_PROFILE" \
+  --progress-file "$CONTINUATION_PROGRESS" \
   campaign matrix-continue --authoring-dir "$PREDECESSOR_PROGRAMME" \
   --output-dir "$CONTINUED_PROGRAMME" --workers 8 --yes \
-  --attempt-dir "$CONTINUATION_ATTEMPT" --progress-file "$CONTINUATION_PROGRESS"
+  --attempt-dir "$CONTINUATION_ATTEMPT"
 ```
 
 All source capture, canonical request preparation, derivation, authoring and
@@ -605,10 +606,11 @@ Before later phases are authored, select a larger PURE response-score output all
 
 ```sh
 "$REPAIRED_CLI" --project-root "$REPAIRED_SOURCE" --operator-profile "$PROFILE" \
+  --progress-file "$CONTINUATION_PROGRESS" \
   campaign matrix-continue --authoring-dir "$COMPLETED_E4_PROGRAMME" \
   --output-dir "$CONTINUED_PROGRAMME" --workers 8 --yes \
   --pure-output-bytes 268435456 \
-  --attempt-dir "$CONTINUATION_ATTEMPT" --progress-file "$CONTINUATION_PROGRESS"
+  --attempt-dir "$CONTINUATION_ATTEMPT"
 ```
 
 This explicit selection changes only the response-score output allowances for later E4, E5 and E6 phases.
@@ -642,12 +644,13 @@ worker. Existing execution and reveal authority must remain valid.
   --project-root "$REPAIRED_SOURCE" --operator-profile "$PROFILE" \
   --catalog-relative-path "$REPAIR_CATALOG" \
   --approval-checker-trust "$CHECKER_TRUST" \
+  --progress-file "$REPAIR_PROGRESS" \
   campaign experiment-recover --authoring-dir "$E3_CHILD" --run "$E3_RUN" \
   --reveal-authority-id "$E3_REVEAL" --workers 8 --yes \
   --repair-retained-e3 --repair-instruction "$OWNER_INSTRUCTION" \
   --worker-interpreter "$FROZEN_WORKER_PYTHON" \
   --worker-source-root "$FROZEN_WORKER_SOURCE" \
-  --attempt-dir "$REPAIR_ATTEMPT" --progress-file "$REPAIR_PROGRESS"
+  --attempt-dir "$REPAIR_ATTEMPT"
 ```
 
 `OWNER_INSTRUCTION` contains the retained owner instruction for this selective
@@ -698,13 +701,14 @@ Keep the original operator profile, worker count and current input-access select
 "$REPAIRED_CLI" \
   --project-root "$REPAIRED_SOURCE" --operator-profile "$PROFILE" \
   --catalog-relative-path "$REPAIR_CATALOG" \
+  --progress-file "$REPAIR_PROGRESS" \
   campaign experiment-recover --authoring-dir "$E4_CHILD" --run "$E4_RUN" \
   --workers 8 --yes --repair-development-output-bytes 16777216 \
   --repair-instruction "$OWNER_INSTRUCTION" \
   --worker-interpreter "$FROZEN_WORKER_PYTHON" \
   --worker-source-root "$FROZEN_WORKER_SOURCE" \
   --read-access "$CURRENT_INPUT_ACCESS" \
-  --attempt-dir "$REPAIR_ATTEMPT" --progress-file "$REPAIR_PROGRESS"
+  --attempt-dir "$REPAIR_ATTEMPT"
 ```
 
 The selected bytes bound the combined output from each repaired calculation.
@@ -746,6 +750,7 @@ The recovery takes the original exclusive run lock and authenticates the complet
 "$REPAIRED_CLI" \
   --project-root "$REPAIRED_SOURCE" --operator-profile "$PROFILE" \
   --catalog-relative-path "$REPAIR_CATALOG" \
+  --progress-file "$REPAIR_PROGRESS" \
   campaign experiment-recover --authoring-dir "$E4_CHILD" --run "$E4_RUN" \
   --workers 8 --yes --repair-development-controller \
   --repair-development-output-bytes 268435456 \
@@ -753,7 +758,7 @@ The recovery takes the original exclusive run lock and authenticates the complet
   --worker-interpreter "$FROZEN_WORKER_PYTHON" \
   --worker-source-root "$FROZEN_WORKER_SOURCE" \
   --read-access "$CURRENT_INPUT_ACCESS" \
-  --attempt-dir "$REPAIR_ATTEMPT" --progress-file "$REPAIR_PROGRESS"
+  --attempt-dir "$REPAIR_ATTEMPT"
 ```
 
 This example selects the 256 MiB combined in-memory output ceiling.
@@ -792,6 +797,7 @@ Retain the exact instruction that requests preparation.
 ```sh
 "$REPAIRED_CLI" \
   --project-root "$REPAIRED_SOURCE" --operator-profile "$PROFILE" \
+  --progress-file "$PROPOSAL_PROGRESS" \
   campaign experiment-prepare-native-continuation \
   --authoring-dir "$E4_CHILD" --run "$E4_RUN" \
   --output-dir "$CONTINUATION_PROPOSAL" \
@@ -800,7 +806,7 @@ Retain the exact instruction that requests preparation.
   --preparation-instruction "$PREPARATION_INSTRUCTION" \
   --pure-output-bytes 268435456 \
   --read-access "$CURRENT_INPUT_ACCESS" \
-  --attempt-dir "$PROPOSAL_ATTEMPT" --progress-file "$PROPOSAL_PROGRESS"
+  --attempt-dir "$PROPOSAL_ATTEMPT"
 ```
 
 The command returns `PREPARED_REVIEW_REQUIRED` and the canonical `proposal.json` path.
@@ -830,11 +836,12 @@ First validate the exact proposal without execution:
 ```sh
 "$REPAIRED_CLI" \
   --project-root "$REPAIRED_SOURCE" --operator-profile "$PROFILE" \
+  --progress-file "$VALIDATION_PROGRESS" \
   campaign experiment-continue-native --authoring-dir "$E4_CHILD" --run "$E4_RUN" \
   --proposal "$CONTINUATION_PROPOSAL/proposal.json" \
   --execution-instruction "$EXECUTION_INSTRUCTION" --workers 8 \
   --read-access "$CURRENT_INPUT_ACCESS" \
-  --attempt-dir "$VALIDATION_ATTEMPT" --progress-file "$VALIDATION_PROGRESS"
+  --attempt-dir "$VALIDATION_ATTEMPT"
 ```
 
 The default returns `EXECUTION_SELECTION_REQUIRED` and starts no task.
@@ -875,12 +882,12 @@ Current original-input permission remains mandatory.
 ```sh
 "$REPAIRED_CLI" --project-root "$REPAIRED_SOURCE" \
   --operator-profile "$OPERATOR_PROFILE" \
+  --progress-file "$PROGRESS_FILE" \
   campaign experiment-repair-structure \
   --authoring-dir "$E4_DEVELOPMENT" \
   --repair-instruction "$OWNER_INSTRUCTION" \
   --workers 8 --yes \
-  --attempt-dir "$ATTEMPT_DIR" \
-  --progress-file "$PROGRESS_FILE"
+  --attempt-dir "$ATTEMPT_DIR"
 ```
 
 The owner derives a separate structural directory from the original custody, corrected source and retained instruction.

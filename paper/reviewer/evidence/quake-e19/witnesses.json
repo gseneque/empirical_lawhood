@@ -1,0 +1,4664 @@
+{
+  "H004-founders": {
+    "channels": [],
+    "choices": [
+      {
+        "action": "u0",
+        "alternatives": {
+          "aged": "u0",
+          "local": "u0",
+          "other-letter": "u0",
+          "other-level": "u0",
+          "peer": "u0"
+        },
+        "basis": null,
+        "body": [
+          "546bfbb2db471f8921a9746db5327a44",
+          2,
+          2
+        ],
+        "candidates": [
+          "check",
+          "u0",
+          "brace",
+          "right",
+          "step-left",
+          "x",
+          "forward",
+          "power",
+          "left",
+          "u1",
+          "step-right",
+          "back",
+          "q",
+          "jump"
+        ],
+        "commit_ns": 1402591248299452,
+        "correction": null,
+        "cpu_elapsed_ns": 172581,
+        "depth": 0,
+        "diagnostic": null,
+        "direct_reads": 0,
+        "elapsed_ns": 171414,
+        "epoch": 1,
+        "fixture": false,
+        "forecast": 0.5,
+        "id": "H004-founders/A/d1",
+        "missed": 0,
+        "newest_only": 0.5,
+        "organization": "behind",
+        "person": "H004-founders/A",
+        "purpose": "explore",
+        "question": null,
+        "role": "A",
+        "sample": {
+          "ack": null,
+          "applied": false,
+          "ct": 3.143873669,
+          "entity": null,
+          "letter": null,
+          "level": null,
+          "mark": null,
+          "mark_age": null,
+          "raised": false,
+          "scene": 161,
+          "scene_ns": 1402591241418700,
+          "seq": 161,
+          "sv": 4.802594042999997,
+          "z": 24.03125
+        },
+        "tested": false,
+        "tie": 0.4669059572012467,
+        "turn": 1,
+        "uncorrected": "u0",
+        "updater_frontier": 161,
+        "view": {
+          "age": null,
+          "code_support": {
+            "q": [
+              0,
+              0
+            ],
+            "x": [
+              0,
+              0
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [],
+          "letter": null,
+          "level": null,
+          "mark": null,
+          "raised": null,
+          "seq": null
+        },
+        "without_aged": 0.5,
+        "without_peer_forecast": 0.5
+      },
+      {
+        "action": "right",
+        "alternatives": {
+          "aged": "right",
+          "local": "right",
+          "other-letter": "right",
+          "other-level": "right",
+          "peer": "right"
+        },
+        "basis": "mark/_",
+        "body": [
+          "546bfbb2db471f8921a9746db5327a44",
+          2,
+          2
+        ],
+        "candidates": [
+          "right",
+          "power",
+          "u0",
+          "jump",
+          "check",
+          "forward",
+          "left",
+          "x",
+          "back",
+          "step-right",
+          "q",
+          "u1",
+          "step-left",
+          "brace"
+        ],
+        "commit_ns": 1402592211352707,
+        "correction": null,
+        "cpu_elapsed_ns": 588088,
+        "depth": 0,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 583636,
+        "epoch": 1,
+        "fixture": false,
+        "forecast": 0.8,
+        "id": "H004-founders/A/d4",
+        "missed": 0,
+        "newest_only": 0.8,
+        "organization": "behind",
+        "person": "H004-founders/A",
+        "purpose": "explore",
+        "question": {
+          "action": "u0",
+          "dose_range": [
+            69,
+            96
+          ],
+          "entry": "raised",
+          "horizon": 0.24,
+          "id": "H004-founders/A/d1/Q1",
+          "origin": "H004-founders/A/d1",
+          "origin_dose": 85,
+          "origin_frontier": 192,
+          "prediction": -1,
+          "receiver": "signed-yaw-change"
+        },
+        "role": "A",
+        "sample": {
+          "ack": null,
+          "applied": false,
+          "ct": 4.093435283,
+          "entity": 44,
+          "letter": null,
+          "level": 1,
+          "mark": null,
+          "mark_age": null,
+          "raised": false,
+          "scene": 265,
+          "scene_ns": 1402592190386021,
+          "seq": 265,
+          "sv": 5.7506803129999975,
+          "z": 24.03125
+        },
+        "tested": true,
+        "tie": 0.298855931176367,
+        "turn": 4,
+        "uncorrected": "right",
+        "updater_frontier": 265,
+        "view": {
+          "age": null,
+          "code_support": {
+            "q": [
+              0,
+              0
+            ],
+            "x": [
+              0,
+              0
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [],
+          "letter": null,
+          "level": 1,
+          "mark": null,
+          "raised": false,
+          "seq": 196
+        },
+        "without_aged": 0.8,
+        "without_peer_forecast": 0.8
+      },
+      {
+        "action": "u0",
+        "alternatives": {
+          "aged": "u0",
+          "local": "u0",
+          "other-letter": "u0",
+          "other-level": "u0",
+          "peer": "u0"
+        },
+        "basis": "full/1/_/_",
+        "body": [
+          "546bfbb2db471f8921a9746db5327a44",
+          2,
+          2
+        ],
+        "candidates": [
+          "right",
+          "power",
+          "u1",
+          "step-right",
+          "back",
+          "u0",
+          "left",
+          "check",
+          "q",
+          "jump",
+          "step-left",
+          "forward",
+          "x",
+          "brace"
+        ],
+        "commit_ns": 1402593173482312,
+        "correction": null,
+        "cpu_elapsed_ns": 502565,
+        "depth": 0,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 499646,
+        "epoch": 1,
+        "fixture": false,
+        "forecast": 0.8,
+        "id": "H004-founders/A/d7",
+        "missed": 0,
+        "newest_only": 0.8,
+        "organization": "behind",
+        "person": "H004-founders/A",
+        "purpose": "test",
+        "question": {
+          "action": "u0",
+          "dose_range": [
+            69,
+            96
+          ],
+          "entry": "raised",
+          "horizon": 0.24,
+          "id": "H004-founders/A/d1/Q1",
+          "origin": "H004-founders/A/d1",
+          "origin_dose": 85,
+          "origin_frontier": 192,
+          "prediction": -1,
+          "receiver": "signed-yaw-change"
+        },
+        "role": "A",
+        "sample": {
+          "ack": 364,
+          "applied": true,
+          "ct": 5.072073206,
+          "entity": 44,
+          "letter": null,
+          "level": 1,
+          "mark": null,
+          "mark_age": null,
+          "raised": true,
+          "scene": 375,
+          "scene_ns": 1402593170743488,
+          "seq": 375,
+          "sv": 6.729130066999997,
+          "z": 44.03125
+        },
+        "tested": true,
+        "tie": 0.7854445799964749,
+        "turn": 7,
+        "uncorrected": "u0",
+        "updater_frontier": 375,
+        "view": {
+          "age": null,
+          "code_support": {
+            "q": [
+              0,
+              0
+            ],
+            "x": [
+              0,
+              0
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [],
+          "letter": null,
+          "level": 1,
+          "mark": null,
+          "raised": true,
+          "seq": 302
+        },
+        "without_aged": 0.8,
+        "without_peer_forecast": 0.8
+      },
+      {
+        "action": "power",
+        "alternatives": {
+          "aged": "power",
+          "local": "power",
+          "other-letter": "power",
+          "other-level": "power",
+          "peer": "power"
+        },
+        "basis": null,
+        "body": [
+          "546bfbb2db471f8921a9746db5327a44",
+          1,
+          4
+        ],
+        "candidates": [
+          "power",
+          "step-left",
+          "jump",
+          "left",
+          "right",
+          "check",
+          "u1",
+          "u0",
+          "x",
+          "step-right",
+          "back",
+          "forward",
+          "brace",
+          "q"
+        ],
+        "commit_ns": 1402591893251397,
+        "correction": null,
+        "cpu_elapsed_ns": 3405194,
+        "depth": 4,
+        "diagnostic": null,
+        "direct_reads": 3,
+        "elapsed_ns": 3399068,
+        "epoch": 1,
+        "fixture": false,
+        "forecast": 0.5,
+        "id": "H004-founders/B/d2",
+        "missed": 1,
+        "newest_only": 0.5,
+        "organization": "no-schema",
+        "person": "H004-founders/B",
+        "purpose": "prepare",
+        "question": {
+          "action": "u0",
+          "dose_range": [
+            75,
+            96
+          ],
+          "entry": "raised",
+          "horizon": 0.24,
+          "id": "H004-founders/B/d1/Q1",
+          "origin": "H004-founders/B/d1",
+          "origin_dose": 91,
+          "origin_frontier": 333,
+          "prediction": -1,
+          "receiver": "signed-yaw-change"
+        },
+        "role": "B",
+        "sample": {
+          "ack": 328,
+          "applied": true,
+          "ct": 3.784687939,
+          "entity": 46,
+          "letter": "x",
+          "level": 1,
+          "mark": "H004-founders/B/p338.16",
+          "mark_age": 0.23515155799999965,
+          "raised": false,
+          "scene": 375,
+          "scene_ns": 1402591882334187,
+          "seq": 375,
+          "sv": 5.450450127999997,
+          "z": 24.03125
+        },
+        "tested": true,
+        "tie": 0.9326101707903581,
+        "turn": 2,
+        "uncorrected": "power",
+        "updater_frontier": 375,
+        "view": {
+          "age": 0.23515155799999965,
+          "code_support": {
+            "q": [
+              0,
+              0
+            ],
+            "x": [
+              0,
+              0
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [
+            null,
+            1
+          ],
+          "letter": "x",
+          "level": 1,
+          "mark": "H004-founders/B/p338.16",
+          "raised": false,
+          "seq": 375
+        },
+        "without_aged": 0.5,
+        "without_peer_forecast": 0.5
+      }
+    ],
+    "loops": [],
+    "marks": {},
+    "models": [
+      {
+        "reply_code": {
+          "False": null,
+          "True": null
+        },
+        "reply_fit": false,
+        "role": "A",
+        "source_code": {},
+        "source_fit": false,
+        "train": 2,
+        "train_cells": {
+          "01": 2
+        },
+        "train_sources": 1,
+        "training_cutoff": 1402613932091582
+      },
+      {
+        "reply_code": {
+          "False": null,
+          "True": null
+        },
+        "reply_fit": false,
+        "role": "B",
+        "source_code": {},
+        "source_fit": false,
+        "train": 0,
+        "train_cells": {},
+        "train_sources": 0,
+        "training_cutoff": 0
+      }
+    ],
+    "native": [
+      {
+        "abody": "1",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "2",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "1",
+        "event": "tick",
+        "frame": "259",
+        "holder": "-1",
+        "link": "0",
+        "ns": "1402592266465573",
+        "role": "-1",
+        "setting": "1",
+        "time": "5.8501982688903809",
+        "value": "0"
+      },
+      {
+        "abody": "1",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "2",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "1",
+        "event": "power",
+        "frame": "259",
+        "holder": "-1",
+        "link": "1",
+        "ns": "1402592269269578",
+        "role": "1",
+        "setting": "1",
+        "time": "5.8530211448669434",
+        "value": "0"
+      },
+      {
+        "abody": "1",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "2",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "1",
+        "event": "tick",
+        "frame": "265",
+        "holder": "-1",
+        "link": "0",
+        "ns": "1402592360315795",
+        "role": "-1",
+        "setting": "1",
+        "time": "5.9439964294433594",
+        "value": "0"
+      },
+      {
+        "abody": "1",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "2",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "1",
+        "event": "route",
+        "frame": "265",
+        "holder": "-1",
+        "link": "1",
+        "ns": "1402592360829949",
+        "role": "0",
+        "setting": "1",
+        "time": "5.9445867538452148",
+        "value": "1"
+      },
+      {
+        "abody": "1",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "2",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "1",
+        "event": "lift",
+        "frame": "265",
+        "holder": "-1",
+        "link": "1",
+        "ns": "1402592360863457",
+        "role": "0",
+        "setting": "1",
+        "time": "5.9445867538452148",
+        "value": "1"
+      },
+      {
+        "abody": "1",
+        "aground": "1",
+        "az": "44.03125",
+        "bbody": "2",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "1",
+        "event": "tick",
+        "frame": "322",
+        "holder": "-1",
+        "link": "0",
+        "ns": "1402593295199520",
+        "role": "-1",
+        "setting": "0",
+        "time": "6.8788795471191406",
+        "value": "0"
+      }
+    ],
+    "prints": [],
+    "returns": [
+      {
+        "ack": 189,
+        "action": "u0",
+        "covered": true,
+        "ct": 3.143873669,
+        "delta": -15.0018310546875,
+        "dose": 85,
+        "end_ct": 3.405131032,
+        "end_ns": 1402591503788343,
+        "end_seq": 192,
+        "end_sv": 5.061742424999998,
+        "exact": false,
+        "horizon": 0.24,
+        "id": "H004-founders/A/d1",
+        "integrated_to": 4.930302861999998,
+        "outcome": -1,
+        "prediction": null,
+        "purpose": "explore",
+        "question": null,
+        "raised": false,
+        "receiver": "signed-yaw-change",
+        "role": "A",
+        "start_ns": 1402591251030452,
+        "start_seq": 161
+      },
+      {
+        "ack": 415,
+        "action": "u0",
+        "covered": true,
+        "ct": 5.198036897,
+        "delta": -15.0018310546875,
+        "dose": 85,
+        "end_ct": 5.450705089,
+        "end_ns": 1402593547724785,
+        "end_seq": 418,
+        "end_sv": 7.108853996999997,
+        "exact": true,
+        "horizon": 0.24,
+        "id": "H004-founders/A/d7",
+        "integrated_to": 6.983300885999998,
+        "outcome": -1,
+        "prediction": -1,
+        "purpose": "test",
+        "question": "H004-founders/A/d1/Q1",
+        "raised": true,
+        "receiver": "signed-yaw-change",
+        "role": "A",
+        "start_ns": 1402593299511622,
+        "start_seq": 387
+      }
+    ]
+  },
+  "H005-g2-shuffled": {
+    "channels": [
+      {
+        "arm": "sham",
+        "available": true,
+        "body": 2,
+        "donor": null,
+        "echo": {
+          "byte": "q",
+          "ct": 9.476004664,
+          "id": "H005-g2-shuffled/A/p771.19",
+          "ns": 1403417566143924,
+          "offset": 19,
+          "own": {
+            "ct": 9.455548957,
+            "entity": 46,
+            "level": 1,
+            "ns": 1403417547342980,
+            "packet": 353,
+            "pos": [
+              87.04972839355469,
+              -69.66130828857422,
+              40.03125
+            ],
+            "seq": 770,
+            "sv": 10.536471129999999
+          },
+          "packet": "a4df609e1141582522a85d91af12aae862248a89e58a8664ebc3ffc89c746318",
+          "person": "H005-g2-shuffled/A",
+          "role": "A",
+          "scope": [
+            "ff1bafc6d7d3d3824dd73e47206d6931",
+            2,
+            2
+          ],
+          "seq": 771,
+          "sv": 10.536471129999999
+        },
+        "id": "H005-g2-shuffled/A/d18",
+        "intended": "q",
+        "native": true,
+        "native_ns": 1403417544185456,
+        "ns": 1403417508328760,
+        "peer": {
+          "byte": "q",
+          "ct": 9.473038536,
+          "id": "H005-g2-shuffled/B/p1293.16",
+          "ns": 1403417563086044,
+          "offset": 16,
+          "own": {
+            "ct": 9.460847988,
+            "entity": 44,
+            "level": 1,
+            "ns": 1403417552191825,
+            "packet": 584,
+            "pos": [
+              -92.10155487060547,
+              7.662189960479736,
+              24.031246185302734
+            ],
+            "seq": 1292,
+            "sv": 10.550361167999998
+          },
+          "packet": "a3966c62f875cea7f576ce30efe960d8321400f51dd8277b562ba5707a61469c",
+          "person": "H005-g2-shuffled/B",
+          "role": "B",
+          "scope": [
+            "ff1bafc6d7d3d3824dd73e47206d6931",
+            1,
+            4
+          ],
+          "seq": 1293,
+          "sv": 10.550361167999998
+        },
+        "request": 18,
+        "role": "A",
+        "source": 2,
+        "target": 1,
+        "target_body": 4,
+        "transit": 0,
+        "wire": "q"
+      },
+      {
+        "arm": "sham",
+        "available": true,
+        "body": 4,
+        "donor": null,
+        "echo": {
+          "byte": "q",
+          "ct": 9.79760628,
+          "id": "H005-g2-shuffled/B/p1352.30",
+          "ns": 1403417888392094,
+          "offset": 30,
+          "own": {
+            "ct": 9.785730479,
+            "entity": 44,
+            "level": 1,
+            "ns": 1403417876966527,
+            "packet": 609,
+            "pos": [
+              -92.10155487060547,
+              7.662189960479736,
+              24.031246185302734
+            ],
+            "seq": 1351,
+            "sv": 10.875074917
+          },
+          "packet": "145f3cc450524ca310398a8eaff40fa595532054cf24e974ae3da55cd142ac20",
+          "person": "H005-g2-shuffled/B",
+          "role": "B",
+          "scope": [
+            "ff1bafc6d7d3d3824dd73e47206d6931",
+            1,
+            4
+          ],
+          "seq": 1352,
+          "sv": 10.875074917
+        },
+        "id": "H005-g2-shuffled/B/d19",
+        "intended": "q",
+        "native": true,
+        "native_ns": 1403417874648950,
+        "ns": 1403417865881764,
+        "peer": {
+          "byte": "q",
+          "ct": 9.816848816,
+          "id": "H005-g2-shuffled/A/p807.16",
+          "ns": 1403417906817508,
+          "offset": 16,
+          "own": {
+            "ct": 9.796536185,
+            "entity": 46,
+            "level": 1,
+            "ns": 1403417886197751,
+            "packet": 369,
+            "pos": [
+              87.04972839355469,
+              -69.66130828857422,
+              40.03125
+            ],
+            "seq": 806,
+            "sv": 10.876960702999998
+          },
+          "packet": "984e1626e9b7474bc9df2b3aa5367096f0eebe6cdd61f13bd3ce25afca834268",
+          "person": "H005-g2-shuffled/A",
+          "role": "A",
+          "scope": [
+            "ff1bafc6d7d3d3824dd73e47206d6931",
+            2,
+            2
+          ],
+          "seq": 807,
+          "sv": 10.876960702999998
+        },
+        "request": 19,
+        "role": "B",
+        "source": 1,
+        "target": 2,
+        "target_body": 2,
+        "transit": 0,
+        "wire": "q"
+      }
+    ],
+    "choices": [
+      {
+        "action": "q",
+        "alternatives": {
+          "aged": "q",
+          "local": "q",
+          "other-letter": "q",
+          "other-level": "q",
+          "peer": "step-right"
+        },
+        "basis": "full/0/_/q",
+        "body": [
+          "ff1bafc6d7d3d3824dd73e47206d6931",
+          2,
+          2
+        ],
+        "candidates": [
+          "step-right",
+          "step-left",
+          "forward",
+          "x",
+          "left",
+          "u0",
+          "power",
+          "q",
+          "check",
+          "jump",
+          "u1",
+          "right",
+          "back",
+          "brace"
+        ],
+        "commit_ns": 1403417446297793,
+        "correction": {
+          "at": 14,
+          "check": 13,
+          "failure": {
+            "forecast": 0.8,
+            "mark": "H005-g2-shuffled/A/p326.16",
+            "observed": 0,
+            "seq": 478,
+            "turn": 9
+          },
+          "frontier": 616,
+          "measured": 1,
+          "preferred": "schema"
+        },
+        "cpu_elapsed_ns": 4141153,
+        "depth": 0,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 4136541,
+        "epoch": 1,
+        "fixture": false,
+        "forecast": 0.8,
+        "id": "H005-g2-shuffled/A/d18",
+        "missed": 0,
+        "newest_only": 0.4444444444444444,
+        "organization": "behind",
+        "person": "H005-g2-shuffled/A",
+        "purpose": "explore",
+        "question": null,
+        "role": "A",
+        "sample": {
+          "ack": 751,
+          "applied": true,
+          "ct": 9.330544198,
+          "entity": 46,
+          "letter": "q",
+          "level": 1,
+          "mark": "H005-g2-shuffled/A/p669.16",
+          "mark_age": 0.8035752630000008,
+          "raised": true,
+          "scene": 756,
+          "scene_ns": 1403417420598924,
+          "seq": 756,
+          "sv": 10.412725959,
+          "z": 40.03125
+        },
+        "tested": true,
+        "tie": 0.6419171137417855,
+        "turn": 18,
+        "uncorrected": "q",
+        "updater_frontier": 756,
+        "view": {
+          "age": 0.17028525600000144,
+          "code_support": {
+            "q": [
+              1,
+              2
+            ],
+            "x": [
+              0,
+              0
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [],
+          "letter": "q",
+          "level": 0,
+          "mark": "H005-g2-shuffled/A/p669.16",
+          "raised": true,
+          "seq": 686
+        },
+        "without_aged": 0.8,
+        "without_peer_forecast": 0.8571428571428571
+      },
+      {
+        "action": "q",
+        "alternatives": {
+          "aged": "q",
+          "local": "back",
+          "other-letter": "q",
+          "other-level": "x",
+          "peer": "q"
+        },
+        "basis": "pair/1/q",
+        "body": [
+          "ff1bafc6d7d3d3824dd73e47206d6931",
+          1,
+          4
+        ],
+        "candidates": [
+          "back",
+          "forward",
+          "u0",
+          "q",
+          "x",
+          "left",
+          "brace",
+          "check",
+          "right",
+          "step-right",
+          "u1",
+          "power",
+          "step-left",
+          "jump"
+        ],
+        "commit_ns": 1403417763768965,
+        "correction": null,
+        "cpu_elapsed_ns": 189839,
+        "depth": 2,
+        "diagnostic": null,
+        "direct_reads": 2,
+        "elapsed_ns": 188849,
+        "epoch": 1,
+        "fixture": false,
+        "forecast": 0.6,
+        "id": "H005-g2-shuffled/B/d19",
+        "missed": 0,
+        "newest_only": 0.6,
+        "organization": "split",
+        "person": "H005-g2-shuffled/B",
+        "purpose": "compare",
+        "question": null,
+        "role": "B",
+        "sample": {
+          "ack": 1326,
+          "applied": true,
+          "ct": 9.667928313,
+          "entity": 44,
+          "letter": "q",
+          "level": 1,
+          "mark": "H005-g2-shuffled/B/p1293.16",
+          "mark_age": 0.1948897770000002,
+          "raised": false,
+          "scene": 1331,
+          "scene_ns": 1403417757955481,
+          "seq": 1331,
+          "sv": 10.757829132999998,
+          "z": 24.031246185302734
+        },
+        "tested": true,
+        "tie": 0.12539455122932475,
+        "turn": 19,
+        "uncorrected": "q",
+        "updater_frontier": 1331,
+        "view": {
+          "age": 0.1948897770000002,
+          "code_support": {
+            "q": [
+              4,
+              1
+            ],
+            "x": [
+              0,
+              4
+            ]
+          },
+          "common": "mismatch",
+          "earlier": 0,
+          "earlier_seq": 1211,
+          "expected": 0,
+          "history": [],
+          "letter": "q",
+          "level": 1,
+          "mark": "H005-g2-shuffled/B/p1293.16",
+          "raised": false,
+          "seq": 1331
+        },
+        "without_aged": 0.6,
+        "without_peer_forecast": 0.8571428571428571
+      }
+    ],
+    "loops": [
+      {
+        "age": 0.116788251,
+        "arm": "sham",
+        "available": true,
+        "cell": "01",
+        "commit_ns": 1403417763768965,
+        "direct_dependencies": false,
+        "own": 1,
+        "participant_comparison": "mismatch",
+        "participant_expected": 0,
+        "receipt": "H005-g2-shuffled/B/p1293.16",
+        "receipt_ns": 1403417563086044,
+        "reply": "H005-g2-shuffled/B/d19",
+        "reply_byte": "q",
+        "return_intact": true,
+        "return_ns": 1403417906817508,
+        "return_receipt": "H005-g2-shuffled/A/p807.16",
+        "role": "B",
+        "sent": "q",
+        "source": "H005-g2-shuffled/A/d18",
+        "source_dependency": false,
+        "source_ns": 1403417446297793,
+        "src": 0,
+        "transit": 0,
+        "wire": "q"
+      }
+    ],
+    "marks": {},
+    "models": [
+      {
+        "reply_code": {
+          "False": null,
+          "True": "q"
+        },
+        "reply_fit": false,
+        "role": "A",
+        "source_code": {
+          "1": "q"
+        },
+        "source_fit": false,
+        "train": 5,
+        "train_cells": {
+          "11": 5
+        },
+        "train_sources": 2,
+        "training_cutoff": 1403421421471306
+      },
+      {
+        "reply_code": {
+          "False": "q",
+          "True": "q"
+        },
+        "reply_fit": false,
+        "role": "B",
+        "source_code": {},
+        "source_fit": false,
+        "train": 2,
+        "train_cells": {
+          "01": 1,
+          "11": 1
+        },
+        "train_sources": 2,
+        "training_cutoff": 1403418546013217
+      }
+    ],
+    "native": [],
+    "prints": [
+      {
+        "byte": "q",
+        "ct": 9.473038536,
+        "id": "H005-g2-shuffled/B/p1293.16",
+        "ns": 1403417563086044,
+        "offset": 16,
+        "own": {
+          "ct": 9.460847988,
+          "entity": 44,
+          "level": 1,
+          "ns": 1403417552191825,
+          "packet": 584,
+          "pos": [
+            -92.10155487060547,
+            7.662189960479736,
+            24.031246185302734
+          ],
+          "seq": 1292,
+          "sv": 10.550361167999998
+        },
+        "packet": "a3966c62f875cea7f576ce30efe960d8321400f51dd8277b562ba5707a61469c",
+        "person": "H005-g2-shuffled/B",
+        "role": "B",
+        "scope": [
+          "ff1bafc6d7d3d3824dd73e47206d6931",
+          1,
+          4
+        ],
+        "seq": 1293,
+        "sv": 10.550361167999998
+      },
+      {
+        "byte": "q",
+        "ct": 9.816848816,
+        "id": "H005-g2-shuffled/A/p807.16",
+        "ns": 1403417906817508,
+        "offset": 16,
+        "own": {
+          "ct": 9.796536185,
+          "entity": 46,
+          "level": 1,
+          "ns": 1403417886197751,
+          "packet": 369,
+          "pos": [
+            87.04972839355469,
+            -69.66130828857422,
+            40.03125
+          ],
+          "seq": 806,
+          "sv": 10.876960702999998
+        },
+        "packet": "984e1626e9b7474bc9df2b3aa5367096f0eebe6cdd61f13bd3ce25afca834268",
+        "person": "H005-g2-shuffled/A",
+        "role": "A",
+        "scope": [
+          "ff1bafc6d7d3d3824dd73e47206d6931",
+          2,
+          2
+        ],
+        "seq": 807,
+        "sv": 10.876960702999998
+      }
+    ],
+    "returns": []
+  },
+  "H010-g1-shuffled": {
+    "channels": [
+      {
+        "arm": "live",
+        "available": true,
+        "body": 2,
+        "donor": null,
+        "echo": {
+          "byte": "x",
+          "ct": 21.068435215,
+          "id": "H010-g1-shuffled/B/p2104.19",
+          "ns": 1408458109769495,
+          "offset": 19,
+          "own": {
+            "ct": 21.048290676,
+            "entity": 46,
+            "level": 0,
+            "ns": 1408458090354529,
+            "packet": 958,
+            "pos": [
+              111.3403091430664,
+              -30.515396118164062,
+              24.03125
+            ],
+            "seq": 2103,
+            "sv": 22.913593885999983
+          },
+          "packet": "27f8b08006f0f8a852931cb39f35125aa212224aa770615ea632ed006600a8a4",
+          "person": "H010-g1-shuffled/B",
+          "role": "B",
+          "scope": [
+            "38b3e7cf5ab83b1809b97e02a15890f4",
+            2,
+            2
+          ],
+          "seq": 2104,
+          "sv": 22.913593885999983
+        },
+        "id": "H010-g1-shuffled/B/d37",
+        "intended": "x",
+        "native": true,
+        "native_ns": 1408458087931683,
+        "ns": 1408458057692969,
+        "peer": {
+          "byte": "x",
+          "ct": 21.064859404,
+          "id": "H010-g1-shuffled/A/p3429.16",
+          "ns": 1408458105288922,
+          "offset": 16,
+          "own": {
+            "ct": 21.052289133,
+            "entity": 44,
+            "level": 0,
+            "ns": 1408458092584407,
+            "packet": 1522,
+            "pos": [
+              -24.03125,
+              -104.78693389892578,
+              66.47161102294922
+            ],
+            "seq": 3428,
+            "sv": 22.925235342999983
+          },
+          "packet": "d7068d1eecef92f4907ac6958a9ad52a6def6dada3117845c26eb410ba3c8cf2",
+          "person": "H010-g1-shuffled/A",
+          "role": "A",
+          "scope": [
+            "38b3e7cf5ab83b1809b97e02a15890f4",
+            1,
+            4
+          ],
+          "seq": 3429,
+          "sv": 22.925235342999983
+        },
+        "request": 37,
+        "role": "B",
+        "source": 2,
+        "target": 1,
+        "target_body": 4,
+        "transit": 0,
+        "wire": "x"
+      },
+      {
+        "arm": "live",
+        "available": true,
+        "body": 4,
+        "donor": null,
+        "echo": {
+          "byte": "q",
+          "ct": 21.363592851,
+          "id": "H010-g1-shuffled/A/p3477.19",
+          "ns": 1408458403695521,
+          "offset": 19,
+          "own": {
+            "ct": 21.351118277,
+            "entity": 44,
+            "level": 0,
+            "ns": 1408458392896756,
+            "packet": 1545,
+            "pos": [
+              -24.03125,
+              -106.95032501220703,
+              24.03125
+            ],
+            "seq": 3476,
+            "sv": 23.223873134999984
+          },
+          "packet": "641ebe21cbd659e6d7a11c2fffb813c03060e16bfc74f6971624dfa4fa965aad",
+          "person": "H010-g1-shuffled/A",
+          "role": "A",
+          "scope": [
+            "38b3e7cf5ab83b1809b97e02a15890f4",
+            1,
+            4
+          ],
+          "seq": 3477,
+          "sv": 23.223873134999984
+        },
+        "id": "H010-g1-shuffled/A/d49",
+        "intended": "q",
+        "native": true,
+        "native_ns": 1408458390742133,
+        "ns": 1408458377404018,
+        "peer": {
+          "byte": "q",
+          "ct": 21.377226221,
+          "id": "H010-g1-shuffled/B/p2137.16",
+          "ns": 1408458417230136,
+          "offset": 16,
+          "own": {
+            "ct": 21.357075572,
+            "entity": 46,
+            "level": 0,
+            "ns": 1408458397334256,
+            "packet": 973,
+            "pos": [
+              106.72918701171875,
+              -30.515396118164062,
+              24.03125
+            ],
+            "seq": 2136,
+            "sv": 23.222345291999982
+          },
+          "packet": "88d4c32506445e7a3984a9c54310b30b6afee21648a281afe02593c9864ffc49",
+          "person": "H010-g1-shuffled/B",
+          "role": "B",
+          "scope": [
+            "38b3e7cf5ab83b1809b97e02a15890f4",
+            2,
+            2
+          ],
+          "seq": 2137,
+          "sv": 23.222345291999982
+        },
+        "request": 49,
+        "role": "A",
+        "source": 1,
+        "target": 2,
+        "target_body": 2,
+        "transit": 0,
+        "wire": "q"
+      }
+    ],
+    "choices": [
+      {
+        "action": "q",
+        "alternatives": {
+          "aged": "q",
+          "local": "brace",
+          "other-letter": "x",
+          "other-level": "x",
+          "peer": "x"
+        },
+        "basis": "full/0/_/x",
+        "body": [
+          "38b3e7cf5ab83b1809b97e02a15890f4",
+          1,
+          4
+        ],
+        "candidates": [
+          "step-left",
+          "brace",
+          "jump",
+          "forward",
+          "back",
+          "left",
+          "step-right",
+          "power",
+          "check",
+          "u0",
+          "right",
+          "x",
+          "u1",
+          "q"
+        ],
+        "commit_ns": 1408458309850446,
+        "correction": null,
+        "cpu_elapsed_ns": 262767,
+        "depth": 1,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 261807,
+        "epoch": 2,
+        "fixture": false,
+        "forecast": 0.25,
+        "id": "H010-g1-shuffled/A/d49",
+        "missed": 0,
+        "newest_only": 0.25,
+        "organization": "reference",
+        "person": "H010-g1-shuffled/A",
+        "purpose": "compare",
+        "question": null,
+        "role": "A",
+        "sample": {
+          "ack": 3425,
+          "applied": true,
+          "ct": 21.260044657999998,
+          "entity": 44,
+          "letter": "x",
+          "level": 0,
+          "mark": "H010-g1-shuffled/A/p3429.16",
+          "mark_age": 0.1951852539999983,
+          "raised": true,
+          "scene": 3460,
+          "scene_ns": 1408458301164886,
+          "seq": 3460,
+          "sv": 23.132967593999982,
+          "z": 39.35578536987305
+        },
+        "tested": true,
+        "tie": 0.18056092025691384,
+        "turn": 49,
+        "uncorrected": "q",
+        "updater_frontier": 3460,
+        "view": {
+          "age": 0.1951852539999983,
+          "code_support": {
+            "q": [
+              4,
+              1
+            ],
+            "x": [
+              1,
+              4
+            ]
+          },
+          "common": "mismatch",
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": 1,
+          "history": [],
+          "letter": "x",
+          "level": 0,
+          "mark": "H010-g1-shuffled/A/p3429.16",
+          "raised": true,
+          "seq": 3460
+        },
+        "without_aged": 0.25,
+        "without_peer_forecast": 0.25
+      },
+      {
+        "action": "x",
+        "alternatives": {
+          "aged": "x",
+          "local": "u0",
+          "other-letter": "x",
+          "other-level": "q",
+          "peer": "q"
+        },
+        "basis": "full/1/_/x",
+        "body": [
+          "38b3e7cf5ab83b1809b97e02a15890f4",
+          2,
+          2
+        ],
+        "candidates": [
+          "u0",
+          "jump",
+          "x",
+          "step-left",
+          "q",
+          "forward",
+          "back",
+          "right",
+          "power",
+          "left",
+          "u1",
+          "check",
+          "step-right",
+          "brace"
+        ],
+        "commit_ns": 1408457989545050,
+        "correction": null,
+        "cpu_elapsed_ns": 173110,
+        "depth": 1,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 171953,
+        "epoch": 2,
+        "fixture": false,
+        "forecast": 0.75,
+        "id": "H010-g1-shuffled/B/d37",
+        "missed": 0,
+        "newest_only": 0.75,
+        "organization": "adaptive",
+        "person": "H010-g1-shuffled/B",
+        "purpose": "compare",
+        "question": null,
+        "role": "B",
+        "sample": {
+          "ack": 2084,
+          "applied": true,
+          "ct": 20.945613014,
+          "entity": 46,
+          "letter": "x",
+          "level": 1,
+          "mark": "H010-g1-shuffled/B/p2029.16",
+          "mark_age": 0.5335400079999992,
+          "raised": false,
+          "scene": 2091,
+          "scene_ns": 1408457986899120,
+          "seq": 2091,
+          "sv": 22.811081326999982,
+          "z": 24.03125
+        },
+        "tested": true,
+        "tie": 0.12905089854540353,
+        "turn": 37,
+        "uncorrected": "x",
+        "updater_frontier": 2091,
+        "view": {
+          "age": 0.5335400079999992,
+          "code_support": {
+            "q": [
+              1,
+              2
+            ],
+            "x": [
+              4,
+              4
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [],
+          "letter": "x",
+          "level": 1,
+          "mark": "H010-g1-shuffled/B/p2029.16",
+          "raised": false,
+          "seq": 2091
+        },
+        "without_aged": 0.75,
+        "without_peer_forecast": 0.75
+      },
+      {
+        "action": "right",
+        "alternatives": {
+          "aged": "right",
+          "local": "right",
+          "other-letter": "right",
+          "other-level": "right",
+          "peer": "right"
+        },
+        "basis": "history/0/_",
+        "body": [
+          "38b3e7cf5ab83b1809b97e02a15890f4",
+          2,
+          2
+        ],
+        "candidates": [
+          "back",
+          "left",
+          "u1",
+          "right",
+          "u0",
+          "x",
+          "brace",
+          "step-right",
+          "forward",
+          "jump",
+          "check",
+          "q",
+          "power",
+          "step-left"
+        ],
+        "commit_ns": 1408458631549981,
+        "correction": null,
+        "cpu_elapsed_ns": 774412,
+        "depth": 1,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 772842,
+        "epoch": 2,
+        "fixture": false,
+        "forecast": 0.16666666666666666,
+        "id": "H010-g1-shuffled/B/d39",
+        "missed": 0,
+        "newest_only": 0.16666666666666666,
+        "organization": "adaptive",
+        "person": "H010-g1-shuffled/B",
+        "purpose": "explore",
+        "question": null,
+        "role": "B",
+        "sample": {
+          "ack": 2157,
+          "applied": true,
+          "ct": 21.583417257,
+          "entity": 46,
+          "letter": "q",
+          "level": 0,
+          "mark": "H010-g1-shuffled/B/p2137.16",
+          "mark_age": 0.20619103599999988,
+          "raised": false,
+          "scene": 2164,
+          "scene_ns": 1408458623926642,
+          "seq": 2164,
+          "sv": 23.448689483999985,
+          "z": 24.03125
+        },
+        "tested": true,
+        "tie": 0.4952616186635195,
+        "turn": 39,
+        "uncorrected": "right",
+        "updater_frontier": 2164,
+        "view": {
+          "age": 0.20619103599999988,
+          "code_support": {
+            "q": [
+              1,
+              2
+            ],
+            "x": [
+              5,
+              5
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [],
+          "letter": "q",
+          "level": 0,
+          "mark": "H010-g1-shuffled/B/p2137.16",
+          "raised": false,
+          "seq": 2164
+        },
+        "without_aged": 0.16666666666666666,
+        "without_peer_forecast": 0.16666666666666666
+      }
+    ],
+    "loops": [
+      {
+        "age": 0.115743872,
+        "arm": "live",
+        "available": true,
+        "cell": "10",
+        "commit_ns": 1408458309850446,
+        "direct_dependencies": true,
+        "own": 0,
+        "participant_comparison": "mismatch",
+        "participant_expected": 1,
+        "receipt": "H010-g1-shuffled/A/p3429.16",
+        "receipt_ns": 1408458105288922,
+        "reply": "H010-g1-shuffled/A/d49",
+        "reply_byte": "q",
+        "return_intact": true,
+        "return_ns": 1408458417230136,
+        "return_receipt": "H010-g1-shuffled/B/p2137.16",
+        "role": "A",
+        "sent": "x",
+        "source": "H010-g1-shuffled/B/d37",
+        "source_dependency": true,
+        "source_ns": 1408457989545050,
+        "src": 1,
+        "transit": 0,
+        "wire": "x"
+      }
+    ],
+    "marks": {},
+    "models": [
+      {
+        "reply_code": {
+          "False": "q",
+          "True": "x"
+        },
+        "reply_fit": false,
+        "role": "A",
+        "source_code": {
+          "1": "x"
+        },
+        "source_fit": false,
+        "train": 4,
+        "train_cells": {
+          "00": 1,
+          "10": 1,
+          "11": 2
+        },
+        "train_sources": 3,
+        "training_cutoff": 1408458417230136
+      },
+      {
+        "reply_code": {
+          "False": null,
+          "True": "x"
+        },
+        "reply_fit": false,
+        "role": "B",
+        "source_code": {
+          "1": "x"
+        },
+        "source_fit": false,
+        "train": 3,
+        "train_cells": {
+          "00": 1,
+          "11": 2
+        },
+        "train_sources": 3,
+        "training_cutoff": 1408458105288922
+      }
+    ],
+    "native": [
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "expose",
+        "frame": "1220",
+        "holder": "-1",
+        "link": "44",
+        "ns": "1408457221788014",
+        "role": "0",
+        "setting": "1",
+        "time": "22.068016052246094",
+        "value": "1"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "tick",
+        "frame": "1220",
+        "holder": "-1",
+        "link": "0",
+        "ns": "1408457221795672",
+        "role": "-1",
+        "setting": "1",
+        "time": "22.068016052246094",
+        "value": "0"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "expose",
+        "frame": "1236",
+        "holder": "-1",
+        "link": "46",
+        "ns": "1408457481548198",
+        "role": "1",
+        "setting": "1",
+        "time": "22.327795028686523",
+        "value": "1"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "tick",
+        "frame": "1236",
+        "holder": "-1",
+        "link": "0",
+        "ns": "1408457481566647",
+        "role": "-1",
+        "setting": "1",
+        "time": "22.327795028686523",
+        "value": "0"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "36.7192497",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "switch",
+        "frame": "1253",
+        "holder": "-1",
+        "link": "0",
+        "ns": "1408457759847751",
+        "role": "-1",
+        "setting": "0",
+        "time": "22.606077194213867",
+        "value": "0"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "36.7192497",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "expose",
+        "frame": "1253",
+        "holder": "-1",
+        "link": "44",
+        "ns": "1408457759855736",
+        "role": "0",
+        "setting": "0",
+        "time": "22.606077194213867",
+        "value": "0"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "36.7192497",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "tick",
+        "frame": "1253",
+        "holder": "-1",
+        "link": "0",
+        "ns": "1408457759859432",
+        "role": "-1",
+        "setting": "0",
+        "time": "22.606077194213867",
+        "value": "0"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "65.8392639",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "expose",
+        "frame": "1266",
+        "holder": "-1",
+        "link": "46",
+        "ns": "1408457974938273",
+        "role": "1",
+        "setting": "0",
+        "time": "22.821210861206055",
+        "value": "0"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "65.8392639",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "tick",
+        "frame": "1266",
+        "holder": "-1",
+        "link": "0",
+        "ns": "1408457974949446",
+        "role": "-1",
+        "setting": "0",
+        "time": "22.821210861206055",
+        "value": "0"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "44.6232834",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "expose",
+        "frame": "1284",
+        "holder": "-1",
+        "link": "44",
+        "ns": "1408458283884320",
+        "role": "0",
+        "setting": "0",
+        "time": "23.130159378051758",
+        "value": "0"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "44.6232834",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "tick",
+        "frame": "1284",
+        "holder": "-1",
+        "link": "0",
+        "ns": "1408458283896538",
+        "role": "-1",
+        "setting": "0",
+        "time": "23.130159378051758",
+        "value": "0"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "expose",
+        "frame": "1295",
+        "holder": "-1",
+        "link": "46",
+        "ns": "1408458468476153",
+        "role": "1",
+        "setting": "0",
+        "time": "23.314731597900391",
+        "value": "0"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "tick",
+        "frame": "1295",
+        "holder": "-1",
+        "link": "0",
+        "ns": "1408458468488685",
+        "role": "-1",
+        "setting": "0",
+        "time": "23.314731597900391",
+        "value": "0"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "tick",
+        "frame": "1309",
+        "holder": "-1",
+        "link": "0",
+        "ns": "1408458702729032",
+        "role": "-1",
+        "setting": "0",
+        "time": "23.548608779907227",
+        "value": "0"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "route",
+        "frame": "1309",
+        "holder": "-1",
+        "link": "3",
+        "ns": "1408458705454301",
+        "role": "1",
+        "setting": "0",
+        "time": "23.551740646362305",
+        "value": "1"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "unpowered",
+        "frame": "1309",
+        "holder": "-1",
+        "link": "3",
+        "ns": "1408458705464171",
+        "role": "1",
+        "setting": "0",
+        "time": "23.551740646362305",
+        "value": "1"
+      }
+    ],
+    "prints": [
+      {
+        "byte": "x",
+        "ct": 21.064859404,
+        "id": "H010-g1-shuffled/A/p3429.16",
+        "ns": 1408458105288922,
+        "offset": 16,
+        "own": {
+          "ct": 21.052289133,
+          "entity": 44,
+          "level": 0,
+          "ns": 1408458092584407,
+          "packet": 1522,
+          "pos": [
+            -24.03125,
+            -104.78693389892578,
+            66.47161102294922
+          ],
+          "seq": 3428,
+          "sv": 22.925235342999983
+        },
+        "packet": "d7068d1eecef92f4907ac6958a9ad52a6def6dada3117845c26eb410ba3c8cf2",
+        "person": "H010-g1-shuffled/A",
+        "role": "A",
+        "scope": [
+          "38b3e7cf5ab83b1809b97e02a15890f4",
+          1,
+          4
+        ],
+        "seq": 3429,
+        "sv": 22.925235342999983
+      },
+      {
+        "byte": "q",
+        "ct": 21.377226221,
+        "id": "H010-g1-shuffled/B/p2137.16",
+        "ns": 1408458417230136,
+        "offset": 16,
+        "own": {
+          "ct": 21.357075572,
+          "entity": 46,
+          "level": 0,
+          "ns": 1408458397334256,
+          "packet": 973,
+          "pos": [
+            106.72918701171875,
+            -30.515396118164062,
+            24.03125
+          ],
+          "seq": 2136,
+          "sv": 23.222345291999982
+        },
+        "packet": "88d4c32506445e7a3984a9c54310b30b6afee21648a281afe02593c9864ffc49",
+        "person": "H010-g1-shuffled/B",
+        "role": "B",
+        "scope": [
+          "38b3e7cf5ab83b1809b97e02a15890f4",
+          2,
+          2
+        ],
+        "seq": 2137,
+        "sv": 23.222345291999982
+      }
+    ],
+    "returns": []
+  },
+  "H010-g2-shuffled": {
+    "channels": [
+      {
+        "arm": "other",
+        "available": true,
+        "body": 2,
+        "donor": {
+          "byte": "q",
+          "id": "H010-g2-shuffled/A/d17",
+          "receipt": "H010-g2-shuffled/B/p1745.16",
+          "transit": 1
+        },
+        "echo": {
+          "byte": "x",
+          "ct": 13.508929682,
+          "id": "H010-g2-shuffled/A/p1217.19",
+          "ns": 1408559548135126,
+          "offset": 19,
+          "own": {
+            "ct": 13.488551009,
+            "entity": 44,
+            "level": 0,
+            "ns": 1408559528618609,
+            "packet": 561,
+            "pos": [
+              -108.48384857177734,
+              3.2513649463653564,
+              24.03125
+            ],
+            "seq": 1216,
+            "sv": 15.329882500000009
+          },
+          "packet": "49fec2a1eba3999229c1807ac10e6bbf634b46477f9991824b1fb8a5d2c996ca",
+          "person": "H010-g2-shuffled/A",
+          "role": "A",
+          "scope": [
+            "10f007df5c0ec0ebb6299f8eb6ba0dfb",
+            2,
+            2
+          ],
+          "seq": 1217,
+          "sv": 15.329882500000009
+        },
+        "id": "H010-g2-shuffled/A/d20",
+        "intended": "x",
+        "native": true,
+        "native_ns": 1408559526881222,
+        "ns": 1408559498186694,
+        "peer": {
+          "byte": "q",
+          "ct": 13.504760632,
+          "id": "H010-g2-shuffled/B/p2007.16",
+          "ns": 1408559545866076,
+          "offset": 16,
+          "own": {
+            "ct": 13.493426029,
+            "entity": 46,
+            "level": 0,
+            "ns": 1408559533124866,
+            "packet": 927,
+            "pos": [
+              174.83204650878906,
+              -63.47401809692383,
+              24.03125
+            ],
+            "seq": 2006,
+            "sv": 15.343445793000008
+          },
+          "packet": "8a59921d3b73a4f8b9e65dc20ef98de83f78388ec584461e485b1d40d74d6540",
+          "person": "H010-g2-shuffled/B",
+          "role": "B",
+          "scope": [
+            "10f007df5c0ec0ebb6299f8eb6ba0dfb",
+            1,
+            4
+          ],
+          "seq": 2007,
+          "sv": 15.343445793000008
+        },
+        "request": 20,
+        "role": "A",
+        "source": 2,
+        "target": 1,
+        "target_body": 4,
+        "transit": 1,
+        "wire": "q"
+      },
+      {
+        "arm": "live",
+        "available": true,
+        "body": 4,
+        "donor": null,
+        "echo": {
+          "byte": "x",
+          "ct": 15.400838155,
+          "id": "H010-g2-shuffled/B/p2311.19",
+          "ns": 1408561440316586,
+          "offset": 19,
+          "own": {
+            "ct": 15.388292087,
+            "entity": 46,
+            "level": 0,
+            "ns": 1408561427495156,
+            "packet": 1073,
+            "pos": [
+              133.66917419433594,
+              -63.47401809692383,
+              24.03125
+            ],
+            "seq": 2310,
+            "sv": 17.239007962000034
+          },
+          "packet": "ccd396b0654bb66897cf2f8700135424d1888620e2595f48af92f4e9675e7555",
+          "person": "H010-g2-shuffled/B",
+          "role": "B",
+          "scope": [
+            "10f007df5c0ec0ebb6299f8eb6ba0dfb",
+            1,
+            4
+          ],
+          "seq": 2311,
+          "sv": 17.239007962000034
+        },
+        "id": "H010-g2-shuffled/B/d24",
+        "intended": "x",
+        "native": true,
+        "native_ns": 1408561427054323,
+        "ns": 1408561425085424,
+        "peer": {
+          "byte": "x",
+          "ct": 15.414854663,
+          "id": "H010-g2-shuffled/A/p1428.16",
+          "ns": 1408561455753034,
+          "offset": 16,
+          "own": {
+            "ct": 15.39465192,
+            "entity": 44,
+            "level": 1,
+            "ns": 1408561433940683,
+            "packet": 652,
+            "pos": [
+              -163.3043975830078,
+              -52.592254638671875,
+              24.03125
+            ],
+            "seq": 1427,
+            "sv": 17.237814183000033
+          },
+          "packet": "9cce62daf11d7d2ab77772949ce2305cf3a8601b8fd849beaf9a5738fe6dbf68",
+          "person": "H010-g2-shuffled/A",
+          "role": "A",
+          "scope": [
+            "10f007df5c0ec0ebb6299f8eb6ba0dfb",
+            2,
+            2
+          ],
+          "seq": 1428,
+          "sv": 17.237814183000033
+        },
+        "request": 24,
+        "role": "B",
+        "source": 1,
+        "target": 2,
+        "target_body": 2,
+        "transit": 1,
+        "wire": "x"
+      }
+    ],
+    "choices": [
+      {
+        "action": "x",
+        "alternatives": {
+          "aged": "x",
+          "local": "brace",
+          "other-letter": "x",
+          "other-level": "q",
+          "peer": "x"
+        },
+        "basis": "full/1/_/x",
+        "body": [
+          "10f007df5c0ec0ebb6299f8eb6ba0dfb",
+          2,
+          2
+        ],
+        "candidates": [
+          "brace",
+          "back",
+          "power",
+          "left",
+          "u1",
+          "check",
+          "step-right",
+          "right",
+          "x",
+          "u0",
+          "q",
+          "forward",
+          "step-left",
+          "jump"
+        ],
+        "commit_ns": 1408558780279180,
+        "correction": null,
+        "cpu_elapsed_ns": 165703,
+        "depth": 1,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 164824,
+        "epoch": 1,
+        "fixture": false,
+        "forecast": 0.6,
+        "id": "H010-g2-shuffled/A/d20",
+        "missed": 0,
+        "newest_only": 0.6,
+        "organization": "reference",
+        "person": "H010-g2-shuffled/A",
+        "purpose": "compare",
+        "question": {
+          "action": "u0",
+          "dose_range": [
+            69,
+            96
+          ],
+          "entry": "raised",
+          "horizon": 0.24,
+          "id": "H010-g2-shuffled/A/d19/Q2",
+          "origin": "H010-g2-shuffled/A/d19",
+          "origin_dose": 85,
+          "origin_frontier": 1138,
+          "prediction": -1,
+          "receiver": "signed-yaw-change"
+        },
+        "role": "A",
+        "sample": {
+          "ack": 1135,
+          "applied": true,
+          "ct": 12.731831051,
+          "entity": 44,
+          "letter": "x",
+          "level": 1,
+          "mark": "H010-g2-shuffled/A/p1040.16",
+          "mark_age": 0.9022886539999995,
+          "raised": false,
+          "scene": 1142,
+          "scene_ns": 1408558771404167,
+          "seq": 1142,
+          "sv": 14.57334558800001,
+          "z": 24.03125
+        },
+        "tested": true,
+        "tie": 0.10762819894413256,
+        "turn": 20,
+        "uncorrected": "x",
+        "updater_frontier": 1142,
+        "view": {
+          "age": 0.9022886539999995,
+          "code_support": {
+            "q": [
+              3,
+              1
+            ],
+            "x": [
+              2,
+              2
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [],
+          "letter": "x",
+          "level": 1,
+          "mark": "H010-g2-shuffled/A/p1040.16",
+          "raised": false,
+          "seq": 1142
+        },
+        "without_aged": 0.6,
+        "without_peer_forecast": 0.42857142857142855
+      },
+      {
+        "action": "x",
+        "alternatives": {
+          "aged": "x",
+          "local": "check",
+          "other-letter": "x",
+          "other-level": "q",
+          "peer": "x"
+        },
+        "basis": "history/0/_",
+        "body": [
+          "10f007df5c0ec0ebb6299f8eb6ba0dfb",
+          1,
+          4
+        ],
+        "candidates": [
+          "back",
+          "check",
+          "u1",
+          "forward",
+          "jump",
+          "x",
+          "left",
+          "right",
+          "q",
+          "power",
+          "u0",
+          "step-left",
+          "brace",
+          "step-right"
+        ],
+        "commit_ns": 1408560712166152,
+        "correction": null,
+        "cpu_elapsed_ns": 846984,
+        "depth": 1,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 841469,
+        "epoch": 1,
+        "fixture": false,
+        "forecast": 0.25,
+        "id": "H010-g2-shuffled/B/d24",
+        "missed": 2,
+        "newest_only": 0.25,
+        "organization": "adaptive",
+        "person": "H010-g2-shuffled/B",
+        "purpose": "compare",
+        "question": {
+          "action": "u0",
+          "dose_range": [
+            75,
+            96
+          ],
+          "entry": "raised",
+          "horizon": 0.24,
+          "id": "H010-g2-shuffled/B/d5/Q2",
+          "origin": "H010-g2-shuffled/B/d5",
+          "origin_dose": 91,
+          "origin_frontier": 611,
+          "prediction": -1,
+          "receiver": "signed-yaw-change"
+        },
+        "role": "B",
+        "sample": {
+          "ack": 2161,
+          "applied": true,
+          "ct": 14.662267364,
+          "entity": 46,
+          "letter": "q",
+          "level": 0,
+          "mark": "H010-g2-shuffled/B/p2007.16",
+          "mark_age": 1.1575067319999999,
+          "raised": false,
+          "scene": 2196,
+          "scene_ns": 1408560703361460,
+          "seq": 2196,
+          "sv": 16.512249673000024,
+          "z": 24.03125
+        },
+        "tested": true,
+        "tie": 0.2248273562033427,
+        "turn": 24,
+        "uncorrected": "x",
+        "updater_frontier": 2196,
+        "view": {
+          "age": 1.1575067319999999,
+          "code_support": {
+            "q": [
+              1,
+              3
+            ],
+            "x": [
+              3,
+              0
+            ]
+          },
+          "common": "mismatch",
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": 1,
+          "history": [],
+          "letter": "q",
+          "level": 0,
+          "mark": "H010-g2-shuffled/B/p2007.16",
+          "raised": false,
+          "seq": 2196
+        },
+        "without_aged": 0.25,
+        "without_peer_forecast": 0.25
+      },
+      {
+        "action": "check",
+        "alternatives": {
+          "aged": "check",
+          "local": "check",
+          "other-letter": "check",
+          "other-level": "check",
+          "peer": "check"
+        },
+        "basis": "pair/0/q",
+        "body": [
+          "10f007df5c0ec0ebb6299f8eb6ba0dfb",
+          1,
+          4
+        ],
+        "candidates": [
+          "back",
+          "step-left",
+          "forward",
+          "brace",
+          "check",
+          "left",
+          "step-right",
+          "power",
+          "q",
+          "jump",
+          "right",
+          "u0",
+          "u1",
+          "x"
+        ],
+        "commit_ns": 1408561670448165,
+        "correction": null,
+        "cpu_elapsed_ns": 661533,
+        "depth": 1,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 660643,
+        "epoch": 2,
+        "fixture": false,
+        "forecast": 0.4,
+        "id": "H010-g2-shuffled/B/d25",
+        "missed": 2,
+        "newest_only": 0.4,
+        "organization": "adaptive",
+        "person": "H010-g2-shuffled/B",
+        "purpose": "prepare",
+        "question": {
+          "action": "u0",
+          "dose_range": [
+            75,
+            96
+          ],
+          "entry": "raised",
+          "horizon": 0.24,
+          "id": "H010-g2-shuffled/B/d5/Q2",
+          "origin": "H010-g2-shuffled/B/d5",
+          "origin_dose": 91,
+          "origin_frontier": 611,
+          "prediction": -1,
+          "receiver": "signed-yaw-change"
+        },
+        "role": "B",
+        "sample": {
+          "ack": 2312,
+          "applied": true,
+          "ct": 15.622012111,
+          "entity": 46,
+          "letter": "q",
+          "level": 0,
+          "mark": "H010-g2-shuffled/B/p2007.16",
+          "mark_age": 2.117251479,
+          "raised": false,
+          "scene": 2347,
+          "scene_ns": 1408561661299911,
+          "seq": 2347,
+          "sv": 17.473192503000032,
+          "z": 24.03125
+        },
+        "tested": true,
+        "tie": 0.826484211998864,
+        "turn": 25,
+        "uncorrected": "check",
+        "updater_frontier": 2347,
+        "view": {
+          "age": 2.117251479,
+          "code_support": {
+            "q": [
+              1,
+              3
+            ],
+            "x": [
+              3,
+              0
+            ]
+          },
+          "common": "mismatch",
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": 1,
+          "history": [],
+          "letter": "q",
+          "level": 0,
+          "mark": "H010-g2-shuffled/B/p2007.16",
+          "raised": false,
+          "seq": 2347
+        },
+        "without_aged": 0.4,
+        "without_peer_forecast": 0.2222222222222222
+      }
+    ],
+    "loops": [
+      {
+        "age": 0.765586896,
+        "arm": "other",
+        "available": true,
+        "cell": "10",
+        "commit_ns": 1408560712166152,
+        "direct_dependencies": false,
+        "own": 0,
+        "participant_comparison": "mismatch",
+        "participant_expected": 1,
+        "receipt": "H010-g2-shuffled/B/p2007.16",
+        "receipt_ns": 1408559545866076,
+        "reply": "H010-g2-shuffled/B/d24",
+        "reply_byte": "x",
+        "return_intact": true,
+        "return_ns": 1408561455753034,
+        "return_receipt": "H010-g2-shuffled/A/p1428.16",
+        "role": "B",
+        "sent": "x",
+        "source": "H010-g2-shuffled/A/d20",
+        "source_dependency": true,
+        "source_ns": 1408558780279180,
+        "src": 1,
+        "transit": 1,
+        "wire": "q"
+      }
+    ],
+    "marks": {},
+    "models": [
+      {
+        "reply_code": {
+          "False": "q",
+          "True": "q"
+        },
+        "reply_fit": false,
+        "role": "A",
+        "source_code": {},
+        "source_fit": false,
+        "train": 2,
+        "train_cells": {
+          "00": 1,
+          "10": 1
+        },
+        "train_sources": 2,
+        "training_cutoff": 1408580520309556
+      },
+      {
+        "reply_code": {
+          "False": null,
+          "True": null
+        },
+        "reply_fit": false,
+        "role": "B",
+        "source_code": {},
+        "source_fit": false,
+        "train": 0,
+        "train_cells": {},
+        "train_sources": 0,
+        "training_cutoff": 0
+      }
+    ],
+    "native": [
+      {
+        "abody": "1",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "2",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "tick",
+        "frame": "975",
+        "holder": "-1",
+        "link": "0",
+        "ns": "1408561699710271",
+        "role": "-1",
+        "setting": "1",
+        "time": "17.524755477905273",
+        "value": "0"
+      },
+      {
+        "abody": "1",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "2",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "check",
+        "frame": "975",
+        "holder": "-1",
+        "link": "0",
+        "ns": "1408561712852634",
+        "role": "1",
+        "setting": "1",
+        "time": "17.537918090820312",
+        "value": "0"
+      },
+      {
+        "abody": "1",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "2",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "expose",
+        "frame": "975",
+        "holder": "-1",
+        "link": "46",
+        "ns": "1408561712883918",
+        "role": "1",
+        "setting": "1",
+        "time": "17.537918090820312",
+        "value": "1"
+      }
+    ],
+    "prints": [
+      {
+        "byte": "q",
+        "ct": 13.504760632,
+        "id": "H010-g2-shuffled/B/p2007.16",
+        "ns": 1408559545866076,
+        "offset": 16,
+        "own": {
+          "ct": 13.493426029,
+          "entity": 46,
+          "level": 0,
+          "ns": 1408559533124866,
+          "packet": 927,
+          "pos": [
+            174.83204650878906,
+            -63.47401809692383,
+            24.03125
+          ],
+          "seq": 2006,
+          "sv": 15.343445793000008
+        },
+        "packet": "8a59921d3b73a4f8b9e65dc20ef98de83f78388ec584461e485b1d40d74d6540",
+        "person": "H010-g2-shuffled/B",
+        "role": "B",
+        "scope": [
+          "10f007df5c0ec0ebb6299f8eb6ba0dfb",
+          1,
+          4
+        ],
+        "seq": 2007,
+        "sv": 15.343445793000008
+      },
+      {
+        "byte": "x",
+        "ct": 15.414854663,
+        "id": "H010-g2-shuffled/A/p1428.16",
+        "ns": 1408561455753034,
+        "offset": 16,
+        "own": {
+          "ct": 15.39465192,
+          "entity": 44,
+          "level": 1,
+          "ns": 1408561433940683,
+          "packet": 652,
+          "pos": [
+            -163.3043975830078,
+            -52.592254638671875,
+            24.03125
+          ],
+          "seq": 1427,
+          "sv": 17.237814183000033
+        },
+        "packet": "9cce62daf11d7d2ab77772949ce2305cf3a8601b8fd849beaf9a5738fe6dbf68",
+        "person": "H010-g2-shuffled/A",
+        "role": "A",
+        "scope": [
+          "10f007df5c0ec0ebb6299f8eb6ba0dfb",
+          2,
+          2
+        ],
+        "seq": 1428,
+        "sv": 17.237814183000033
+      }
+    ],
+    "returns": []
+  },
+  "H015-tdm-retained": {
+    "channels": [],
+    "choices": [
+      {
+        "action": "u1",
+        "alternatives": {
+          "aged": "u1",
+          "local": "u1",
+          "other-letter": "u1",
+          "other-level": "u1",
+          "peer": "u1"
+        },
+        "basis": "full/_/_/_",
+        "body": [
+          "a7ce6ce263b6bec6c31818fc2608cdd3",
+          2,
+          6
+        ],
+        "candidates": [
+          "jump",
+          "brace",
+          "left",
+          "q",
+          "back",
+          "check",
+          "step-left",
+          "right",
+          "u1",
+          "step-right",
+          "power",
+          "u0",
+          "x",
+          "forward"
+        ],
+        "commit_ns": 1411395109065294,
+        "correction": null,
+        "cpu_elapsed_ns": 389704,
+        "depth": 2,
+        "diagnostic": null,
+        "direct_reads": 2,
+        "elapsed_ns": 386253,
+        "epoch": 1,
+        "fixture": false,
+        "forecast": 0.2857142857142857,
+        "id": "H015-tdm-retained/B/d42",
+        "missed": 0,
+        "newest_only": 0.2857142857142857,
+        "organization": "split",
+        "person": "H015-tdm-retained/B",
+        "purpose": "test",
+        "question": {
+          "action": "u1",
+          "dose_range": [
+            75,
+            96
+          ],
+          "entry": "raised",
+          "horizon": 0.24,
+          "id": "H015-founders/B/d341/Q7",
+          "origin": "H015-founders/B/d341",
+          "origin_dose": 91,
+          "origin_frontier": 22975,
+          "prediction": 1,
+          "receiver": "signed-yaw-change"
+        },
+        "role": "B",
+        "sample": {
+          "ack": 2990,
+          "applied": true,
+          "ct": 19.083016994,
+          "entity": null,
+          "letter": null,
+          "level": null,
+          "mark": null,
+          "mark_age": null,
+          "raised": true,
+          "scene": 2995,
+          "scene_ns": 1411395100028926,
+          "seq": 2995,
+          "sv": 20.376329199000015,
+          "z": 295.00665283203125
+        },
+        "tested": true,
+        "tie": 0.38025545640976044,
+        "turn": 42,
+        "uncorrected": "u1",
+        "updater_frontier": 2995,
+        "view": {
+          "age": null,
+          "code_support": {
+            "q": [
+              2,
+              5
+            ],
+            "x": [
+              5,
+              0
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": 2877,
+          "expected": null,
+          "history": [],
+          "letter": null,
+          "level": null,
+          "mark": null,
+          "raised": true,
+          "seq": 2995
+        },
+        "without_aged": 0.2857142857142857,
+        "without_peer_forecast": 0.2857142857142857
+      }
+    ],
+    "loops": [],
+    "marks": {},
+    "models": [
+      {
+        "reply_code": {
+          "False": null,
+          "True": null
+        },
+        "reply_fit": false,
+        "role": "A",
+        "source_code": {},
+        "source_fit": false,
+        "train": 0,
+        "train_cells": {},
+        "train_sources": 0,
+        "training_cutoff": 0
+      },
+      {
+        "reply_code": {
+          "False": null,
+          "True": null
+        },
+        "reply_fit": false,
+        "role": "B",
+        "source_code": {},
+        "source_fit": false,
+        "train": 0,
+        "train_cells": {},
+        "train_sources": 0,
+        "training_cutoff": 0
+      }
+    ],
+    "native": [],
+    "prints": [],
+    "returns": [
+      {
+        "ack": 3050,
+        "action": "u1",
+        "covered": true,
+        "ct": 19.161704086,
+        "delta": 15.0018310546875,
+        "dose": 91,
+        "end_ct": 19.407505889,
+        "end_ns": 1411395423967054,
+        "end_seq": 3055,
+        "end_sv": 20.701744403000014,
+        "exact": true,
+        "horizon": 0.24,
+        "id": "H015-tdm-retained/B/d42",
+        "integrated_to": 20.558888779000014,
+        "outcome": 1,
+        "prediction": 1,
+        "purpose": "test",
+        "question": "H015-founders/B/d341/Q7",
+        "raised": true,
+        "receiver": "signed-yaw-change",
+        "role": "B",
+        "start_ns": 1411395183539464,
+        "start_seq": 3007
+      }
+    ]
+  },
+  "H024-founders": {
+    "channels": [
+      {
+        "arm": "live",
+        "available": true,
+        "body": 4,
+        "donor": null,
+        "echo": {
+          "byte": "x",
+          "ct": 127.49083972,
+          "id": "H024-founders/A/p22403.19",
+          "ns": 1415803384520262,
+          "offset": 19,
+          "own": {
+            "ct": 127.479246766,
+            "entity": 44,
+            "level": 1,
+            "ns": 1415803373082053,
+            "packet": 9683,
+            "pos": [
+              -72.49066925048828,
+              -54.23155212402344,
+              24.03125
+            ],
+            "seq": 22402,
+            "sv": 128.60902812999998
+          },
+          "packet": "7551ba71e67ff2fa0403edbe45512198c704dfc7136e2d0a234e9febba8835c1",
+          "person": "H024-founders/A",
+          "role": "A",
+          "scope": [
+            "49b8e3b5def52ed86683ce55a1f2db74",
+            1,
+            4
+          ],
+          "seq": 22403,
+          "sv": 128.60902812999998
+        },
+        "id": "H024-founders/A/d333",
+        "intended": "x",
+        "native": true,
+        "native_ns": 1415803370115049,
+        "ns": 1415803362249860,
+        "peer": {
+          "byte": "x",
+          "ct": 127.499717569,
+          "id": "H024-founders/B/p13345.16",
+          "ns": 1415803391991967,
+          "offset": 16,
+          "own": {
+            "ct": 127.47929757,
+            "entity": 46,
+            "level": 1,
+            "ns": 1415803373538670,
+            "packet": 5848,
+            "pos": [
+              24.03125,
+              -111.96875,
+              40.03125
+            ],
+            "seq": 13344,
+            "sv": 128.600590765
+          },
+          "packet": "484efb9b25432d514cd94fce76bd14fa54dceddf2e515734719ea1b1edbdfa94",
+          "person": "H024-founders/B",
+          "role": "B",
+          "scope": [
+            "49b8e3b5def52ed86683ce55a1f2db74",
+            2,
+            2
+          ],
+          "seq": 13345,
+          "sv": 128.600590765
+        },
+        "request": 333,
+        "role": "A",
+        "source": 1,
+        "target": 2,
+        "target_body": 2,
+        "transit": 0,
+        "wire": "x"
+      }
+    ],
+    "choices": [
+      {
+        "action": "x",
+        "alternatives": {
+          "aged": "x",
+          "local": "step-right",
+          "other-letter": "q",
+          "other-level": "q",
+          "peer": "check"
+        },
+        "basis": "full/1/_/q",
+        "body": [
+          "49b8e3b5def52ed86683ce55a1f2db74",
+          1,
+          4
+        ],
+        "candidates": [
+          "step-right",
+          "back",
+          "right",
+          "power",
+          "forward",
+          "x",
+          "jump",
+          "step-left",
+          "u0",
+          "check",
+          "brace",
+          "u1",
+          "q",
+          "left"
+        ],
+        "commit_ns": 1415803206791439,
+        "correction": null,
+        "cpu_elapsed_ns": 748079,
+        "depth": 0,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 744714,
+        "epoch": 8,
+        "fixture": false,
+        "forecast": 0.6086956521739131,
+        "id": "H024-founders/A/d333",
+        "missed": 0,
+        "newest_only": 0.6086956521739131,
+        "organization": "behind",
+        "person": "H024-founders/A",
+        "purpose": "compare",
+        "question": null,
+        "role": "A",
+        "sample": {
+          "ack": null,
+          "applied": false,
+          "ct": 127.309996273,
+          "entity": 44,
+          "letter": "q",
+          "level": 1,
+          "mark": "H024-founders/A/p22299.16",
+          "mark_age": 0.41656873499999847,
+          "raised": false,
+          "scene": 22373,
+          "scene_ns": 1415803203771012,
+          "seq": 22373,
+          "sv": 128.440228734,
+          "z": 24.03125
+        },
+        "tested": true,
+        "tie": 0.17865260330287824,
+        "turn": 333,
+        "uncorrected": "x",
+        "updater_frontier": 22373,
+        "view": {
+          "age": 1.0660466119999938,
+          "code_support": {
+            "q": [
+              17,
+              9
+            ],
+            "x": [
+              8,
+              7
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [],
+          "letter": "q",
+          "level": 1,
+          "mark": "H024-founders/A/p22073.16",
+          "raised": false,
+          "seq": 22260
+        },
+        "without_aged": 0.6086956521739131,
+        "without_peer_forecast": 0.375
+      }
+    ],
+    "loops": [],
+    "marks": {},
+    "models": [
+      {
+        "reply_code": {
+          "False": "q",
+          "True": null
+        },
+        "reply_fit": false,
+        "role": "A",
+        "source_code": {
+          "0": "x"
+        },
+        "source_fit": false,
+        "train": 7,
+        "train_cells": {
+          "00": 1,
+          "01": 1,
+          "10": 2,
+          "11": 3
+        },
+        "train_sources": 7,
+        "training_cutoff": 1415777738890894
+      },
+      {
+        "reply_code": {
+          "False": null,
+          "True": "q"
+        },
+        "reply_fit": false,
+        "role": "B",
+        "source_code": {},
+        "source_fit": false,
+        "train": 3,
+        "train_cells": {
+          "00": 2,
+          "11": 1
+        },
+        "train_sources": 3,
+        "training_cutoff": 1415778696157732
+      }
+    ],
+    "native": [],
+    "prints": [],
+    "returns": []
+  },
+  "H024-g1-shuffled": {
+    "channels": [
+      {
+        "arm": "sham",
+        "available": true,
+        "body": 2,
+        "donor": null,
+        "echo": {
+          "byte": "x",
+          "ct": 34.996240348,
+          "id": "H024-g1-shuffled/B/p3485.19",
+          "ns": 1415899885802137,
+          "offset": 19,
+          "own": {
+            "ct": 34.975808368,
+            "entity": 46,
+            "level": 1,
+            "ns": 1415899866470994,
+            "packet": 1558,
+            "pos": [
+              24.03125,
+              -60.7494010925293,
+              24.03125
+            ],
+            "seq": 3484,
+            "sv": 36.49876626100001
+          },
+          "packet": "35a2a98677d1603cf2edb03831d8f31374af453fccc3a03f6fe52115f421de13",
+          "person": "H024-g1-shuffled/B",
+          "role": "B",
+          "scope": [
+            "94d939e4dd5f21521fc6d1bde956fe03",
+            2,
+            2
+          ],
+          "seq": 3485,
+          "sv": 36.49876626100001
+        },
+        "id": "H024-g1-shuffled/B/d64",
+        "intended": "x",
+        "native": true,
+        "native_ns": 1415899864094102,
+        "ns": 1415899833739447,
+        "peer": {
+          "byte": "x",
+          "ct": 34.999246168,
+          "id": "H024-g1-shuffled/A/p5688.16",
+          "ns": 1415899888581231,
+          "offset": 16,
+          "own": {
+            "ct": 34.987551749,
+            "entity": 44,
+            "level": 0,
+            "ns": 1415899879150411,
+            "packet": 2585,
+            "pos": [
+              -80.16094207763672,
+              1.3567606210708618,
+              42.25204849243164
+            ],
+            "seq": 5687,
+            "sv": 36.51933814
+          },
+          "packet": "aecb7e8f28ac0e68d5277084567d52aafe96adc9134e49d1a269e1f082281ed5",
+          "person": "H024-g1-shuffled/A",
+          "role": "A",
+          "scope": [
+            "94d939e4dd5f21521fc6d1bde956fe03",
+            1,
+            4
+          ],
+          "seq": 5688,
+          "sv": 36.51933814
+        },
+        "request": 64,
+        "role": "B",
+        "source": 2,
+        "target": 1,
+        "target_body": 4,
+        "transit": 0,
+        "wire": "x"
+      }
+    ],
+    "choices": [
+      {
+        "action": "jump",
+        "alternatives": {
+          "aged": "jump",
+          "local": "jump",
+          "other-letter": "jump",
+          "other-level": "jump",
+          "peer": "jump"
+        },
+        "basis": "full/0/_/x",
+        "body": [
+          "94d939e4dd5f21521fc6d1bde956fe03",
+          2,
+          2
+        ],
+        "candidates": [
+          "q",
+          "step-left",
+          "power",
+          "x",
+          "back",
+          "left",
+          "u0",
+          "brace",
+          "jump",
+          "right",
+          "forward",
+          "u1",
+          "step-right",
+          "check"
+        ],
+        "commit_ns": 1415897844078467,
+        "correction": null,
+        "cpu_elapsed_ns": 2726722,
+        "depth": 0,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 2721521,
+        "epoch": 3,
+        "fixture": false,
+        "forecast": 0.8,
+        "id": "H024-g1-shuffled/B/d58",
+        "missed": 0,
+        "newest_only": 0.2857142857142857,
+        "organization": "adaptive",
+        "person": "H024-g1-shuffled/B",
+        "purpose": "prepare",
+        "question": {
+          "action": "u1",
+          "dose_range": [
+            71,
+            96
+          ],
+          "entry": "raised",
+          "horizon": 0.24,
+          "id": "H024-g1-shuffled/B/d21/Q2",
+          "origin": "H024-g1-shuffled/B/d21",
+          "origin_dose": 87,
+          "origin_frontier": 1148,
+          "prediction": 1,
+          "receiver": "signed-yaw-change"
+        },
+        "role": "B",
+        "sample": {
+          "ack": 3249,
+          "applied": true,
+          "ct": 32.931495951,
+          "entity": 46,
+          "letter": "x",
+          "level": 1,
+          "mark": "H024-g1-shuffled/B/p3139.16",
+          "mark_age": 1.0344388690000024,
+          "raised": true,
+          "scene": 3254,
+          "scene_ns": 1415897822344566,
+          "seq": 3254,
+          "sv": 34.454644893,
+          "z": 66.38387298583984
+        },
+        "tested": true,
+        "tie": 0.9060277622539474,
+        "turn": 58,
+        "uncorrected": "jump",
+        "updater_frontier": 3254,
+        "view": {
+          "age": 0.3899216139999986,
+          "code_support": {
+            "q": [
+              5,
+              7
+            ],
+            "x": [
+              1,
+              1
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [],
+          "letter": "x",
+          "level": 0,
+          "mark": "H024-g1-shuffled/B/p3139.16",
+          "raised": false,
+          "seq": 3184
+        },
+        "without_aged": 0.8,
+        "without_peer_forecast": 0.35714285714285715
+      },
+      {
+        "action": "jump",
+        "alternatives": {
+          "aged": "jump",
+          "local": "jump",
+          "other-letter": "jump",
+          "other-level": "jump",
+          "peer": "jump"
+        },
+        "basis": "history/_/_",
+        "body": [
+          "94d939e4dd5f21521fc6d1bde956fe03",
+          2,
+          2
+        ],
+        "candidates": [
+          "forward",
+          "q",
+          "left",
+          "step-right",
+          "jump",
+          "step-left",
+          "back",
+          "right",
+          "check",
+          "power",
+          "u0",
+          "x",
+          "u1",
+          "brace"
+        ],
+        "commit_ns": 1415898164607060,
+        "correction": null,
+        "cpu_elapsed_ns": 2642525,
+        "depth": 0,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 2637904,
+        "epoch": 3,
+        "fixture": false,
+        "forecast": 0.625,
+        "id": "H024-g1-shuffled/B/d59",
+        "missed": 0,
+        "newest_only": 0.6666666666666666,
+        "organization": "adaptive",
+        "person": "H024-g1-shuffled/B",
+        "purpose": "prepare",
+        "question": {
+          "action": "u1",
+          "dose_range": [
+            71,
+            96
+          ],
+          "entry": "raised",
+          "horizon": 0.24,
+          "id": "H024-g1-shuffled/B/d21/Q2",
+          "origin": "H024-g1-shuffled/B/d21",
+          "origin_dose": 87,
+          "origin_frontier": 1148,
+          "prediction": 1,
+          "receiver": "signed-yaw-change"
+        },
+        "role": "B",
+        "sample": {
+          "ack": 3286,
+          "applied": true,
+          "ct": 33.255796366,
+          "entity": 46,
+          "letter": "x",
+          "level": 0,
+          "mark": "H024-g1-shuffled/B/p3281.16",
+          "mark_age": 0.08756513200000171,
+          "raised": true,
+          "scene": 3291,
+          "scene_ns": 1415898145264630,
+          "seq": 3291,
+          "sv": 34.778905626000004,
+          "z": 43.56832504272461
+        },
+        "tested": true,
+        "tie": 0.7767288462515082,
+        "turn": 59,
+        "uncorrected": "jump",
+        "updater_frontier": 3291,
+        "view": {
+          "age": 0.7096571400000009,
+          "code_support": {
+            "q": [
+              5,
+              7
+            ],
+            "x": [
+              1,
+              1
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [],
+          "letter": "x",
+          "level": null,
+          "mark": "H024-g1-shuffled/B/p3139.16",
+          "raised": false,
+          "seq": 3217
+        },
+        "without_aged": 0.625,
+        "without_peer_forecast": 0.625
+      },
+      {
+        "action": "check",
+        "alternatives": {
+          "aged": "check",
+          "local": "u1",
+          "other-letter": "u1",
+          "other-level": "check",
+          "peer": "u1"
+        },
+        "basis": "full/1/_/x",
+        "body": [
+          "94d939e4dd5f21521fc6d1bde956fe03",
+          2,
+          2
+        ],
+        "candidates": [
+          "left",
+          "power",
+          "u0",
+          "forward",
+          "check",
+          "jump",
+          "right",
+          "step-left",
+          "q",
+          "brace",
+          "x",
+          "back",
+          "step-right",
+          "u1"
+        ],
+        "commit_ns": 1415898480769845,
+        "correction": null,
+        "cpu_elapsed_ns": 486741,
+        "depth": 0,
+        "diagnostic": {
+          "failure": {
+            "forecast": 0.8,
+            "mark": "H024-g1-shuffled/B/p3139.16",
+            "observed": 0,
+            "seq": 3291,
+            "turn": 58
+          },
+          "recent": 1,
+          "schema": 0
+        },
+        "direct_reads": 1,
+        "elapsed_ns": 482422,
+        "epoch": 3,
+        "fixture": false,
+        "forecast": 0.2857142857142857,
+        "id": "H024-g1-shuffled/B/d60",
+        "missed": 0,
+        "newest_only": 0.6666666666666666,
+        "organization": "adaptive",
+        "person": "H024-g1-shuffled/B",
+        "purpose": "discriminate",
+        "question": {
+          "action": "u1",
+          "dose_range": [
+            71,
+            96
+          ],
+          "entry": "raised",
+          "horizon": 0.24,
+          "id": "H024-g1-shuffled/B/d21/Q2",
+          "origin": "H024-g1-shuffled/B/d21",
+          "origin_dose": 87,
+          "origin_frontier": 1148,
+          "prediction": 1,
+          "receiver": "signed-yaw-change"
+        },
+        "role": "B",
+        "sample": {
+          "ack": 3323,
+          "applied": true,
+          "ct": 33.577880814,
+          "entity": 46,
+          "letter": "x",
+          "level": 0,
+          "mark": "H024-g1-shuffled/B/p3281.16",
+          "mark_age": 0.40964957999999996,
+          "raised": true,
+          "scene": 3328,
+          "scene_ns": 1415898467949185,
+          "seq": 3328,
+          "sv": 35.100967409000006,
+          "z": 62.567237854003906
+        },
+        "tested": true,
+        "tie": 0.10608346370958599,
+        "turn": 60,
+        "uncorrected": "check",
+        "updater_frontier": 3328,
+        "view": {
+          "age": 1.0344388690000024,
+          "code_support": {
+            "q": [
+              5,
+              7
+            ],
+            "x": [
+              1,
+              1
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [],
+          "letter": "x",
+          "level": 1,
+          "mark": "H024-g1-shuffled/B/p3139.16",
+          "raised": true,
+          "seq": 3254
+        },
+        "without_aged": 0.2857142857142857,
+        "without_peer_forecast": 0.8
+      },
+      {
+        "action": "u1",
+        "alternatives": {
+          "aged": "u1",
+          "local": "u1",
+          "other-letter": "u1",
+          "other-level": "u1",
+          "peer": "u1"
+        },
+        "basis": "full/0/_/x",
+        "body": [
+          "94d939e4dd5f21521fc6d1bde956fe03",
+          2,
+          2
+        ],
+        "candidates": [
+          "check",
+          "right",
+          "brace",
+          "q",
+          "u0",
+          "left",
+          "step-left",
+          "x",
+          "back",
+          "u1",
+          "power",
+          "forward",
+          "jump",
+          "step-right"
+        ],
+        "commit_ns": 1415898801028299,
+        "correction": null,
+        "cpu_elapsed_ns": 99779,
+        "depth": 0,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 98745,
+        "epoch": 3,
+        "fixture": false,
+        "forecast": 0.6666666666666666,
+        "id": "H024-g1-shuffled/B/d61",
+        "missed": 0,
+        "newest_only": 0.6666666666666666,
+        "organization": "adaptive",
+        "person": "H024-g1-shuffled/B",
+        "purpose": "test",
+        "question": {
+          "action": "u1",
+          "dose_range": [
+            71,
+            96
+          ],
+          "entry": "raised",
+          "horizon": 0.24,
+          "id": "H024-g1-shuffled/B/d21/Q2",
+          "origin": "H024-g1-shuffled/B/d21",
+          "origin_dose": 87,
+          "origin_frontier": 1148,
+          "prediction": 1,
+          "receiver": "signed-yaw-change"
+        },
+        "role": "B",
+        "sample": {
+          "ack": 3360,
+          "applied": true,
+          "ct": 33.901944455,
+          "entity": 46,
+          "letter": "x",
+          "level": 0,
+          "mark": "H024-g1-shuffled/B/p3353.16",
+          "mark_age": 0.1091090589999979,
+          "raised": true,
+          "scene": 3365,
+          "scene_ns": 1415898793465444,
+          "seq": 3365,
+          "sv": 35.425176059,
+          "z": 45.742279052734375
+        },
+        "tested": true,
+        "tie": 0.8841718344162992,
+        "turn": 61,
+        "uncorrected": "u1",
+        "updater_frontier": 3365,
+        "view": {
+          "age": 0.08756513200000171,
+          "code_support": {
+            "q": [
+              5,
+              7
+            ],
+            "x": [
+              1,
+              1
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [],
+          "letter": "x",
+          "level": 0,
+          "mark": "H024-g1-shuffled/B/p3281.16",
+          "raised": true,
+          "seq": 3291
+        },
+        "without_aged": 0.6666666666666666,
+        "without_peer_forecast": 0.3333333333333333
+      },
+      {
+        "action": "x",
+        "alternatives": {
+          "aged": "x",
+          "local": "power",
+          "other-letter": "x",
+          "other-level": "x",
+          "peer": "q"
+        },
+        "basis": "full/1/_/x",
+        "body": [
+          "94d939e4dd5f21521fc6d1bde956fe03",
+          2,
+          2
+        ],
+        "candidates": [
+          "forward",
+          "check",
+          "power",
+          "jump",
+          "brace",
+          "q",
+          "x",
+          "back",
+          "right",
+          "step-right",
+          "step-left",
+          "u0",
+          "left",
+          "u1"
+        ],
+        "commit_ns": 1415899768678660,
+        "correction": {
+          "at": 61,
+          "check": 60,
+          "failure": {
+            "forecast": 0.8,
+            "mark": "H024-g1-shuffled/B/p3139.16",
+            "observed": 0,
+            "seq": 3291,
+            "turn": 58
+          },
+          "frontier": 3365,
+          "measured": 0,
+          "preferred": "schema"
+        },
+        "cpu_elapsed_ns": 1023195,
+        "depth": 0,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 1018258,
+        "epoch": 3,
+        "fixture": false,
+        "forecast": 0.25,
+        "id": "H024-g1-shuffled/B/d64",
+        "missed": 0,
+        "newest_only": 0.25,
+        "organization": "adaptive",
+        "person": "H024-g1-shuffled/B",
+        "purpose": "compare",
+        "question": null,
+        "role": "B",
+        "sample": {
+          "ack": 3453,
+          "applied": true,
+          "ct": 34.867681788,
+          "entity": 46,
+          "letter": "x",
+          "level": 1,
+          "mark": "H024-g1-shuffled/B/p3461.16",
+          "mark_age": 0.10874162700000056,
+          "raised": true,
+          "scene": 3472,
+          "scene_ns": 1415899757572746,
+          "seq": 3472,
+          "sv": 36.390952165,
+          "z": 42.198673248291016
+        },
+        "tested": true,
+        "tie": 0.06783238462317998,
+        "turn": 64,
+        "uncorrected": "q",
+        "updater_frontier": 3472,
+        "view": {
+          "age": 0.43060625300000055,
+          "code_support": {
+            "q": [
+              5,
+              7
+            ],
+            "x": [
+              3,
+              1
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [],
+          "letter": "x",
+          "level": 1,
+          "mark": "H024-g1-shuffled/B/p3353.16",
+          "raised": false,
+          "seq": 3402
+        },
+        "without_aged": 0.25,
+        "without_peer_forecast": 0.8
+      }
+    ],
+    "loops": [],
+    "marks": {
+      "H024-g1-shuffled/B/p3139.16": "H024-founders/A/d333",
+      "H024-g1-shuffled/B/p3281.16": "H024-founders/A/d336",
+      "H024-g1-shuffled/B/p3353.16": "H024-founders/A/d304"
+    },
+    "models": [
+      {
+        "reply_code": {
+          "False": null,
+          "True": null
+        },
+        "reply_fit": false,
+        "role": "A",
+        "source_code": {},
+        "source_fit": false,
+        "train": 0,
+        "train_cells": {},
+        "train_sources": 0,
+        "training_cutoff": 0
+      },
+      {
+        "reply_code": {
+          "False": null,
+          "True": "q"
+        },
+        "reply_fit": false,
+        "role": "B",
+        "source_code": {},
+        "source_fit": false,
+        "train": 1,
+        "train_cells": {
+          "11": 1
+        },
+        "train_sources": 1,
+        "training_cutoff": 1415871006903301
+      }
+    ],
+    "native": [
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "67.8412552",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "66.0668488",
+        "epoch": "3",
+        "event": "tick",
+        "frame": "2053",
+        "holder": "-1",
+        "link": "0",
+        "ns": "1415898548330758",
+        "role": "-1",
+        "setting": "0",
+        "time": "35.204971313476562",
+        "value": "0"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "67.8360596",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "66.0668488",
+        "epoch": "3",
+        "event": "check",
+        "frame": "2053",
+        "holder": "-1",
+        "link": "0",
+        "ns": "1415898552313091",
+        "role": "1",
+        "setting": "0",
+        "time": "35.208976745605469",
+        "value": "0"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "67.8360596",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "66.0668488",
+        "epoch": "3",
+        "event": "expose",
+        "frame": "2053",
+        "holder": "-1",
+        "link": "46",
+        "ns": "1415898552361119",
+        "role": "1",
+        "setting": "0",
+        "time": "35.208976745605469",
+        "value": "0"
+      }
+    ],
+    "prints": [],
+    "returns": [
+      {
+        "ack": 3397,
+        "action": "u1",
+        "covered": true,
+        "ct": 33.94315415,
+        "delta": 15.0018310546875,
+        "dose": 84,
+        "end_ct": 34.201878101,
+        "end_ns": 1415899091838095,
+        "end_seq": 3400,
+        "end_sv": 35.725136775,
+        "exact": false,
+        "horizon": 0.24,
+        "id": "H024-g1-shuffled/B/d61",
+        "integrated_to": 35.595474104000004,
+        "outcome": 1,
+        "prediction": 1,
+        "purpose": "test",
+        "question": "H024-g1-shuffled/B/d21/Q2",
+        "raised": true,
+        "receiver": "signed-yaw-change",
+        "role": "B",
+        "start_ns": 1415898837924967,
+        "start_seq": 3369
+      }
+    ]
+  },
+  "H024-g2-shuffled": {
+    "channels": [
+      {
+        "arm": "live",
+        "available": true,
+        "body": 4,
+        "donor": null,
+        "echo": {
+          "byte": "q",
+          "ct": 22.132148828,
+          "id": "H024-g2-shuffled/A/p3423.30",
+          "ns": 1415995019072109,
+          "offset": 30,
+          "own": {
+            "ct": 22.12048809,
+            "entity": 44,
+            "level": 1,
+            "ns": 1415995008108567,
+            "packet": 1575,
+            "pos": [
+              -123.41853332519531,
+              -24.151262283325195,
+              24.03125
+            ],
+            "seq": 3422,
+            "sv": 23.44662628799999
+          },
+          "packet": "472534f806fbf4979242e0dd83d2aab75e383380d0c2877d62009288856513b8",
+          "person": "H024-g2-shuffled/A",
+          "role": "A",
+          "scope": [
+            "7f6cbb1a4079d36cae13c5b7d20fad36",
+            1,
+            4
+          ],
+          "seq": 3423,
+          "sv": 23.44662628799999
+        },
+        "id": "H024-g2-shuffled/A/d37",
+        "intended": "q",
+        "native": true,
+        "native_ns": 1415995006301789,
+        "ns": 1415995004389219,
+        "peer": {
+          "byte": "q",
+          "ct": 22.159294561,
+          "id": "H024-g2-shuffled/B/p2069.16",
+          "ns": 1415995048235208,
+          "offset": 16,
+          "own": {
+            "ct": 22.138879848,
+            "entity": 46,
+            "level": 1,
+            "ns": 1415995027288664,
+            "packet": 952,
+            "pos": [
+              87.17015075683594,
+              -1.2210721969604492,
+              24.03125
+            ],
+            "seq": 2068,
+            "sv": 23.456770429999988
+          },
+          "packet": "c374165c6e92c827b1ae635a0153ae1e2afd85e249d1011580b99b8775bd63b4",
+          "person": "H024-g2-shuffled/B",
+          "role": "B",
+          "scope": [
+            "7f6cbb1a4079d36cae13c5b7d20fad36",
+            2,
+            2
+          ],
+          "seq": 2069,
+          "sv": 23.456770429999988
+        },
+        "request": 37,
+        "role": "A",
+        "source": 1,
+        "target": 2,
+        "target_body": 2,
+        "transit": 1,
+        "wire": "q"
+      },
+      {
+        "arm": "other",
+        "available": true,
+        "body": 4,
+        "donor": {
+          "byte": "x",
+          "id": "H024-g2-shuffled/A/d17",
+          "receipt": "H024-g2-shuffled/B/p1000.16",
+          "transit": 1
+        },
+        "echo": {
+          "byte": "q",
+          "ct": 23.106105576,
+          "id": "H024-g2-shuffled/A/p3576.19",
+          "ns": 1415995994461066,
+          "offset": 19,
+          "own": {
+            "ct": 23.09435826,
+            "entity": 44,
+            "level": 1,
+            "ns": 1415995981239826,
+            "packet": 1650,
+            "pos": [
+              -123.41853332519531,
+              -24.151262283325195,
+              24.03125
+            ],
+            "seq": 3575,
+            "sv": 24.42052607799999
+          },
+          "packet": "eeadb8a51ce058089a960411722b86215126da2055e986b17de101cb0d42b0be",
+          "person": "H024-g2-shuffled/A",
+          "role": "A",
+          "scope": [
+            "7f6cbb1a4079d36cae13c5b7d20fad36",
+            1,
+            4
+          ],
+          "seq": 3576,
+          "sv": 24.42052607799999
+        },
+        "id": "H024-g2-shuffled/A/d38",
+        "intended": "q",
+        "native": true,
+        "native_ns": 1415995980120435,
+        "ns": 1415995968545492,
+        "peer": {
+          "byte": "x",
+          "ct": 23.128374197,
+          "id": "H024-g2-shuffled/B/p2166.16",
+          "ns": 1415996015935775,
+          "offset": 16,
+          "own": {
+            "ct": 23.107846204,
+            "entity": 46,
+            "level": 1,
+            "ns": 1415995995646359,
+            "packet": 997,
+            "pos": [
+              32.30912399291992,
+              -1.2210674285888672,
+              24.03125
+            ],
+            "seq": 2165,
+            "sv": 24.42597730499999
+          },
+          "packet": "720603a7b0a3950e88450faccbbcda8b299ecd5bdce749304a4f9a8285bf0b8e",
+          "person": "H024-g2-shuffled/B",
+          "role": "B",
+          "scope": [
+            "7f6cbb1a4079d36cae13c5b7d20fad36",
+            2,
+            2
+          ],
+          "seq": 2166,
+          "sv": 24.42597730499999
+        },
+        "request": 38,
+        "role": "A",
+        "source": 1,
+        "target": 2,
+        "target_body": 2,
+        "transit": 1,
+        "wire": "x"
+      }
+    ],
+    "choices": [
+      {
+        "action": "q",
+        "alternatives": {
+          "aged": "q",
+          "local": "jump",
+          "other-letter": "q",
+          "other-level": "x",
+          "peer": "x"
+        },
+        "basis": "full/1/_/x",
+        "body": [
+          "7f6cbb1a4079d36cae13c5b7d20fad36",
+          1,
+          4
+        ],
+        "candidates": [
+          "u0",
+          "back",
+          "jump",
+          "left",
+          "step-left",
+          "brace",
+          "right",
+          "step-right",
+          "check",
+          "x",
+          "forward",
+          "q",
+          "power",
+          "u1"
+        ],
+        "commit_ns": 1415994197264875,
+        "correction": null,
+        "cpu_elapsed_ns": 810317,
+        "depth": 0,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 805950,
+        "epoch": 2,
+        "fixture": false,
+        "forecast": 0.42857142857142855,
+        "id": "H024-g2-shuffled/A/d37",
+        "missed": 2,
+        "newest_only": 0.42857142857142855,
+        "organization": "behind",
+        "person": "H024-g2-shuffled/A",
+        "purpose": "compare",
+        "question": {
+          "action": "u0",
+          "dose_range": [
+            75,
+            96
+          ],
+          "entry": "raised",
+          "horizon": 0.24,
+          "id": "H024-g2-shuffled/A/d27/Q2",
+          "origin": "H024-g2-shuffled/A/d27",
+          "origin_dose": 91,
+          "origin_frontier": 2527,
+          "prediction": -1,
+          "receiver": "signed-yaw-change"
+        },
+        "role": "A",
+        "sample": {
+          "ack": 3273,
+          "applied": true,
+          "ct": 21.30219555,
+          "entity": 44,
+          "letter": "x",
+          "level": 1,
+          "mark": "H024-g2-shuffled/A/p2954.16",
+          "mark_age": 2.05346196,
+          "raised": false,
+          "scene": 3294,
+          "scene_ns": 1415994189823947,
+          "seq": 3294,
+          "sv": 22.62848258999999,
+          "z": 24.03125
+        },
+        "tested": true,
+        "tie": 0.12650292015793485,
+        "turn": 37,
+        "uncorrected": "q",
+        "updater_frontier": 3294,
+        "view": {
+          "age": 0.7676337599999989,
+          "code_support": {
+            "q": [
+              2,
+              1
+            ],
+            "x": [
+              4,
+              1
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [],
+          "letter": "x",
+          "level": 1,
+          "mark": "H024-g2-shuffled/A/p2954.16",
+          "raised": false,
+          "seq": 3083
+        },
+        "without_aged": 0.42857142857142855,
+        "without_peer_forecast": 0.5
+      },
+      {
+        "action": "q",
+        "alternatives": {
+          "aged": "q",
+          "local": "left",
+          "other-letter": "q",
+          "other-level": "x",
+          "peer": "q"
+        },
+        "basis": "full/1/_/x",
+        "body": [
+          "7f6cbb1a4079d36cae13c5b7d20fad36",
+          1,
+          4
+        ],
+        "candidates": [
+          "left",
+          "brace",
+          "u0",
+          "back",
+          "power",
+          "q",
+          "forward",
+          "check",
+          "right",
+          "x",
+          "u1",
+          "jump",
+          "step-left",
+          "step-right"
+        ],
+        "commit_ns": 1415995161048738,
+        "correction": null,
+        "cpu_elapsed_ns": 816380,
+        "depth": 0,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 812393,
+        "epoch": 2,
+        "fixture": false,
+        "forecast": 0.5,
+        "id": "H024-g2-shuffled/A/d38",
+        "missed": 2,
+        "newest_only": 0.5,
+        "organization": "behind",
+        "person": "H024-g2-shuffled/A",
+        "purpose": "compare",
+        "question": {
+          "action": "u0",
+          "dose_range": [
+            75,
+            96
+          ],
+          "entry": "raised",
+          "horizon": 0.24,
+          "id": "H024-g2-shuffled/A/d27/Q2",
+          "origin": "H024-g2-shuffled/A/d27",
+          "origin_dose": 91,
+          "origin_frontier": 2527,
+          "prediction": -1,
+          "receiver": "signed-yaw-change"
+        },
+        "role": "A",
+        "sample": {
+          "ack": 3424,
+          "applied": true,
+          "ct": 22.263058379,
+          "entity": 44,
+          "letter": "x",
+          "level": 1,
+          "mark": "H024-g2-shuffled/A/p3423.16",
+          "mark_age": 0.130909551000002,
+          "raised": false,
+          "scene": 3445,
+          "scene_ns": 1415995150985480,
+          "seq": 3445,
+          "sv": 23.58952689999999,
+          "z": 24.03125
+        },
+        "tested": true,
+        "tie": 0.024341335762462446,
+        "turn": 38,
+        "uncorrected": "q",
+        "updater_frontier": 3445,
+        "view": {
+          "age": 1.0923372120000003,
+          "code_support": {
+            "q": [
+              2,
+              1
+            ],
+            "x": [
+              4,
+              1
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [],
+          "letter": "x",
+          "level": 1,
+          "mark": "H024-g2-shuffled/A/p2954.16",
+          "raised": false,
+          "seq": 3142
+        },
+        "without_aged": 0.5,
+        "without_peer_forecast": 0.5454545454545454
+      },
+      {
+        "action": "forward",
+        "alternatives": {
+          "aged": "forward",
+          "local": "forward",
+          "other-letter": "forward",
+          "other-level": "forward",
+          "peer": "forward"
+        },
+        "basis": "full/1/_/x",
+        "body": [
+          "7f6cbb1a4079d36cae13c5b7d20fad36",
+          1,
+          4
+        ],
+        "candidates": [
+          "q",
+          "forward",
+          "check",
+          "x",
+          "u0",
+          "u1",
+          "step-right",
+          "step-left",
+          "back",
+          "right",
+          "left",
+          "jump",
+          "power",
+          "brace"
+        ],
+        "commit_ns": 1415996126070709,
+        "correction": null,
+        "cpu_elapsed_ns": 2846423,
+        "depth": 0,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 2841718,
+        "epoch": 2,
+        "fixture": false,
+        "forecast": 0.4444444444444444,
+        "id": "H024-g2-shuffled/A/d39",
+        "missed": 2,
+        "newest_only": 0.5454545454545454,
+        "organization": "behind",
+        "person": "H024-g2-shuffled/A",
+        "purpose": "prepare",
+        "question": {
+          "action": "u0",
+          "dose_range": [
+            75,
+            96
+          ],
+          "entry": "raised",
+          "horizon": 0.24,
+          "id": "H024-g2-shuffled/A/d27/Q2",
+          "origin": "H024-g2-shuffled/A/d27",
+          "origin_dose": 91,
+          "origin_frontier": 2527,
+          "prediction": -1,
+          "receiver": "signed-yaw-change"
+        },
+        "role": "A",
+        "sample": {
+          "ack": 3577,
+          "applied": true,
+          "ct": 23.224224093,
+          "entity": 44,
+          "letter": "x",
+          "level": 0,
+          "mark": "H024-g2-shuffled/A/p3423.16",
+          "mark_age": 1.0920752650000018,
+          "raised": false,
+          "scene": 3596,
+          "scene_ns": 1415996112233495,
+          "seq": 3596,
+          "sv": 24.55050399599999,
+          "z": 24.03125
+        },
+        "tested": true,
+        "tie": 0.916491351188119,
+        "turn": 39,
+        "uncorrected": "forward",
+        "updater_frontier": 3596,
+        "view": {
+          "age": 2.05346196,
+          "code_support": {
+            "q": [
+              2,
+              1
+            ],
+            "x": [
+              4,
+              1
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [],
+          "letter": "x",
+          "level": 1,
+          "mark": "H024-g2-shuffled/A/p2954.16",
+          "raised": false,
+          "seq": 3294
+        },
+        "without_aged": 0.4444444444444444,
+        "without_peer_forecast": 0.5
+      },
+      {
+        "action": "right",
+        "alternatives": {
+          "aged": "right",
+          "local": "right",
+          "other-letter": "right",
+          "other-level": "right",
+          "peer": "right"
+        },
+        "basis": "full/1/_/x",
+        "body": [
+          "7f6cbb1a4079d36cae13c5b7d20fad36",
+          1,
+          4
+        ],
+        "candidates": [
+          "x",
+          "back",
+          "u0",
+          "right",
+          "left",
+          "step-right",
+          "jump",
+          "u1",
+          "power",
+          "check",
+          "brace",
+          "forward",
+          "q",
+          "step-left"
+        ],
+        "commit_ns": 1415996444953975,
+        "correction": null,
+        "cpu_elapsed_ns": 814087,
+        "depth": 0,
+        "diagnostic": null,
+        "direct_reads": 1,
+        "elapsed_ns": 812812,
+        "epoch": 2,
+        "fixture": false,
+        "forecast": 0.4,
+        "id": "H024-g2-shuffled/A/d40",
+        "missed": 0,
+        "newest_only": 0.5454545454545454,
+        "organization": "behind",
+        "person": "H024-g2-shuffled/A",
+        "purpose": "prepare",
+        "question": {
+          "action": "u0",
+          "dose_range": [
+            75,
+            96
+          ],
+          "entry": "raised",
+          "horizon": 0.24,
+          "id": "H024-g2-shuffled/A/d27/Q2",
+          "origin": "H024-g2-shuffled/A/d27",
+          "origin_dose": 91,
+          "origin_frontier": 2527,
+          "prediction": -1,
+          "receiver": "signed-yaw-change"
+        },
+        "role": "A",
+        "sample": {
+          "ack": null,
+          "applied": false,
+          "ct": 23.547674632,
+          "entity": 44,
+          "letter": "x",
+          "level": 0,
+          "mark": "H024-g2-shuffled/A/p3423.16",
+          "mark_age": 1.4155258040000014,
+          "raised": false,
+          "scene": 3655,
+          "scene_ns": 1415996435668399,
+          "seq": 3655,
+          "sv": 24.87507828999999,
+          "z": 24.03125
+        },
+        "tested": true,
+        "tie": 0.9785957130997893,
+        "turn": 40,
+        "uncorrected": "right",
+        "updater_frontier": 3655,
+        "view": {
+          "age": 0.130909551000002,
+          "code_support": {
+            "q": [
+              2,
+              1
+            ],
+            "x": [
+              4,
+              1
+            ]
+          },
+          "common": null,
+          "earlier": null,
+          "earlier_seq": null,
+          "expected": null,
+          "history": [],
+          "letter": "x",
+          "level": 1,
+          "mark": "H024-g2-shuffled/A/p3423.16",
+          "raised": false,
+          "seq": 3445
+        },
+        "without_aged": 0.4,
+        "without_peer_forecast": 0.46153846153846156
+      }
+    ],
+    "loops": [],
+    "marks": {
+      "H024-g2-shuffled/A/p2954.16": "H024-g1-shuffled/B/d56",
+      "H024-g2-shuffled/A/p3371.16": "H024-g1-shuffled/B/d64",
+      "H024-g2-shuffled/A/p3423.16": "H024-g1-shuffled/B/d65"
+    },
+    "models": [
+      {
+        "reply_code": {
+          "False": null,
+          "True": null
+        },
+        "reply_fit": false,
+        "role": "A",
+        "source_code": {},
+        "source_fit": false,
+        "train": 2,
+        "train_cells": {
+          "00": 1,
+          "11": 1
+        },
+        "train_sources": 2,
+        "training_cutoff": 1416007491264564
+      },
+      {
+        "reply_code": {
+          "False": "x",
+          "True": null
+        },
+        "reply_fit": false,
+        "role": "B",
+        "source_code": {
+          "0": "x"
+        },
+        "source_fit": false,
+        "train": 3,
+        "train_cells": {
+          "00": 1,
+          "01": 1,
+          "11": 1
+        },
+        "train_sources": 3,
+        "training_cutoff": 1416013540249843
+      }
+    ],
+    "native": [
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "expose",
+        "frame": "1427",
+        "holder": "-1",
+        "link": "46",
+        "ns": "1415996561547296",
+        "role": "1",
+        "setting": "0",
+        "time": "25.015436172485352",
+        "value": "0"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "tick",
+        "frame": "1427",
+        "holder": "-1",
+        "link": "0",
+        "ns": "1415996561589044",
+        "role": "-1",
+        "setting": "0",
+        "time": "25.015436172485352",
+        "value": "0"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "route",
+        "frame": "1427",
+        "holder": "-1",
+        "link": "3",
+        "ns": "1415996577307994",
+        "role": "0",
+        "setting": "0",
+        "time": "25.031225204467773",
+        "value": "1"
+      },
+      {
+        "abody": "2",
+        "aground": "1",
+        "az": "24.03125",
+        "bbody": "1",
+        "bground": "1",
+        "bz": "24.03125",
+        "epoch": "2",
+        "event": "unpowered",
+        "frame": "1427",
+        "holder": "-1",
+        "link": "3",
+        "ns": "1415996577351659",
+        "role": "0",
+        "setting": "0",
+        "time": "25.031225204467773",
+        "value": "1"
+      }
+    ],
+    "prints": [
+      {
+        "byte": "x",
+        "ct": 21.807469084,
+        "id": "H024-g2-shuffled/A/p3371.16",
+        "ns": 1415994695762632,
+        "offset": 16,
+        "own": {
+          "ct": 21.79553462,
+          "entity": 44,
+          "level": 1,
+          "ns": 1415994684454470,
+          "packet": 1550,
+          "pos": [
+            -123.41853332519531,
+            -24.151262283325195,
+            24.03125
+          ],
+          "seq": 3370,
+          "sv": 23.12201622399999
+        },
+        "packet": "de4e7e0352c2d02a958037dc8760abe334a3f2e8637b099da14fd2fc3d49f54a",
+        "person": "H024-g2-shuffled/A",
+        "role": "A",
+        "scope": [
+          "7f6cbb1a4079d36cae13c5b7d20fad36",
+          1,
+          4
+        ],
+        "seq": 3371,
+        "sv": 23.12201622399999
+      },
+      {
+        "byte": "x",
+        "ct": 22.132148828,
+        "id": "H024-g2-shuffled/A/p3423.16",
+        "ns": 1415995019072109,
+        "offset": 16,
+        "own": {
+          "ct": 22.12048809,
+          "entity": 44,
+          "level": 1,
+          "ns": 1415995008108567,
+          "packet": 1575,
+          "pos": [
+            -123.41853332519531,
+            -24.151262283325195,
+            24.03125
+          ],
+          "seq": 3422,
+          "sv": 23.44662628799999
+        },
+        "packet": "472534f806fbf4979242e0dd83d2aab75e383380d0c2877d62009288856513b8",
+        "person": "H024-g2-shuffled/A",
+        "role": "A",
+        "scope": [
+          "7f6cbb1a4079d36cae13c5b7d20fad36",
+          1,
+          4
+        ],
+        "seq": 3423,
+        "sv": 23.44662628799999
+      }
+    ],
+    "returns": []
+  }
+}

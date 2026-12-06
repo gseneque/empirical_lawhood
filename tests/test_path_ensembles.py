@@ -159,6 +159,8 @@ def test_physical_reversal_precedes_causal_voltage_label():
         "matrix-orientation-response",
         "matrix-projected-memory",
         "marked-event-response",
+        "driven-rotor",
+        "driven-rotor-history",
     ],
 )
 def test_public_interruption_preserves_acquired_roots_and_decision(family):
@@ -174,12 +176,11 @@ def test_public_interruption_preserves_acquired_roots_and_decision(family):
     )
     area = (
         "measurement-and-response"
-        if family in ("thermal-rc", "marked-event-response")
+        if family in ("thermal-rc", "marked-event-response", "driven-rotor", "driven-rotor-history")
         else "emergent-structure"
     )
-    definition = (
-        root / "programmes" / "foundations" / area / "workflows" / family / "smoke.json"
-    )
+    directory, recipe = ("driven-rotor", "history-smoke.json") if family == "driven-rotor-history" else (family, "smoke.json")
+    definition = root / "programmes" / "foundations" / area / "workflows" / directory / recipe
     with tempfile.TemporaryDirectory(dir=external) as tmp:
         workspace = Path(tmp) / "experiment"
 
@@ -251,6 +252,9 @@ def test_public_interruption_preserves_acquired_roots_and_decision(family):
         assert any(".freeze." in k.parent.name for k in settled)
         assert any(".evaluate." in k.parent.name for k in settled)
         assert not any(".assess." in k.parent.name for k in settled)
+        if family.startswith("driven-rotor"):
+            partial = json.loads(subprocess.check_output(command("read", "--partial")))
+            assert partial["scientific_result"]["scientific_completion"] != "COMPLETED"
         subprocess.run(command("recover"), check=True, capture_output=True)
         report = json.loads(subprocess.check_output(command("read")))
         assert report["scientific_result"]["scientific_completion"] == "COMPLETED"

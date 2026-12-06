@@ -19,7 +19,7 @@ from typer.testing import CliRunner
 from empirical_lawhood.api.workflows import RetainedManifestInput, list_workflows, show_workflow
 from empirical_lawhood.cli.metadata import COMMAND_METADATA, invocation_contracts
 from empirical_lawhood.cli.workflows import workflow_app, workflow_details
-from scripts.generate_workflow_index import render_table
+from tools.generation.workflows import render_table
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -39,11 +39,38 @@ def test_catalogue_accounts_for_every_bundle_and_input():
     assert declared_programmes == expected
     assert "recursive-inquiry" in ids
     declared = {item.path: item for workflow in workflows for item in workflow.inputs}
-    source_selection = ROOT / "programmes/energy/fusion/workflows/fair-mast-source/fair-mast-level2.json"
-    files = sorted(p for p in (ROOT / "programmes").glob("*/*/workflows/**/*.json")
-                   if p != source_selection)
-    assert len(files) == len(declared)
-    assert set(declared) == {p.relative_to(ROOT).as_posix() for p in files}
+    # These source selection, historical verification and reel authoring operands
+    # have distinct commands outside campaign discovery. Account for their bytes.
+    from empirical_lawhood.domains.quake.reel import RECIPE, validate_recipe
+
+    quake = "programmes/interactive/quake/workflows/encounter/"
+    reference = quake + "post-encounter-reference.json"
+    reel = quake + "show-reel.example.json"
+    operational = {
+        reference: "el.quake.post-encounter.reference.v1", reel: RECIPE,
+        "programmes/energy/fusion/workflows/fair-mast-source/fair-mast-level2.json":
+            "empirical-lawhood/physical/mast-archive/fair-mast-public-selection",
+    }
+    files = {p.relative_to(ROOT).as_posix() for p in (ROOT / "programmes").glob("*/*/workflows/**/*.json")}
+    assert set(declared).isdisjoint(operational)
+    # These historical numerical programmes consume their own byte-bound
+    # configuration and runtime manifests before authoring an EL investigation.
+    from empirical_lawhood.api.archive_portfolio_v1 import LEGACY, PUBLIC
+    archive_lock = PUBLIC / "source-lock.json"
+    lock = json.loads(archive_lock.read_bytes())
+    historical_inputs = {archive_lock.relative_to(ROOT).as_posix()}
+    for logical, fingerprint in lock["files"].items():
+        relative = Path(logical)
+        if relative.is_relative_to(LEGACY) and relative.suffix == ".json":
+            path = PUBLIC / relative.relative_to(LEGACY)
+            assert sha256(path.read_bytes()).hexdigest() == fingerprint
+            historical_inputs.add(path.relative_to(ROOT).as_posix())
+    assert len(historical_inputs) == 11
+    assert files == set(declared) | set(operational) | historical_inputs
+    for path, schema in operational.items():
+        assert json.loads((ROOT / path).read_bytes())["schema"] == schema
+    assert sha256((ROOT / reference).read_bytes()).hexdigest() == "b019ca7f239e315ff6d6552d76f0bb1a9ef93be5dafff7773566b30585394ec4"
+    validate_recipe(json.loads((ROOT / reel).read_bytes()))
     for name, item in declared.items():
         raw = (ROOT / name).read_bytes()
         if isinstance(item, RetainedManifestInput):

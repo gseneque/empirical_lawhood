@@ -1,0 +1,316 @@
+[
+  {
+    "path": "articles/5_tree_ancestors.ipynb",
+    "bytes": 78579,
+    "sha256": "45191b7b6adfe749db32bcce6260214541250604e9abe55cac951f163a7975d9",
+    "urls": [
+      "https://gitlab.com/api/v4/projects/milo-lab-public%2Frubisco_is_slow/repository/files/5_tree_ancestors.ipynb/raw?ref=e1c9ed945864a0744e81b9cfdbfeb609ccf67907"
+    ]
+  },
+  {
+    "path": "articles/9pvb.json",
+    "bytes": 805,
+    "sha256": "c056d54d6ce0e80812f5c7763efbca5b3576abac966bb900010501af4e0b462d",
+    "urls": [
+      "https://www.ebi.ac.uk/pdbe/api/pdb/entry/summary/9pvb"
+    ]
+  },
+  {
+    "path": "articles/9pvc.json",
+    "bytes": 794,
+    "sha256": "c41864935a8f570a8906ecc1cd6c0e7865e5174ce016ada3c65a3ba807ed5892",
+    "urls": [
+      "https://www.ebi.ac.uk/pdbe/api/pdb/entry/summary/9pvc"
+    ]
+  },
+  {
+    "path": "articles/9pw5.json",
+    "bytes": 787,
+    "sha256": "2eb717553432cc0d97b9eb1f16e14ed45d82b0ef62d5c2d2a92237ec785b697d",
+    "urls": [
+      "https://www.ebi.ac.uk/pdbe/api/pdb/entry/summary/9pw5"
+    ]
+  },
+  {
+    "path": "articles/9pwp.json",
+    "bytes": 786,
+    "sha256": "0ecde2a6d55b1d4dd2a51ce49d951137818b054f7faeabe2579cc0072be463d3",
+    "urls": [
+      "https://www.ebi.ac.uk/pdbe/api/pdb/entry/summary/9pwp"
+    ]
+  },
+  {
+    "path": "articles/9q0r.json",
+    "bytes": 784,
+    "sha256": "1d03de270085027095862006a1ba4e8a832c95507ed9d4425a85cdd3cc763e4b",
+    "urls": [
+      "https://www.ebi.ac.uk/pdbe/api/pdb/entry/summary/9q0r"
+    ]
+  },
+  {
+    "path": "articles/PGM_clade_ancestral_tree.txt",
+    "bytes": 1323,
+    "sha256": "09fc4d81f01991d706c023a92262925c8597cbdb8af618f72fddd34e26c4229f",
+    "urls": [
+      "https://gitlab.com/api/v4/projects/milo-lab-public%2Frubisco_is_slow/repository/files/data%2FPGM_clade_ancestral_tree.txt/raw?ref=e1c9ed945864a0744e81b9cfdbfeb609ccf67907"
+    ]
+  },
+  {
+    "path": "articles/PMC12175532.1.xml",
+    "bytes": 264007,
+    "sha256": "76ed127a785625f5c27cd3059f1f9bc7fada2929bc924a3b213dd19535380927",
+    "urls": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC12175532.1/PMC12175532.1.xml"
+    ]
+  },
+  {
+    "path": "articles/PMC12663927.1.xml",
+    "bytes": 146072,
+    "sha256": "4dd5cf956e01829f82003babc1a7157eaca445f7ac1b4119b56b1e74eac85d65",
+    "urls": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC12663927.1/PMC12663927.1.xml"
+    ]
+  },
+  {
+    "path": "articles/PMC13738683.1.xml",
+    "bytes": 273007,
+    "sha256": "8442db9124c18ee98a88bed8585327d107699df1c66963f1614f4e56915fd29a",
+    "urls": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13738683.1/PMC13738683.1.xml"
+    ]
+  },
+  {
+    "path": "articles/Paraco_clade_ancestral_tree.txt",
+    "bytes": 666,
+    "sha256": "0fe5a1d227b54769a6828d62f51552b7053b944f40031f9f5edecf470974bc86",
+    "urls": [
+      "https://gitlab.com/api/v4/projects/milo-lab-public%2Frubisco_is_slow/repository/files/data%2FParaco_clade_ancestral_tree.txt/raw?ref=e1c9ed945864a0744e81b9cfdbfeb609ccf67907"
+    ]
+  },
+  {
+    "path": "articles/acisummary.R",
+    "bytes": 3327,
+    "sha256": "228195c0fa0d5f79b7554145f3b9a6e255e9c51f54c331e15dbde08d885f4a8e",
+    "urls": [
+      "https://raw.githubusercontent.com/cran/plantecowrap/master/R/acisummary.R"
+    ]
+  },
+  {
+    "path": "articles/bernacchi-2002.html",
+    "bytes": 182483,
+    "sha256": "d5441f7594221a51d0d0e757342c590dbd77921e828de067ae57898e99794b22",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC166710/"
+    ]
+  },
+  {
+    "path": "articles/fast_formII_clusters_expansion.csv",
+    "bytes": 84944,
+    "sha256": "d34b661234f6c67d8a534e447973e56ec8cd17c9f2164b04ace57aa57653b0ea",
+    "urls": [
+      "https://gitlab.com/api/v4/projects/milo-lab-public%2Frubisco_is_slow/repository/files/data%2Ffast_formII_clusters_expansion.csv/raw?ref=e1c9ed945864a0744e81b9cfdbfeb609ccf67907"
+    ]
+  },
+  {
+    "path": "articles/gunn-ncbi.html",
+    "bytes": 208890,
+    "sha256": "1f5df101fbef1b11ab710eb18a4cfaaa92202d758ba0a9c9640bca8bb1f939ec",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7568259/"
+    ]
+  },
+  {
+    "path": "articles/harrison-f3.jpg",
+    "bytes": 122469,
+    "sha256": "cdc77fa26176a88c26abd99be05188ec499a96a7fdb1ae717e667d600435d602",
+    "urls": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC12175532.1/aem.00604-25.f003.jpg"
+    ]
+  },
+  {
+    "path": "articles/mao-accepted.pdf",
+    "bytes": 15366379,
+    "sha256": "15f5666f04e2883601eb4be8edb894122b3a5d074e0cbe49ece9bacde37e7f03",
+    "urls": [
+      "https://lancaster.elsevierpure.com/ws/portalfiles/portal/446529402/NPH-MS-2026-55396.R1_Proof_hi.pdf"
+    ]
+  },
+  {
+    "path": "articles/mao.html",
+    "bytes": 55835,
+    "sha256": "c026c58499990a39e8a9c7cfed52c06e34759425acae951cc94b31224de267f5",
+    "urls": [
+      "https://www.research.ed.ac.uk/en/publications/heterologous-small-subunits-assemble-into-functional-hybrid-rubis/"
+    ]
+  },
+  {
+    "path": "articles/plantecophys_1.4-6.tar.gz",
+    "bytes": 327586,
+    "sha256": "cc00e2826b363ca4a3e3c0c62cabef70ae5975ab4965bc1bfa7b5b64d150c9e1",
+    "urls": [
+      "https://cran.r-project.org/src/contrib/plantecophys_1.4-6.tar.gz",
+      "https://cran.r-project.org/src/contrib/Archive/plantecophys/plantecophys_1.4-6.tar.gz"
+    ]
+  },
+  {
+    "path": "articles/sargent-thesis.pdf",
+    "bytes": 9996454,
+    "sha256": "54b0a866f5f1777084aef48ab9029fb59c63ec08053df06eca3008f8c528efb4",
+    "urls": [
+      "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/a7951445-20fe-4e6d-a008-5d0813332cce/content"
+    ]
+  },
+  {
+    "path": "articles/weiss-1974.pdf",
+    "bytes": 760548,
+    "sha256": "3690ade1231eca4f3a953ab6556206193c8c19334b7717cd02cc886d3c8d5e6b",
+    "urls": [
+      "https://frouingroup.ucsd.edu/EEZ_Argentina/1-s2.0-0304420374900152-main.pdf"
+    ]
+  },
+  {
+    "path": "articles/whitney2001.pdf",
+    "bytes": 511972,
+    "sha256": "dbed2b18e56fae9059b3547fe016a1c34a9aac1c9ad77c2e9f434c381a415068",
+    "urls": [
+      "https://ripe.illinois.edu/sites/ripe.illinois.edu/files/2018-06/Whitney_et_al-2001-The_Plant_Journal.pdf"
+    ]
+  },
+  {
+    "path": "optifit/DESCRIPTION",
+    "bytes": 491,
+    "sha256": "f6d54be1d3973fdcf95155db50946f058302d834f7fe5249c7a9fffe0b8cf616",
+    "urls": [
+      "https://raw.githubusercontent.com/jsamthor/OptiFitACi/27c34136f82350f70d6ecd18af3841b0052cf737/DESCRIPTION"
+    ]
+  },
+  {
+    "path": "optifit/OptiFitACi_test_kinetics_out_3group.csv",
+    "bytes": 5607,
+    "sha256": "4b6322fe12803dc52cb3d0dea31e7afc206129a185a8a79ed46c483c2423fa1a",
+    "urls": [
+      "https://raw.githubusercontent.com/jsamthor/OptiFitACi/27c34136f82350f70d6ecd18af3841b0052cf737/SupplementalFiles/OptiFitACi_test_kinetics_out_3group.csv"
+    ]
+  },
+  {
+    "path": "optifit/TestCotton_3group.csv",
+    "bytes": 21546,
+    "sha256": "1d7d75e1cfd8cc15e8d10f99f2b4644ce871519b08f3f96196d863de5dd1a6ca",
+    "urls": [
+      "https://raw.githubusercontent.com/jsamthor/OptiFitACi/27c34136f82350f70d6ecd18af3841b0052cf737/SupplementalFiles/TestCotton_3group.csv"
+    ]
+  },
+  {
+    "path": "optifit/Using_OptiFitACi_3group.R",
+    "bytes": 12928,
+    "sha256": "8e18d7c11bc5e02bb56b54248f6eb94d614f6f1b31b6d29271033b41c91933d1",
+    "urls": [
+      "https://raw.githubusercontent.com/jsamthor/OptiFitACi/27c34136f82350f70d6ecd18af3841b0052cf737/SupplementalFiles/Using_OptiFitACi_3group.R"
+    ]
+  },
+  {
+    "path": "optifit/fitacis4.R",
+    "bytes": 14011,
+    "sha256": "0893c5226aa0480b0f7b0de9e5b38e5d2f20b538a7133d71fb5816a8f6de9c7f",
+    "urls": [
+      "https://raw.githubusercontent.com/jsamthor/OptiFitACi/27c34136f82350f70d6ecd18af3841b0052cf737/R/fitacis4.R"
+    ]
+  },
+  {
+    "path": "public-cache/data/all_rbc_with_anc_al.aln",
+    "bytes": 45028489,
+    "sha256": "db18e9c670a768eef402ef6e38733e3c7daaaf8c7acf3aa1f8fa8c8675a06f3c",
+    "urls": [
+      "https://gitlab.com/api/v4/projects/milo-lab-public%2Frubisco_is_slow/repository/files/data%2Fall_rbc_with_anc_al.aln/raw?ref=e1c9ed945864a0744e81b9cfdbfeb609ccf67907"
+    ]
+  },
+  {
+    "path": "public-cache/data/rubisco_library.csv",
+    "bytes": 1247426,
+    "sha256": "5e3116dbf5aa4cdc77b01b326e291170692eac1032c9dc8e8db8e1e69690acdf",
+    "urls": [
+      "https://gitlab.com/api/v4/projects/milo-lab-public%2Frubisco_is_slow/repository/files/data%2Frubisco_library.csv/raw?ref=e1c9ed945864a0744e81b9cfdbfeb609ccf67907"
+    ]
+  },
+  {
+    "path": "public-cache/rbcmodel.csv",
+    "bytes": 276894,
+    "sha256": "df2a55d8f527c6837eacf7cdb2085284eae0d5d8ecd1d53a40617999e79e791e",
+    "urls": [
+      "https://raw.githubusercontent.com/keharr/rbcmodel/2e3f591d5e5e1429c07d02b628dc8526c01a9f73/inst/extdata/Rubisco_kinetics_25C.csv"
+    ]
+  },
+  {
+    "path": "public-cache/rbcmodel_1.0.1.tar.gz",
+    "bytes": 515090,
+    "sha256": "25f0eb4d54c961ff9078b928e14fa262b22ff3d0c9f1a0ce823a2024bbf4ffcd",
+    "urls": [
+      "https://cran.r-project.org/src/contrib/rbcmodel_1.0.1.tar.gz",
+      "https://cran.r-project.org/src/contrib/Archive/rbcmodel/rbcmodel_1.0.1.tar.gz"
+    ]
+  },
+  {
+    "path": "public-cache/tsai-table.xml",
+    "bytes": 32149,
+    "sha256": "9a391a3e4693a3172fe6d9daaad7d8ca2591a8d4f3ddafb1dd10fca7a8a74fe7",
+    "urls": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC12048540.1/PMC12048540.1.xml"
+    ]
+  },
+  {
+    "path": "supplements/NPH-252-1799-s001.xlsx",
+    "bytes": 552962,
+    "sha256": "b5948d5aeffb5d67841d273c1d6e180800def396ace1c0a9fd7126977e8d3f41",
+    "urls": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13738683.1/NPH-252-1799-s001.xlsx"
+    ]
+  },
+  {
+    "path": "supplements/NPH-252-1799-s003.xlsx",
+    "bytes": 583910,
+    "sha256": "d9f7d184b952bc510340fc6ccd3f30461f7ee5458571b1617cfa02adff9bf630",
+    "urls": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC13738683.1/NPH-252-1799-s003.xlsx"
+    ]
+  },
+  {
+    "path": "supplements/aem.00604-25-s0001.docx",
+    "bytes": 5515324,
+    "sha256": "806db42a11c7f9e0e272004f22b01796b91b9241691532bcdfa29e2da1c77b26",
+    "urls": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC12175532.1/aem.00604-25-s0001.docx"
+    ]
+  },
+  {
+    "path": "supplements/pnas.2501433122.sd01.xlsx",
+    "bytes": 35187,
+    "sha256": "04aca253019a665823f7696845f79af479d82d670b548b59b718d06729ecc003",
+    "urls": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC12663927.1/pnas.2501433122.sd01.xlsx"
+    ]
+  },
+  {
+    "path": "supplements/pnas.2501433122.sd02.xlsx",
+    "bytes": 28212,
+    "sha256": "c41fbc1716b82372b77924a606d87aa38e677aa58240c1877899e6b8aca731b7",
+    "urls": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC12663927.1/pnas.2501433122.sd02.xlsx"
+    ]
+  },
+  {
+    "path": "supplements/pnas.2501433122.sd03.xlsx",
+    "bytes": 110365,
+    "sha256": "6c78f62f0fb732883907b79676184d9c53744e0425983662563852cf088f20be",
+    "urls": [
+      "https://pmc-oa-opendata.s3.amazonaws.com/PMC12663927.1/pnas.2501433122.sd03.xlsx"
+    ]
+  },
+  {
+    "path": "supplements/rubisco_library_uncorrected.csv",
+    "bytes": 1226173,
+    "sha256": "73a54e84feab3a96a24c9dc7fbb9d7c072b8863bc95924eaf57ac10a3265103c",
+    "urls": [
+      "https://gitlab.com/api/v4/projects/milo-lab-public%2Frubisco_is_slow/repository/files/data%2Frubisco_library_uncorrected.csv/raw?ref=e1c9ed945864a0744e81b9cfdbfeb609ccf67907"
+    ]
+  }
+]

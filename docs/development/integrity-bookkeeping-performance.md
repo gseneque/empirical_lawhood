@@ -294,7 +294,7 @@ on the selected host; use the outer handoff's prioritized in-repository checklis
 
 ## Reproduce publication and reader-lifetime measurements
 
-Run `scripts/benchmark_publication_memory.py --repo CHECKOUT --label LABEL
+Run `python scripts/maintain.py benchmark publication-memory --repo CHECKOUT --label LABEL
 --readers 64 --output RESULT.json` with the same locked interpreter against each
 checkout. The default publication scenarios use 16, 64 and 256 canonical software
 records, three repetitions and fresh output directories. Timings include the

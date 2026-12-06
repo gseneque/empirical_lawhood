@@ -14,7 +14,7 @@ import zipfile
 import pytest
 import yaml
 
-from scripts import build_source_metadata as owner
+from tools.release import source_metadata as owner
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -54,8 +54,8 @@ def build_case(tmp_path):
         "src/empirical_lawhood/execution/local/bounded_process.py",
     ):
         payloads[relative] = (ROOT / relative).read_bytes()
-    for name in ("build_source_metadata.py", "hatch_metadata.py"):
-        payloads["scripts/" + name] = (ROOT / "scripts" / name).read_bytes()
+    for name in ("tools/release/source_metadata.py", "tools/release/metadata_hook.py"):
+        payloads[name] = (ROOT / name).read_bytes()
     for name, raw in payloads.items():
         write(root / name, raw)
     git(root, "init", "--template=")
@@ -103,7 +103,7 @@ def test_source_distribution_rebuild_retains_identical_metadata_without_git(buil
 
 
 def test_documentation_hook_retains_the_exact_commit_through_git_free_sdist(build_case, tmp_path, monkeypatch):
-    from scripts.hatch_metadata import CustomMetadataHook
+    from tools.release.metadata_hook import CustomMetadataHook
 
     raw = owner.build_source_metadata(build_case.root)
     commit = json.loads(raw)["implementation_commit"]
@@ -123,7 +123,7 @@ def test_documentation_hook_retains_the_exact_commit_through_git_free_sdist(buil
 @pytest.mark.parametrize("artifact", ("wheel", "sdist"))
 @pytest.mark.parametrize("defect", (None, "main", "wrong-commit", "missing", "duplicate", "oversized"))
 def test_artifact_gate_checks_actual_documentation_metadata(tmp_path, artifact, defect):
-    from scripts.release_check import verify_artifact_documentation
+    from tools.release.committed import verify_artifact_documentation
 
     commit = "e" * 40
     url = f"{owner.PROJECT_REPOSITORY}/blob/{commit}/README.md"
@@ -172,7 +172,7 @@ def test_execution_and_build_inputs_must_match_the_committed_identity(build_case
         owner.build_source_metadata(selected)
 
 
-@pytest.mark.parametrize("name", ("src/empirical_lawhood/untracked.py", "src/empirical_lawhood/package_data/new.txt", "scripts/untracked.py"))
+@pytest.mark.parametrize("name", ("src/empirical_lawhood/untracked.py", "src/empirical_lawhood/package_data/new.txt", "scripts/untracked.py", "tools/untracked.py", "examples/untracked.py"))
 @pytest.mark.parametrize("route", ("checkout", "sdist"))
 def test_complete_source_census_refuses_extra_executable_and_package_resources(build_case, tmp_path, name, route):
     case = build_case

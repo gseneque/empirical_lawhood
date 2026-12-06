@@ -50,6 +50,7 @@ def finite_interval_corpus(
     source_artifacts: tuple[ArtifactIdentity, ...],
     evidence: tuple[EvidenceLink, ...],
     prediction_unavailable_reason: str,
+    calibration_level: D = D(".90"),
 ) -> FiniteCertificateAdmissionReceiptCorpus:
     if (
         len({c.unit for c in coordinates}) != 1
@@ -83,7 +84,7 @@ def finite_interval_corpus(
         (word_id,),
         coordinates,
         cell.qualification_view_ids,
-        D(".90"),
+        calibration_level,
         calibration_artifact,
     )
     box = FiniteTargetBox(f"{plan.plan_id}.box", target_intervals)

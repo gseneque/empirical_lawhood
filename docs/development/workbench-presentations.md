@@ -56,7 +56,7 @@ Static declarations must not inspect prerequisites or open records.
 Regenerate the extension aggregate, executable aggregate and CLI reference in their required order:
 
 ```sh
-uv run --no-sync python scripts/generate_extension_projections.py --json
+uv run --no-sync python scripts/maintain.py generate projections --json
 ```
 
 The existing closed descriptor discovery generates

@@ -1,0 +1,547 @@
+group,phase,id,formula,arm,split,before_repair,after,reference,requested,witness,fine_K,aux,terminal
+00230f3d326209c248c6c7be,agm002254632,a57af774f462eb3a5a11a118,B2Ni2Nb,epsilon-tail,evaluation,True,True,True,False,null,39.822,2,1
+00230f3d326209c248c6c7be,agm002924088,00230f3d326209c248c6c7be,H2Nb2Os,epsilon-tail,evaluation,True,True,True,False,null,13.964,2,1
+00230f3d326209c248c6c7be,agm002925590,5ed6143c6826be6ccc1cdfa4,H2PCr2,epsilon-tail,evaluation,True,True,True,False,null,11.794,2,1
+00230f3d326209c248c6c7be,agm002925880,9284c56b4d44f3cd159b76ee,H2Nb2Ru,epsilon-tail,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm003407419,932fe28480f38aa4a6886203,C2Cr2La,epsilon-tail,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm002254632,a57af774f462eb3a5a11a118,B2Ni2Nb,field,evaluation,True,True,True,False,null,39.822,2,1
+00230f3d326209c248c6c7be,agm002924088,00230f3d326209c248c6c7be,H2Nb2Os,field,evaluation,True,True,True,False,null,13.964,2,1
+00230f3d326209c248c6c7be,agm002925590,5ed6143c6826be6ccc1cdfa4,H2PCr2,field,evaluation,True,True,True,False,null,11.794,2,1
+00230f3d326209c248c6c7be,agm002925880,9284c56b4d44f3cd159b76ee,H2Nb2Ru,field,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm003407419,932fe28480f38aa4a6886203,C2Cr2La,field,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm002254632,a57af774f462eb3a5a11a118,B2Ni2Nb,field-repair,evaluation,True,True,True,False,null,39.822,2,1
+00230f3d326209c248c6c7be,agm002924088,00230f3d326209c248c6c7be,H2Nb2Os,field-repair,evaluation,True,True,True,False,null,13.964,2,1
+00230f3d326209c248c6c7be,agm002925590,5ed6143c6826be6ccc1cdfa4,H2PCr2,field-repair,evaluation,True,True,True,False,null,11.794,2,1
+00230f3d326209c248c6c7be,agm002925880,9284c56b4d44f3cd159b76ee,H2Nb2Ru,field-repair,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm003407419,932fe28480f38aa4a6886203,C2Cr2La,field-repair,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm002254632,a57af774f462eb3a5a11a118,B2Ni2Nb,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",39.822,3,1
+00230f3d326209c248c6c7be,agm002924088,00230f3d326209c248c6c7be,H2Nb2Os,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",13.964,3,1
+00230f3d326209c248c6c7be,agm002925590,5ed6143c6826be6ccc1cdfa4,H2PCr2,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",11.794,3,1
+00230f3d326209c248c6c7be,agm002925880,9284c56b4d44f3cd159b76ee,H2Nb2Ru,fixed-repair,evaluation,,,,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",14.765,3,1
+00230f3d326209c248c6c7be,agm003407419,932fe28480f38aa4a6886203,C2Cr2La,fixed-repair,evaluation,,,,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",12.931,3,1
+00230f3d326209c248c6c7be,agm002254632,a57af774f462eb3a5a11a118,B2Ni2Nb,greedy,evaluation,True,True,True,False,null,39.822,2,1
+00230f3d326209c248c6c7be,agm002924088,00230f3d326209c248c6c7be,H2Nb2Os,greedy,evaluation,True,True,True,False,null,13.964,2,1
+00230f3d326209c248c6c7be,agm002925590,5ed6143c6826be6ccc1cdfa4,H2PCr2,greedy,evaluation,True,True,True,False,null,11.794,2,1
+00230f3d326209c248c6c7be,agm002925880,9284c56b4d44f3cd159b76ee,H2Nb2Ru,greedy,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm003407419,932fe28480f38aa4a6886203,C2Cr2La,greedy,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm002254632,a57af774f462eb3a5a11a118,B2Ni2Nb,lookahead,evaluation,True,True,True,False,null,39.822,2,1
+00230f3d326209c248c6c7be,agm002924088,00230f3d326209c248c6c7be,H2Nb2Os,lookahead,evaluation,True,True,True,False,null,13.964,2,1
+00230f3d326209c248c6c7be,agm002925590,5ed6143c6826be6ccc1cdfa4,H2PCr2,lookahead,evaluation,True,True,True,False,null,11.794,2,1
+00230f3d326209c248c6c7be,agm002925880,9284c56b4d44f3cd159b76ee,H2Nb2Ru,lookahead,evaluation,,,,False,null,14.765,2,1
+00230f3d326209c248c6c7be,agm003407419,932fe28480f38aa4a6886203,C2Cr2La,lookahead,evaluation,,,,False,null,12.931,2,1
+00230f3d326209c248c6c7be,agm002254632,a57af774f462eb3a5a11a118,B2Ni2Nb,maximin,evaluation,True,True,True,False,null,39.822,2,1
+00230f3d326209c248c6c7be,agm002924088,00230f3d326209c248c6c7be,H2Nb2Os,maximin,evaluation,True,True,True,False,null,13.964,2,1
+00230f3d326209c248c6c7be,agm002925590,5ed6143c6826be6ccc1cdfa4,H2PCr2,maximin,evaluation,True,True,True,False,null,11.794,2,1
+00230f3d326209c248c6c7be,agm002925880,9284c56b4d44f3cd159b76ee,H2Nb2Ru,maximin,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm003407419,932fe28480f38aa4a6886203,C2Cr2La,maximin,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm002254632,a57af774f462eb3a5a11a118,B2Ni2Nb,mf-ens,evaluation,True,True,True,False,null,39.822,2,1
+00230f3d326209c248c6c7be,agm002924088,00230f3d326209c248c6c7be,H2Nb2Os,mf-ens,evaluation,True,True,True,False,null,13.964,2,1
+00230f3d326209c248c6c7be,agm002925590,5ed6143c6826be6ccc1cdfa4,H2PCr2,mf-ens,evaluation,True,True,True,False,null,11.794,2,1
+00230f3d326209c248c6c7be,agm002925880,9284c56b4d44f3cd159b76ee,H2Nb2Ru,mf-ens,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm003407419,932fe28480f38aa4a6886203,C2Cr2La,mf-ens,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm002254632,a57af774f462eb3a5a11a118,B2Ni2Nb,one-level,evaluation,True,True,True,False,null,39.822,2,1
+00230f3d326209c248c6c7be,agm002924088,00230f3d326209c248c6c7be,H2Nb2Os,one-level,evaluation,True,True,True,False,null,13.964,2,1
+00230f3d326209c248c6c7be,agm002925590,5ed6143c6826be6ccc1cdfa4,H2PCr2,one-level,evaluation,True,True,True,False,null,11.794,2,1
+00230f3d326209c248c6c7be,agm002925880,9284c56b4d44f3cd159b76ee,H2Nb2Ru,one-level,evaluation,,,,False,null,14.765,2,1
+00230f3d326209c248c6c7be,agm003407419,932fe28480f38aa4a6886203,C2Cr2La,one-level,evaluation,,,,False,null,12.931,2,1
+00230f3d326209c248c6c7be,agm002254632,a57af774f462eb3a5a11a118,B2Ni2Nb,random,evaluation,True,True,True,False,null,39.822,2,1
+00230f3d326209c248c6c7be,agm002924088,00230f3d326209c248c6c7be,H2Nb2Os,random,evaluation,True,True,True,False,null,13.964,2,1
+00230f3d326209c248c6c7be,agm002925590,5ed6143c6826be6ccc1cdfa4,H2PCr2,random,evaluation,True,True,True,False,null,11.794,2,1
+00230f3d326209c248c6c7be,agm002925880,9284c56b4d44f3cd159b76ee,H2Nb2Ru,random,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm003407419,932fe28480f38aa4a6886203,C2Cr2La,random,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm002254632,a57af774f462eb3a5a11a118,B2Ni2Nb,recursive,evaluation,True,True,True,False,null,39.822,2,1
+00230f3d326209c248c6c7be,agm002924088,00230f3d326209c248c6c7be,H2Nb2Os,recursive,evaluation,True,True,True,False,null,13.964,2,1
+00230f3d326209c248c6c7be,agm002925590,5ed6143c6826be6ccc1cdfa4,H2PCr2,recursive,evaluation,True,True,True,False,null,11.794,2,1
+00230f3d326209c248c6c7be,agm002925880,9284c56b4d44f3cd159b76ee,H2Nb2Ru,recursive,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm003407419,932fe28480f38aa4a6886203,C2Cr2La,recursive,evaluation,,,,False,null,,1,0
+00230f3d326209c248c6c7be,agm002254632,a57af774f462eb3a5a11a118,B2Ni2Nb,repair-masked,evaluation,True,True,True,False,null,39.822,2,1
+00230f3d326209c248c6c7be,agm002924088,00230f3d326209c248c6c7be,H2Nb2Os,repair-masked,evaluation,True,True,True,False,null,13.964,2,1
+00230f3d326209c248c6c7be,agm002925590,5ed6143c6826be6ccc1cdfa4,H2PCr2,repair-masked,evaluation,True,True,True,False,null,11.794,2,1
+00230f3d326209c248c6c7be,agm002925880,9284c56b4d44f3cd159b76ee,H2Nb2Ru,repair-masked,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm003407419,932fe28480f38aa4a6886203,C2Cr2La,repair-masked,evaluation,,,,False,null,,1,0
+00230f3d326209c248c6c7be,agm002254632,a57af774f462eb3a5a11a118,B2Ni2Nb,script,evaluation,True,True,True,False,null,39.822,2,1
+00230f3d326209c248c6c7be,agm002924088,00230f3d326209c248c6c7be,H2Nb2Os,script,evaluation,True,True,True,False,null,13.964,2,1
+00230f3d326209c248c6c7be,agm002925590,5ed6143c6826be6ccc1cdfa4,H2PCr2,script,evaluation,True,True,True,False,null,11.794,2,1
+00230f3d326209c248c6c7be,agm002925880,9284c56b4d44f3cd159b76ee,H2Nb2Ru,script,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm003407419,932fe28480f38aa4a6886203,C2Cr2La,script,evaluation,,,,False,null,,1,0
+00230f3d326209c248c6c7be,agm002254632,a57af774f462eb3a5a11a118,B2Ni2Nb,ucb,evaluation,True,True,True,False,null,39.822,2,1
+00230f3d326209c248c6c7be,agm002924088,00230f3d326209c248c6c7be,H2Nb2Os,ucb,evaluation,True,True,True,False,null,13.964,2,1
+00230f3d326209c248c6c7be,agm002925590,5ed6143c6826be6ccc1cdfa4,H2PCr2,ucb,evaluation,True,True,True,False,null,11.794,2,1
+00230f3d326209c248c6c7be,agm002925880,9284c56b4d44f3cd159b76ee,H2Nb2Ru,ucb,evaluation,,,,False,null,,2,0
+00230f3d326209c248c6c7be,agm003407419,932fe28480f38aa4a6886203,C2Cr2La,ucb,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001177717,1bf44e753f7209ff1cf0391a,ZrHfRe4,epsilon-tail,evaluation,True,True,True,False,null,15.587,2,1
+0904724da945e8b6aaf18370,agm001177738,79238ddd0064fb622ad1d575,ZrLuRe4,epsilon-tail,evaluation,True,True,True,False,null,11.953,2,1
+0904724da945e8b6aaf18370,agm001177853,de38da7eed742c203ffe78b5,ZrTc4Lu,epsilon-tail,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001186644,a10f92b46db2ca5b65f7947f,V4NbHf,epsilon-tail,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001186798,7e98d9fe03f5ce555f845a7e,V4ZrNb,epsilon-tail,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001186810,73a0578310a3be2ca29b318e,V4ZrTa,epsilon-tail,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm003195946,26a30f48f498972dfc6e2850,Mn4MoTa,epsilon-tail,evaluation,True,True,True,False,null,17.300,2,1
+0904724da945e8b6aaf18370,agm003199441,117570cedf2211ac41c6c7a5,Be4TaIr,epsilon-tail,evaluation,True,True,True,False,null,11.936,2,1
+0904724da945e8b6aaf18370,agm003199670,cf20816e4a607c2f4d0183c5,Cr4TaOs,epsilon-tail,evaluation,True,True,True,False,null,23.586,2,1
+0904724da945e8b6aaf18370,agm003199927,4849d2458ee7f25eb5374666,Mn4RuTa,epsilon-tail,evaluation,True,True,True,False,null,11.901,2,1
+0904724da945e8b6aaf18370,agm003202351,0904724da945e8b6aaf18370,Be4ZrIr,epsilon-tail,evaluation,,,True,False,null,,0,0
+0904724da945e8b6aaf18370,agm003202415,ae3bfbd2d7cd9724710e0c8c,Zn4YRh,epsilon-tail,evaluation,,,,False,null,,0,0
+0904724da945e8b6aaf18370,agm001177717,1bf44e753f7209ff1cf0391a,ZrHfRe4,field,evaluation,True,True,True,False,null,15.587,2,1
+0904724da945e8b6aaf18370,agm001177738,79238ddd0064fb622ad1d575,ZrLuRe4,field,evaluation,True,True,True,False,null,11.953,2,1
+0904724da945e8b6aaf18370,agm001177853,de38da7eed742c203ffe78b5,ZrTc4Lu,field,evaluation,,,,False,null,,0,0
+0904724da945e8b6aaf18370,agm001186644,a10f92b46db2ca5b65f7947f,V4NbHf,field,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001186798,7e98d9fe03f5ce555f845a7e,V4ZrNb,field,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001186810,73a0578310a3be2ca29b318e,V4ZrTa,field,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm003195946,26a30f48f498972dfc6e2850,Mn4MoTa,field,evaluation,True,True,True,False,null,17.300,2,1
+0904724da945e8b6aaf18370,agm003199441,117570cedf2211ac41c6c7a5,Be4TaIr,field,evaluation,True,True,True,False,null,11.936,2,1
+0904724da945e8b6aaf18370,agm003199670,cf20816e4a607c2f4d0183c5,Cr4TaOs,field,evaluation,,,True,False,null,,0,0
+0904724da945e8b6aaf18370,agm003199927,4849d2458ee7f25eb5374666,Mn4RuTa,field,evaluation,True,True,True,False,null,11.901,2,1
+0904724da945e8b6aaf18370,agm003202351,0904724da945e8b6aaf18370,Be4ZrIr,field,evaluation,True,True,True,False,null,14.238,2,1
+0904724da945e8b6aaf18370,agm003202415,ae3bfbd2d7cd9724710e0c8c,Zn4YRh,field,evaluation,,,,False,null,,2,1
+0904724da945e8b6aaf18370,agm001177717,1bf44e753f7209ff1cf0391a,ZrHfRe4,field-repair,evaluation,True,True,True,False,null,15.587,2,1
+0904724da945e8b6aaf18370,agm001177738,79238ddd0064fb622ad1d575,ZrLuRe4,field-repair,evaluation,True,True,True,False,null,11.953,2,1
+0904724da945e8b6aaf18370,agm001177853,de38da7eed742c203ffe78b5,ZrTc4Lu,field-repair,evaluation,,,,False,null,,0,0
+0904724da945e8b6aaf18370,agm001186644,a10f92b46db2ca5b65f7947f,V4NbHf,field-repair,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001186798,7e98d9fe03f5ce555f845a7e,V4ZrNb,field-repair,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001186810,73a0578310a3be2ca29b318e,V4ZrTa,field-repair,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm003195946,26a30f48f498972dfc6e2850,Mn4MoTa,field-repair,evaluation,True,True,True,False,null,17.300,2,1
+0904724da945e8b6aaf18370,agm003199441,117570cedf2211ac41c6c7a5,Be4TaIr,field-repair,evaluation,True,True,True,False,null,11.936,2,1
+0904724da945e8b6aaf18370,agm003199670,cf20816e4a607c2f4d0183c5,Cr4TaOs,field-repair,evaluation,,,True,False,null,,0,0
+0904724da945e8b6aaf18370,agm003199927,4849d2458ee7f25eb5374666,Mn4RuTa,field-repair,evaluation,True,True,True,False,null,11.901,2,1
+0904724da945e8b6aaf18370,agm003202351,0904724da945e8b6aaf18370,Be4ZrIr,field-repair,evaluation,True,True,True,False,null,14.238,2,1
+0904724da945e8b6aaf18370,agm003202415,ae3bfbd2d7cd9724710e0c8c,Zn4YRh,field-repair,evaluation,,,,False,null,,2,1
+0904724da945e8b6aaf18370,agm001177717,1bf44e753f7209ff1cf0391a,ZrHfRe4,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",15.587,3,1
+0904724da945e8b6aaf18370,agm001177738,79238ddd0064fb622ad1d575,ZrLuRe4,fixed-repair,evaluation,,,True,False,null,,0,0
+0904724da945e8b6aaf18370,agm001177853,de38da7eed742c203ffe78b5,ZrTc4Lu,fixed-repair,evaluation,,,,False,null,,0,0
+0904724da945e8b6aaf18370,agm001186644,a10f92b46db2ca5b65f7947f,V4NbHf,fixed-repair,evaluation,,,,False,null,,0,0
+0904724da945e8b6aaf18370,agm001186798,7e98d9fe03f5ce555f845a7e,V4ZrNb,fixed-repair,evaluation,,,,False,null,,0,0
+0904724da945e8b6aaf18370,agm001186810,73a0578310a3be2ca29b318e,V4ZrTa,fixed-repair,evaluation,,,,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",14.457,3,1
+0904724da945e8b6aaf18370,agm003195946,26a30f48f498972dfc6e2850,Mn4MoTa,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",17.300,3,1
+0904724da945e8b6aaf18370,agm003199441,117570cedf2211ac41c6c7a5,Be4TaIr,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",11.936,3,1
+0904724da945e8b6aaf18370,agm003199670,cf20816e4a607c2f4d0183c5,Cr4TaOs,fixed-repair,evaluation,,,True,False,null,,0,0
+0904724da945e8b6aaf18370,agm003199927,4849d2458ee7f25eb5374666,Mn4RuTa,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",11.901,3,1
+0904724da945e8b6aaf18370,agm003202351,0904724da945e8b6aaf18370,Be4ZrIr,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",14.238,3,1
+0904724da945e8b6aaf18370,agm003202415,ae3bfbd2d7cd9724710e0c8c,Zn4YRh,fixed-repair,evaluation,,,,False,null,,0,0
+0904724da945e8b6aaf18370,agm001177717,1bf44e753f7209ff1cf0391a,ZrHfRe4,greedy,evaluation,True,True,True,False,null,15.587,2,1
+0904724da945e8b6aaf18370,agm001177738,79238ddd0064fb622ad1d575,ZrLuRe4,greedy,evaluation,True,True,True,False,null,11.953,2,1
+0904724da945e8b6aaf18370,agm001177853,de38da7eed742c203ffe78b5,ZrTc4Lu,greedy,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001186644,a10f92b46db2ca5b65f7947f,V4NbHf,greedy,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001186798,7e98d9fe03f5ce555f845a7e,V4ZrNb,greedy,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001186810,73a0578310a3be2ca29b318e,V4ZrTa,greedy,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm003195946,26a30f48f498972dfc6e2850,Mn4MoTa,greedy,evaluation,True,True,True,False,null,17.300,2,1
+0904724da945e8b6aaf18370,agm003199441,117570cedf2211ac41c6c7a5,Be4TaIr,greedy,evaluation,,,True,False,null,,0,0
+0904724da945e8b6aaf18370,agm003199670,cf20816e4a607c2f4d0183c5,Cr4TaOs,greedy,evaluation,True,True,True,False,null,23.586,2,1
+0904724da945e8b6aaf18370,agm003199927,4849d2458ee7f25eb5374666,Mn4RuTa,greedy,evaluation,True,True,True,False,null,11.901,2,1
+0904724da945e8b6aaf18370,agm003202351,0904724da945e8b6aaf18370,Be4ZrIr,greedy,evaluation,,,True,False,null,,0,0
+0904724da945e8b6aaf18370,agm003202415,ae3bfbd2d7cd9724710e0c8c,Zn4YRh,greedy,evaluation,,,,False,null,,2,1
+0904724da945e8b6aaf18370,agm001177717,1bf44e753f7209ff1cf0391a,ZrHfRe4,lookahead,evaluation,True,True,True,False,null,15.587,2,1
+0904724da945e8b6aaf18370,agm001177738,79238ddd0064fb622ad1d575,ZrLuRe4,lookahead,evaluation,True,True,True,False,null,11.953,2,1
+0904724da945e8b6aaf18370,agm001177853,de38da7eed742c203ffe78b5,ZrTc4Lu,lookahead,evaluation,,,,False,null,17.879,2,1
+0904724da945e8b6aaf18370,agm001186644,a10f92b46db2ca5b65f7947f,V4NbHf,lookahead,evaluation,,,,False,null,15.967,2,1
+0904724da945e8b6aaf18370,agm001186798,7e98d9fe03f5ce555f845a7e,V4ZrNb,lookahead,evaluation,,,,False,null,14.410,2,1
+0904724da945e8b6aaf18370,agm001186810,73a0578310a3be2ca29b318e,V4ZrTa,lookahead,evaluation,,,,False,null,14.457,2,1
+0904724da945e8b6aaf18370,agm003195946,26a30f48f498972dfc6e2850,Mn4MoTa,lookahead,evaluation,True,True,True,False,null,17.300,2,1
+0904724da945e8b6aaf18370,agm003199441,117570cedf2211ac41c6c7a5,Be4TaIr,lookahead,evaluation,,,True,False,null,,0,0
+0904724da945e8b6aaf18370,agm003199670,cf20816e4a607c2f4d0183c5,Cr4TaOs,lookahead,evaluation,True,True,True,False,null,23.586,2,1
+0904724da945e8b6aaf18370,agm003199927,4849d2458ee7f25eb5374666,Mn4RuTa,lookahead,evaluation,True,True,True,False,null,11.901,2,1
+0904724da945e8b6aaf18370,agm003202351,0904724da945e8b6aaf18370,Be4ZrIr,lookahead,evaluation,True,True,True,False,null,14.238,2,1
+0904724da945e8b6aaf18370,agm003202415,ae3bfbd2d7cd9724710e0c8c,Zn4YRh,lookahead,evaluation,,,,False,null,,0,0
+0904724da945e8b6aaf18370,agm001177717,1bf44e753f7209ff1cf0391a,ZrHfRe4,maximin,evaluation,True,True,True,False,null,15.587,2,1
+0904724da945e8b6aaf18370,agm001177738,79238ddd0064fb622ad1d575,ZrLuRe4,maximin,evaluation,,,True,False,null,,0,0
+0904724da945e8b6aaf18370,agm001177853,de38da7eed742c203ffe78b5,ZrTc4Lu,maximin,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001186644,a10f92b46db2ca5b65f7947f,V4NbHf,maximin,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001186798,7e98d9fe03f5ce555f845a7e,V4ZrNb,maximin,evaluation,,,,False,null,,0,0
+0904724da945e8b6aaf18370,agm001186810,73a0578310a3be2ca29b318e,V4ZrTa,maximin,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm003195946,26a30f48f498972dfc6e2850,Mn4MoTa,maximin,evaluation,True,True,True,False,null,17.300,2,1
+0904724da945e8b6aaf18370,agm003199441,117570cedf2211ac41c6c7a5,Be4TaIr,maximin,evaluation,True,True,True,False,null,11.936,2,1
+0904724da945e8b6aaf18370,agm003199670,cf20816e4a607c2f4d0183c5,Cr4TaOs,maximin,evaluation,True,True,True,False,null,23.586,2,1
+0904724da945e8b6aaf18370,agm003199927,4849d2458ee7f25eb5374666,Mn4RuTa,maximin,evaluation,True,True,True,False,null,11.901,2,1
+0904724da945e8b6aaf18370,agm003202351,0904724da945e8b6aaf18370,Be4ZrIr,maximin,evaluation,True,True,True,False,null,14.238,2,1
+0904724da945e8b6aaf18370,agm003202415,ae3bfbd2d7cd9724710e0c8c,Zn4YRh,maximin,evaluation,,,,False,null,,2,1
+0904724da945e8b6aaf18370,agm001177717,1bf44e753f7209ff1cf0391a,ZrHfRe4,mf-ens,evaluation,True,True,True,False,null,15.587,2,1
+0904724da945e8b6aaf18370,agm001177738,79238ddd0064fb622ad1d575,ZrLuRe4,mf-ens,evaluation,True,True,True,False,null,11.953,2,1
+0904724da945e8b6aaf18370,agm001177853,de38da7eed742c203ffe78b5,ZrTc4Lu,mf-ens,evaluation,,,,False,null,17.879,2,1
+0904724da945e8b6aaf18370,agm001186644,a10f92b46db2ca5b65f7947f,V4NbHf,mf-ens,evaluation,,,,False,null,15.967,2,1
+0904724da945e8b6aaf18370,agm001186798,7e98d9fe03f5ce555f845a7e,V4ZrNb,mf-ens,evaluation,,,,False,null,14.410,2,1
+0904724da945e8b6aaf18370,agm001186810,73a0578310a3be2ca29b318e,V4ZrTa,mf-ens,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm003195946,26a30f48f498972dfc6e2850,Mn4MoTa,mf-ens,evaluation,True,True,True,False,null,17.300,2,1
+0904724da945e8b6aaf18370,agm003199441,117570cedf2211ac41c6c7a5,Be4TaIr,mf-ens,evaluation,,,True,False,null,,0,0
+0904724da945e8b6aaf18370,agm003199670,cf20816e4a607c2f4d0183c5,Cr4TaOs,mf-ens,evaluation,True,True,True,False,null,23.586,2,1
+0904724da945e8b6aaf18370,agm003199927,4849d2458ee7f25eb5374666,Mn4RuTa,mf-ens,evaluation,True,True,True,False,null,11.901,2,1
+0904724da945e8b6aaf18370,agm003202351,0904724da945e8b6aaf18370,Be4ZrIr,mf-ens,evaluation,True,True,True,False,null,14.238,2,1
+0904724da945e8b6aaf18370,agm003202415,ae3bfbd2d7cd9724710e0c8c,Zn4YRh,mf-ens,evaluation,,,,False,null,,0,0
+0904724da945e8b6aaf18370,agm001177717,1bf44e753f7209ff1cf0391a,ZrHfRe4,one-level,evaluation,True,True,True,False,null,15.587,2,1
+0904724da945e8b6aaf18370,agm001177738,79238ddd0064fb622ad1d575,ZrLuRe4,one-level,evaluation,True,True,True,False,null,11.953,2,1
+0904724da945e8b6aaf18370,agm001177853,de38da7eed742c203ffe78b5,ZrTc4Lu,one-level,evaluation,,,,False,null,17.879,2,1
+0904724da945e8b6aaf18370,agm001186644,a10f92b46db2ca5b65f7947f,V4NbHf,one-level,evaluation,,,,False,null,15.967,2,1
+0904724da945e8b6aaf18370,agm001186798,7e98d9fe03f5ce555f845a7e,V4ZrNb,one-level,evaluation,,,,False,null,14.410,2,1
+0904724da945e8b6aaf18370,agm001186810,73a0578310a3be2ca29b318e,V4ZrTa,one-level,evaluation,,,,False,null,14.457,2,1
+0904724da945e8b6aaf18370,agm003195946,26a30f48f498972dfc6e2850,Mn4MoTa,one-level,evaluation,True,True,True,False,null,17.300,2,1
+0904724da945e8b6aaf18370,agm003199441,117570cedf2211ac41c6c7a5,Be4TaIr,one-level,evaluation,,,True,False,null,,0,0
+0904724da945e8b6aaf18370,agm003199670,cf20816e4a607c2f4d0183c5,Cr4TaOs,one-level,evaluation,True,True,True,False,null,23.586,2,1
+0904724da945e8b6aaf18370,agm003199927,4849d2458ee7f25eb5374666,Mn4RuTa,one-level,evaluation,True,True,True,False,null,11.901,2,1
+0904724da945e8b6aaf18370,agm003202351,0904724da945e8b6aaf18370,Be4ZrIr,one-level,evaluation,True,True,True,False,null,14.238,2,1
+0904724da945e8b6aaf18370,agm003202415,ae3bfbd2d7cd9724710e0c8c,Zn4YRh,one-level,evaluation,,,,False,null,,0,0
+0904724da945e8b6aaf18370,agm001177717,1bf44e753f7209ff1cf0391a,ZrHfRe4,random,evaluation,True,True,True,False,null,15.587,2,1
+0904724da945e8b6aaf18370,agm001177738,79238ddd0064fb622ad1d575,ZrLuRe4,random,evaluation,True,True,True,False,null,11.953,2,1
+0904724da945e8b6aaf18370,agm001177853,de38da7eed742c203ffe78b5,ZrTc4Lu,random,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001186644,a10f92b46db2ca5b65f7947f,V4NbHf,random,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001186798,7e98d9fe03f5ce555f845a7e,V4ZrNb,random,evaluation,,,,False,null,,0,0
+0904724da945e8b6aaf18370,agm001186810,73a0578310a3be2ca29b318e,V4ZrTa,random,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm003195946,26a30f48f498972dfc6e2850,Mn4MoTa,random,evaluation,True,True,True,False,null,17.300,2,1
+0904724da945e8b6aaf18370,agm003199441,117570cedf2211ac41c6c7a5,Be4TaIr,random,evaluation,True,True,True,False,null,11.936,2,1
+0904724da945e8b6aaf18370,agm003199670,cf20816e4a607c2f4d0183c5,Cr4TaOs,random,evaluation,True,True,True,False,null,23.586,2,1
+0904724da945e8b6aaf18370,agm003199927,4849d2458ee7f25eb5374666,Mn4RuTa,random,evaluation,True,True,True,False,null,11.901,2,1
+0904724da945e8b6aaf18370,agm003202351,0904724da945e8b6aaf18370,Be4ZrIr,random,evaluation,,,True,False,null,,0,0
+0904724da945e8b6aaf18370,agm003202415,ae3bfbd2d7cd9724710e0c8c,Zn4YRh,random,evaluation,,,,False,null,,2,1
+0904724da945e8b6aaf18370,agm001177717,1bf44e753f7209ff1cf0391a,ZrHfRe4,recursive,evaluation,True,True,True,False,null,15.587,2,1
+0904724da945e8b6aaf18370,agm001177738,79238ddd0064fb622ad1d575,ZrLuRe4,recursive,evaluation,True,True,True,False,null,11.953,2,1
+0904724da945e8b6aaf18370,agm001177853,de38da7eed742c203ffe78b5,ZrTc4Lu,recursive,evaluation,,,,False,null,,1,0
+0904724da945e8b6aaf18370,agm001186644,a10f92b46db2ca5b65f7947f,V4NbHf,recursive,evaluation,,,,False,null,,1,0
+0904724da945e8b6aaf18370,agm001186798,7e98d9fe03f5ce555f845a7e,V4ZrNb,recursive,evaluation,,,,False,null,,1,0
+0904724da945e8b6aaf18370,agm001186810,73a0578310a3be2ca29b318e,V4ZrTa,recursive,evaluation,,,,False,null,,1,0
+0904724da945e8b6aaf18370,agm003195946,26a30f48f498972dfc6e2850,Mn4MoTa,recursive,evaluation,True,True,True,False,null,17.300,2,1
+0904724da945e8b6aaf18370,agm003199441,117570cedf2211ac41c6c7a5,Be4TaIr,recursive,evaluation,True,True,True,False,null,11.936,2,1
+0904724da945e8b6aaf18370,agm003199670,cf20816e4a607c2f4d0183c5,Cr4TaOs,recursive,evaluation,True,True,True,False,null,23.586,2,1
+0904724da945e8b6aaf18370,agm003199927,4849d2458ee7f25eb5374666,Mn4RuTa,recursive,evaluation,True,True,True,False,null,11.901,2,1
+0904724da945e8b6aaf18370,agm003202351,0904724da945e8b6aaf18370,Be4ZrIr,recursive,evaluation,True,True,True,False,null,14.238,2,1
+0904724da945e8b6aaf18370,agm003202415,ae3bfbd2d7cd9724710e0c8c,Zn4YRh,recursive,evaluation,,,,False,null,,0,1
+0904724da945e8b6aaf18370,agm001177717,1bf44e753f7209ff1cf0391a,ZrHfRe4,repair-masked,evaluation,True,True,True,False,null,15.587,2,1
+0904724da945e8b6aaf18370,agm001177738,79238ddd0064fb622ad1d575,ZrLuRe4,repair-masked,evaluation,True,True,True,False,null,11.953,2,1
+0904724da945e8b6aaf18370,agm001177853,de38da7eed742c203ffe78b5,ZrTc4Lu,repair-masked,evaluation,,,,False,null,,1,0
+0904724da945e8b6aaf18370,agm001186644,a10f92b46db2ca5b65f7947f,V4NbHf,repair-masked,evaluation,,,,False,null,,1,0
+0904724da945e8b6aaf18370,agm001186798,7e98d9fe03f5ce555f845a7e,V4ZrNb,repair-masked,evaluation,,,,False,null,,1,0
+0904724da945e8b6aaf18370,agm001186810,73a0578310a3be2ca29b318e,V4ZrTa,repair-masked,evaluation,,,,False,null,,1,0
+0904724da945e8b6aaf18370,agm003195946,26a30f48f498972dfc6e2850,Mn4MoTa,repair-masked,evaluation,True,True,True,False,null,17.300,2,1
+0904724da945e8b6aaf18370,agm003199441,117570cedf2211ac41c6c7a5,Be4TaIr,repair-masked,evaluation,True,True,True,False,null,11.936,2,1
+0904724da945e8b6aaf18370,agm003199670,cf20816e4a607c2f4d0183c5,Cr4TaOs,repair-masked,evaluation,True,True,True,False,null,23.586,2,1
+0904724da945e8b6aaf18370,agm003199927,4849d2458ee7f25eb5374666,Mn4RuTa,repair-masked,evaluation,True,True,True,False,null,11.901,2,1
+0904724da945e8b6aaf18370,agm003202351,0904724da945e8b6aaf18370,Be4ZrIr,repair-masked,evaluation,True,True,True,False,null,14.238,2,1
+0904724da945e8b6aaf18370,agm003202415,ae3bfbd2d7cd9724710e0c8c,Zn4YRh,repair-masked,evaluation,,,,False,null,,0,1
+0904724da945e8b6aaf18370,agm001177717,1bf44e753f7209ff1cf0391a,ZrHfRe4,script,evaluation,True,True,True,False,null,15.587,2,1
+0904724da945e8b6aaf18370,agm001177738,79238ddd0064fb622ad1d575,ZrLuRe4,script,evaluation,True,True,True,False,null,11.953,2,1
+0904724da945e8b6aaf18370,agm001177853,de38da7eed742c203ffe78b5,ZrTc4Lu,script,evaluation,,,,False,null,,1,0
+0904724da945e8b6aaf18370,agm001186644,a10f92b46db2ca5b65f7947f,V4NbHf,script,evaluation,,,,False,null,,1,0
+0904724da945e8b6aaf18370,agm001186798,7e98d9fe03f5ce555f845a7e,V4ZrNb,script,evaluation,,,,False,null,,1,0
+0904724da945e8b6aaf18370,agm001186810,73a0578310a3be2ca29b318e,V4ZrTa,script,evaluation,,,,False,null,,1,0
+0904724da945e8b6aaf18370,agm003195946,26a30f48f498972dfc6e2850,Mn4MoTa,script,evaluation,True,True,True,False,null,17.300,2,1
+0904724da945e8b6aaf18370,agm003199441,117570cedf2211ac41c6c7a5,Be4TaIr,script,evaluation,True,True,True,False,null,11.936,2,1
+0904724da945e8b6aaf18370,agm003199670,cf20816e4a607c2f4d0183c5,Cr4TaOs,script,evaluation,True,True,True,False,null,23.586,2,1
+0904724da945e8b6aaf18370,agm003199927,4849d2458ee7f25eb5374666,Mn4RuTa,script,evaluation,True,True,True,False,null,11.901,2,1
+0904724da945e8b6aaf18370,agm003202351,0904724da945e8b6aaf18370,Be4ZrIr,script,evaluation,True,True,True,False,null,14.238,2,1
+0904724da945e8b6aaf18370,agm003202415,ae3bfbd2d7cd9724710e0c8c,Zn4YRh,script,evaluation,,,,False,null,,0,1
+0904724da945e8b6aaf18370,agm001177717,1bf44e753f7209ff1cf0391a,ZrHfRe4,ucb,evaluation,True,True,True,False,null,15.587,2,1
+0904724da945e8b6aaf18370,agm001177738,79238ddd0064fb622ad1d575,ZrLuRe4,ucb,evaluation,True,True,True,False,null,11.953,2,1
+0904724da945e8b6aaf18370,agm001177853,de38da7eed742c203ffe78b5,ZrTc4Lu,ucb,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001186644,a10f92b46db2ca5b65f7947f,V4NbHf,ucb,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001186798,7e98d9fe03f5ce555f845a7e,V4ZrNb,ucb,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm001186810,73a0578310a3be2ca29b318e,V4ZrTa,ucb,evaluation,,,,False,null,,2,0
+0904724da945e8b6aaf18370,agm003195946,26a30f48f498972dfc6e2850,Mn4MoTa,ucb,evaluation,True,True,True,False,null,17.300,2,1
+0904724da945e8b6aaf18370,agm003199441,117570cedf2211ac41c6c7a5,Be4TaIr,ucb,evaluation,,,True,False,null,,0,0
+0904724da945e8b6aaf18370,agm003199670,cf20816e4a607c2f4d0183c5,Cr4TaOs,ucb,evaluation,True,True,True,False,null,23.586,2,1
+0904724da945e8b6aaf18370,agm003199927,4849d2458ee7f25eb5374666,Mn4RuTa,ucb,evaluation,True,True,True,False,null,11.901,2,1
+0904724da945e8b6aaf18370,agm003202351,0904724da945e8b6aaf18370,Be4ZrIr,ucb,evaluation,,,True,False,null,,0,0
+0904724da945e8b6aaf18370,agm003202415,ae3bfbd2d7cd9724710e0c8c,Zn4YRh,ucb,evaluation,,,,False,null,,2,1
+0aec1eb897efa4dd56f48d07,agm003260679,0aec1eb897efa4dd56f48d07,C4ZrNb3,epsilon-tail,evaluation,True,True,True,False,null,11.919,2,1
+0aec1eb897efa4dd56f48d07,agm003260681,667dd8edf903ba9c67d135c4,C4Ti3W,epsilon-tail,evaluation,True,True,True,False,null,13.110,2,1
+0aec1eb897efa4dd56f48d07,agm003260679,0aec1eb897efa4dd56f48d07,C4ZrNb3,field,evaluation,True,True,True,False,null,11.919,2,1
+0aec1eb897efa4dd56f48d07,agm003260681,667dd8edf903ba9c67d135c4,C4Ti3W,field,evaluation,True,True,True,False,null,13.110,2,1
+0aec1eb897efa4dd56f48d07,agm003260679,0aec1eb897efa4dd56f48d07,C4ZrNb3,field-repair,evaluation,True,True,True,False,null,11.919,2,1
+0aec1eb897efa4dd56f48d07,agm003260681,667dd8edf903ba9c67d135c4,C4Ti3W,field-repair,evaluation,True,True,True,False,null,13.110,2,1
+0aec1eb897efa4dd56f48d07,agm003260679,0aec1eb897efa4dd56f48d07,C4ZrNb3,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",11.919,3,1
+0aec1eb897efa4dd56f48d07,agm003260681,667dd8edf903ba9c67d135c4,C4Ti3W,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",13.110,3,1
+0aec1eb897efa4dd56f48d07,agm003260679,0aec1eb897efa4dd56f48d07,C4ZrNb3,greedy,evaluation,True,True,True,False,null,11.919,2,1
+0aec1eb897efa4dd56f48d07,agm003260681,667dd8edf903ba9c67d135c4,C4Ti3W,greedy,evaluation,True,True,True,False,null,13.110,2,1
+0aec1eb897efa4dd56f48d07,agm003260679,0aec1eb897efa4dd56f48d07,C4ZrNb3,lookahead,evaluation,True,True,True,False,null,11.919,2,1
+0aec1eb897efa4dd56f48d07,agm003260681,667dd8edf903ba9c67d135c4,C4Ti3W,lookahead,evaluation,True,True,True,False,null,13.110,2,1
+0aec1eb897efa4dd56f48d07,agm003260679,0aec1eb897efa4dd56f48d07,C4ZrNb3,maximin,evaluation,True,True,True,False,null,11.919,2,1
+0aec1eb897efa4dd56f48d07,agm003260681,667dd8edf903ba9c67d135c4,C4Ti3W,maximin,evaluation,True,True,True,False,null,13.110,2,1
+0aec1eb897efa4dd56f48d07,agm003260679,0aec1eb897efa4dd56f48d07,C4ZrNb3,mf-ens,evaluation,True,True,True,False,null,11.919,2,1
+0aec1eb897efa4dd56f48d07,agm003260681,667dd8edf903ba9c67d135c4,C4Ti3W,mf-ens,evaluation,True,True,True,False,null,13.110,2,1
+0aec1eb897efa4dd56f48d07,agm003260679,0aec1eb897efa4dd56f48d07,C4ZrNb3,one-level,evaluation,True,True,True,False,null,11.919,2,1
+0aec1eb897efa4dd56f48d07,agm003260681,667dd8edf903ba9c67d135c4,C4Ti3W,one-level,evaluation,True,True,True,False,null,13.110,2,1
+0aec1eb897efa4dd56f48d07,agm003260679,0aec1eb897efa4dd56f48d07,C4ZrNb3,random,evaluation,True,True,True,False,null,11.919,2,1
+0aec1eb897efa4dd56f48d07,agm003260681,667dd8edf903ba9c67d135c4,C4Ti3W,random,evaluation,True,True,True,False,null,13.110,2,1
+0aec1eb897efa4dd56f48d07,agm003260679,0aec1eb897efa4dd56f48d07,C4ZrNb3,recursive,evaluation,True,True,True,False,null,11.919,2,1
+0aec1eb897efa4dd56f48d07,agm003260681,667dd8edf903ba9c67d135c4,C4Ti3W,recursive,evaluation,True,True,True,False,null,13.110,2,1
+0aec1eb897efa4dd56f48d07,agm003260679,0aec1eb897efa4dd56f48d07,C4ZrNb3,repair-masked,evaluation,True,True,True,False,null,11.919,2,1
+0aec1eb897efa4dd56f48d07,agm003260681,667dd8edf903ba9c67d135c4,C4Ti3W,repair-masked,evaluation,True,True,True,False,null,13.110,2,1
+0aec1eb897efa4dd56f48d07,agm003260679,0aec1eb897efa4dd56f48d07,C4ZrNb3,script,evaluation,True,True,True,False,null,11.919,2,1
+0aec1eb897efa4dd56f48d07,agm003260681,667dd8edf903ba9c67d135c4,C4Ti3W,script,evaluation,True,True,True,False,null,13.110,2,1
+0aec1eb897efa4dd56f48d07,agm003260679,0aec1eb897efa4dd56f48d07,C4ZrNb3,ucb,evaluation,True,True,True,False,null,11.919,2,1
+0aec1eb897efa4dd56f48d07,agm003260681,667dd8edf903ba9c67d135c4,C4Ti3W,ucb,evaluation,True,True,True,False,null,13.110,2,1
+15fffa737a891346eee04ec1,agm001258976,15fffa737a891346eee04ec1,GeRhHf,epsilon-tail,evaluation,,True,True,True,"{""assignment"": [0, 1, 2], ""basis"": [[-1, 0, 0], [0, -1, 0], [0, 0, 1]], ""max_distance_A"": 0.0, ""origin"": [0.0, 0.0, 0.0], ""status"": ""matched""}",11.838,3,1
+15fffa737a891346eee04ec1,agm001258976,15fffa737a891346eee04ec1,GeRhHf,field,evaluation,,True,True,True,"{""assignment"": [0, 1, 2], ""basis"": [[-1, 0, 0], [0, -1, 0], [0, 0, 1]], ""max_distance_A"": 0.0, ""origin"": [0.0, 0.0, 0.0], ""status"": ""matched""}",11.838,3,1
+15fffa737a891346eee04ec1,agm001258976,15fffa737a891346eee04ec1,GeRhHf,field-repair,evaluation,,True,True,True,"{""assignment"": [0, 1, 2], ""basis"": [[-1, 0, 0], [0, -1, 0], [0, 0, 1]], ""max_distance_A"": 0.0, ""origin"": [0.0, 0.0, 0.0], ""status"": ""matched""}",11.838,3,1
+15fffa737a891346eee04ec1,agm001258976,15fffa737a891346eee04ec1,GeRhHf,fixed-repair,evaluation,,True,True,True,"{""assignment"": [0, 1, 2], ""basis"": [[-1, 0, 0], [0, -1, 0], [0, 0, 1]], ""max_distance_A"": 0.0, ""origin"": [0.0, 0.0, 0.0], ""status"": ""matched""}",11.838,3,1
+15fffa737a891346eee04ec1,agm001258976,15fffa737a891346eee04ec1,GeRhHf,greedy,evaluation,,True,True,True,"{""assignment"": [0, 1, 2], ""basis"": [[-1, 0, 0], [0, -1, 0], [0, 0, 1]], ""max_distance_A"": 0.0, ""origin"": [0.0, 0.0, 0.0], ""status"": ""matched""}",11.838,3,1
+15fffa737a891346eee04ec1,agm001258976,15fffa737a891346eee04ec1,GeRhHf,lookahead,evaluation,,True,True,True,"{""assignment"": [0, 1, 2], ""basis"": [[-1, 0, 0], [0, -1, 0], [0, 0, 1]], ""max_distance_A"": 0.0, ""origin"": [0.0, 0.0, 0.0], ""status"": ""matched""}",11.838,3,1
+15fffa737a891346eee04ec1,agm001258976,15fffa737a891346eee04ec1,GeRhHf,maximin,evaluation,,True,True,True,"{""assignment"": [0, 1, 2], ""basis"": [[-1, 0, 0], [0, -1, 0], [0, 0, 1]], ""max_distance_A"": 0.0, ""origin"": [0.0, 0.0, 0.0], ""status"": ""matched""}",11.838,3,1
+15fffa737a891346eee04ec1,agm001258976,15fffa737a891346eee04ec1,GeRhHf,mf-ens,evaluation,,True,True,True,"{""assignment"": [0, 1, 2], ""basis"": [[-1, 0, 0], [0, -1, 0], [0, 0, 1]], ""max_distance_A"": 0.0, ""origin"": [0.0, 0.0, 0.0], ""status"": ""matched""}",11.838,3,1
+15fffa737a891346eee04ec1,agm001258976,15fffa737a891346eee04ec1,GeRhHf,one-level,evaluation,,,True,False,null,11.838,2,1
+15fffa737a891346eee04ec1,agm001258976,15fffa737a891346eee04ec1,GeRhHf,random,evaluation,,True,True,True,"{""assignment"": [0, 1, 2], ""basis"": [[-1, 0, 0], [0, -1, 0], [0, 0, 1]], ""max_distance_A"": 0.0, ""origin"": [0.0, 0.0, 0.0], ""status"": ""matched""}",11.838,3,1
+15fffa737a891346eee04ec1,agm001258976,15fffa737a891346eee04ec1,GeRhHf,recursive,evaluation,,True,True,True,"{""assignment"": [0, 1, 2], ""basis"": [[-1, 0, 0], [0, -1, 0], [0, 0, 1]], ""max_distance_A"": 0.0, ""origin"": [0.0, 0.0, 0.0], ""status"": ""matched""}",11.838,3,1
+15fffa737a891346eee04ec1,agm001258976,15fffa737a891346eee04ec1,GeRhHf,repair-masked,evaluation,,,True,True,"{""assignment"": [0, 1, 2], ""basis"": [[-1, 0, 0], [0, -1, 0], [0, 0, 1]], ""max_distance_A"": 0.0, ""origin"": [0.0, 0.0, 0.0], ""status"": ""matched""}",11.838,3,1
+15fffa737a891346eee04ec1,agm001258976,15fffa737a891346eee04ec1,GeRhHf,script,evaluation,,True,True,True,"{""assignment"": [0, 1, 2], ""basis"": [[-1, 0, 0], [0, -1, 0], [0, 0, 1]], ""max_distance_A"": 0.0, ""origin"": [0.0, 0.0, 0.0], ""status"": ""matched""}",11.838,3,1
+15fffa737a891346eee04ec1,agm001258976,15fffa737a891346eee04ec1,GeRhHf,ucb,evaluation,,True,True,True,"{""assignment"": [0, 1, 2], ""basis"": [[-1, 0, 0], [0, -1, 0], [0, 0, 1]], ""max_distance_A"": 0.0, ""origin"": [0.0, 0.0, 0.0], ""status"": ""matched""}",11.838,3,1
+189ed79de3fa964979127868,agm004837187,df97fc46a5f31a4644047b18,LiN4Nb2Ta,epsilon-tail,evaluation,True,True,True,False,null,16.365,2,1
+189ed79de3fa964979127868,agm004837192,693f8b4b1eb4f2419b9c60b2,LiN4Zr2Ta,epsilon-tail,evaluation,True,True,True,False,null,14.304,2,1
+189ed79de3fa964979127868,agm004837210,189ed79de3fa964979127868,LiN4Zr2Nb,epsilon-tail,evaluation,True,True,True,False,null,15.326,2,1
+189ed79de3fa964979127868,agm004837187,df97fc46a5f31a4644047b18,LiN4Nb2Ta,field,evaluation,True,True,True,False,null,16.365,2,1
+189ed79de3fa964979127868,agm004837192,693f8b4b1eb4f2419b9c60b2,LiN4Zr2Ta,field,evaluation,True,True,True,False,null,14.304,2,1
+189ed79de3fa964979127868,agm004837210,189ed79de3fa964979127868,LiN4Zr2Nb,field,evaluation,True,True,True,False,null,15.326,2,1
+189ed79de3fa964979127868,agm004837187,df97fc46a5f31a4644047b18,LiN4Nb2Ta,field-repair,evaluation,True,True,True,False,null,16.365,2,1
+189ed79de3fa964979127868,agm004837192,693f8b4b1eb4f2419b9c60b2,LiN4Zr2Ta,field-repair,evaluation,True,True,True,False,null,14.304,2,1
+189ed79de3fa964979127868,agm004837210,189ed79de3fa964979127868,LiN4Zr2Nb,field-repair,evaluation,True,True,True,False,null,15.326,2,1
+189ed79de3fa964979127868,agm004837187,df97fc46a5f31a4644047b18,LiN4Nb2Ta,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",16.365,3,1
+189ed79de3fa964979127868,agm004837192,693f8b4b1eb4f2419b9c60b2,LiN4Zr2Ta,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",14.304,3,1
+189ed79de3fa964979127868,agm004837210,189ed79de3fa964979127868,LiN4Zr2Nb,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",15.326,3,1
+189ed79de3fa964979127868,agm004837187,df97fc46a5f31a4644047b18,LiN4Nb2Ta,greedy,evaluation,True,True,True,False,null,16.365,2,1
+189ed79de3fa964979127868,agm004837192,693f8b4b1eb4f2419b9c60b2,LiN4Zr2Ta,greedy,evaluation,True,True,True,False,null,14.304,2,1
+189ed79de3fa964979127868,agm004837210,189ed79de3fa964979127868,LiN4Zr2Nb,greedy,evaluation,True,True,True,False,null,15.326,2,1
+189ed79de3fa964979127868,agm004837187,df97fc46a5f31a4644047b18,LiN4Nb2Ta,lookahead,evaluation,True,True,True,False,null,16.365,2,1
+189ed79de3fa964979127868,agm004837192,693f8b4b1eb4f2419b9c60b2,LiN4Zr2Ta,lookahead,evaluation,True,True,True,False,null,14.304,2,1
+189ed79de3fa964979127868,agm004837210,189ed79de3fa964979127868,LiN4Zr2Nb,lookahead,evaluation,True,True,True,False,null,15.326,2,1
+189ed79de3fa964979127868,agm004837187,df97fc46a5f31a4644047b18,LiN4Nb2Ta,maximin,evaluation,True,True,True,False,null,16.365,2,1
+189ed79de3fa964979127868,agm004837192,693f8b4b1eb4f2419b9c60b2,LiN4Zr2Ta,maximin,evaluation,True,True,True,False,null,14.304,2,1
+189ed79de3fa964979127868,agm004837210,189ed79de3fa964979127868,LiN4Zr2Nb,maximin,evaluation,True,True,True,False,null,15.326,2,1
+189ed79de3fa964979127868,agm004837187,df97fc46a5f31a4644047b18,LiN4Nb2Ta,mf-ens,evaluation,True,True,True,False,null,16.365,2,1
+189ed79de3fa964979127868,agm004837192,693f8b4b1eb4f2419b9c60b2,LiN4Zr2Ta,mf-ens,evaluation,True,True,True,False,null,14.304,2,1
+189ed79de3fa964979127868,agm004837210,189ed79de3fa964979127868,LiN4Zr2Nb,mf-ens,evaluation,True,True,True,False,null,15.326,2,1
+189ed79de3fa964979127868,agm004837187,df97fc46a5f31a4644047b18,LiN4Nb2Ta,one-level,evaluation,True,True,True,False,null,16.365,2,1
+189ed79de3fa964979127868,agm004837192,693f8b4b1eb4f2419b9c60b2,LiN4Zr2Ta,one-level,evaluation,True,True,True,False,null,14.304,2,1
+189ed79de3fa964979127868,agm004837210,189ed79de3fa964979127868,LiN4Zr2Nb,one-level,evaluation,True,True,True,False,null,15.326,2,1
+189ed79de3fa964979127868,agm004837187,df97fc46a5f31a4644047b18,LiN4Nb2Ta,random,evaluation,True,True,True,False,null,16.365,2,1
+189ed79de3fa964979127868,agm004837192,693f8b4b1eb4f2419b9c60b2,LiN4Zr2Ta,random,evaluation,True,True,True,False,null,14.304,2,1
+189ed79de3fa964979127868,agm004837210,189ed79de3fa964979127868,LiN4Zr2Nb,random,evaluation,True,True,True,False,null,15.326,2,1
+189ed79de3fa964979127868,agm004837187,df97fc46a5f31a4644047b18,LiN4Nb2Ta,recursive,evaluation,True,True,True,False,null,16.365,2,1
+189ed79de3fa964979127868,agm004837192,693f8b4b1eb4f2419b9c60b2,LiN4Zr2Ta,recursive,evaluation,True,True,True,False,null,14.304,2,1
+189ed79de3fa964979127868,agm004837210,189ed79de3fa964979127868,LiN4Zr2Nb,recursive,evaluation,True,True,True,False,null,15.326,2,1
+189ed79de3fa964979127868,agm004837187,df97fc46a5f31a4644047b18,LiN4Nb2Ta,repair-masked,evaluation,True,True,True,False,null,16.365,2,1
+189ed79de3fa964979127868,agm004837192,693f8b4b1eb4f2419b9c60b2,LiN4Zr2Ta,repair-masked,evaluation,True,True,True,False,null,14.304,2,1
+189ed79de3fa964979127868,agm004837210,189ed79de3fa964979127868,LiN4Zr2Nb,repair-masked,evaluation,True,True,True,False,null,15.326,2,1
+189ed79de3fa964979127868,agm004837187,df97fc46a5f31a4644047b18,LiN4Nb2Ta,script,evaluation,True,True,True,False,null,16.365,2,1
+189ed79de3fa964979127868,agm004837192,693f8b4b1eb4f2419b9c60b2,LiN4Zr2Ta,script,evaluation,True,True,True,False,null,14.304,2,1
+189ed79de3fa964979127868,agm004837210,189ed79de3fa964979127868,LiN4Zr2Nb,script,evaluation,True,True,True,False,null,15.326,2,1
+189ed79de3fa964979127868,agm004837187,df97fc46a5f31a4644047b18,LiN4Nb2Ta,ucb,evaluation,True,True,True,False,null,16.365,2,1
+189ed79de3fa964979127868,agm004837192,693f8b4b1eb4f2419b9c60b2,LiN4Zr2Ta,ucb,evaluation,True,True,True,False,null,14.304,2,1
+189ed79de3fa964979127868,agm004837210,189ed79de3fa964979127868,LiN4Zr2Nb,ucb,evaluation,True,True,True,False,null,15.326,2,1
+3fde72f5d73d7dcc0ff30fca,agm002106356,75db124f1fdf058481bccb02,NRe,epsilon-tail,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202028,3fde72f5d73d7dcc0ff30fca,NTc,epsilon-tail,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202029,7babbda2a23eb786694b7214,NRe,epsilon-tail,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202773,432f3ce9c5a35a9c1c2d7424,NTc2,epsilon-tail,evaluation,True,True,True,False,null,13.636,2,1
+3fde72f5d73d7dcc0ff30fca,agm002106356,75db124f1fdf058481bccb02,NRe,field,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202028,3fde72f5d73d7dcc0ff30fca,NTc,field,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202029,7babbda2a23eb786694b7214,NRe,field,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202773,432f3ce9c5a35a9c1c2d7424,NTc2,field,evaluation,True,True,True,False,null,13.636,2,1
+3fde72f5d73d7dcc0ff30fca,agm002106356,75db124f1fdf058481bccb02,NRe,field-repair,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202028,3fde72f5d73d7dcc0ff30fca,NTc,field-repair,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202029,7babbda2a23eb786694b7214,NRe,field-repair,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202773,432f3ce9c5a35a9c1c2d7424,NTc2,field-repair,evaluation,True,True,True,False,null,13.636,2,1
+3fde72f5d73d7dcc0ff30fca,agm002106356,75db124f1fdf058481bccb02,NRe,fixed-repair,evaluation,,,,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",11.803,3,1
+3fde72f5d73d7dcc0ff30fca,agm003202028,3fde72f5d73d7dcc0ff30fca,NTc,fixed-repair,evaluation,,,,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",19.333,3,1
+3fde72f5d73d7dcc0ff30fca,agm003202029,7babbda2a23eb786694b7214,NRe,fixed-repair,evaluation,,,,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",16.996,3,1
+3fde72f5d73d7dcc0ff30fca,agm003202773,432f3ce9c5a35a9c1c2d7424,NTc2,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",13.636,3,1
+3fde72f5d73d7dcc0ff30fca,agm002106356,75db124f1fdf058481bccb02,NRe,greedy,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202028,3fde72f5d73d7dcc0ff30fca,NTc,greedy,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202029,7babbda2a23eb786694b7214,NRe,greedy,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202773,432f3ce9c5a35a9c1c2d7424,NTc2,greedy,evaluation,True,True,True,False,null,13.636,2,1
+3fde72f5d73d7dcc0ff30fca,agm002106356,75db124f1fdf058481bccb02,NRe,lookahead,evaluation,,,,False,null,11.803,2,1
+3fde72f5d73d7dcc0ff30fca,agm003202028,3fde72f5d73d7dcc0ff30fca,NTc,lookahead,evaluation,,,,False,null,19.333,2,1
+3fde72f5d73d7dcc0ff30fca,agm003202029,7babbda2a23eb786694b7214,NRe,lookahead,evaluation,,,,False,null,16.996,2,1
+3fde72f5d73d7dcc0ff30fca,agm003202773,432f3ce9c5a35a9c1c2d7424,NTc2,lookahead,evaluation,True,True,True,False,null,13.636,2,1
+3fde72f5d73d7dcc0ff30fca,agm002106356,75db124f1fdf058481bccb02,NRe,maximin,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202028,3fde72f5d73d7dcc0ff30fca,NTc,maximin,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202029,7babbda2a23eb786694b7214,NRe,maximin,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202773,432f3ce9c5a35a9c1c2d7424,NTc2,maximin,evaluation,True,True,True,False,null,13.636,2,1
+3fde72f5d73d7dcc0ff30fca,agm002106356,75db124f1fdf058481bccb02,NRe,mf-ens,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202028,3fde72f5d73d7dcc0ff30fca,NTc,mf-ens,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202029,7babbda2a23eb786694b7214,NRe,mf-ens,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202773,432f3ce9c5a35a9c1c2d7424,NTc2,mf-ens,evaluation,True,True,True,False,null,13.636,2,1
+3fde72f5d73d7dcc0ff30fca,agm002106356,75db124f1fdf058481bccb02,NRe,one-level,evaluation,,,,False,null,11.803,2,1
+3fde72f5d73d7dcc0ff30fca,agm003202028,3fde72f5d73d7dcc0ff30fca,NTc,one-level,evaluation,,,,False,null,19.333,2,1
+3fde72f5d73d7dcc0ff30fca,agm003202029,7babbda2a23eb786694b7214,NRe,one-level,evaluation,,,,False,null,16.996,2,1
+3fde72f5d73d7dcc0ff30fca,agm003202773,432f3ce9c5a35a9c1c2d7424,NTc2,one-level,evaluation,True,True,True,False,null,13.636,2,1
+3fde72f5d73d7dcc0ff30fca,agm002106356,75db124f1fdf058481bccb02,NRe,random,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202028,3fde72f5d73d7dcc0ff30fca,NTc,random,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202029,7babbda2a23eb786694b7214,NRe,random,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202773,432f3ce9c5a35a9c1c2d7424,NTc2,random,evaluation,True,True,True,False,null,13.636,2,1
+3fde72f5d73d7dcc0ff30fca,agm002106356,75db124f1fdf058481bccb02,NRe,recursive,evaluation,,,,False,null,,1,0
+3fde72f5d73d7dcc0ff30fca,agm003202028,3fde72f5d73d7dcc0ff30fca,NTc,recursive,evaluation,,,,False,null,,1,0
+3fde72f5d73d7dcc0ff30fca,agm003202029,7babbda2a23eb786694b7214,NRe,recursive,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202773,432f3ce9c5a35a9c1c2d7424,NTc2,recursive,evaluation,True,True,True,False,null,13.636,2,1
+3fde72f5d73d7dcc0ff30fca,agm002106356,75db124f1fdf058481bccb02,NRe,repair-masked,evaluation,,,,False,null,,1,0
+3fde72f5d73d7dcc0ff30fca,agm003202028,3fde72f5d73d7dcc0ff30fca,NTc,repair-masked,evaluation,,,,False,null,,1,0
+3fde72f5d73d7dcc0ff30fca,agm003202029,7babbda2a23eb786694b7214,NRe,repair-masked,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202773,432f3ce9c5a35a9c1c2d7424,NTc2,repair-masked,evaluation,True,True,True,False,null,13.636,2,1
+3fde72f5d73d7dcc0ff30fca,agm002106356,75db124f1fdf058481bccb02,NRe,script,evaluation,,,,False,null,,1,0
+3fde72f5d73d7dcc0ff30fca,agm003202028,3fde72f5d73d7dcc0ff30fca,NTc,script,evaluation,,,,False,null,,1,0
+3fde72f5d73d7dcc0ff30fca,agm003202029,7babbda2a23eb786694b7214,NRe,script,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202773,432f3ce9c5a35a9c1c2d7424,NTc2,script,evaluation,True,True,True,False,null,13.636,2,1
+3fde72f5d73d7dcc0ff30fca,agm002106356,75db124f1fdf058481bccb02,NRe,ucb,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202028,3fde72f5d73d7dcc0ff30fca,NTc,ucb,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202029,7babbda2a23eb786694b7214,NRe,ucb,evaluation,,,,False,null,,2,0
+3fde72f5d73d7dcc0ff30fca,agm003202773,432f3ce9c5a35a9c1c2d7424,NTc2,ucb,evaluation,True,True,True,False,null,13.636,2,1
+51dada0fd42dc347156054f7,agm002030057,51dada0fd42dc347156054f7,VNiZr,epsilon-tail,evaluation,True,True,True,False,null,12.547,2,1
+51dada0fd42dc347156054f7,agm002030057,51dada0fd42dc347156054f7,VNiZr,field,evaluation,True,True,True,False,null,12.547,2,1
+51dada0fd42dc347156054f7,agm002030057,51dada0fd42dc347156054f7,VNiZr,field-repair,evaluation,True,True,True,False,null,12.547,2,1
+51dada0fd42dc347156054f7,agm002030057,51dada0fd42dc347156054f7,VNiZr,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",12.547,3,1
+51dada0fd42dc347156054f7,agm002030057,51dada0fd42dc347156054f7,VNiZr,greedy,evaluation,True,True,True,False,null,12.547,2,1
+51dada0fd42dc347156054f7,agm002030057,51dada0fd42dc347156054f7,VNiZr,lookahead,evaluation,True,True,True,False,null,12.547,2,1
+51dada0fd42dc347156054f7,agm002030057,51dada0fd42dc347156054f7,VNiZr,maximin,evaluation,True,True,True,False,null,12.547,2,1
+51dada0fd42dc347156054f7,agm002030057,51dada0fd42dc347156054f7,VNiZr,mf-ens,evaluation,True,True,True,False,null,12.547,2,1
+51dada0fd42dc347156054f7,agm002030057,51dada0fd42dc347156054f7,VNiZr,one-level,evaluation,True,True,True,False,null,12.547,2,1
+51dada0fd42dc347156054f7,agm002030057,51dada0fd42dc347156054f7,VNiZr,random,evaluation,True,True,True,False,null,12.547,2,1
+51dada0fd42dc347156054f7,agm002030057,51dada0fd42dc347156054f7,VNiZr,recursive,evaluation,True,True,True,False,null,12.547,2,1
+51dada0fd42dc347156054f7,agm002030057,51dada0fd42dc347156054f7,VNiZr,repair-masked,evaluation,True,True,True,False,null,12.547,2,1
+51dada0fd42dc347156054f7,agm002030057,51dada0fd42dc347156054f7,VNiZr,script,evaluation,True,True,True,False,null,12.547,2,1
+51dada0fd42dc347156054f7,agm002030057,51dada0fd42dc347156054f7,VNiZr,ucb,evaluation,True,True,True,False,null,12.547,2,1
+69a898350e213e285aeb59e3,agm002858190,69a898350e213e285aeb59e3,N2MnCs,epsilon-tail,evaluation,True,True,True,False,null,16.028,2,1
+69a898350e213e285aeb59e3,agm002858190,69a898350e213e285aeb59e3,N2MnCs,field,evaluation,True,True,True,False,null,16.028,2,1
+69a898350e213e285aeb59e3,agm002858190,69a898350e213e285aeb59e3,N2MnCs,field-repair,evaluation,True,True,True,False,null,16.028,2,1
+69a898350e213e285aeb59e3,agm002858190,69a898350e213e285aeb59e3,N2MnCs,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",16.028,3,1
+69a898350e213e285aeb59e3,agm002858190,69a898350e213e285aeb59e3,N2MnCs,greedy,evaluation,True,True,True,False,null,16.028,2,1
+69a898350e213e285aeb59e3,agm002858190,69a898350e213e285aeb59e3,N2MnCs,lookahead,evaluation,True,True,True,False,null,16.028,2,1
+69a898350e213e285aeb59e3,agm002858190,69a898350e213e285aeb59e3,N2MnCs,maximin,evaluation,True,True,True,False,null,16.028,2,1
+69a898350e213e285aeb59e3,agm002858190,69a898350e213e285aeb59e3,N2MnCs,mf-ens,evaluation,True,True,True,False,null,16.028,2,1
+69a898350e213e285aeb59e3,agm002858190,69a898350e213e285aeb59e3,N2MnCs,one-level,evaluation,True,True,True,False,null,16.028,2,1
+69a898350e213e285aeb59e3,agm002858190,69a898350e213e285aeb59e3,N2MnCs,random,evaluation,True,True,True,False,null,16.028,2,1
+69a898350e213e285aeb59e3,agm002858190,69a898350e213e285aeb59e3,N2MnCs,recursive,evaluation,True,True,True,False,null,16.028,2,1
+69a898350e213e285aeb59e3,agm002858190,69a898350e213e285aeb59e3,N2MnCs,repair-masked,evaluation,True,True,True,False,null,16.028,2,1
+69a898350e213e285aeb59e3,agm002858190,69a898350e213e285aeb59e3,N2MnCs,script,evaluation,True,True,True,False,null,16.028,2,1
+69a898350e213e285aeb59e3,agm002858190,69a898350e213e285aeb59e3,N2MnCs,ucb,evaluation,True,True,True,False,null,16.028,2,1
+6ba6a3110aa41b135532106c,agm003160501,6ba6a3110aa41b135532106c,SiCa2,epsilon-tail,evaluation,,,,False,null,,2,1
+6ba6a3110aa41b135532106c,agm003160501,6ba6a3110aa41b135532106c,SiCa2,field,evaluation,,,,False,null,,2,1
+6ba6a3110aa41b135532106c,agm003160501,6ba6a3110aa41b135532106c,SiCa2,field-repair,evaluation,,,,False,null,,2,1
+6ba6a3110aa41b135532106c,agm003160501,6ba6a3110aa41b135532106c,SiCa2,fixed-repair,evaluation,,,,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",,3,1
+6ba6a3110aa41b135532106c,agm003160501,6ba6a3110aa41b135532106c,SiCa2,greedy,evaluation,,,,False,null,,2,1
+6ba6a3110aa41b135532106c,agm003160501,6ba6a3110aa41b135532106c,SiCa2,lookahead,evaluation,,,,False,null,,0,1
+6ba6a3110aa41b135532106c,agm003160501,6ba6a3110aa41b135532106c,SiCa2,maximin,evaluation,,,,False,null,,2,1
+6ba6a3110aa41b135532106c,agm003160501,6ba6a3110aa41b135532106c,SiCa2,mf-ens,evaluation,,,,False,null,,2,1
+6ba6a3110aa41b135532106c,agm003160501,6ba6a3110aa41b135532106c,SiCa2,one-level,evaluation,,,,False,null,,2,1
+6ba6a3110aa41b135532106c,agm003160501,6ba6a3110aa41b135532106c,SiCa2,random,evaluation,,,,False,null,,2,1
+6ba6a3110aa41b135532106c,agm003160501,6ba6a3110aa41b135532106c,SiCa2,recursive,evaluation,,,,False,null,,0,1
+6ba6a3110aa41b135532106c,agm003160501,6ba6a3110aa41b135532106c,SiCa2,repair-masked,evaluation,,,,False,null,,0,1
+6ba6a3110aa41b135532106c,agm003160501,6ba6a3110aa41b135532106c,SiCa2,script,evaluation,,,,False,null,,0,1
+6ba6a3110aa41b135532106c,agm003160501,6ba6a3110aa41b135532106c,SiCa2,ucb,evaluation,,,,False,null,,2,1
+827c8d77450d4e3c741c672f,agm003257749,827c8d77450d4e3c741c672f,O4Ti3,epsilon-tail,evaluation,True,True,True,False,null,16.095,2,1
+827c8d77450d4e3c741c672f,agm003257749,827c8d77450d4e3c741c672f,O4Ti3,field,evaluation,True,True,True,False,null,16.095,2,1
+827c8d77450d4e3c741c672f,agm003257749,827c8d77450d4e3c741c672f,O4Ti3,field-repair,evaluation,True,True,True,False,null,16.095,2,1
+827c8d77450d4e3c741c672f,agm003257749,827c8d77450d4e3c741c672f,O4Ti3,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",16.095,3,1
+827c8d77450d4e3c741c672f,agm003257749,827c8d77450d4e3c741c672f,O4Ti3,greedy,evaluation,True,True,True,False,null,16.095,2,1
+827c8d77450d4e3c741c672f,agm003257749,827c8d77450d4e3c741c672f,O4Ti3,lookahead,evaluation,True,True,True,False,null,16.095,2,1
+827c8d77450d4e3c741c672f,agm003257749,827c8d77450d4e3c741c672f,O4Ti3,maximin,evaluation,True,True,True,False,null,16.095,2,1
+827c8d77450d4e3c741c672f,agm003257749,827c8d77450d4e3c741c672f,O4Ti3,mf-ens,evaluation,True,True,True,False,null,16.095,2,1
+827c8d77450d4e3c741c672f,agm003257749,827c8d77450d4e3c741c672f,O4Ti3,one-level,evaluation,True,True,True,False,null,16.095,2,1
+827c8d77450d4e3c741c672f,agm003257749,827c8d77450d4e3c741c672f,O4Ti3,random,evaluation,True,True,True,False,null,16.095,2,1
+827c8d77450d4e3c741c672f,agm003257749,827c8d77450d4e3c741c672f,O4Ti3,recursive,evaluation,True,True,True,False,null,16.095,2,1
+827c8d77450d4e3c741c672f,agm003257749,827c8d77450d4e3c741c672f,O4Ti3,repair-masked,evaluation,True,True,True,False,null,16.095,2,1
+827c8d77450d4e3c741c672f,agm003257749,827c8d77450d4e3c741c672f,O4Ti3,script,evaluation,True,True,True,False,null,16.095,2,1
+827c8d77450d4e3c741c672f,agm003257749,827c8d77450d4e3c741c672f,O4Ti3,ucb,evaluation,True,True,True,False,null,16.095,2,1
+9327e934fc6960a5cda41feb,agm003297806,9327e934fc6960a5cda41feb,Ti4Fe,epsilon-tail,evaluation,True,True,True,False,null,13.327,2,1
+9327e934fc6960a5cda41feb,agm003297806,9327e934fc6960a5cda41feb,Ti4Fe,field,evaluation,True,True,True,False,null,13.327,2,1
+9327e934fc6960a5cda41feb,agm003297806,9327e934fc6960a5cda41feb,Ti4Fe,field-repair,evaluation,True,True,True,False,null,13.327,2,1
+9327e934fc6960a5cda41feb,agm003297806,9327e934fc6960a5cda41feb,Ti4Fe,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",13.327,3,1
+9327e934fc6960a5cda41feb,agm003297806,9327e934fc6960a5cda41feb,Ti4Fe,greedy,evaluation,True,True,True,False,null,13.327,2,1
+9327e934fc6960a5cda41feb,agm003297806,9327e934fc6960a5cda41feb,Ti4Fe,lookahead,evaluation,True,True,True,False,null,13.327,2,1
+9327e934fc6960a5cda41feb,agm003297806,9327e934fc6960a5cda41feb,Ti4Fe,maximin,evaluation,True,True,True,False,null,13.327,2,1
+9327e934fc6960a5cda41feb,agm003297806,9327e934fc6960a5cda41feb,Ti4Fe,mf-ens,evaluation,True,True,True,False,null,13.327,2,1
+9327e934fc6960a5cda41feb,agm003297806,9327e934fc6960a5cda41feb,Ti4Fe,one-level,evaluation,True,True,True,False,null,13.327,2,1
+9327e934fc6960a5cda41feb,agm003297806,9327e934fc6960a5cda41feb,Ti4Fe,random,evaluation,True,True,True,False,null,13.327,2,1
+9327e934fc6960a5cda41feb,agm003297806,9327e934fc6960a5cda41feb,Ti4Fe,recursive,evaluation,True,True,True,False,null,13.327,2,1
+9327e934fc6960a5cda41feb,agm003297806,9327e934fc6960a5cda41feb,Ti4Fe,repair-masked,evaluation,True,True,True,False,null,13.327,2,1
+9327e934fc6960a5cda41feb,agm003297806,9327e934fc6960a5cda41feb,Ti4Fe,script,evaluation,True,True,True,False,null,13.327,2,1
+9327e934fc6960a5cda41feb,agm003297806,9327e934fc6960a5cda41feb,Ti4Fe,ucb,evaluation,True,True,True,False,null,13.327,2,1
+a0faa5cbfdc1213273efa803,agm003184845,a0faa5cbfdc1213273efa803,CNNbTa,epsilon-tail,evaluation,True,True,True,False,null,16.249,2,1
+a0faa5cbfdc1213273efa803,agm003184845,a0faa5cbfdc1213273efa803,CNNbTa,field,evaluation,True,True,True,False,null,16.249,2,1
+a0faa5cbfdc1213273efa803,agm003184845,a0faa5cbfdc1213273efa803,CNNbTa,field-repair,evaluation,True,True,True,False,null,16.249,2,1
+a0faa5cbfdc1213273efa803,agm003184845,a0faa5cbfdc1213273efa803,CNNbTa,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",16.249,3,1
+a0faa5cbfdc1213273efa803,agm003184845,a0faa5cbfdc1213273efa803,CNNbTa,greedy,evaluation,True,True,True,False,null,16.249,2,1
+a0faa5cbfdc1213273efa803,agm003184845,a0faa5cbfdc1213273efa803,CNNbTa,lookahead,evaluation,True,True,True,False,null,16.249,2,1
+a0faa5cbfdc1213273efa803,agm003184845,a0faa5cbfdc1213273efa803,CNNbTa,maximin,evaluation,True,True,True,False,null,16.249,2,1
+a0faa5cbfdc1213273efa803,agm003184845,a0faa5cbfdc1213273efa803,CNNbTa,mf-ens,evaluation,True,True,True,False,null,16.249,2,1
+a0faa5cbfdc1213273efa803,agm003184845,a0faa5cbfdc1213273efa803,CNNbTa,one-level,evaluation,True,True,True,False,null,16.249,2,1
+a0faa5cbfdc1213273efa803,agm003184845,a0faa5cbfdc1213273efa803,CNNbTa,random,evaluation,True,True,True,False,null,16.249,2,1
+a0faa5cbfdc1213273efa803,agm003184845,a0faa5cbfdc1213273efa803,CNNbTa,recursive,evaluation,True,True,True,False,null,16.249,2,1
+a0faa5cbfdc1213273efa803,agm003184845,a0faa5cbfdc1213273efa803,CNNbTa,repair-masked,evaluation,True,True,True,False,null,16.249,2,1
+a0faa5cbfdc1213273efa803,agm003184845,a0faa5cbfdc1213273efa803,CNNbTa,script,evaluation,True,True,True,False,null,16.249,2,1
+a0faa5cbfdc1213273efa803,agm003184845,a0faa5cbfdc1213273efa803,CNNbTa,ucb,evaluation,True,True,True,False,null,16.249,2,1
+c5868a1eced7cdab26e07dc9,agm002153052,c5868a1eced7cdab26e07dc9,H2Li2Au,epsilon-tail,evaluation,True,True,True,False,null,20.681,2,1
+c5868a1eced7cdab26e07dc9,agm002153052,c5868a1eced7cdab26e07dc9,H2Li2Au,field,evaluation,True,True,True,False,null,20.681,2,1
+c5868a1eced7cdab26e07dc9,agm002153052,c5868a1eced7cdab26e07dc9,H2Li2Au,field-repair,evaluation,True,True,True,False,null,20.681,2,1
+c5868a1eced7cdab26e07dc9,agm002153052,c5868a1eced7cdab26e07dc9,H2Li2Au,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",20.681,3,1
+c5868a1eced7cdab26e07dc9,agm002153052,c5868a1eced7cdab26e07dc9,H2Li2Au,greedy,evaluation,True,True,True,False,null,20.681,2,1
+c5868a1eced7cdab26e07dc9,agm002153052,c5868a1eced7cdab26e07dc9,H2Li2Au,lookahead,evaluation,True,True,True,False,null,20.681,2,1
+c5868a1eced7cdab26e07dc9,agm002153052,c5868a1eced7cdab26e07dc9,H2Li2Au,maximin,evaluation,True,True,True,False,null,20.681,2,1
+c5868a1eced7cdab26e07dc9,agm002153052,c5868a1eced7cdab26e07dc9,H2Li2Au,mf-ens,evaluation,True,True,True,False,null,20.681,2,1
+c5868a1eced7cdab26e07dc9,agm002153052,c5868a1eced7cdab26e07dc9,H2Li2Au,one-level,evaluation,True,True,True,False,null,20.681,2,1
+c5868a1eced7cdab26e07dc9,agm002153052,c5868a1eced7cdab26e07dc9,H2Li2Au,random,evaluation,True,True,True,False,null,20.681,2,1
+c5868a1eced7cdab26e07dc9,agm002153052,c5868a1eced7cdab26e07dc9,H2Li2Au,recursive,evaluation,True,True,True,False,null,20.681,2,1
+c5868a1eced7cdab26e07dc9,agm002153052,c5868a1eced7cdab26e07dc9,H2Li2Au,repair-masked,evaluation,True,True,True,False,null,20.681,2,1
+c5868a1eced7cdab26e07dc9,agm002153052,c5868a1eced7cdab26e07dc9,H2Li2Au,script,evaluation,True,True,True,False,null,20.681,2,1
+c5868a1eced7cdab26e07dc9,agm002153052,c5868a1eced7cdab26e07dc9,H2Li2Au,ucb,evaluation,True,True,True,False,null,20.681,2,1
+cb32ee936b8b42e9a48d5752,agm003182150,cb32ee936b8b42e9a48d5752,Li2MgRh,epsilon-tail,evaluation,,,,True,"{""assignment"": [0, 1, 2, 3], ""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": 6.625182477513544e-08, ""origin"": [-0.75, 0.2500000051822214, -0.75], ""status"": ""matched""}",,3,1
+cb32ee936b8b42e9a48d5752,agm003182150,cb32ee936b8b42e9a48d5752,Li2MgRh,field,evaluation,,,,True,"{""assignment"": [0, 1, 2, 3], ""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": 6.625182477513544e-08, ""origin"": [-0.75, 0.2500000051822214, -0.75], ""status"": ""matched""}",,3,1
+cb32ee936b8b42e9a48d5752,agm003182150,cb32ee936b8b42e9a48d5752,Li2MgRh,field-repair,evaluation,,,,True,"{""assignment"": [0, 1, 2, 3], ""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": 6.625182477513544e-08, ""origin"": [-0.75, 0.2500000051822214, -0.75], ""status"": ""matched""}",,3,1
+cb32ee936b8b42e9a48d5752,agm003182150,cb32ee936b8b42e9a48d5752,Li2MgRh,fixed-repair,evaluation,,,,True,"{""assignment"": [0, 1, 2, 3], ""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": 6.625182477513544e-08, ""origin"": [-0.75, 0.2500000051822214, -0.75], ""status"": ""matched""}",,3,1
+cb32ee936b8b42e9a48d5752,agm003182150,cb32ee936b8b42e9a48d5752,Li2MgRh,greedy,evaluation,,,,True,"{""assignment"": [0, 1, 2, 3], ""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": 6.625182477513544e-08, ""origin"": [-0.75, 0.2500000051822214, -0.75], ""status"": ""matched""}",,3,1
+cb32ee936b8b42e9a48d5752,agm003182150,cb32ee936b8b42e9a48d5752,Li2MgRh,lookahead,evaluation,,,,False,null,,0,1
+cb32ee936b8b42e9a48d5752,agm003182150,cb32ee936b8b42e9a48d5752,Li2MgRh,maximin,evaluation,,,,True,"{""assignment"": [0, 1, 2, 3], ""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": 6.625182477513544e-08, ""origin"": [-0.75, 0.2500000051822214, -0.75], ""status"": ""matched""}",,3,1
+cb32ee936b8b42e9a48d5752,agm003182150,cb32ee936b8b42e9a48d5752,Li2MgRh,mf-ens,evaluation,,,,True,"{""assignment"": [0, 1, 2, 3], ""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": 6.625182477513544e-08, ""origin"": [-0.75, 0.2500000051822214, -0.75], ""status"": ""matched""}",,3,1
+cb32ee936b8b42e9a48d5752,agm003182150,cb32ee936b8b42e9a48d5752,Li2MgRh,one-level,evaluation,,,,False,null,,2,1
+cb32ee936b8b42e9a48d5752,agm003182150,cb32ee936b8b42e9a48d5752,Li2MgRh,random,evaluation,,,,True,"{""assignment"": [0, 1, 2, 3], ""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": 6.625182477513544e-08, ""origin"": [-0.75, 0.2500000051822214, -0.75], ""status"": ""matched""}",,3,1
+cb32ee936b8b42e9a48d5752,agm003182150,cb32ee936b8b42e9a48d5752,Li2MgRh,recursive,evaluation,,,,False,null,,0,1
+cb32ee936b8b42e9a48d5752,agm003182150,cb32ee936b8b42e9a48d5752,Li2MgRh,repair-masked,evaluation,,,,False,null,,0,1
+cb32ee936b8b42e9a48d5752,agm003182150,cb32ee936b8b42e9a48d5752,Li2MgRh,script,evaluation,,,,False,null,,0,1
+cb32ee936b8b42e9a48d5752,agm003182150,cb32ee936b8b42e9a48d5752,Li2MgRh,ucb,evaluation,,,,True,"{""assignment"": [0, 1, 2, 3], ""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": 6.625182477513544e-08, ""origin"": [-0.75, 0.2500000051822214, -0.75], ""status"": ""matched""}",,3,1
+d30a0f13f6515b98d0569325,agm003627907,d30a0f13f6515b98d0569325,TiZrNb2,epsilon-tail,evaluation,,,,False,null,,2,0
+d30a0f13f6515b98d0569325,agm003627907,d30a0f13f6515b98d0569325,TiZrNb2,field,evaluation,,,,False,null,,2,0
+d30a0f13f6515b98d0569325,agm003627907,d30a0f13f6515b98d0569325,TiZrNb2,field-repair,evaluation,,,,False,null,,2,0
+d30a0f13f6515b98d0569325,agm003627907,d30a0f13f6515b98d0569325,TiZrNb2,fixed-repair,evaluation,,,,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",21.200,3,1
+d30a0f13f6515b98d0569325,agm003627907,d30a0f13f6515b98d0569325,TiZrNb2,greedy,evaluation,,,,False,null,,2,0
+d30a0f13f6515b98d0569325,agm003627907,d30a0f13f6515b98d0569325,TiZrNb2,lookahead,evaluation,,,,False,null,21.200,2,1
+d30a0f13f6515b98d0569325,agm003627907,d30a0f13f6515b98d0569325,TiZrNb2,maximin,evaluation,,,,False,null,,2,0
+d30a0f13f6515b98d0569325,agm003627907,d30a0f13f6515b98d0569325,TiZrNb2,mf-ens,evaluation,,,,False,null,,2,0
+d30a0f13f6515b98d0569325,agm003627907,d30a0f13f6515b98d0569325,TiZrNb2,one-level,evaluation,,,,False,null,21.200,2,1
+d30a0f13f6515b98d0569325,agm003627907,d30a0f13f6515b98d0569325,TiZrNb2,random,evaluation,,,,False,null,,2,0
+d30a0f13f6515b98d0569325,agm003627907,d30a0f13f6515b98d0569325,TiZrNb2,recursive,evaluation,,,,False,null,,2,0
+d30a0f13f6515b98d0569325,agm003627907,d30a0f13f6515b98d0569325,TiZrNb2,repair-masked,evaluation,,,,False,null,,2,0
+d30a0f13f6515b98d0569325,agm003627907,d30a0f13f6515b98d0569325,TiZrNb2,script,evaluation,,,,False,null,,2,0
+d30a0f13f6515b98d0569325,agm003627907,d30a0f13f6515b98d0569325,TiZrNb2,ucb,evaluation,,,,False,null,,2,0
+f96569aee5b81566372a1dc9,agm003659200,f96569aee5b81566372a1dc9,H5Pd4Pt,epsilon-tail,evaluation,,,,False,null,,2,0
+f96569aee5b81566372a1dc9,agm003659200,f96569aee5b81566372a1dc9,H5Pd4Pt,field,evaluation,,,,False,null,,2,0
+f96569aee5b81566372a1dc9,agm003659200,f96569aee5b81566372a1dc9,H5Pd4Pt,field-repair,evaluation,,,,False,null,,2,0
+f96569aee5b81566372a1dc9,agm003659200,f96569aee5b81566372a1dc9,H5Pd4Pt,fixed-repair,evaluation,,,,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",30.410,3,1
+f96569aee5b81566372a1dc9,agm003659200,f96569aee5b81566372a1dc9,H5Pd4Pt,greedy,evaluation,,,,False,null,,2,0
+f96569aee5b81566372a1dc9,agm003659200,f96569aee5b81566372a1dc9,H5Pd4Pt,lookahead,evaluation,,,,False,null,30.410,2,1
+f96569aee5b81566372a1dc9,agm003659200,f96569aee5b81566372a1dc9,H5Pd4Pt,maximin,evaluation,,,,False,null,,2,0
+f96569aee5b81566372a1dc9,agm003659200,f96569aee5b81566372a1dc9,H5Pd4Pt,mf-ens,evaluation,,,,False,null,,2,0
+f96569aee5b81566372a1dc9,agm003659200,f96569aee5b81566372a1dc9,H5Pd4Pt,one-level,evaluation,,,,False,null,30.410,2,1
+f96569aee5b81566372a1dc9,agm003659200,f96569aee5b81566372a1dc9,H5Pd4Pt,random,evaluation,,,,False,null,,2,0
+f96569aee5b81566372a1dc9,agm003659200,f96569aee5b81566372a1dc9,H5Pd4Pt,recursive,evaluation,,,,False,null,,1,0
+f96569aee5b81566372a1dc9,agm003659200,f96569aee5b81566372a1dc9,H5Pd4Pt,repair-masked,evaluation,,,,False,null,,1,0
+f96569aee5b81566372a1dc9,agm003659200,f96569aee5b81566372a1dc9,H5Pd4Pt,script,evaluation,,,,False,null,,1,0
+f96569aee5b81566372a1dc9,agm003659200,f96569aee5b81566372a1dc9,H5Pd4Pt,ucb,evaluation,,,,False,null,,2,0
+fb3f4b8cacbbed0c70363a9b,agm003624951,fb3f4b8cacbbed0c70363a9b,Nb2MoHf,epsilon-tail,evaluation,True,True,True,False,null,16.245,2,1
+fb3f4b8cacbbed0c70363a9b,agm003624951,fb3f4b8cacbbed0c70363a9b,Nb2MoHf,field,evaluation,True,True,True,False,null,16.245,2,1
+fb3f4b8cacbbed0c70363a9b,agm003624951,fb3f4b8cacbbed0c70363a9b,Nb2MoHf,field-repair,evaluation,True,True,True,False,null,16.245,2,1
+fb3f4b8cacbbed0c70363a9b,agm003624951,fb3f4b8cacbbed0c70363a9b,Nb2MoHf,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",16.245,3,1
+fb3f4b8cacbbed0c70363a9b,agm003624951,fb3f4b8cacbbed0c70363a9b,Nb2MoHf,greedy,evaluation,True,True,True,False,null,16.245,2,1
+fb3f4b8cacbbed0c70363a9b,agm003624951,fb3f4b8cacbbed0c70363a9b,Nb2MoHf,lookahead,evaluation,True,True,True,False,null,16.245,2,1
+fb3f4b8cacbbed0c70363a9b,agm003624951,fb3f4b8cacbbed0c70363a9b,Nb2MoHf,maximin,evaluation,True,True,True,False,null,16.245,2,1
+fb3f4b8cacbbed0c70363a9b,agm003624951,fb3f4b8cacbbed0c70363a9b,Nb2MoHf,mf-ens,evaluation,True,True,True,False,null,16.245,2,1
+fb3f4b8cacbbed0c70363a9b,agm003624951,fb3f4b8cacbbed0c70363a9b,Nb2MoHf,one-level,evaluation,True,True,True,False,null,16.245,2,1
+fb3f4b8cacbbed0c70363a9b,agm003624951,fb3f4b8cacbbed0c70363a9b,Nb2MoHf,random,evaluation,True,True,True,False,null,16.245,2,1
+fb3f4b8cacbbed0c70363a9b,agm003624951,fb3f4b8cacbbed0c70363a9b,Nb2MoHf,recursive,evaluation,True,True,True,False,null,16.245,2,1
+fb3f4b8cacbbed0c70363a9b,agm003624951,fb3f4b8cacbbed0c70363a9b,Nb2MoHf,repair-masked,evaluation,True,True,True,False,null,16.245,2,1
+fb3f4b8cacbbed0c70363a9b,agm003624951,fb3f4b8cacbbed0c70363a9b,Nb2MoHf,script,evaluation,True,True,True,False,null,16.245,2,1
+fb3f4b8cacbbed0c70363a9b,agm003624951,fb3f4b8cacbbed0c70363a9b,Nb2MoHf,ucb,evaluation,True,True,True,False,null,16.245,2,1
+fc3ac6ce17708ba38f670634,agm005182234,fc3ac6ce17708ba38f670634,VMoRuIr,epsilon-tail,evaluation,True,True,True,False,null,13.326,2,1
+fc3ac6ce17708ba38f670634,agm005182234,fc3ac6ce17708ba38f670634,VMoRuIr,field,evaluation,True,True,True,False,null,13.326,2,1
+fc3ac6ce17708ba38f670634,agm005182234,fc3ac6ce17708ba38f670634,VMoRuIr,field-repair,evaluation,True,True,True,False,null,13.326,2,1
+fc3ac6ce17708ba38f670634,agm005182234,fc3ac6ce17708ba38f670634,VMoRuIr,fixed-repair,evaluation,True,True,True,True,"{""basis"": [[1, 0, 0], [0, 1, 0], [0, 0, 1]], ""max_distance_A"": null, ""origin"": [0, 0, 0], ""status"": ""matched""}",13.326,3,1
+fc3ac6ce17708ba38f670634,agm005182234,fc3ac6ce17708ba38f670634,VMoRuIr,greedy,evaluation,True,True,True,False,null,13.326,2,1
+fc3ac6ce17708ba38f670634,agm005182234,fc3ac6ce17708ba38f670634,VMoRuIr,lookahead,evaluation,True,True,True,False,null,13.326,2,1
+fc3ac6ce17708ba38f670634,agm005182234,fc3ac6ce17708ba38f670634,VMoRuIr,maximin,evaluation,True,True,True,False,null,13.326,2,1
+fc3ac6ce17708ba38f670634,agm005182234,fc3ac6ce17708ba38f670634,VMoRuIr,mf-ens,evaluation,True,True,True,False,null,13.326,2,1
+fc3ac6ce17708ba38f670634,agm005182234,fc3ac6ce17708ba38f670634,VMoRuIr,one-level,evaluation,True,True,True,False,null,13.326,2,1
+fc3ac6ce17708ba38f670634,agm005182234,fc3ac6ce17708ba38f670634,VMoRuIr,random,evaluation,True,True,True,False,null,13.326,2,1
+fc3ac6ce17708ba38f670634,agm005182234,fc3ac6ce17708ba38f670634,VMoRuIr,recursive,evaluation,True,True,True,False,null,13.326,2,1
+fc3ac6ce17708ba38f670634,agm005182234,fc3ac6ce17708ba38f670634,VMoRuIr,repair-masked,evaluation,True,True,True,False,null,13.326,2,1
+fc3ac6ce17708ba38f670634,agm005182234,fc3ac6ce17708ba38f670634,VMoRuIr,script,evaluation,True,True,True,False,null,13.326,2,1
+fc3ac6ce17708ba38f670634,agm005182234,fc3ac6ce17708ba38f670634,VMoRuIr,ucb,evaluation,True,True,True,False,null,13.326,2,1

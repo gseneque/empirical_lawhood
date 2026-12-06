@@ -1,0 +1,765 @@
+{
+  "$defs": {
+    "Acquisition_799e9918afe1": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/equal-service/acquisition"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "acquisition_id": {
+              "description": "acquisition id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "available_index": {
+              "description": "available index; constructor checks semantics and units.",
+              "type": "integer"
+            },
+            "costs": {
+              "description": "costs; constructor checks semantics and units.",
+              "items": {
+                "$ref": "#/$defs/MeasuredCost_90735ec96bd2"
+              },
+              "type": "array"
+            },
+            "outcome": {
+              "description": "outcome; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "result_id": {
+              "description": "result id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "source": {
+              "$ref": "#/$defs/ObjectIdentity_1e3d5e7bc67c",
+              "description": "source; constructor checks semantics and units."
+            }
+          },
+          "required": [
+            "acquisition_id",
+            "result_id",
+            "available_index",
+            "source",
+            "costs",
+            "outcome"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    },
+    "ComparisonConfig_98d44f1e84ed": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/equal-service/comparison-config"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "acquisitions": {
+              "description": "acquisitions; constructor checks semantics and units.",
+              "items": {
+                "$ref": "#/$defs/Acquisition_799e9918afe1"
+              },
+              "type": "array"
+            },
+            "alpha": {
+              "additionalProperties": false,
+              "description": "alpha; constructor checks semantics and units.",
+              "properties": {
+                "decimal": {
+                  "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "decimal"
+              ],
+              "type": "object"
+            },
+            "baseline_result_ids": {
+              "description": "baseline result ids; constructor checks semantics and units.",
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "cases": {
+              "description": "cases; constructor checks semantics and units.",
+              "items": {
+                "$ref": "#/$defs/PairedCase_b240018c26c0"
+              },
+              "type": "array"
+            },
+            "clock_id": {
+              "description": "clock id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "comparison_id": {
+              "description": "comparison id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "evidence_scope": {
+              "description": "evidence scope; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "metric_bounds": {
+              "description": "metric bounds; constructor checks semantics and units.",
+              "items": {
+                "$ref": "#/$defs/MetricBound_a5fbf9f42f7b"
+              },
+              "type": "array"
+            },
+            "policy_ids": {
+              "description": "policy ids; constructor checks semantics and units.",
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "requests": {
+              "description": "requests; constructor checks semantics and units.",
+              "items": {
+                "$ref": "#/$defs/PolicyRequest_9571067333a4"
+              },
+              "type": "array"
+            },
+            "scope": {
+              "description": "scope; constructor checks semantics and units.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "comparison_id",
+            "clock_id",
+            "policy_ids",
+            "baseline_result_ids",
+            "cases",
+            "acquisitions",
+            "requests",
+            "metric_bounds",
+            "alpha",
+            "evidence_scope",
+            "scope"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    },
+    "Delivery_59f29ebdc7f1": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/equal-service/delivery"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "admitted": {
+              "description": "admitted; constructor checks semantics and units.",
+              "type": "boolean"
+            },
+            "assessment": {
+              "$ref": "#/$defs/ObjectIdentity_1e3d5e7bc67c",
+              "description": "assessment; constructor checks semantics and units."
+            },
+            "assigned_fraction": {
+              "additionalProperties": false,
+              "description": "assigned fraction; constructor checks semantics and units.",
+              "properties": {
+                "decimal": {
+                  "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "decimal"
+              ],
+              "type": "object"
+            },
+            "coverage": {
+              "additionalProperties": false,
+              "description": "coverage; constructor checks semantics and units.",
+              "properties": {
+                "decimal": {
+                  "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "decimal"
+              ],
+              "type": "object"
+            },
+            "disposition": {
+              "description": "disposition; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "elapsed_seconds": {
+              "anyOf": [
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "decimal": {
+                      "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "decimal"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "elapsed seconds; constructor checks semantics and units.",
+              "x-unit": "s"
+            },
+            "half_widths": {
+              "description": "half widths; constructor checks semantics and units.",
+              "items": {
+                "anyOf": [
+                  {
+                    "additionalProperties": false,
+                    "properties": {
+                      "decimal": {
+                        "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "decimal"
+                    ],
+                    "type": "object"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "type": "array"
+            },
+            "idle_seconds": {
+              "anyOf": [
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "decimal": {
+                      "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "decimal"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "idle seconds; constructor checks semantics and units.",
+              "x-unit": "s"
+            },
+            "overhead": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Acquisition_799e9918afe1"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "overhead; constructor checks semantics and units."
+            },
+            "policy_id": {
+              "description": "policy id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "reused_acquisition_ids": {
+              "description": "reused acquisition ids; constructor checks semantics and units.",
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "policy_id",
+            "assessment",
+            "admitted",
+            "half_widths",
+            "assigned_fraction",
+            "coverage",
+            "disposition",
+            "elapsed_seconds",
+            "idle_seconds",
+            "overhead",
+            "reused_acquisition_ids"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    },
+    "MeasuredCost_90735ec96bd2": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/equal-service/measured-cost"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "metric": {
+              "description": "metric; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "value": {
+              "anyOf": [
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "decimal": {
+                      "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "decimal"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "value; constructor checks semantics and units."
+            }
+          },
+          "required": [
+            "metric",
+            "value"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    },
+    "MetricBound_a5fbf9f42f7b": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/equal-service/metric-bound"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "maximum_policy_cost_per_root": {
+              "anyOf": [
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "decimal": {
+                      "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "decimal"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "maximum policy cost per root; constructor checks semantics and units."
+            },
+            "metric": {
+              "description": "metric; constructor checks semantics and units.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "metric",
+            "maximum_policy_cost_per_root"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    },
+    "ObjectIdentity_1e3d5e7bc67c": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/kernel/object-identity"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "object_fingerprint": {
+              "description": "object fingerprint; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "object_id": {
+              "description": "object id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "object_schema": {
+              "description": "object schema; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "object_version": {
+              "description": "object version; constructor checks semantics and units.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "object_id",
+            "object_schema",
+            "object_version",
+            "object_fingerprint"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    },
+    "PairedCase_b240018c26c0": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/equal-service/paired-case"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "case_id": {
+              "description": "case id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "deliveries": {
+              "description": "deliveries; constructor checks semantics and units.",
+              "items": {
+                "$ref": "#/$defs/Delivery_59f29ebdc7f1"
+              },
+              "type": "array"
+            },
+            "independent_root_id": {
+              "description": "independent root id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "selected_at_index": {
+              "description": "selected at index; constructor checks semantics and units.",
+              "type": "integer"
+            },
+            "service": {
+              "$ref": "#/$defs/Service_34b0c1f33a9a",
+              "description": "service; constructor checks semantics and units."
+            },
+            "use_index": {
+              "description": "use index; constructor checks semantics and units.",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "case_id",
+            "independent_root_id",
+            "use_index",
+            "selected_at_index",
+            "service",
+            "deliveries"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    },
+    "PolicyRequest_9571067333a4": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/equal-service/policy-request"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "acquisition_ids": {
+              "description": "acquisition ids; constructor checks semantics and units.",
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "available_result_ids": {
+              "description": "available result ids; constructor checks semantics and units.",
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "case_id": {
+              "description": "case id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "commitment": {
+              "$ref": "#/$defs/ObjectIdentity_1e3d5e7bc67c",
+              "description": "commitment; constructor checks semantics and units."
+            },
+            "issue_index": {
+              "description": "issue index; constructor checks semantics and units.",
+              "type": "integer"
+            },
+            "omission_audit_probability": {
+              "anyOf": [
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "decimal": {
+                      "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "decimal"
+                  ],
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "omission audit probability; constructor checks semantics and units."
+            },
+            "omitted_unit_ids": {
+              "description": "omitted unit ids; constructor checks semantics and units.",
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "policy_id": {
+              "description": "policy id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "request_id": {
+              "description": "request id; constructor checks semantics and units.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "request_id",
+            "case_id",
+            "policy_id",
+            "issue_index",
+            "available_result_ids",
+            "acquisition_ids",
+            "omitted_unit_ids",
+            "omission_audit_probability",
+            "commitment"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    },
+    "Service_34b0c1f33a9a": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/equal-service/service"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "assigned_service_fraction": {
+              "additionalProperties": false,
+              "description": "assigned service fraction; constructor checks semantics and units.",
+              "properties": {
+                "decimal": {
+                  "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "decimal"
+              ],
+              "type": "object"
+            },
+            "coverage": {
+              "additionalProperties": false,
+              "description": "coverage; constructor checks semantics and units.",
+              "properties": {
+                "decimal": {
+                  "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "decimal"
+              ],
+              "type": "object"
+            },
+            "endpoint_names": {
+              "description": "endpoint names; constructor checks semantics and units.",
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "material_views": {
+              "description": "material views; constructor checks semantics and units.",
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "maximum_half_widths": {
+              "description": "maximum half widths; constructor checks semantics and units.",
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "decimal": {
+                    "description": "Exact finite Decimal text; no binary float. Runtime bounds expansion and decides lexical/semantic acceptance.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "decimal"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "permitted_evidence": {
+              "description": "permitted evidence; constructor checks semantics and units.",
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "purpose": {
+              "description": "purpose; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "receiver_id": {
+              "description": "receiver id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "service_id": {
+              "description": "service id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "stopping_rule": {
+              "description": "stopping rule; constructor checks semantics and units.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "service_id",
+            "receiver_id",
+            "material_views",
+            "permitted_evidence",
+            "endpoint_names",
+            "maximum_half_widths",
+            "coverage",
+            "assigned_service_fraction",
+            "stopping_rule",
+            "purpose"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "urn:empirical-lawhood:configuration:equal-service-analysis",
+  "$ref": "#/$defs/ComparisonConfig_98d44f1e84ed",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "Structural projection only. Typed owner decides lexical/semantic acceptance; no external prerequisites or authority are checked.",
+  "title": "Equal Service Analysis",
+  "x-consumer": "equal-service-analysis",
+  "x-consumer-maximum-bytes": 33554432,
+  "x-disposition": "editable",
+  "x-preparation-allowed": true
+}

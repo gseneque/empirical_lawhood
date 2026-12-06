@@ -1,9 +1,7 @@
 # SPDX-License-Identifier: MPL-2.0
 """Cold controller refusal tests; no policy selection or native acquisition."""
 from hashlib import sha256
-import importlib.util
 import json
-from pathlib import Path
 import subprocess
 import sys
 from types import SimpleNamespace as N
@@ -11,35 +9,22 @@ from types import SimpleNamespace as N
 import pytest
 
 
-def launcher():
-    path = Path(__file__).resolve().parents[1] / 'scripts/run_applied_el_battery_refined_programme.py'
-    spec = importlib.util.spec_from_file_location('exposed_refined_programme', path)
-    module = importlib.util.module_from_spec(spec)
-    previous = list(sys.path)
-    try:
-        sys.path.insert(0, str(path.parent))
-        spec.loader.exec_module(module)
-    finally:
-        sys.path[:] = previous
-    return module
+from empirical_lawhood.api.applied_programmes import battery_refined
 
 
 def test_cold_help_and_missing_entry_flag_do_not_construct_services_or_import_native():
-    path = Path(__file__).resolve().parents[1] / 'scripts/run_applied_el_battery_refined_programme.py'
     probe = '''
-import importlib.abc,runpy,sys
+import importlib.abc,sys
 class RefuseNative(importlib.abc.MetaPathFinder):
     def find_spec(self,fullname,path=None,target=None):
         if fullname.split('.')[0]=='pybamm': raise AssertionError('controller imported native')
 sys.meta_path.insert(0,RefuseNative())
-sys.path.insert(0,sys.argv[1])
-import run_applied_el_broad_programme as broad
+from empirical_lawhood.api.applied_programmes import custody as broad
 broad.SelectedProgramme=lambda *a: (_ for _ in ()).throw(AssertionError('cold path constructed custody'))
-path=sys.argv[2]
-sys.argv=[path,*sys.argv[3:]]
-runpy.run_path(path,run_name='__main__')
+from empirical_lawhood.api.applied_programmes import battery_refined
+battery_refined.main(sys.argv[1:])
 '''
-    help_result = subprocess.run([sys.executable, '-c', probe, str(path.parent), str(path), '--help'],
+    help_result = subprocess.run([sys.executable, '-c', probe, '--help'],
                                  capture_output=True, text=True)
     assert help_result.returncode == 0
     assert '--run-selected-refined-programme' in help_result.stdout
@@ -48,7 +33,7 @@ runpy.run_path(path,run_name='__main__')
     flags = ('project-root', 'source-preflight', 'prior-root', 'prior-report', 'prior-cost', 'numerical-selection',
              'label', 'prior-report-sha256', 'prior-cost-sha256', 'storage-root-id', 'source-id',
              'working-root', 'logs-root', 'durable-root', 'custody-mount', 'custody-filesystem', 'custody-profile')
-    refused = subprocess.run([sys.executable, '-c', probe, str(path.parent), str(path),
+    refused = subprocess.run([sys.executable, '-c', probe,
                              *(value for name in flags for value in ('--' + name, 'unselected'))],
                             capture_output=True, text=True)
     assert refused.returncode == 2
@@ -56,7 +41,7 @@ runpy.run_path(path,run_name='__main__')
 
 
 def test_selection_must_be_inside_selected_checkout_and_exact_archived_bytes(tmp_path):
-    module = launcher()
+    module = battery_refined
     project = tmp_path / 'selected-project'
     project.mkdir()
     selected = project / 'numerical-selection.json'
@@ -77,7 +62,7 @@ def test_selection_must_be_inside_selected_checkout_and_exact_archived_bytes(tmp
 @pytest.mark.parametrize('damage', ('report-digest', 'cost-digest', 'in-progress', 'wrong-domain', 'copy-unverified',
                                   'unrelated-custody', 'unrelated-native-count', 'short-cpu', 'short-wall', 'nonfinite-cost'))
 def test_controller_refuses_unfinished_or_substituted_actual_diagnostic(tmp_path, damage):
-    module = launcher()
+    module = battery_refined
     report = {'status': 'SELECTED_COMPONENT_PRECISION_DIAGNOSTIC_COMPLETED',
               'domain': 'battery-dfn-precision-diagnostic', 'custody_members': {'original.json': {'bytes': 31}},
               'native_contacts': 1, 'measured_through_pre_copy': {'cpu_seconds': 3.0, 'wall_seconds': 7.0}}
@@ -114,7 +99,7 @@ def test_controller_refuses_unfinished_or_substituted_actual_diagnostic(tmp_path
 
 
 def test_custody_relocation_refuses_omitted_or_tampered_original_member_before_copy(tmp_path):
-    module = launcher()
+    module = battery_refined
     prior, selected = tmp_path / 'prior', tmp_path / 'selected'
     prior.mkdir()
     selected.mkdir()
@@ -131,7 +116,7 @@ def test_custody_relocation_refuses_omitted_or_tampered_original_member_before_c
 @pytest.mark.parametrize('damage', ('report-native', 'cost-native', 'cost-members', 'cost-bytes',
                                   'failed-attempt', 'changed-run', 'extra-task'))
 def test_prior_census_refuses_inconsistent_actual_invocation_before_marker_read(monkeypatch, damage):
-    module = launcher()
+    module = battery_refined
     import empirical_lawhood.storage.native_effect_custody as custody
     monkeypatch.setattr(custody.ExternalNativeEffectContactStore, 'read',
                         lambda *args: pytest.fail('inconsistent prior census reached marker access'))
@@ -163,7 +148,7 @@ def test_prior_census_refuses_inconsistent_actual_invocation_before_marker_read(
 
 @pytest.mark.parametrize("kind", ("diagnostic-result", "operational-obstruction"))
 def test_explicit_history_kind_refuses_the_other_terminal_scope(tmp_path, kind):
-    module = launcher()
+    module = battery_refined
     report = {"status":"RETAINED_ADVERSE_ATTEMPT" if kind == "diagnostic-result" else "SELECTED_COMPONENT_PRECISION_DIAGNOSTIC_COMPLETED",
               "domain":"battery-dfn-precision-diagnostic", "custody_members": {"old.json":{"bytes":1}},
               "native_contacts":1,"measured_through_pre_copy":{"cpu_seconds":1,"wall_seconds":1}}
@@ -179,7 +164,7 @@ def test_explicit_history_kind_refuses_the_other_terminal_scope(tmp_path, kind):
 
 @pytest.mark.parametrize("kind,source", (("operational-obstruction",None),("diagnostic-result","unselected.json")))
 def test_history_mode_source_pair_refuses_before_custody_construction(monkeypatch,kind,source):
-    module=launcher()
+    module=battery_refined
     flags=("project-root","source-preflight","prior-root","prior-report","prior-cost","numerical-selection",
            "label","prior-report-sha256","prior-cost-sha256","storage-root-id","source-id")
     argv=["refined","--run-selected-refined-programme","--prior-history-kind",kind,
@@ -196,7 +181,7 @@ def test_history_mode_source_pair_refuses_before_custody_construction(monkeypatc
 
 @pytest.mark.parametrize("damage", ("partial", "overlap"))
 def test_explicit_custody_paths_retain_shared_pre_effect_refusals(monkeypatch, tmp_path, damage):
-    module = launcher()
+    module = battery_refined
     flags=("project-root","source-preflight","prior-root","prior-report","prior-cost","numerical-selection",
            "label","prior-report-sha256","prior-cost-sha256","storage-root-id","source-id")
     argv=["refined","--run-selected-refined-programme",
@@ -206,7 +191,7 @@ def test_explicit_custody_paths_retain_shared_pre_effect_refusals(monkeypatch, t
         argv.extend(("--logs-root",str(tmp_path/"working"/"logs"),"--durable-root",str(tmp_path/"durable"),
                      "--custody-mount",str(tmp_path),"--custody-filesystem","exposed-vfat", "--custody-profile","exposed-profile"))
     def before_effects(args):
-        import run_applied_el_broad_programme as broad
+        from empirical_lawhood.api.applied_programmes import custody as broad
         broad.selected_locations(args)
         pytest.fail("invalid explicit custody escaped shared location guards")
     monkeypatch.setattr(sys,"argv",argv)

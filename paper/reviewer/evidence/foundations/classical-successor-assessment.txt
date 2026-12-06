@@ -1,0 +1,310 @@
+Classical matrix production assessment — 17 November 2026 AEDT
+
+STATUS: COMPLETE. Production: 290/290 operations. Retained reanalysis: 81/81
+operations. All 880 root/stage comparisons and the complete scientific
+population values match the original. Qualification remains NOT_ESTABLISHED.
+
+The public lifecycle retained all 290 operations: 144 native acquisitions,
+64 TRAIN/CAL summaries, one frozen calibration, 80 confirmation analyses and
+one population synthesis. The population is 32 TRAIN + 32 CAL + 80 CONF roots.
+Each root contains 11 parameter coordinates and four preparation recipes:
+6,336 assigned native cases in total. The 3,520 CONF cases all completed and
+passed the declared paired primary/fine discrepancy rule. This is a finite-step
+comparison, not a continuum-error theorem.
+
+The evidence remains PREDECLARED_DEVELOPMENT and qualification remains
+NOT_ESTABLISHED. It is a new source-bound successor, not a replay or revision of
+the historical populations. The 80 CONF roots are the independent units;
+coordinates, recipes, actions, panels, views, receiver components and time
+samples are nested. All original unsuccessful attempts and scientific nonuse
+remain part of the record. No classical result qualifies molecular kinetics.
+
+1. Does the workflow expose the substrate and its adverse outcomes?
+
+Yes, within this new experiment's scope. The native production population and
+complete result census are retained. The previously accepted migration control
+compared 34 original/current native arrays byte for byte; that is software
+evidence, separate from the present findings. This production used the original
+six Hermitian 4-by-4 matrix substrate and the authored full clocks. Successful
+task completion did not suppress nonentry, declined services or unresolved
+structural outcomes.
+
+E1 — structure. At the nominal baseline, both X and Y had reported occurrence
+and joint survival in 80/80 roots in both numerical views. The baseline starts
+from the preformed decreasing-family background; occurrence is not necessarily
+new emergence. The other recipes had reported Y occurrence in 68/80
+(joint-increasing), 64/80 (x-first) and 66/80 (y-first), with respectively
+12, 16 and 14 unresolved roots, in each view. Their joint-survival outcomes
+were unresolved in all 80 roots. Unknown identification/survival is not a
+negative physical observation.
+
+The preparation comparisons concern complete recipes with different initial
+states. They do not isolate a schedule-order effect. Parameter and preparation
+comparisons use the same fixed physical receiver, whose identity differs from
+historical receivers supplied by the factor representation.
+
+E2 — response. FULL, INPUT_KRYLOV, JOINT_KRYLOV and IO48 passed whole-root
+mechanical adequacy after causal refresh at every one of the 44 coordinate/
+recipe cells: 80/80 roots at each cell. Frozen versions passed 56–80/80,
+depending on the cell; at nominal baseline they each passed 79/80. FACTOR
+had zero adequate roots wherever evaluable and retained nonuse elsewhere.
+GENERIC_SLOW, SPECTRA, NORM_RADIUS and ZERO had zero adequate roots in every
+cell. Thus observed algebraic structure did not itself supply an adequate
+response model for this receiver and force menu.
+
+An 80/80 success count has the retained marginal 95% interval 95.49–100%,
+conditional on independent common Bernoulli roots. It is not a universal
+success guarantee or a simultaneous guarantee across these many cells.
+
+INPUT_KRYLOV and JOINT_KRYLOV use different default position ranks, 24 and 48.
+These findings do not isolate receiver-aware construction from the effect of
+the larger representation. IO48 is a phase-map projection with its own rank
+and conditioning conditions. The method labels are not interchangeable.
+
+E3/E6 — frozen error forecasts and transport. Both baseline and structure-
+enriched forecasts used 32 usable TRAIN and 32 usable nominal CAL roots.
+Both selected order statistic 32, with finite radii 0.018365545938811692 and
+0.020442914904922962 on log1p of the maximum normalized INPUT_KRYLOV error.
+Neither calibration was vacuous.
+
+Coordinate             Delivered service B/S   False admission B/S   Covered B/S
+Nominal                 61/80 : 44/80            0/80 : 0/80           78/80 : 78/80
+Transfer T=1.125         54/80 : 40/80            1/80 : 1/80           78/80 : 78/80
+Transfer T=3.25           6/80 : 26/80            0/80 : 2/80           78/80 : 73/80
+
+B/S means the frozen baseline/structure-enriched forecast. At the shifted
+temperature, the enriched forecast served more roots and falsely admitted two.
+At nominal temperature it served fewer. The unchanged nominal calibration
+carries no inherited coverage guarantee to either transfer regime. None of
+the 11 coordinates had a structure-model point-error improvement reaching
+the authored absolute margin of 0.1; this does not mean smaller differences
+were absent. The complete 11-coordinate forecast table is retained in the
+accompanying JSON, including the corner with one false admission per model.
+
+Original 95% marginal root intervals for delivered service are 65.4–85.1%
+(nominal baseline), 43.5–66.2% (nominal structure), 56.1–77.6% and 38.6–61.4%
+(nearby transfer), and 2.8–15.6% and 22.4–43.9% (shifted transfer). These are
+descriptive conditional calculations under independent common Bernoulli roots,
+without multiplicity adjustment or a qualification decision. Zero false
+admissions in 80 roots still has a marginal 95% upper bound of about 4.51%.
+
+E5 — preparation for the joint signed target. No recipe met the original
+minimum absolute gain of 0.1. The TRAIN mean losses were baseline
+0.02429357146072102, joint-increasing 0.018958470714300988,
+x-first 0.018508015653059047 and y-first 0.019719747119823758.
+The best improvement was about 0.00579, below the selected margin. Consequently
+no nominee was frozen and all 80 E5 confirmation comparisons stayed unentered.
+The arrays and descriptive losses of every arm were still acquired and retained.
+This is threshold-based nonnomination, not proof that preparation had zero effect.
+Because the loss is nonnegative and the observed baseline TRAIN mean was below
+0.1, even a zero-loss candidate could not meet that absolute margin on this
+TRAIN set. This arithmetic explains the nonentry without changing its rule.
+
+Forecast capstone. The upstream prepared-description forecast delivered no
+complete two-task service at any coordinate/recipe cell. The separate
+composition-calibration response radius was 0.3260652040708425, larger than
+the selected response tolerance 0.1. At nominal baseline all 80 roots also
+failed the robust support condition for the predicted description. The declared
+descriptor radius was 7.794541335728938. The composed supplier therefore did
+not provide a useful service under these selections. Finite calibration and
+correct arithmetic do not make an interval narrow enough for the receiver.
+
+Preparation capstone. This is a different nomination rule from E5. TRAIN chose
+y-first by mean distance to the unchanged fixed response package's support.
+At nominal CONF, it yielded zero delivery gains, 33 delivery harms and 47
+unchanged roots. All 80 y-first descriptions were outside the fixed support.
+The unchanged baseline package delivered both tasks in 9/80 roots, the position
+task in 17/80 and the momentum task in 25/80. It falsely admitted the position
+task in 5/80 roots; its position interval covered 64/80, while the momentum
+interval covered 80/80. The other coordinates produced no delivery gain or
+harm because neither compared recipe delivered service. A nominal fitted
+package did not become broadly reusable merely by changing the preparation.
+The gain/harm comparison concerns the number of delivered tasks per root; it
+must not be read as 33 losses of complete two-task service. Its marginal harm
+interval is 30.35–52.82%.
+
+E4/SCI01/SCI02 — signed paired errors. Causal endpoint improvement sometimes
+worsened the high-minus-low target. There were 24,940 such reversals among
+266,240 evaluable nested comparisons out of 327,680 assigned comparisons.
+INPUT_KRYLOV accounted for 20,486 reversals among 79,762 comparisons where
+both endpoint errors improved (81,920 assigned and evaluable). FACTOR had
+4,454 among 17,759 such endpoint improvements, with 20,480 evaluable of 81,920
+assigned comparisons. FULL and JOINT_KRYLOV had zero reversals among 81,920
+comparisons each. These counts are nested diagnostics, not hundreds of
+thousands of independent observations. The complete per-root census and
+unavailable FACTOR cases are retained. The actual inherited/generated suffix
+accounting and the secondary integrated response target remain distinct from
+the primary endpoint target.
+
+Mathematical controls. All 80 selected native-Hessian resolvent errors lay
+inside the reported residual bounds. The acquired prefix rank was 75 of 96
+in each root. The largest dense-complement Schur comparison error was
+4.508e-15 and the largest exact finite-update comparison error was 2.354e-15.
+Every full operator update had rank 96. Dense Hessian acquisition and oracle
+controls are charged; these are not demonstrations of cheap low-rank updates.
+The observed resolvent errors ranged from 0.001628 to 0.110023, while the
+reported bounds ranged from 0.131207 to 4.819403. Containment alone does not
+establish the tightness required for a particular downstream tolerance.
+
+The native Hessian was not positive definite in 67/80 selected snapshots;
+the native Gaussian-compliance route was explicitly inapplicable there.
+The other 13 supplied conditional binary64 numerical controls. Positive
+curvature alone does not establish a globally quadratic potential or canonical
+native ensemble. The quartic elimination, signed anchor-plus-variance and
+equal-static/different-memory examples are separate exact-class controls,
+repeated alongside the roots; they are not 80 independent molecular findings.
+
+2. Does the lifecycle support low-friction research and reuse?
+
+The complete graph ran and the reader preserved scientific nonuse, but this
+execution exposed substantial operational friction: a host crash, a scratch
+recovery refusal, repeated publication writes, and excessive retained-reader
+memory. These are reported separately from scientific failures. Repairs were
+made on separate committed source branches while the producing source remained
+fixed. The completed original run was not reseeded or relabelled.
+
+The publication repair adopts an owned verified temporary file into the existing
+durable atomic publication path. In the retained four-publisher local comparison,
+payload writes fell from 1.739 GB to 0.870 GB, with identical bytes and unchanged
+validation counts. The filesystem fallback remains a copy. That comparison is
+not a 50% claim about total experiment runtime or the production USB disk.
+
+The reader repair releases derived canonical encodings while keeping the
+scientific records and their identities. The successful production read took
+2,197.295 seconds (36m37s), with a 16.922 GB single-process high-water mark,
+17.297 GB sampled process-tree RSS peak and 2.436 GB sampled swap peak.
+It completed after the original reader had exhausted memory and been stopped.
+The new reader is still proportional to the retained population, not constant
+memory. The runner also releases finished preparation operands before execution
+and reuses the complete readout already returned by run/recover.
+
+Software checks have separate source scopes. The publication candidate at
+06b4fa3c passed 1,803 selected CI tests and its installed smoke, including 187
+CLI help commands. An earlier offline dependency-cache failure is retained;
+the subsequent installed continuation passed. The reader at c0a81ad7 passed
+90 focused checks and a rebuilt installed smoke. The final runner change at
+ae40dd01 passed four focused controls, Ruff and documentation checks. These
+are bounded software gates, not an exhaustive all-workflow or scientific
+qualification claim. Their original failures and acceptance records are retained.
+
+All 292 recorded original and repair attempts are retained: 290 successful and
+two original BLOCKED attempts caused by existing scratch identities. The 163
+original dependency-blocked nonattempts remain separately recorded. The first
+four-worker recovery ended at the original terminal refusal; four workers did
+not bypass it. The explicit pure-development repair supplied new attempt
+identities and preserved the 125 successes already present. Lost, unreceipted
+work at the host crash cannot be reconstructed from successful products.
+
+All 6,336 retained native cases completed. They report 65,932,416 native force
+evaluations and 3,649,536 Hessian-column actions. Their native acquisition
+components sum to 44,085.130 seconds (12.246 hours): TRAIN 9,739.132 seconds,
+CAL 9,734.126 seconds and CONF 24,611.872 seconds. These are summed root
+component durations across parallel execution, not elapsed or CPU hours.
+The acquisition bodies including their additional numerical work sum to
+45,746.565 seconds; the 80 confirmation analysis bodies sum to 2,113.802 seconds.
+The 64 summaries, calibration and synthesis have no separate numerical timer.
+Input decoding, custody checks, serialization, publication, scheduling and
+unsuccessful work are additional; missing timings remain unknown, not zero.
+E1–E6, the capstones and derivations share acquisitions and analysis bodies, so
+these data do not support independent cost-per-scientific-result allocations.
+
+Original acquisition payloads contain 23,872,864,347 bytes of binary arrays and
+7,432,195,450 bytes of canonical metadata, totalling 31,305,059,797 bytes before
+other outputs, copies and logs. The public result report is 538,536,212 bytes.
+The separate complete cost inspection took 1,785.933 seconds (29m46s); its
+custody checks included original publication members. This is additional audit
+work and is not included in native timing totals.
+It overlapped reanalysis preparation, so their elapsed durations must not be
+added as though the operations were sequential.
+
+Elapsed execution, including the host crash, pauses and repair, was
+12.601 h (45,364.433 seconds). The success terminal
+was written at 01:41:05 UTC+11 on 17 November; its filesystem timestamp is an
+operational observation. The successful full read completed at 03:03:30 AEDT,
+13.975 h (50,309.590 seconds) after first execution entry.
+
+The full retained reanalysis took 3.526 h (12,692.236 seconds). Its sampled process-tree
+RSS peak was 24.888 GB; the swap peak was 5.329 GB.
+It reused all 80 original acquisition records and binary companions and
+the unchanged frozen calibration. All 11 selected stages matched exactly
+for every CONF root (880 comparisons); population scientific values also
+matched, excluding recorded execution timing. It made zero new native
+acquisitions and zero new fits. This demonstrates retained reuse, not
+new independent evidence or a native-work saving in the original programme.
+
+The final production workspace contains 32,244,268,427 logical bytes
+in 7,761 files. The reanalysis workspace contains
+57,749,701,835 logical bytes in 3,979 files.
+These include retained scratch and presentation copies, count each pathname,
+and exclude the separate monitoring, software-check and historical workspaces.
+The JSON accounting retains allocated-byte counts and directory breakdowns.
+
+The completed invocation monitors record 17.578 h (63,279.386 seconds) of waited
+process CPU across preparation, recoveries, the interrupted read, the
+successful read and reanalysis. This is a measured subtotal: pre-crash CPU,
+audit scripts, monitoring and software tests are additional. Per-attempt
+actual CPU/RSS/wall fields are absent. No exact total CPU or monetary cost
+can be claimed. The complete retained counters and unknowns are in
+operational-accounting.json and native-costs.json.
+
+The public cycle is complete and supports exact retained reuse, but this
+execution does not establish modest operational burden: it required
+intervention and retained large records and substantial I/O. The repairs
+are committed on codex/classical-reanalysis-lifetime-20261116 (ae40dd01),
+with a retained Git bundle and separately scoped validation evidence. The
+original producing checkout remains at 7f701618; OPTIM.md is unchanged.
+
+
+3. Which suppliers help, where do they transport, and what carries to Rubisco?
+
+For this finite matrix receiver, causal refresh supplied the clearest measured
+adequacy improvement in the four response representations above. Algebraic
+structure alone did not. The structure-enriched error forecast changed service
+in opposite directions at nominal and shifted temperatures and retained false
+admissions. Neither physical-preparation nomination supplied the desired gain:
+E5 declined to nominate, while the capstone nominee caused nominal delivery
+harms. These are distinct objectives with distinct frozen rules.
+
+The strongest practical result is the need to validate the actual paired
+receiver. Endpoint repairs can worsen a signed difference, and the shared
+input/output representation performed differently from the smaller input-only
+representation. Carry joint-error accounting, explicit basis rank and the
+unchanged downstream package into the molecular supplier contract; do not infer
+an economical molecular response method from the matrix label alone.
+
+The capstones and E5/E6 supply useful refusal criteria. Forecast uncertainty
+must fit the requested tolerance and support, a preparation must improve the
+specified delivered service, and a frozen nominal rule must be checked under
+the proposed transfer conditions. This run supplies adverse examples of each
+limitation. It does not justify buying a molecular preparation on the basis of
+better descriptive fit or support distance alone.
+
+The derivations supply numerical and conceptual controls for nonreal resolvents,
+finite updates, hidden-coordinate elimination and canonical mean anchors.
+They also show where the thermodynamic use is inapplicable and why static
+compliance alone does not determine dynamical memory. Their molecular premises,
+acquisition costs and complete error terms still require separate evidence.
+
+Actual avoided native work in this programme is zero. All comparison references
+were acquired. No dollar saving, WT/I95M turnover, specificity or chemical
+adequacy is established. No subsequent Rubisco execution or purchase is selected
+by this report.
+
+Evidence locations
+
+Original authenticated public report:
+  /media/chevre/EL_3/empirical_lawhood/classical-matrix-series-20261116-01/production-02/scratch/result.json
+Retained reanalysis public report:
+  /media/chevre/SEMIOS/empirical-lawhood/classical-matrix-series-20261116-01/production-02-reanalysis/scratch/result.json
+Complete final assessment tables and accounting:
+  /media/chevre/EL_3/empirical_lawhood/checks/classical-matrix-production-20261116-02/final-assessment-01
+Complete original native/attempt census:
+  /media/chevre/EL_3/empirical_lawhood/checks/classical-matrix-production-20261116-02/native-costs-01/native-costs.json
+Reanalysis identity and value parity:
+  /media/chevre/EL_3/empirical_lawhood/checks/classical-matrix-production-20261116-02/reanalysis-parity-01.json
+Software validation and retained repair bundle:
+  /media/chevre/EL_3/empirical_lawhood/checks/classical-matrix-production-20261116-02/software-remediation-01/index.json
+
+The JSON tables preserve all assigned cells, original root lists, missing
+outcomes and marginal uncertainty. This prose is a presentation of the
+public readouts and does not amend a canonical decision or historical claim.

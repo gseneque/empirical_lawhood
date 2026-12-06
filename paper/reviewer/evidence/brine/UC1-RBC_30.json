@@ -1,0 +1,34 @@
+{
+  "accession": "WP_019557147.1",
+  "amino_acids": 459,
+  "data2_raw_rows": 0,
+  "data3_coordinate": "Supplementary_Data_3!A18:L18",
+  "deposited_corrected_turnover": null,
+  "exact_full_length_matches": 1,
+  "fasta_scaffolds": 62,
+  "figshare_sha256": {
+    "T_arctica_UC1_MAG.FASTA": "9e0fce454cb433b11a89b867c057eebca0edc3719d2f3d1270c3ba6b1f44dfe6",
+    "T_arctica_UC1_MAG_gff.txt": "0292f70513937bd20b3874329d59d61b19615e6971f1c7825170567545683a74"
+  },
+  "form": "Form 2",
+  "lab_id": "RBC_30",
+  "library_sha256": "5e3116dbf5aa4cdc77b01b326e291170692eac1032c9dc8e8db8e1e69690acdf",
+  "locus": {
+    "following_codon": "TAA",
+    "gff_high": 22750,
+    "gff_low": 21371,
+    "scaffold": "c_000000068155",
+    "start_codon": "ATG",
+    "strand": "-"
+  },
+  "low_activity_flag": null,
+  "protein_sha256": "05dbb549b5068f569459ed7926c069b6e94dc4b34e57fadec44ddac33f5d00c6",
+  "recorded_measurement_count": null,
+  "scope": "Encoded protein identity and public assay disposition. Sample availability, expression and cold kinetics are unknown.",
+  "source_deposit": "10.6084/m9.figshare.28972226.v1",
+  "source_library_commit": "e1c9ed945864a0744e81b9cfdbfeb609ccf67907",
+  "species": "Thiomicrorhabdus arctica",
+  "supporting_gff_id": "ID=MAG_17___2000",
+  "supporting_gff_scaffold": "MAG_17_000000000043",
+  "translated_frames_per_scaffold": 6
+}

@@ -210,14 +210,14 @@ def _admitted_implementation_source(project_root, source):
     if names != tuple(sorted(set(names))):
         raise ValueError("admitted source projection changes complete sorted unique source membership")
     by_name = {member.relative_path: member for member in source.tracked_files}
-    required = {name for name in names if name.startswith(("src/empirical_lawhood/", "scripts/"))
+    required = {name for name in names if name.startswith(("src/empirical_lawhood/", "scripts/", "tools/", "examples/"))
         and not is_work_plan_path(name)} | {"pyproject.toml", "uv.lock"}
     for admission in (source.source_admission, source.final_source_admission):
         if type(admission) not in (CheckoutSourceAdmission, InstalledSourceAdmission):
             raise TypeError("admitted source projection requires its exact checkout or installed source observation")
         admission.__post_init__()
         selected = {name for name in admission.selected_paths
-            if name in ("pyproject.toml", "uv.lock") or name.startswith(("src/empirical_lawhood/", "scripts/"))
+            if name in ("pyproject.toml", "uv.lock") or name.startswith(("src/empirical_lawhood/", "scripts/", "tools/", "examples/"))
             and not is_work_plan_path(name)}
         if selected != required:
             raise ValueError("partial admitted source census or scope cannot project the complete selected candidate")
@@ -244,6 +244,15 @@ def _admitted_implementation_source(project_root, source):
             raise ValueError("Numerical producing checkout Git observation failed")
         clean = not bool(observed.stdout.strip())
     return rows, sha256(canonical_json_bytes(rows)).hexdigest(), by_name["uv.lock"].sha256, source.implementation_commit, clean
+
+
+def implementation_binding(project_root, *, _admitted_source=None):
+    """Bind a selected checkout to the original source observation used by the runners."""
+    from empirical_lawhood.execution.recursive_handoff import RecursiveImplementationBinding
+
+    observed = (observe_implementation_source(project_root) if _admitted_source is None
+                else observe_implementation_source(project_root, _admitted_source=_admitted_source))
+    return RecursiveImplementationBinding(*observed)
 
 
 def observe_implementation_source(project_root=None, *, _admitted_source=None):

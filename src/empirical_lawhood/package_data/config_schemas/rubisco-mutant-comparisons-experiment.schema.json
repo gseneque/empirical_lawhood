@@ -1,0 +1,63 @@
+{
+  "$defs": {
+    "Selection_9610d365f949": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/rubisco-mutant-comparisons/selection"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "issuer_sha256": {
+              "description": "issuer sha256; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "phase": {
+              "description": "phase; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "protocol_digest": {
+              "description": "protocol digest; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "repair_report": {
+              "description": "repair report; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "source_manifest": {
+              "description": "source manifest; constructor checks semantics and units.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "phase",
+            "source_manifest",
+            "repair_report",
+            "protocol_digest",
+            "issuer_sha256"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "urn:empirical-lawhood:configuration:rubisco-mutant-comparisons-experiment",
+  "$ref": "#/$defs/Selection_9610d365f949",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "Structural projection only. Typed owner decides lexical/semantic acceptance; no external prerequisites or authority are checked.",
+  "title": "Rubisco Mutant Comparisons Experiment",
+  "x-consumer": "rubisco-mutant-comparisons-experiment",
+  "x-consumer-maximum-bytes": 4096,
+  "x-disposition": "editable",
+  "x-preparation-allowed": true
+}

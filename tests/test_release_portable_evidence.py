@@ -7,7 +7,7 @@ import shutil
 
 import pytest
 
-from scripts import release_portable_evidence as evidence
+from tools.release import portable_evidence as evidence
 
 
 @pytest.fixture

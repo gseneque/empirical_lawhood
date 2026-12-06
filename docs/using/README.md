@@ -12,9 +12,12 @@ Start with the [investigation guide](../v1.0/define-investigation.md), then sele
 - [Design and run an experiment](designing-and-running-an-experiment.md).
 - [Choose an environment](environments.md).
 - [Configure and prepare inputs](configuration.md).
+- [Operate a registered study from a JSON specification](study-operators.md).
 - [Investigate and reuse a prerequisite](recursive-inquiry.md).
 - [Design a further recursive inquiry](designing-recursive-inquiry.md).
 - [Follow workflow progress](progress.md).
+- [Prepare the Quake encounter](../../programmes/interactive/quake/README.md).
+- [Serve the Rubisco and Quake viewer](live-viewer.md).
 - [Select capacity and prepare transfers](capacity-and-transfer.md).
 - [Read results and recover failures](results-and-failures.md).
 - [Source selection and custody](sources.md).

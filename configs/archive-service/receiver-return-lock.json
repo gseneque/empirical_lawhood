@@ -1,0 +1,79 @@
+{
+  "artifacts/rubisco/finite-menu/output.json": "4dffa3e5d4fc7de36c7ababf47befe862ccc9b54c97b56dbeb10afd04f8f2420",
+  "artifacts/rubisco/form-order/output.json": "6463ca9253b16f3fffdb6632c77e0fcb5f4f426bbbb7f08f533da3929be74ee6",
+  "artifacts/rubisco/use1.policy.rebuild.assessment.json": {
+    "assigned_fraction": "1",
+    "decidable_fraction": "1",
+    "parent_sha256": "18ca19afd79804afa5d614ec4d608749c284dbd0964561627cc4e9bf053c29cb",
+    "receiver": "donor-model-identification",
+    "result_sha256": "b767bb12dee2daa5352bce6a441314314fb8e6769994a3185046e18c23ba11fa"
+  },
+  "artifacts/rubisco/use1.policy.rebuild.build/output.json": "18ca19afd79804afa5d614ec4d608749c284dbd0964561627cc4e9bf053c29cb",
+  "artifacts/rubisco/use1.policy.rebuild.deliver/output.json": "b767bb12dee2daa5352bce6a441314314fb8e6769994a3185046e18c23ba11fa",
+  "artifacts/rubisco/use1.policy.retain.assessment.json": {
+    "assigned_fraction": "1",
+    "decidable_fraction": "1",
+    "parent_sha256": "18ca19afd79804afa5d614ec4d608749c284dbd0964561627cc4e9bf053c29cb",
+    "receiver": "donor-model-identification",
+    "result_sha256": "b767bb12dee2daa5352bce6a441314314fb8e6769994a3185046e18c23ba11fa"
+  },
+  "artifacts/rubisco/use1.policy.retain.build/output.json": "18ca19afd79804afa5d614ec4d608749c284dbd0964561627cc4e9bf053c29cb",
+  "artifacts/rubisco/use1.policy.retain.deliver/output.json": "b767bb12dee2daa5352bce6a441314314fb8e6769994a3185046e18c23ba11fa",
+  "artifacts/rubisco/use2.policy.rebuild.assessment.json": {
+    "assigned_fraction": "1",
+    "decidable_fraction": "1",
+    "parent_sha256": "18ca19afd79804afa5d614ec4d608749c284dbd0964561627cc4e9bf053c29cb",
+    "receiver": "donor-model-identification",
+    "result_sha256": "edc013c9a9c45673ab2c71372ff17f05e71f00e8fe2ab17af4cc7b19b1a101c3"
+  },
+  "artifacts/rubisco/use2.policy.rebuild.build/output.json": "18ca19afd79804afa5d614ec4d608749c284dbd0964561627cc4e9bf053c29cb",
+  "artifacts/rubisco/use2.policy.rebuild.deliver/output.json": "edc013c9a9c45673ab2c71372ff17f05e71f00e8fe2ab17af4cc7b19b1a101c3",
+  "artifacts/rubisco/use2.policy.retain.assessment.json": {
+    "assigned_fraction": "1",
+    "decidable_fraction": "1",
+    "parent_sha256": "18ca19afd79804afa5d614ec4d608749c284dbd0964561627cc4e9bf053c29cb",
+    "receiver": "donor-model-identification",
+    "result_sha256": "edc013c9a9c45673ab2c71372ff17f05e71f00e8fe2ab17af4cc7b19b1a101c3"
+  },
+  "artifacts/rubisco/use2.policy.retain.deliver/output.json": "edc013c9a9c45673ab2c71372ff17f05e71f00e8fe2ab17af4cc7b19b1a101c3",
+  "artifacts/superconductivity/early-allen-dynes/output.json": "77a9ce7537ade0516394b99cf500701671cf4b56bfc3457eb9ea57762636b761",
+  "artifacts/superconductivity/full-curve/output.json": "c486ac9cf890a3607aba9e1cb3f334ea6927ea62a260ae899c6e200c910b609c",
+  "artifacts/superconductivity/gate-sample/output.json": "f6e6b6aaa364a1302af243ddc32207331797afc0b1f285206adbf3c94a928e01",
+  "artifacts/superconductivity/gate-then-curve/output.json": "2898adbcc16db27c2a552f782cdc0a64cf67389bad0c768008572fac62911433",
+  "artifacts/superconductivity/stored-scalar/output.json": "4d9e2e38e8d7c2618ed5dc31ffb488f58511bccc40ee99dc0d9583477d13bfb7",
+  "artifacts/superconductivity/use1.policy.rebuild.assessment.json": {
+    "assigned_fraction": "1",
+    "decidable_fraction": "0.9917355371900826446280991736",
+    "parent_sha256": "b70ebc9988ddf3a7182b1379e2b01785f886a2d7d6b11d05486687e605076c4d",
+    "receiver": "isotropic-above-gate",
+    "result_sha256": "d345cb8a9bb90cbf7385eb842d8569fe6c7b786c0facfe8b5f379299b95c3e22"
+  },
+  "artifacts/superconductivity/use1.policy.rebuild.build/output.json": "b70ebc9988ddf3a7182b1379e2b01785f886a2d7d6b11d05486687e605076c4d",
+  "artifacts/superconductivity/use1.policy.rebuild.deliver/output.json": "d345cb8a9bb90cbf7385eb842d8569fe6c7b786c0facfe8b5f379299b95c3e22",
+  "artifacts/superconductivity/use1.policy.retain.assessment.json": {
+    "assigned_fraction": "1",
+    "decidable_fraction": "0.9917355371900826446280991736",
+    "parent_sha256": "b70ebc9988ddf3a7182b1379e2b01785f886a2d7d6b11d05486687e605076c4d",
+    "receiver": "isotropic-above-gate",
+    "result_sha256": "d345cb8a9bb90cbf7385eb842d8569fe6c7b786c0facfe8b5f379299b95c3e22"
+  },
+  "artifacts/superconductivity/use1.policy.retain.build/output.json": "b70ebc9988ddf3a7182b1379e2b01785f886a2d7d6b11d05486687e605076c4d",
+  "artifacts/superconductivity/use1.policy.retain.deliver/output.json": "d345cb8a9bb90cbf7385eb842d8569fe6c7b786c0facfe8b5f379299b95c3e22",
+  "artifacts/superconductivity/use2.policy.rebuild.assessment.json": {
+    "assigned_fraction": "1",
+    "decidable_fraction": "0.9917355371900826446280991736",
+    "parent_sha256": "b70ebc9988ddf3a7182b1379e2b01785f886a2d7d6b11d05486687e605076c4d",
+    "receiver": "isotropic-above-gate",
+    "result_sha256": "04457c4199b0d28262e7af70308f009ab343a0f2497acdcae183cd05bc7da740"
+  },
+  "artifacts/superconductivity/use2.policy.rebuild.build/output.json": "b70ebc9988ddf3a7182b1379e2b01785f886a2d7d6b11d05486687e605076c4d",
+  "artifacts/superconductivity/use2.policy.rebuild.deliver/output.json": "04457c4199b0d28262e7af70308f009ab343a0f2497acdcae183cd05bc7da740",
+  "artifacts/superconductivity/use2.policy.retain.assessment.json": {
+    "assigned_fraction": "1",
+    "decidable_fraction": "0.9917355371900826446280991736",
+    "parent_sha256": "b70ebc9988ddf3a7182b1379e2b01785f886a2d7d6b11d05486687e605076c4d",
+    "receiver": "isotropic-above-gate",
+    "result_sha256": "04457c4199b0d28262e7af70308f009ab343a0f2497acdcae183cd05bc7da740"
+  },
+  "artifacts/superconductivity/use2.policy.retain.deliver/output.json": "04457c4199b0d28262e7af70308f009ab343a0f2497acdcae183cd05bc7da740"
+}

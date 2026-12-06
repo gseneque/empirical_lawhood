@@ -1,0 +1,37 @@
+{
+  "run_id": "recursive.98905c3253bcb466ccc617e0",
+  "receipts": 68,
+  "array_companions": 66,
+  "first_attempt_only": true,
+  "complete_matching_eval_chains": 1024,
+  "candidate_copies_equal": true,
+  "permitted_samples_exact": true,
+  "all_roots_in_original_order": true,
+  "max_absolute_discrepancies": {
+    "prefix_full_present": 6.217248937900877e-14,
+    "prefix_full_history": 6.217248937900877e-14,
+    "grounded_reversal": 1.0658141036401503e-14,
+    "response_reference": 5.551115123125783e-17,
+    "filter_mean": 5.551115123125783e-16,
+    "filter_covariance": 5.551115123125783e-17,
+    "control_history_gain": 0.0
+  },
+  "sampler_moment_checks_passed_of_24": {
+    "development": 24,
+    "evaluation": 24
+  },
+  "primary": {
+    "rms": 0.030222252687519543,
+    "interval": [
+      0.028793995838617366,
+      0.03179400401046202
+    ],
+    "mean_conditional": 0.008968667633246465,
+    "conditional_mean_standard_error_across_roots": 0.003902397846494723,
+    "registered_future_sample_mean": 0.006011684479402519,
+    "mean_sampled_minus_conditional": -0.0029569831538439435,
+    "rms_observable_to_latent_oracle": 0.11698034145635143,
+    "positive_conditional": 537,
+    "negative_conditional": 487
+  }
+}

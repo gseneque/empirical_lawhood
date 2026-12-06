@@ -8,7 +8,7 @@ import pytest
 
 
 def programme(tmp_path):
-    path = Path(__file__).resolve().parents[1] / 'scripts/run_applied_el_broad_programme.py'
+    path = Path(__file__).resolve().parents[1] / 'src/empirical_lawhood/api/applied_programmes/custody.py'
     spec = importlib.util.spec_from_file_location('exposed_programme_costs', path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)

@@ -1,0 +1,11 @@
+{
+  "MC3D_primitive_sites": 1,
+  "MC3D_sg": 139,
+  "MC3D_uuid": "6edaff4d-5eeb-4b61-ba04-795d3f593640",
+  "ambient_bulk_reported_K": 3.72,
+  "computed_isotropic_Tc_K": 10.972613608592,
+  "computed_source_revision": "212581",
+  "isotropic_job_uuid": "4442ec7e-e67f-4b5d-a4ef-5550aeea1604",
+  "result": "The original explicit operators remove quarter-height sites and supply a one-site primitive tetragonal Bravais lattice. The 2022 COD correction restores the beta-Sn basis. A same-method recalculation on the corrected structure is required to attribute any Tc difference to this change.",
+  "source_2018": "The tetragonal axial lengths and I41/amd H-M and Hall symbols coexist with IT 225 and F-centering translations."
+}

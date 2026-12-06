@@ -176,7 +176,7 @@ exercise these software boundaries with disclosed fixtures.
 
 ### Compare source identities
 
-Use the [source-identity recipe](../../scripts/examples/source_identity.py) to compare two selected installations or checkouts.
+Use the [source-identity recipe](../../examples/source_identity.py) to compare two selected installations or checkouts.
 It reuses their numerical provenance records and static discovery and executable aggregates.
 The report is a diagnostic. It supplies no custody, execution, reading or scientific authority.
 
@@ -184,7 +184,7 @@ Select the matching source distribution and locked interpreter for each installa
 Retain each observation in a new explicit directory:
 
 ```sh
-uv run --no-sync python scripts/examples/source_identity.py observe \
+uv run --no-sync python examples/source_identity.py observe \
   --project-root /absolute/selected/source --output-dir /absolute/selected/identity-a
 ```
 
@@ -196,7 +196,7 @@ Repeat the observation for the second selected source, with a different output d
 Compare the retained observations and explicitly select the capability key and version:
 
 ```sh
-uv run --no-sync python scripts/examples/source_identity.py compare \
+uv run --no-sync python examples/source_identity.py compare \
   --before /absolute/selected/identity-a --after /absolute/selected/identity-b \
   --capability mass-balance.predict 1.0.0
 ```
@@ -232,7 +232,7 @@ Supply the guarded artifact plane for the selected external destination.
 The corresponding public CLI commands supply that plane through their storage selection.
 Other arguments retain their documented meanings.
 
-The [integration example generator](../../scripts/generate_integration_examples.py) owns the current editable exposed projections.
+The [integration example generator](../../tools/generation/integration_examples.py) owns the current editable exposed projections.
 Regeneration binds current source and lock without requiring a numbered predecessor chain.
 Retained scientific inputs stay unchanged in their original custody.
 These exposed examples add zero scientific units and grant no qualification.

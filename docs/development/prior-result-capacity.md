@@ -13,7 +13,7 @@ Read the [exact revision contract](record-revisions.md) and [extension interface
 Run the disclosed metadata example:
 
 ```sh
-uv run --no-sync python scripts/examples/prior_result_capacity.py
+uv run --no-sync python examples/prior_result_capacity.py
 ```
 
 The report describes two invented original-execution locators with 432 native references and eight companion-schema references.

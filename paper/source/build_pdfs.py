@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MPL-2.0
-"""Build optional v0.60 publication derivatives in external storage.
+"""Build the selected paper edition and submission output in external storage.
 
 Use the supplied canonical Markdown, header and Lua filter without changing
 selected canonical PDFs. Requires Pandoc, XeLaTeX, the declared fonts and PyMuPDF.
@@ -44,20 +44,98 @@ def run(command: list[str], **kwargs) -> subprocess.CompletedProcess[str]:
     return result
 
 
+def revised_source(target, journal_source=None):
+    public = BASE / 'v1.0.0'
+    if target == 'journal':
+        if journal_source is None:
+            raise ValueError('Select the independent journal edition with --journal-source.')
+        source = journal_source.resolve(strict=True)
+        if source.is_relative_to(BASE.resolve()) and not source.is_relative_to(BASE.resolve() / 'private'):
+            raise ValueError('Use paper/private/ or an external journal workspace for the independent edition.')
+        kind, destination = 'journal', 'journal'
+    else:
+        if journal_source is not None:
+            raise ValueError('--journal-source applies only to the private journal target.')
+        source = public
+        kind, destination = 'preprint', 'zenodo'
+        if not (source / 'submission.json').is_file():
+            raise ValueError('RC3 supplies the October preprint. The 1.0.0 preprint is scheduled for the final release.')
+    manifest = json.loads((source / 'submission.json').read_bytes())
+    outputs = ['manuscript.pdf', 'supplement.pdf']
+    if (manifest.get('edition') != '1.0.0' or manifest.get('kind') != kind
+            or manifest.get('destinations') != {destination: outputs}):
+        raise ValueError(f'The selected source does not declare an independent {kind} edition.')
+    return source, outputs
+
+
+def build_revised(args, scratch, output, source, selection):
+    scratch.mkdir(parents=True, exist_ok=True)
+    output.mkdir(parents=True, exist_ok=True)
+    env = dict(os.environ, SOURCE_DATE_EPOCH='1796342400', FORCE_SOURCE_DATE='1', TZ='UTC')
+    inputs = [source / name for name in ('submission.json', 'manuscript.md', 'supplement.md', 'pdf.yaml', 'review-pdf.lua')]
+    inputs += [BASE / 'source' / name for name in ('pdf_filter.lua', 'pdf-compatibility.tex')]
+    inputs += sorted((source / 'figures').glob('*.pdf'))
+    with tempfile.TemporaryDirectory(dir=scratch) as directory:
+        # Preserve the edition's relative links and shared filter paths.
+        work = Path(directory) / 'paper/v1.0.0'
+        work.mkdir(parents=True)
+        for name in ('pdf.yaml', 'review-pdf.lua', 'manuscript.md', 'supplement.md'):
+            shutil.copy2(source / name, work / name)
+        shutil.copytree(source / 'figures', work / 'figures')
+        shutil.copytree(BASE / 'source', work.parent / 'source',
+                        ignore=shutil.ignore_patterns('__pycache__', 'tests', 'tex'))
+        for name in selection:
+            run([args.pandoc, '--defaults', 'pdf.yaml', '--pdf-engine', args.engine,
+                 Path(name).with_suffix('.md').as_posix(), '-o', str(work / name)],
+                cwd=work, env=env)
+        for name in selection:
+            # Pandoc can rewrite the PDF identifier when resolving media extracted in a
+            # randomly named temporary directory. Bind it to the selected build inputs.
+            with pymupdf.open(work / name) as original:
+                # MuPDF changes trailer keys on a conventional xref table. Normalize
+                # TeX's xref stream first so the updated ID survives serialization.
+                normalized = original.tobytes(no_new_id=True)
+            with pymupdf.open(stream=normalized, filetype="pdf") as document:
+                digests = [digest(path) for path in inputs]
+                file_id = hashlib.sha256((name + "".join(digests)).encode()).hexdigest()[:32]
+                document.xref_set_key(-1, "ID", f"[<{file_id}><{file_id}>]")
+                document.save(output / name, no_new_id=True)
+    report = dict(edition=args.edition, target=args.target,
+                  pandoc=run([args.pandoc, '--version']).stdout.splitlines()[0],
+                  engine=run([args.engine, '--version']).stdout.splitlines()[0],
+                  date_epoch=env['SOURCE_DATE_EPOCH'],
+                  inputs=[identity(path, BASE if path.is_relative_to(BASE) else source) for path in inputs],
+                  outputs=[identity(output / name, output) for name in selection])
+    (output / 'build-manifest.json').write_text(json.dumps(report, indent=2) + chr(10))
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output-dir', type=Path, required=True)
     parser.add_argument('--scratch-dir', type=Path, required=True)
     parser.add_argument('--pandoc', default=shutil.which('pandoc'))
-    parser.add_argument('--engine', default=shutil.which('xelatex'))
+    parser.add_argument('--edition', choices=('0.60', '1.0.0'), default='0.60')
+    parser.add_argument('--target', choices=('preprint', 'zenodo', 'journal'), default='preprint',
+                        help='The public preprint is the Zenodo selection.')
+    parser.add_argument('--journal-source', type=Path, help='Separate private journal source directory.')
+    parser.add_argument('--engine')
     add_storage_arguments(parser)
     args = parser.parse_args()
+    if args.edition == '1.0.0':
+        try:
+            source, selection = revised_source(args.target, args.journal_source)
+        except (OSError, ValueError) as error:
+            parser.error(str(error))
+    elif args.journal_source is not None or args.target == 'journal':
+        parser.error('The journal source must use the revised edition builder.')
     if not args.pandoc:
         import pypandoc
         args.pandoc = pypandoc.get_pandoc_path()
+    engine_name = 'xelatex' if args.edition == '0.60' else 'pdflatex'
+    args.engine = args.engine or shutil.which(engine_name)
     if not args.engine:
-        parser.error('Supply the installed XeLaTeX executable with --engine.')
-    for label, executable in (('Pandoc', args.pandoc), ('XeLaTeX', args.engine)):
+        parser.error(f'Supply the installed {engine_name} executable with --engine.')
+    for label, executable in (('Pandoc', args.pandoc), (engine_name, args.engine)):
         if not Path(executable).is_file():
             parser.error(f'{label} executable is absent: {executable}')
     scratch = external_directory(args.scratch_dir, args, parser)
@@ -66,6 +144,9 @@ def main() -> None:
         parser.error('Use separate output and scratch directories.')
     if output.exists() and any(output.iterdir()):
         parser.error('Use a new empty output directory. Keep earlier evidence.')
+    if args.edition == '1.0.0':
+        build_revised(args, scratch, output, source, selection)
+        return
     selected = json.loads((BASE/'source/canonical-inputs.json').read_text())
     input_hashes = {r['path']: r['sha256'] for r in selected['files']}
     preservation = json.loads((BASE/'source/source-preservation.json').read_text())

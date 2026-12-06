@@ -1,0 +1,272 @@
+{
+  "series": "639bbba6629835ec74da3745865f52545ee89bbfc763236ed40d1769e626dc01",
+  "readout": "a0cfa87a0c1b2aebb1eb9e3c2946ff38f1ec2a24adb3df123a5827477cea40d3",
+  "schedule": "72bc47dda1519d90606005219d83359ed66fd6593935fe85f573a778af16db25",
+  "release": "950ef4b9c0c7c43600232049e6ed5e0ec8814f0febf868a04a83bad453ef93f4",
+  "inputs": 197,
+  "worlds": {
+    "S001-coop-retained": {
+      "status": "closed",
+      "files": 171,
+      "bytes": 108697080,
+      "seal": "a2ea1bdbb74a0aad42163bff4a79a1499cad887b44dd81fc5792206ec4cc432f"
+    },
+    "S001-coop-fresh": {
+      "status": "closed",
+      "files": 173,
+      "bytes": 118163513,
+      "seal": "b9f9ef50f631ed17c8ad66af61e0c84e4c3754ac92c0706ac3224affc018b4a8"
+    },
+    "S001-tdm-compared": {
+      "status": "interrupted",
+      "files": 153,
+      "bytes": 136587811,
+      "seal": "ee61fa204787d0f469a345e69b192ba92a65e3737c8ac3dfe5a9bdb38fbbb95e"
+    },
+    "S001-ffa-open": {
+      "status": "closed",
+      "files": 191,
+      "bytes": 171901718,
+      "seal": "d162cf5660f44c5ec82051cdb3148939ca512061d31efb7708b6e169d6f4b2b8"
+    },
+    "S002-coop-retained": {
+      "status": "closed",
+      "files": 173,
+      "bytes": 111851221,
+      "seal": "6ebc603901c312c5eb52c2c1b88b2deaaf6f4c60ef2fb7d9ce2ae616e862e281"
+    },
+    "S002-ffa-open": {
+      "status": "closed",
+      "files": 197,
+      "bytes": 178852116,
+      "seal": "6dc35c986758bdc8bf3bf72999c3a9e77a6f69753f5723796790125d6e9157c8"
+    },
+    "S002-coop-fresh": {
+      "status": "closed",
+      "files": 179,
+      "bytes": 126336626,
+      "seal": "9cedae51f42b4081c3839e0b288d6f6a9681d50b67f3a62b8dc039de0e9c46cf"
+    },
+    "S002-tdm-compared": {
+      "status": "closed",
+      "files": 212,
+      "bytes": 180507379,
+      "seal": "645e29439a4dc05aa15788177274671e89cef87fa400bc9c314517023f82421b"
+    },
+    "S003-coop-retained": {
+      "status": "closed",
+      "files": 174,
+      "bytes": 124741250,
+      "seal": "82acd586580d7706aa5b6ec7658cf3cf8db4b2926cd57d341916a5512d78e203"
+    },
+    "S003-ffa-open": {
+      "status": "closed",
+      "files": 191,
+      "bytes": 174693227,
+      "seal": "57bdab5c1350adc428b209397fe1c5dbac45f020284d29a57d5d616eac6698ec"
+    },
+    "S003-coop-fresh": {
+      "status": "closed",
+      "files": 176,
+      "bytes": 124211177,
+      "seal": "3625e437be1e41b958a88c34543b2518cd84cc8b52564a685f495dc9bc81db66"
+    },
+    "S003-tdm-compared": {
+      "status": "closed",
+      "files": 212,
+      "bytes": 192719574,
+      "seal": "880b667563ec76e70443bc2de4ee37034e33415cf96687b69a7ffb24f28ffc96"
+    },
+    "S004-ffa-open": {
+      "status": "closed",
+      "files": 197,
+      "bytes": 180924888,
+      "seal": "4283a728b37e76d63136ca830421c04ae982d1fcbd4f230ae64b83e8d56fc4ea"
+    },
+    "S004-tdm-compared": {
+      "status": "interrupted",
+      "files": 185,
+      "bytes": 166837781,
+      "seal": "5f9585f03f687b0d17e4441c47fadd2e806670e80df7977b4fff1cabccda62f3"
+    },
+    "S004-coop-retained": {
+      "status": "closed",
+      "files": 170,
+      "bytes": 104605181,
+      "seal": "2f571c7d3dcb6f3d6122746c44a69424182a87bf201fcaa7702944aed92058ec"
+    },
+    "S004-coop-fresh": {
+      "status": "closed",
+      "files": 178,
+      "bytes": 124299698,
+      "seal": "58ac80b3f90dcfcd4be154a14949cb4a708ab5b6cccf5d409fe6670d63d94130"
+    },
+    "S005-coop-fresh": {
+      "status": "closed",
+      "files": 178,
+      "bytes": 123138398,
+      "seal": "11ffabe21a4b455209986196af7bb5c44df91d55aaadb5a19c62b88660594320"
+    },
+    "S005-coop-retained": {
+      "status": "closed",
+      "files": 169,
+      "bytes": 118887880,
+      "seal": "34de2aa583dba5078a38c686bb0c419911a2f0833b1cbecfaf129036bbc6f92b"
+    },
+    "S005-ffa-open": {
+      "status": "closed",
+      "files": 194,
+      "bytes": 174648793,
+      "seal": "ba7a0b916abadd120317785eb9e36ebb163d8897a0ee73f44c68821213f58816"
+    },
+    "S005-tdm-compared": {
+      "status": "closed",
+      "files": 209,
+      "bytes": 188587295,
+      "seal": "601f663aa7a7581dce60a2d4f97eb2456a1c6ab3c581b2651d50e91114fbd668"
+    },
+    "S006-coop-retained": {
+      "status": "closed",
+      "files": 173,
+      "bytes": 124488708,
+      "seal": "6974dac5dbb54f9cf417255a241f59154c694ba71aa7d3554193ceceed64373e"
+    },
+    "S006-coop-fresh": {
+      "status": "closed",
+      "files": 178,
+      "bytes": 124862850,
+      "seal": "9cd38b290218a54ab96a7c68beedf1df8f7e677300ea0fa6f15c3cb0ac971715"
+    },
+    "S006-tdm-compared": {
+      "status": "closed",
+      "files": 206,
+      "bytes": 186358501,
+      "seal": "edaf44dab34e54ebef018e794200a0029b3385a67f9638316362ae9d0cc1bb44"
+    },
+    "S006-ffa-open": {
+      "status": "closed",
+      "files": 197,
+      "bytes": 172778111,
+      "seal": "f4738f33f6ed20aaf0fed41369873d1d3bcd984d0ef18f102cbd7e8014ec041b"
+    }
+  },
+  "film": {
+    "hash": "e6f7af9288de79b5716f39653379a36804045950b69c2058c066dd05a63ca0b8",
+    "chapters": [
+      {
+        "mode": "coop",
+        "tag": "S001-coop-retained",
+        "choice": {
+          "act": "veer-right",
+          "body": 10,
+          "delta": 109.3,
+          "detail": "ride",
+          "dose": 183,
+          "id": "B.1.146",
+          "identity": [
+            "7b5bfaf7948fa5d412cd8b119ac23306",
+            1,
+            1
+          ],
+          "person": "B",
+          "phase": "founders",
+          "reason": "follow-report",
+          "request": 146,
+          "role": "B",
+          "selection": "0b0f057132e3002050abb6cbdf2e7642674424e6fc837367f8ad649b00a1e8ba",
+          "server": 130.06331395799972,
+          "slot": 0,
+          "tier": 3,
+          "userid": 1
+        },
+        "frames": 210,
+        "start_frame": 0
+      },
+      {
+        "mode": "ffa",
+        "tag": "S003-ffa-open",
+        "choice": {
+          "act": "veer-left",
+          "body": 184,
+          "delta": 96.4,
+          "detail": "item-change",
+          "dose": 193,
+          "id": "A.1.1384",
+          "identity": [
+            "6add468a65bc79a8af5dcacc2fbaf1af",
+            1,
+            2
+          ],
+          "person": "A",
+          "phase": "encounter",
+          "reason": "test",
+          "request": 1384,
+          "role": "A",
+          "selection": "c056743a218aead3f596c8f8727c5dd331e7efdbd51a5a90aa0a680414537d6c",
+          "server": 1253.299050905999,
+          "slot": 1,
+          "tier": 2,
+          "userid": 2
+        },
+        "frames": 210,
+        "start_frame": 210
+      },
+      {
+        "mode": "tdm",
+        "tag": "S002-tdm-compared",
+        "choice": {
+          "act": "forward",
+          "body": 22,
+          "delta": 145.4,
+          "detail": "heard",
+          "dose": 191,
+          "id": "A.1.105",
+          "identity": [
+            "3f488e034c79e3f5a4f3a166aeb61559",
+            1,
+            2
+          ],
+          "person": "A",
+          "phase": "encounter",
+          "reason": "explore",
+          "request": 105,
+          "role": "A",
+          "selection": "0b229d34df30b2e5b80d6f2a666c502d28ac70cf99312421bc75cfd8af64b998",
+          "server": 103.44372865099997,
+          "slot": 1,
+          "tier": 2,
+          "userid": 2
+        },
+        "frames": 72,
+        "start_frame": 420
+      }
+    ],
+    "omitted": [],
+    "decoded": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "r_frame_rate": "30/1",
+          "duration": "16.400000",
+          "nb_frames": "492"
+        },
+        {
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "duration": "16.400000",
+          "nb_frames": "770"
+        },
+        {
+          "codec_type": "data",
+          "r_frame_rate": "0/0",
+          "duration": "16.400000",
+          "nb_frames": "3"
+        }
+      ],
+      "format": {
+        "duration": "16.422000"
+      }
+    }
+  }
+}

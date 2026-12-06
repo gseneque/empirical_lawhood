@@ -76,7 +76,7 @@ Use [workflow installation](../using/workflow-installation.md) for a selected so
 Run the ordered entry point after an owner change:
 
 ```sh
-uv run --no-sync python scripts/generate_extension_projections.py --json
+uv run --no-sync python scripts/maintain.py generate projections --json
 ```
 
 It invokes the existing owners in this order:
@@ -96,7 +96,7 @@ Its record schemas and public consumer identifiers retain their original meaning
 For a check without source writes, use:
 
 ```sh
-uv run --no-sync python scripts/generate_extension_projections.py --check --json
+uv run --no-sync python scripts/maintain.py generate projections --check --json
 ```
 
 The JSON report gives each stage's command, status, elapsed time and bounded diagnostics.

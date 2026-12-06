@@ -13,7 +13,7 @@ from empirical_lawhood.api.finite_operands import current_preparation_code_sourc
 from empirical_lawhood.api.matrix_geometry import matrix_scientific_code_sha256
 
 ROOT = Path(__file__).resolve().parents[1]
-SPEC = importlib.util.spec_from_file_location("integration_example_generator", ROOT / "scripts/generate_integration_examples.py")
+SPEC = importlib.util.spec_from_file_location("integration_example_generator", ROOT / "tools/generation/integration_examples.py")
 GENERATOR = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(GENERATOR)
 

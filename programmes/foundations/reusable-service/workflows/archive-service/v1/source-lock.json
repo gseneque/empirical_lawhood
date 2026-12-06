@@ -1,0 +1,404 @@
+{
+  "files": {
+    "docs/plans/problems-to-solve/configs/rubisco-crank-inputs.json": "b59f34fbed1f04a3b945174dd882e50d75268c50f510c8d4dcef7fba8c65deeb",
+    "docs/plans/problems-to-solve/configs/rubisco-crank-v1.json": "4f58a4c5ef8b6653af660bc3c0f9aaa1020e14783ec4892c8df3808bef7b74fc",
+    "docs/plans/problems-to-solve/configs/superconductivity-crank-inputs.json": "e5139d70ee40a002a1305d684b85d01d93769cfd7e2adcf25fa30a5e7375680c",
+    "docs/plans/problems-to-solve/configs/superconductivity-crank-v1.json": "40dcbb09b5151f3f6d0e5e7668ed0fe198622ccb8a77f5128f6ca6088cb5fa8c",
+    "docs/plans/problems-to-solve/scripts/archive_crank/__init__.py": "f78092ab913675bdf9b6b880e6a247ee825cd30a2855a9825f0df2139dae08fb",
+    "docs/plans/problems-to-solve/scripts/archive_crank/capacity.R": "252f2e5c78bb6aaf364c963da792868b58aa55ac4fdd346493af3ace3237ff72",
+    "docs/plans/problems-to-solve/scripts/archive_crank/common.py": "f842738fafc28f94f001455def87eb2e4b98a987ddef046ae5bc89e154e612ca",
+    "docs/plans/problems-to-solve/scripts/archive_crank/cotton.py": "6239f250fa8eccc5ce4b7b895fa65ef8274cce2879b6e7a0ea71b30918b39778",
+    "docs/plans/problems-to-solve/scripts/archive_crank/crystals.py": "05a5d5c293cf9ad62873052a96deb4597f98b471c7ae5295bc5b96bfa41774af",
+    "docs/plans/problems-to-solve/scripts/archive_crank/curator.R": "6ad716cad0535fb0b2bdbff3144278340d55d3e6d7aa34c248d520fabdfa9b9b",
+    "docs/plans/problems-to-solve/scripts/archive_crank/escalation.py": "b30c7bd0fa9d5c5ea929fc891c99c50a2aea9cee73f7fd5563b78e62eaade4ee",
+    "docs/plans/problems-to-solve/scripts/archive_crank/gaps.py": "4e8c2de46ce5b45d1e89b06417d23d14f858979ea4bf00b0eea9ccf5dd644855",
+    "docs/plans/problems-to-solve/scripts/archive_crank/historical.py": "2d5b0d1aaafab8478704d1e015c35e23ee1b43c9c7bc30265cbfd5198198ca97",
+    "docs/plans/problems-to-solve/scripts/archive_crank/materials.py": "f46568ed181e48fd2a283e47a4497db4975ec28887111d517d6ed06b4cf8eaca",
+    "docs/plans/problems-to-solve/scripts/archive_crank/native.py": "e1568655a2b19f5bb96e72b7bbf4982c37323a219e88a94b16810e15aea64420",
+    "docs/plans/problems-to-solve/scripts/archive_crank/oxygen.py": "e08ae99f999e21e90a7dc8d68611ec03b73b4cbb538bcdf24d4f772607229e15",
+    "docs/plans/problems-to-solve/scripts/archive_crank/readouts.py": "8403b18ef7fd4016a9a563dbe9e5a0eb26a0f7d77aac2dd73a5f01465b389613",
+    "docs/plans/problems-to-solve/scripts/archive_crank/rubisco.py": "c6dd2d98de6f3f8b49ce6021f45b5312dd490d9f46c5bf1031d036db00a0be0c",
+    "docs/plans/problems-to-solve/scripts/probe_archive_reach.py": "a6cf9f0e139c364d46b0ab0359dfed0c18a74df6e6a38d5b3058d01bae7a5a43",
+    "docs/plans/problems-to-solve/scripts/rubisco_archive/cotton.py": "182de5308a656b3700eb4b70ef2eff7daa06854d0338e677f6b1a3071ff16622",
+    "docs/plans/problems-to-solve/scripts/rubisco_archive/curator-r.lock.json": "31ed8e89e297b829232839537227940394f9f8763bce92697746cef7fdbac2ae",
+    "docs/plans/problems-to-solve/scripts/rubisco_archive/files.py": "44729ba62e06d8728f5134a3c2cb0b4ccb678476e166f4e66a9db06bdf84c3c3",
+    "docs/plans/problems-to-solve/scripts/rubisco_archive/fit_cotton.R": "24b4e96a0acd3fa4f763ab124340c6144253af1671fd603260a9d542de76cfa7",
+    "docs/plans/problems-to-solve/scripts/rubisco_archive/historical.py": "af7a87f65631256ce71a88ea98d19799e6590e13da03267c4f83f19e3d26b30b",
+    "docs/plans/problems-to-solve/scripts/rubisco_archive/host.py": "7721db3babc89c8fb79fe1706196480c4e7c92e37a0bc5a45350072cb8ad3cf2",
+    "docs/plans/problems-to-solve/scripts/rubisco_archive/lineage.py": "fde00226f9d59889601d543eb324ce2a5758a6d2a7dbe6a8777f3751178dd347",
+    "docs/plans/problems-to-solve/scripts/rubisco_archive/native_r.py": "b976eb3d6d3b4e20f1ec731f68b54edc9791230183ed93c3dc2fd6340a0cc028",
+    "docs/plans/problems-to-solve/scripts/rubisco_archive/oxygen.py": "6477a2c7101e52687d7fbce77b15aa131d1a90e41164a309f10e9f05bce5d6d9",
+    "docs/plans/problems-to-solve/scripts/rubisco_archive/predict_cotton.R": "686b852ff0fc4524a7b82601c0179591d50decf9c3473bd99c2e676a8b810947",
+    "docs/plans/problems-to-solve/scripts/rubisco_archive/prepare_r.py": "33008756f9be9c5799bc7d2c29cba486c1e488add6a7400c7cf59119561a726e",
+    "docs/plans/problems-to-solve/scripts/rubisco_archive/r-env.lock.json": "9bd8e932ccd0cc37939fcf9dcadfc80685a35396454270d227213579b31c18e2",
+    "docs/plans/problems-to-solve/scripts/rubisco_archive/rebuild_curator.R": "1c36693c1335bcddb051429836c640dcd598b6b05e6e5eeb05f722db64f11b59",
+    "docs/plans/problems-to-solve/scripts/rubisco_archive/source-lock.json": "6bae46206c7664934b6ce7d971eb772deccb1ad0a421356fe0835736b755d7eb",
+    "docs/plans/problems-to-solve/scripts/rubisco_archive/wave.py": "7d807fb51832e783026beafc559a8f311a50e934c608f4e4fc972a13334a2a95",
+    "docs/plans/problems-to-solve/scripts/run_archive_crank.py": "d895f206e7263c6e5cc428c1934b98452dec37b5376ce93c8dad0d690f11467c",
+    "docs/plans/problems-to-solve/scripts/snapshot_archive_crank.py": "dbc03c3a66718a8b86f7367ba7d7f5d2cf6e393663f2ed0df1d6d7e3a6c06b22",
+    "docs/plans/problems-to-solve/scripts/superconductivity_archive/acquire.py": "8bff71c11e9e440643d8d0ae7881b0c36ac33d1a33959272ad2f903aee97440b",
+    "docs/plans/problems-to-solve/scripts/superconductivity_archive/aiida.py": "21d14d2401ee8ddf318c78baf982804fe7a0a4991d7f2a5e9e8878cf926f817c",
+    "docs/plans/problems-to-solve/scripts/superconductivity_archive/aiida_members.py": "5c9e67efce1524c66b9961da8ddf8d6a1b9a939c181fcaf245d56e714e3878c0",
+    "docs/plans/problems-to-solve/scripts/superconductivity_archive/common.py": "ffaba7e809de61808759d17b918b579df1d3b712d012881360e4eaa101bd625e",
+    "docs/plans/problems-to-solve/scripts/superconductivity_archive/gap.py": "dff22514ad9efb83fb4b4cfb82523d54b83dd7431c8d60b43074a38dc4db845c",
+    "docs/plans/problems-to-solve/scripts/superconductivity_archive/identity.py": "6b9baf83e15721324dcb9626df254a93d1674ebc1abf439cb94cd05cd9445ee4",
+    "docs/plans/problems-to-solve/scripts/superconductivity_archive/large-source-lock.json": "f1f1702f800ed7b78e12972a02a2324d2997d7d5baffa947c71f8e5f4e82ff7e",
+    "docs/plans/problems-to-solve/scripts/superconductivity_archive/mesh.py": "b687908dee9de95be36c2f53e8bcb58694b7b9c9f5b5ba02d282108b55c7dee4",
+    "docs/plans/problems-to-solve/scripts/superconductivity_archive/pressure.py": "cd6f63e00ff728c280e54610698cedb00c1b37a1f0e25ef4c1592241dd681b25",
+    "docs/plans/problems-to-solve/scripts/superconductivity_archive/returns.py": "f5f54d0bc2f8fc9b191680f4dd9caae1b8aa5663cc3f94f7c16cea6bc4dba6fa",
+    "docs/plans/problems-to-solve/scripts/superconductivity_archive/screening.py": "46ce1b22087b05003a0aa7f85829289836b00625d3597ee01d2af361f56cf203",
+    "docs/plans/problems-to-solve/scripts/superconductivity_archive/select_objects.py": "827a4671375bf66e5ea3d4ede6ce29cb0f73f7c1f5be7508dfcbcc20fce604b8",
+    "docs/plans/problems-to-solve/scripts/superconductivity_archive/source-lock.json": "a379249d890f2bc87e0c4ac82926bb0c83dece578559514cc1ece61719176949",
+    "docs/plans/problems-to-solve/scripts/superconductivity_archive/sources.json": "52b5f734f0419a3f2f205cdacdb37599e8c6e80bd480e5776a9d8e31844170a6",
+    "docs/plans/problems-to-solve/scripts/superconductivity_archive/wave.py": "58dbb7c424bb9b7f1c65decfb6fa8fc209268042d88facf5c8752d5e7008f330",
+    "docs/plans/problems-to-solve/scripts/superconductivity_archive/working_files.py": "e9c146c64f599d8c28e98543249ab789aea776bbba85cf8e6410777ea5a24b16",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/__init__.py": "39aebacaf1294ff5dae063bb4a605427df43e6e572f4db3fadbc8f42421af69e",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/cotton_archive.py": "ded6602a91295c864faa3b2908545b83dfa36a2e6c8c6a68e4cf9bcedd67dec9",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/csv_source.py": "88f8cdcd0fe7b28c55003f09ea815713d554b711c15ecb6b5d77b1c71fd17964",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/direct_panels.py": "470313c0f539a2bf136d9f130df10cd10a2958e6e85f35da194eba35df09a776",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/genbank.py": "041c467cf7ae18275a1d9200357ec7d4f815814b5adcf490ea8b1720ddf3bf2f",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/harrison_tables.py": "d153a25c03863365b8ead600b9cd33878bc0fea7fc753c4308614f7b0230ea02",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/host_lines.py": "cf6622c264f63589cd092c86f90f9e1d96e241fee1ec0fd2d985af3380e8bdf3",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/interface_geometry.py": "6da38a86c124400fe830cbb8224e8a6b5d44014cae7b50cddb992ec5c05d6d02",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/iqbal2023.py": "33799c4466d28ba41e90ba728030596f02b4c35e8609ec521fa1f28b77e169b7",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/lineage_attempts.py": "2284593c8788b788e22a12503bede735c3112124889c08b6382be89cc71022b7",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/mcdonald2026.py": "b49327dc4dbb5e83bdf5c244c03c181f8995c433be19eaa98517a5906e503446",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/mutant_archives.py": "39275337fb7e0460262671f48bad77e3c3c8874d4984090d384da1ccab7c1067",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/mutant_study/__init__.py": "3ca772ccd3ae46872aca706847da81290f2bd4258f1d69694185e07d22d423fb",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/mutant_study/execution.py": "df31b53917be79bd23f7545075267b5d007772dd99739c6be0a092c28ca5bad2",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/mutant_study/extension.py": "868c62b1f1879b33ff854b08495146de44adf265831e8df41ee874f91a6cbf11",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/mutant_study/kinetics.py": "447cd3d48d91b5a5a98e788702cb65ed095db7768f331449e201cbc722a2ed07",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/mutant_study/search.py": "96d77e3c583ac93911c1b11ebbc76b21a5c57a1924aebec22a3bd0777ab67b17",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/mutant_study/workspace.py": "09ccc98690dd4cac5dcf3d43e894b671436b754fd878f1d0bbd9322f5e642ec4",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/paired_products.py": "016cbca57a26a8eadb3447cbb8b974ab6dc7544851b070d7fcad4c705b884b8f",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/plant_structural_scores.py": "f1b3880eec7fdb606731e00fff7c10e0e0860d3057d9ba085233d06925c39026",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/retained_assays.py": "017cac4e2b7d317f8ed527a8a7414c9e0a1f8cc626e193dc3120092d3aef875c",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/retained_selection.py": "69822f5435fbb5af67dd56e4f5038cf82e9b9ea43043e9ca827d95dcba9bd457",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/retained_structures.py": "3c4462352bfede82eee89477002ac439637df1923a772e74cbf81fb4d758a79f",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/rr2018.py": "329e24ee1cf44ccf3e56d617a13be36aaf32969b5ccd54af777532b6efa3b266",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/rr_amber_nonbonded.py": "5794571d58759762d20b78192c45fbfb3a2a40f87801d1924e153f4f71ff9af7",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/transfer_assessment.py": "c87a8b82742f0d26c48c71c46797541ec20747506c7e501bc763a104929c4dc4",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/transfer_sources.py": "bf52eb0495be4d77800f61ed76a350af04c35dbc2474086f3d376f627937a30f",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/wilson2017.py": "1205cfe936b43742b60ef21673c8d04fae849a77e5d1057d479b20d34c9b4313",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/workbook.py": "9cb7a4706ee88e8aae9513761977e5d060a258aba14cde989902c2ddb4ed7e74",
+    "src/empirical_lawhood/adapters/physical/rubisco_kinetics/workload_costs.py": "1e980fdc4a527bd0deb4f1ded75f0f7edb849b4914e253351d6b54b8d8510133",
+    "src/empirical_lawhood/domains/materials/superconductivity/archive_investigations/__init__.py": "989acfe4245f7275117ddcd77a72c1b5e1db5175f154ca37dc2523641a3cb2c2",
+    "src/empirical_lawhood/domains/materials/superconductivity/archive_investigations/design.py": "05da469d755149ab5ec4dbf778412cd88fffacf28cd6984a745ee45ed6cad06d",
+    "src/empirical_lawhood/domains/materials/superconductivity/archive_investigations/extension.py": "84dfbc5f439e1714d3d25817762a6a4584981a9a8823d5338192b31d2e02c51e",
+    "src/empirical_lawhood/domains/materials/superconductivity/archive_investigations/records.py": "8354ffd3022f53d772093c0b1f3c01d2e2e75191189245d56fbb8893156c02d3",
+    "src/empirical_lawhood/domains/rubisco/archive_investigations/__init__.py": "134600b2d29b1de3b12bf92bf26b9530f4259bf5e178454d84195215d9479d74",
+    "src/empirical_lawhood/domains/rubisco/archive_investigations/cold_fixation.py": "23cee48e799363db688036a5d8ba6a8c434f5161526cebe8c77c54e011c1471f",
+    "src/empirical_lawhood/domains/rubisco/archive_investigations/cotton.py": "0ec2890daed4bdca2109950e286b4ee141d166c371b2ec77e3eefe5ee365b972",
+    "src/empirical_lawhood/domains/rubisco/archive_investigations/design.py": "1dbbb3cb6785c139e504be3fd21b256dd28012a85b8bb782ca0427e709109be3",
+    "src/empirical_lawhood/domains/rubisco/archive_investigations/extension.py": "929b3ab47223eb206f7890d8d35d80e1656ba6ba7450edf0f9488646ebd1154f",
+    "src/empirical_lawhood/domains/rubisco/archive_investigations/host.py": "01cb342ecaa07b3a53b5aa6e2f96805c37277eb6218698e70f90f95f4e413b10",
+    "src/empirical_lawhood/domains/rubisco/archive_investigations/lineage.py": "1ea7b12683d19db865ea3a237090498cbd39e3bbb40b23284bc96cdbc29a064c",
+    "src/empirical_lawhood/domains/rubisco/archive_investigations/records.py": "92bb6bbd5f8340c9c0d01ff8fd0220ea538dd543f140032eb14704a43c1c6a44",
+    "src/empirical_lawhood/domains/rubisco/archive_investigations/specificity.py": "f2b29d435e4e3c94211ec7b5f0fbfb147b06bfbe1db3ba429ae6515049de8b23",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/__init__.py": "968995f5597a1d1d81dbd714c03eab830feeb077710abf878064592ce6145305",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/extension.py": "c39d9376f41e1fb0bbcaee8b669460914e0db0b82ab65d5a37790e41f567fb4e",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/historical_curation.py": "5c99793d017fe004e6055aba077fe39fd058f9041e6d210e2fe016a623df62bb",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/historical_curation_sources.py": "c20bfdf2da63e4b6960663fb039d6698c7878ec33e994e326b90f3ddf9b760f3",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/interface_forecast/__init__.py": "3fb9b51e6d23f8b65e9fcaaaa94698ce8cd18d0845c325e230b18d61831a1456",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/interface_forecast/extension.py": "ba58cf8174be84bd38ce4ee4cfb1bad962816d6420491b7bcf5667613a813e33",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/interface_transfer.py": "2740d2106a3757ef90487660d1b52dc92d4ccd978faf00f347f6c4173a39472a",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_assay_bridge.py": "82b1ab1711ef67429a5151ae7c4fbb2592303689d433d73a318059b2da4891d5",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_join/__init__.py": "b624a65be5991593cc282dff5dc38ff4652a88308f9e00bc91ec3b8fe9d77b5e",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_join/disclosed_examples.py": "f0f475df25adbc24d8fb98520d9d2ce289d76ae120a9f787d3f47fa80e1aaa76",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_join/experiment_inputs.py": "e77d24e7a7041c1fec2db9db434656b6eef72d961ec1864e3276be72441d975a",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_join/experiment_preparation.py": "b07d1a1f528ecac66d603ba5b48539d457a026467d61ecd6f26a4344ff3425f8",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_join/experiment_specification.py": "626818a8db2957e8ed20362ba41daa5781d34f20b740cefb8d839f568d0e2fa9",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_join/extension.py": "64bdae1a9fea4c9af21bd230367627803a685774a159d3f3cb6afbc849ecdc41",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_join/gas_contrast.py": "bfc2f9ca55bdbc728e7e1b3659eebd25ec3639d007ced8ed66e7e454abd277d7",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_join/gas_contrast_translation.py": "5bbd32086076a8809659811cb59757f6427ad512a9fa849cc241d2d1f7656b1c",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_join/hidden_response/__init__.py": "c127c92d52a386768679a15a2015ea3ba112be939e48ba13903a15171efb74bb",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_join/hidden_response/extension.py": "c73a56e22035260221bf326ffa4c30e5ae1bc11784e31b10212b4d893ef7e411",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_join/numerical_runtime.py": "241782235fe2c9be4b7e72d458ca59326a95f9d4ebda055d7659bc53f6a93674",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_join/operation_bindings.py": "57eed5384bd08a422ec7a1ab19c747d1e6d0ad3061473da69e1c64a86b4d04b1",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_join/public_facets.py": "7e34ac2f090152969ab5a1173c8d04550bb47cb26b5a2c79a852f1e307ea3b4f",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_join/recursive_translation.py": "1873d89909627894a448b9a955af1bac616b80fd3bb501723b5c90d01b0565f7",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_join/transient.py": "a95da52c67a7114820bf85a29a27951996c7599604e4139386ec32197a3be1aa",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_join/transient_response/__init__.py": "3db0fe8979506603a07fb30736fc110c19b5622be214b7b84c1d18b45f9da9e0",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_join/transient_response/extension.py": "376c7a9cd52fcdff9e2308125d0dcd8d40aa4dbb3316a2b821d265d13f05ec56",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_model.py": "fab06a783e0eb331010868525d266b07f1ad77915470193da8d8cc7973bf1b1b",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_model_assessment.py": "af1fff587921663ff61f4c2d929c3f9a505e6bc35389bf0ef8ce8da64d24deae",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/kinetic_supply.py": "94eb867f8ec134d7acf20266ff98b0731cc9dccee7e887399b74c8aa21af0b38",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/knn.py": "d216ed10fd478daadbeb06aba54f44ac6ce2a0836e32b2e364f03482dfed2aa1",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/operation_bindings.py": "6e6ffdeb800a0fd5b86a048b7cc580992b1e58eb7a486a65c364d4475181c081",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/operation_contracts.py": "a3c4945c469f3065240dd287aaefea59b6ade5763b1fe82e0c77bd4f151de1b1",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/paired_assessment.py": "58b9fd707a3d81365920db145521a2633b3391d82e3fc62f21945e2dc481bcdb",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/paired_response.py": "4ba19ae4b2da4f6ebec6f2939ae615d4faba8fdc5cd56444390d9ebe12edaa10",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/paired_supply.py": "da1a7e08e5b1e97b12f0e9192ad65b42dc190fee267fb18a9dc7f7e556117345",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/public_facets.py": "bc9e2828a88b4d9336043d060f8787f26557a3d7316db9cf1667921af5188fe9",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/records.py": "5370ed255a3bf9d74684502037a9bb1220c9b5ea54c8719f0be453fb3ca60c99",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/recursive_translation.py": "f6b4be1dd8c489da200a8162775d15fe599b73feddf04048f39d88349253efd0",
+    "src/empirical_lawhood/domains/rubisco/rubisco_prediction/structural_screen.py": "cf2a422f9fd27dab70cf53c49675abb1283221dead014aa4cbae2646d3b79114",
+    "src/empirical_lawhood/methods/doob_response/__init__.py": "d1feacc21925cd9fe95f3479d04c55c1a2d77838593ef8d491177f31616d26dc",
+    "src/empirical_lawhood/methods/doob_response/affine_covariance.py": "9fd76bc6c66c1a55100e5f2b5fc3fcfdf289bda0e8dcb4b2bc3aa3d37b2d0659",
+    "src/empirical_lawhood/methods/doob_response/allocation.py": "a1c9b81fc8c08d5d85937a9cb1b75b930091d969290bcce8df36dbaa13942929",
+    "src/empirical_lawhood/methods/doob_response/assessment.py": "75184677daea25e4ae2e77f29c7e039e9070155d5bcc3441ab0b2e0d20479e63",
+    "src/empirical_lawhood/methods/doob_response/enclosures.py": "0431e8c2239bbe1567fb9fc70eb118cfe79f61001c28b714787cb85c945ec0a3",
+    "src/empirical_lawhood/methods/doob_response/estimation.py": "d28bffeb4cda0e4b8917af438c27cb2775d6c813bf47ca690e4b2174c85e76c7",
+    "src/empirical_lawhood/methods/doob_response/geometry.py": "95c7d822db1cea597b6638b00ee2b619b907b06289c1343334fa46f61a3baf4d",
+    "src/empirical_lawhood/methods/doob_response/history.py": "9f2b9de427848de629c528ff3e1135ffe64580e0b2083ed61a61e73bd8b822e7",
+    "src/empirical_lawhood/methods/doob_response/jump.py": "0cec5c2303d78fb002508b17638d86b427e1cdab31db2bf096b186cbc8ddb03f",
+    "src/empirical_lawhood/methods/doob_response/linear.py": "b41d6ea5880986fee4ae66744bf686e351ab7c7276bfa0e9ae94bfc3793c4006",
+    "src/empirical_lawhood/methods/doob_response/marked_control/__init__.py": "7b1607ecf76fc31c00bfb6702009abf9af025259cb707bc4b3e137de000a6ebb",
+    "src/empirical_lawhood/methods/doob_response/marked_control/extension.py": "3f8fbacdf851c53a135b0f8ad495877d00e065cc73670b55ee6f6fb7e3383220",
+    "src/empirical_lawhood/methods/doob_response/native_marked.py": "64ce53c82fb81462252f83fa6844f289b4bd67d72572c843f1789f760e3e3fd2",
+    "src/empirical_lawhood/methods/doob_response/network.py": "7d1a9da2977c614110900bb7246438eba41f25b4882b72011831d1949c2323c8",
+    "src/empirical_lawhood/methods/doob_response/network_study.py": "94d5e836d5ba93e522ca2dd2bf6d0f82bb51dfeea5e86d817f97180035e648be",
+    "src/empirical_lawhood/methods/doob_response/operands.py": "9a18ca5521a8d08e51daaee3c7242e8c7d82f3679dd2b7f810cb3a4305ad3b8c",
+    "src/empirical_lawhood/methods/doob_response/panel.py": "218c3ba14f056abab21dc41e9faae3354508d3dd3e0634909c9423362fa163da",
+    "src/empirical_lawhood/methods/marked_process/__init__.py": "90c322ebb775196f4863cc63b451a2f6c62e42d0d62fb5f40f279e90d78ac114",
+    "src/empirical_lawhood/methods/marked_process/consequences.py": "1f6625ad76cde4c0a7457121725b89c73d383e9719bbba6ddecbb50cb09b5afd",
+    "uv.lock": "a50bf0b52a0012a2bea40ab673c08c07268538b6071e67ce4db09a4f8ae7d8a4"
+  },
+  "historical_base": "be0085d7ea5bdc8229524e105dfe6f9487e958b0",
+  "scientific_returns": {
+    "rubisco": {
+      "R1a": {
+        "comparison_sha256": "99b1a9e4ee9a5d195656193cc59ddb4546560aca42e141edfe1c2c478f1d3668",
+        "products": {
+          "decisions.csv": "99f104fbae9f9f0a458340cfd54cdad8b8060f3ffca8f40dce0fe10e3bb5d234",
+          "decisions.json": "6fff07fdd0f0a2e73755d7662b0c8b62f4981209b8698fb16587cdd673cf73a3",
+          "drafts.json": "056a7c90ecc915743396fb6d6adb887a301ee25e90005d3786f4aa272b446f9b",
+          "panels.json": "8dea7c402b2e76dba08da537199eefa256550c21d4132073d2a135e4e7e6e778",
+          "readout.json": "6aec5214c6e3f1d398906501a9e4f50b50cf3ebef29f02302e7c9063f36714a9"
+        }
+      },
+      "R1b": {
+        "comparison_sha256": "f6eec5f8ae2ed97865f46704ed6d350932d95dbe734ffba61c724d8ddf469f35",
+        "products": {
+          "decisions.csv": "e5002223a57712bcd84f83c555dae981e665cf253886fd1d1461fc39fb3c5620",
+          "decisions.json": "7d110b1b86e6622f3ff403a41a5ff31bc1ca1393c2da97741c5117919d4aae62",
+          "drafts.json": "3bd01a39bf0b0cb1c6120c53e65897cfab0a49ebdf9dad06709e67b54784001c",
+          "panels.json": "cd673d0774d0c71778e25ffc2577a42f2010513814766d9a63cf3d87d8e3bf8f",
+          "readout.json": "46023903190183bac76b97ca102931f4be3297eef0a2035cc79d70ea6ef3e257"
+        }
+      },
+      "R2a": {
+        "comparison_sha256": "47660b0263a5c0184420c2f4f7ed03086078e8cbe388d45403fdcdf6317d79b1",
+        "products": {
+          "decisions.csv": "568e0f67161783ebe113102934a996fcda89b5f255f1acb3d4c2fdd24ccfcc64",
+          "decisions.json": "bcc39c2ce65d59a40a762812277c05c60d6b536cdcffdb30aa5fd807b848240b",
+          "drafts.json": "5e49a2795bbdc48e58b664d34f802ad9bc119baed4b673298705ef50564e84e9",
+          "panels.json": "329afe2facee05c5e598b125c51d437de9e8a6fbc64e3854ae67ecfa0877d6ff",
+          "readout.json": "cf4092352014fada7b55d55f4bcc28acca8e5a973cdfbfc3056ba1651966f8e3"
+        }
+      },
+      "R2b": {
+        "comparison_sha256": "e73322b0dc2528222bfde173483d9f2d7df9e55da267b7e7e8bba9e3c6dc2b70",
+        "products": {
+          "decisions.csv": "1a682b816597f4659743907e7780341d5385ba94e6ef040def17cdcd184bf638",
+          "decisions.json": "2c808d41f69962004d25a129d1950e23e2de8a4276616fae572d8bf5a74c6443",
+          "drafts.json": "4481b63c500d6ece1d194081d5f6ad509317b3f1489d593297afe805bd6c867d",
+          "panels.json": "8595e147a2087543ee44b950159c37e83604e9e5b23bc66fb53382e4965acc8d",
+          "readout.json": "c511218fafa6007bcf0ce5cc6e42d6e2f744a2d6b8344d1e9d98816efad6dd1d"
+        }
+      },
+      "R2c": {
+        "comparison_sha256": "f076db5507f1a131ddefe7d46df63cc973f9591aede8a7408f86beb81dd0e928",
+        "products": {
+          "decisions.csv": "9fb04e90093be6fabb5be3996a3d40806b16ea16256d3141b84dbfdd482666c3",
+          "decisions.json": "f9dc9e951afafd7027b9f25b89e16c52d2eb664629686d1409597b83fdc82870",
+          "drafts.json": "c918d3eec42dcd190cbd23308a000a7d3ce221de9051d3e90b6fa5fa39c36667",
+          "panels.json": "5e9862f4c80a7e6b7509a2659d43d8b53b671741c8c8d209f88ae9925da14c05",
+          "readout.json": "6061c9fed8ed93726f56c290da2a69d35e54480c7c87223bd17ffd462c71ccf6"
+        }
+      },
+      "R3a": {
+        "comparison_sha256": "396a3e3ff7e1a88fd53d30b0f9cb55810309898f625b76a2a4b3225b8ebeb347",
+        "products": {
+          "decisions.csv": "811e47605cfe5d6faab8a4cfa43266204487bd42cf2b15f0d595b3792c3d7275",
+          "decisions.json": "406c30bfcaeff36553ffec752f7d7d73b665d2c9a7fac6cf14e54ebd802f98cb",
+          "drafts.json": "f62f6887fe77c7c565a05fc1bc39a38c9ab976a8fec49c6aee70e8f4026a5d8b",
+          "panels.json": "98ebb7d3f59732becb08118c36dc86064f38f859e214b522144a2a2442c4e6ea",
+          "readout.json": "207e74dff0955fd246ad1558c3638c2de902b06974c2f06438c60535baada33a"
+        }
+      },
+      "R3b": {
+        "comparison_sha256": "e30f698cc4841080791a6cfa3c004b15302d9abd9441d437158a822ed79b63b9",
+        "products": {
+          "decisions.csv": "45cedb5bb0d1f401d08206ff1c95fca6d1fc42511970c44193724b23a35a3c52",
+          "decisions.json": "f74f9d0523cd9b24a71c0ae3b9e7498ae1fe1cdc24f181b56ab34e787745ab72",
+          "drafts.json": "84c82bc5eca07e8f3beca6b6235cbe7ecbdcf5fe014a5852760a13556803bf0c",
+          "panels.json": "580006ab446d9b97c16bfd885ef258439b92c36bc9588505e58b5e432edb66ca",
+          "readout.json": "e503eb120fbeb29d9b5f1e0f948d2da48baa8d43dd4a454b50e3e1bc7c8defcd"
+        }
+      },
+      "R4a": {
+        "comparison_sha256": "461ae35eb570b53bc02782c7645e819fbd9a3aaabb82a08c2822afd1057290df",
+        "products": {
+          "decisions.csv": "ff1cec68982ec63f65d478bfa01b9a14d88a13be791360a5f87b5dd7c2a326a9",
+          "decisions.json": "63f94acd2741c5f82a47aab1a31cfc2b677de60f9fb678bc9933b28fc458c25e",
+          "drafts.json": "28ed9191200cd04d327327eac72a15cb612efe3f650ea7246b5862b698143546",
+          "panels.json": "4b817ff278680e50366ed252ef801bb8eda771cd6bb05e4cf19f0f48c2e47f50",
+          "readout.json": "2b72be4b08a8ba4b10f0412eb9bc2b3d3e7b92c14f63d0fa2710e9f5bff725c6"
+        }
+      },
+      "R4b": {
+        "comparison_sha256": "5a1e6be12abfa942eb0663149a95c0cb55a426b574156c1aa9b7981371bbb723",
+        "products": {
+          "decisions.csv": "7ef5b8d47ef9c3b49dcefb75caddbce8fe8aef699b9e2dac56daa731845ee561",
+          "decisions.json": "91bd457904215dbd0cad210c5dd5401161b4a23dfe81196d7d91e3fabb4fe4a3",
+          "drafts.json": "45c9cceb109f0511eeed558fa5941c6349ff49bbecff5d34c2ba14337dc353c2",
+          "panels.json": "c5ddddfebde5ac4c2c456fb90f2bbfb70d89f261cf7991b7c5328bcbca834974",
+          "readout.json": "d9d81711a7641a520bb7c8abbb7d5f2e16b7e79d107dea0b5052583a5db1bce6"
+        }
+      },
+      "R5a": {
+        "comparison_sha256": "e8e1a133f7bcf7ee20f5b6b5167f961162331b96208d3bda445b50aa88427ddc",
+        "products": {
+          "decisions.csv": "013d5d83d8d96d81d2b70d57feaadf2671df59eae9a12a2529dfe8968f18dd52",
+          "decisions.json": "b1d210c724cbac82084f144dcaa659a8277695f669748a582f5e868d7b420ea8",
+          "drafts.json": "cc29cd1e16ab93461f37805984ab827161cea6aa5bd831b82b9886fa82f03c05",
+          "panels.json": "e6193cf53c603400a20ffa8e732eb92b9e3a8b6cbe00df1824aa5e83f51f307d",
+          "readout.json": "f17f8ef6314b96613fda971d60e86f0368ef14169470931a1952f13bcadcf7c2"
+        }
+      },
+      "R5b": {
+        "comparison_sha256": "eca7a34cc1ae67a191fa78aa9191a6fbdd5c90fb44c7fb087ba88e19ebbf3ea6",
+        "products": {
+          "decisions.csv": "38fd6881ff616fedc0e425978743003c6e2e134662293009167636e5342355b0",
+          "decisions.json": "05039c6cb872ce9ab5e8de3f34a58abee84472ffc6b87f330ebaaf839db7d7b1",
+          "drafts.json": "eff052cc3c9c7c214c1fc21a29baf840739c226620274e1ee119bc6ff82d247c",
+          "panels.json": "766fe879bc345c88776fe207f21979e7a818b4564024f21e2b2af95027f9bd48",
+          "readout.json": "981a9732b19c571b1417c534e9696add2648b3c09bfb4490d9d6715519a88e37"
+        }
+      },
+      "RH0": {
+        "comparison_sha256": "d016c4ae3713615524dce6f4e63086687b5951bec32e3ebfb1f2b63e67c10e3b",
+        "products": {
+          "decisions.csv": "3ed0d4ff782ee5ad9345db65f101b5e64f6129775da58715c9455d7bd3ff37a2",
+          "decisions.json": "5fa4c8b5a81bbe12873c7626df8bdf5ce8dbf50ebbb06ed5602a8b617603dbd1",
+          "drafts.json": "b44fedd6e7434ec3ea9be4a58f229b1edfb9ae238da59debc6b33800a919668c",
+          "panels.json": "99ecda85a70a45ddbf1f96b1c33082c581921a25728519951cdce37dbd55a18b",
+          "readout.json": "edf79221e1aa08901251b9063b412ed66d66b430c3da3a30aa4d5575c67370cc"
+        }
+      }
+    },
+    "superconductivity": {
+      "S1a": {
+        "comparison_sha256": "48a26cf386f34923e556548835ed3e3476ee2b7b83550aa536514bce2b9655af",
+        "products": {
+          "decisions.csv": "f7152e4e94170c3ce79357817df5eec5b98ae9b77fb54392c71c320f9e4b4505",
+          "decisions.json": "a17caf3f57c6b8fdf24935fc548be5763f708c8e0368f9008d0bc46b769c0c9e",
+          "drafts.json": "9b10811a6b55786e60d6ad412049fe6f4d8755b59107edef33fc6e87afcc6b99",
+          "panels.json": "78d16f216100d2d5679350dd77d98812df53a46757a44a5fce20aadc551a91cc",
+          "readout.json": "4e1e17275d9b9cb926de53ebc7c6fee2aff7cdc7efe24afd12f1116aacb6df98"
+        }
+      },
+      "S1b": {
+        "comparison_sha256": "966a4ba756432327970fa5e903c584bd5955414136661aa51f185491e435bdda",
+        "products": {
+          "decisions.csv": "e291a552de483033c168d3d95fb811e13a05ee51404ba9890bb6d8bc80a48f1d",
+          "decisions.json": "c191541b018c083c86e3231ad1298ecfb6cf293ac63d44020c34cb830a000c1e",
+          "drafts.json": "b1bb1db6a7eda8bba287dbe42c8a3f68a703e282ae69844162b87643664cd98d",
+          "panels.json": "fea725d0e70d8c63399d366c1526f9297d2011a92c00c64eeebeac849d878e85",
+          "readout.json": "2197ac19964a0403a955f7b814ebdbe80e98ce710086c322b9eb47733c1469ae"
+        }
+      },
+      "S2a": {
+        "comparison_sha256": "6ff5413375feed0d6d6f83373277e518720f36f6adb2da03d1ad05ea11c082bb",
+        "products": {
+          "decisions.csv": "b39faf67ea6df47dea5de9e29a237723cc0b2b289eaac52aeafa3381fc19d641",
+          "decisions.json": "2730d6b574038aabb614be0229a17ff0e20cb5ab41a2031f1900949ce90a8c90",
+          "drafts.json": "e7b922d1e23c9211c69ac26ccc3396f4fad5ae8f10d6b0034763972b70877217",
+          "panels.json": "b39b6bc05ec22f35002a62ef4a73bd0124cd5ff9776ea935c74685dbf0b9ca4b",
+          "readout.json": "6ac2e055161282c35558bc66263361ff2c0d8807c380fce641b96b924e0e7399"
+        }
+      },
+      "S2b": {
+        "comparison_sha256": "647dca3b93f2e62069e363033dab76f750b84b414e023d34a154e0d78f6fe790",
+        "products": {
+          "decisions.csv": "9ea4c60cf3c2ff0a0668713ab99dcac9d0903f3d3fb025310733adb60afafcee",
+          "decisions.json": "325d0567f3f2abeb88832d18bb9bced886ea80eec5dbe6127c06d354c63f394d",
+          "drafts.json": "16294545012dda0812e73e02ea42613640ed423c0802b9ee4f7f3f6e24bfd726",
+          "panels.json": "8792a232276e142ff4ab5302672568072f4b6f5a760ed67d78f18dc23339198a",
+          "readout.json": "b566ab5fbee322cac505acbeee805d27bcf545b334fb2d05f1a9c7bbc6d7368e"
+        }
+      },
+      "S3a": {
+        "comparison_sha256": "9d777b34f37fc154c7b852d8da42ec6bb7246a650a280466ba3930ee9e1c7b27",
+        "products": {
+          "decisions.csv": "74965dc9e82a6e080ad1c37c98ad1cb25cdd72ba25c0277eb31936d7c64af49c",
+          "decisions.json": "4512195d72866b7cb6694fc45eb9a186f8918c1ca961da5b8e3c720f60bedbd8",
+          "drafts.json": "5fc60ce6357c3440b00676b108a6227bb2c4fbe1c37390dbd97efc4b3579402b",
+          "panels.json": "64a39d7a739241357c2c8fb807a0dffc696d23dde7864168533f7c3894071b19",
+          "readout.json": "6944291e848da4a4cf424568b8eedb03e012eb4e6203b32f8df615d33ef354a9"
+        }
+      },
+      "S3b": {
+        "comparison_sha256": "975fe62907970566c2ff0aeba1eca3cd63246375efb368b416f1a02cf213f64c",
+        "products": {
+          "decisions.csv": "c3a751a36f23c103a164afeb5e7a5055b1bd3c80729c1ba6dbac250d5de21c9f",
+          "decisions.json": "605ca99ff916e4f3ae8581dc282366c2244c7515bc898cba01a49ce61604652d",
+          "drafts.json": "6db1b9b49aea38405b17505321b9d0c7dbad88fd136a66eaeb6831161d038a6b",
+          "panels.json": "c656306eec3b714d69a25e28ff40d00a43717959539d37def3f04e976747718b",
+          "readout.json": "78befb3aaed7f2b26d00220bdad78c36c641c34ffae96d43c3a318e96a68a3d4"
+        }
+      },
+      "S4a": {
+        "comparison_sha256": "bae16d77e17d971ba71c0e235b9b121fa5f4e4fd640a3885acc110b9b90114fb",
+        "products": {
+          "decisions.csv": "72eee8ec09a3d8d6796d97a63615d5c18203e6b4c51f9fd5e7fde118e73a9140",
+          "decisions.json": "fa2b493e2dda125fe96f4dbb6aa9789878da4ac8df3fb421a08d3542bc9b849e",
+          "drafts.json": "7e184301afa6f57d4f7341ab4a972e32a91ee8082435e9c2c7fb25ce7f128bdb",
+          "panels.json": "f1ee7d23eeaa66e2cec414a60fde841c8223e888729ea71aa5ef6ec0b336acfb",
+          "readout.json": "7233bf2fb9b0b06532670d7ed9c94a1dc124d7895bd79d20a805d2b67a823f1b"
+        }
+      },
+      "S4b": {
+        "comparison_sha256": "ae498f2dfddb6cce2f72a60a75e4a290a60494ff1704c71f0018d0c359667846",
+        "products": {
+          "decisions.csv": "4515fdb5fb1cf7427bc0304b251b913d7d86c1d541cf128b8e0d71dbf222c98d",
+          "decisions.json": "26a319c152a78105d18e20a59be92557c09c8b24ae228213c067a4b5c585fd28",
+          "drafts.json": "183f0d58c8b18f68a00757c00cb130ed9047f648352710b820c7b871783e948b",
+          "panels.json": "3c80b118c7072005d883134ccaf1037d29de9db4e5b581457838fdfd2b8a9bea",
+          "readout.json": "61cdbc185869021769977dc36750f3333d9af319336d2307a0b0adfb788645be"
+        }
+      },
+      "S5a": {
+        "comparison_sha256": "956574595de893bbeee1ec402fd03d4bf8c213a89cc2281979127b71a5ea28d4",
+        "products": {
+          "decisions.csv": "aea59741645fc3213d6399b8d264d017e31d3c89f9ea6dfbdc5d2c9f30d91f64",
+          "decisions.json": "95df2003cc15817b47f293f1049ca3dc2a417fa3b718bcea875a4b2d8d1a4d2a",
+          "drafts.json": "ef4328a56c635eede035edbbe911e3082c9353f80e09e71bd579a3a102e9ba0d",
+          "panels.json": "d4707b8c8889d5c940f9eebe61c9aa58542a390810ac57cfd5dc59ffd2ff232f",
+          "readout.json": "d2a57fb1f2612d5529416c3524031e3acb2bf8f94ee6e7c4a98c64c128bc8056"
+        }
+      },
+      "S5b": {
+        "comparison_sha256": "0bdc5fd1188b3267ccc799e1e7f9373d58dedf5fec8d1aec27a8cbeb51a1e216",
+        "products": {
+          "decisions.csv": "46c1be679076241d0ef4a018995e92bf1e53ac20808f3f73589c8dd97063cbda",
+          "decisions.json": "1f5cf2c1eb858fdbabb53cf4053e28daa6f0a7f8746e7b283ca5eb33d0bcd849",
+          "drafts.json": "17704c4fcfebae17fccf09fff3f5f557cb9049ae918acec63dd120e18c8cd503",
+          "panels.json": "6fcea87be3a715a3d43ed207b124177c6e37cedf7d042d8c9f5f6877dd0e2da4",
+          "readout.json": "e54023a09cb4acacbda9b1d5fce8bdb8a208371c6fbc56ae360dcd47bd28475b"
+        }
+      },
+      "S5c": {
+        "comparison_sha256": "934d873e884e4963e02b9682ffaed1e823f1df0fa14a743e9c09b023d31e7d79",
+        "products": {
+          "decisions.csv": "a2646bf49600129c564f71613d1b1e4331e25ed7e8ed6f35a0fbfb301699ba29",
+          "decisions.json": "5f20778b742d89b11c9b014ddf84820bf859efc608300a53d18fa553b1bec80b",
+          "drafts.json": "6314ed54e67888204a9aab3291ce918bf6038a17c7dd2786e5f3189c2df97fbf",
+          "panels.json": "d095fa14d6d847b87273e097e9c3db64553f7a80eaba80c5ad2b9fee44879a0c",
+          "readout.json": "d5841dfc0a49c350ca3d9ae2dea59317b2551e070cc5506b8fc17e8a7401b6e8"
+        }
+      },
+      "SH0": {
+        "comparison_sha256": "e5c8d1b21908a09e3b88423d970220ec2c2b5d9a7f81c02ac2ebea6860831fe2",
+        "products": {
+          "decisions.csv": "885a9d509c71e32428acc2efa03b85ceadc9c65f9a180f3856dd59d1f09aea87",
+          "decisions.json": "8919026e5262cae9f4e7426ae6ba63428f5f9b07e0d528fbd6588e5975ada7b0",
+          "drafts.json": "b2bf1f677a2ddd2d66c411b1704efc6d00206160d46533dbf0cf72325322de28",
+          "panels.json": "2e1ff091de0e263ede5d39025fcc595f5795a381cd6a03e2b0b98274f9433945",
+          "readout.json": "75adafe078d197b426ccb75f95262c0bc8cf3064f1825e77e4ba4c0e58ce015d"
+        }
+      }
+    }
+  }
+}

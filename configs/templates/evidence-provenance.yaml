@@ -5,7 +5,15 @@ SPDX-License-Identifier: CC0-1.0
 # Copy and adapt this template next to a released evidence tranche.
 # Remove fields that genuinely do not apply rather than fabricating values.
 
+# Select the public experiment name from the release catalogue.
 experiment_id: ""
+title: ""
+programme: ""
+# SHA-256 of the exact protocol or design manifest used for this run.
+protocol_revision: ""
+# Use the original native run ID. Retain the producing Git commit in code.commit.
+run_id: ""
+activity: ""  # acquisition, reanalysis or verification
 description: ""
 
 code:

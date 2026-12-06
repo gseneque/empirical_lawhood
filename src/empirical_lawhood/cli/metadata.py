@@ -20,6 +20,7 @@ class CommandMetadata:
 
 
 GROUP_METADATA = (
+    CommandMetadata("study", "installed", "selected study or operand inspection", "specified by the selected study and operation", "selected profile or original source where required", "required by source-dependent operations", "selected study contract", "docs/using/study-operators.md", native_software="declared by the selected workflow", native_status="depends on the selected operation"),
     CommandMetadata("deployment", "installed", "operational preparation and original-byte transfer", "local preparation and verification; no provider contact", "explicit paths", "no", "none", "docs/using/accelerated-compute.md"),
     CommandMetadata("progress", "installed", "advisory operational status", "read-only", "selected status file only", "no", "none", "docs/using/results-and-failures.md"),
     CommandMetadata("workflow", "installed", "static researcher task discovery", "read-only", "no", "no", "no", "docs/reference/workflows.md"),
@@ -281,6 +282,8 @@ RETAINED_ATTEMPT_OPTIONS = {
     'campaign response-composition-power': '--output-dir',
     'campaign scale-morphism-reference-check': '--output-dir',
     'campaign synthetic-material-author': '--attempt-dir',
+    'campaign fusion-control-run': '--attempt-dir',
+    'campaign fusion-control-read': '--attempt-dir',
     'campaign torax-native-check': '--output-dir',
     'example reactor-prefix': '--attempt-dir',
     'example rc-information': '--output-dir',
@@ -288,6 +291,7 @@ RETAINED_ATTEMPT_OPTIONS = {
 
 
 COMMAND_METADATA = (
+    CommandMetadata("study", "installed", "selected study or operand inspection", "specified by the selected study and operation", "selected profile or original source where required", "required by source-dependent operations", "selected study contract", "docs/using/study-operators.md", native_software="declared by the selected workflow", native_status="depends on the selected operation"),
     CommandMetadata('campaign matrix-retained-matched', 'three retained SCI01 analyses',
         'exposed development; no molecular admission',
         'exports signed arrays and assesses matched reversals, error alignment and post-checkpoint representation',
@@ -585,6 +589,17 @@ COMMAND_METADATA = (
         native_software='ten researcher-held material-control raw HDF5 envelopes',
         native_status='read-only input integrity preflight. No material result',
     ),
+    CommandMetadata(
+        "campaign fusion-control-run", "installed", "prospective paired native simulator control",
+        "writes original native and controller receipts to selected external custody",
+        "selected external workspace", "yes", "simulator acquisition and prospective comparison",
+        "programmes/energy/fusion/prospective-control.md",
+        native_software="open-simulators CPU float64", native_status="depends on fresh held-out qualification"),
+    CommandMetadata(
+        "campaign fusion-control-read", "installed", "original prospective fusion report",
+        "read-only verification of the original workspace or digest-checked rescore of a downloaded report", "workspace or deposited report",
+        "no", "read original returned evidence", "programmes/energy/fusion/prospective-control.md",
+        native_software="none", native_status="no simulator contact"),
     CommandMetadata(
         "campaign torax-native-check",
         "installed",
@@ -1460,6 +1475,8 @@ _INVOCATION_GROUPS = (
         ('campaign matrix-retained-refresh', 'campaign matrix-retained-refresh-assess', 'campaign matrix-retained-matched')),
     (InvocationContract("none", "explicit local paths", "JSON report. No --format", "invalid-2"), ("deployment prepare", "deployment prepare-files", "deployment seal-files", "deployment verify-files", "deployment archive-originals", "deployment verify-originals", "deployment observe-budget", "deployment restore-environment")),
     (InvocationContract("none", "explicit authorization, allocation and output paths", "JSON event stream and final report. No --format", "invalid-2"), ("deployment watch-budget",)),
+    (InvocationContract("selected checkout via --project-root", "selected external workspace", "JSON report. No --format", "refusal-3"), ("campaign fusion-control-run",)),
+    (InvocationContract("workspace or portable report file", "workspace or none for a download", "JSON report. No --format", "refusal-3"), ("campaign fusion-control-read",)),
     (InvocationContract("selected checkout via --source-checkout", "none", "JSON report. No --format", "refusal-3"), ("campaign gym-torax-native-check",)),
     (InvocationContract("none for completed-result reads", "read-only profile", "JSON report. No --format", "invalid-2"), ('campaign recursive-development-result', 'campaign recursive-execution', 'campaign rc-chain-result', 'campaign matrix-geometry-result', 'campaign selected-events-result')),
     (InvocationContract("selected source for prospective phases; none for development-only reads", "profile and retained catalog for prospective phases", "JSON report. No --format", "invalid-2"), ("campaign experiment-read",)),
@@ -1490,6 +1507,10 @@ _INVOCATION_GROUPS = (
     (
         InvocationContract("none", "none", "Static workflow text/JSON. --format text/json", "invalid-2"),
         ("workflow list", "workflow show"),
+    ),
+    (
+        InvocationContract("selected study", "selected workspace or readonly input", "Study-specific output. No --format", "invalid-2"),
+        ("study",),
     ),
     (
         InvocationContract("none", "none", "Configuration readiness/refusal text/JSON. --format text/json", "invalid-2"),

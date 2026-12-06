@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 def selection(name):
-    return runpy.run_path(str(ROOT / 'scripts/examples' / (name + '_conformance.py')))['CONFORMANCE_SELECTION']
+    return runpy.run_path(str(ROOT / 'examples' / (name + '_conformance.py')))['CONFORMANCE_SELECTION']
 
 
 def execute(selected):

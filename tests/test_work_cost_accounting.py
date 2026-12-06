@@ -120,6 +120,29 @@ def test_unknown_component_survives_known_outer_measurement_and_is_not_zero_when
     assert value['unmeasured_exclusive_work_ids'] == ('recovery',)
 
 
+def test_rc2_account_summary_keeps_original_quantity_census():
+    account, _ = account_fixture()
+    quantities = summarize_work_cost(account)['quantities']
+    assert set(quantities) == {'CPU_SECONDS', 'GPU_DEVICE_SECONDS', 'ELAPSED_SECONDS',
+                               'RETAINED_BYTES', 'PEAK_RSS_BYTES'}
+
+
+def test_additional_cost_quantity_requires_an_original_observation():
+    account, sources = account_fixture()
+    original = next(row for row in account.measurements if row.measurement_id == 'whole.cpu_seconds')
+    meter, raw = raw_source('human.meter', {'seconds': '7'})
+    human = replace(original, measurement_id='whole.human', quantity=CostQuantity.HUMAN_SECONDS,
+                    value=D(7), evidence_id=meter.evidence_id, value_pointer=('seconds',))
+    extended = replace(account,
+        evidence=tuple(sorted((*account.evidence, meter), key=lambda row: row.evidence_id)),
+        measurements=tuple(sorted((*account.measurements, human), key=lambda row: row.measurement_id)))
+    sources[meter.evidence_id] = raw
+    report = validate_work_cost_evidence(account=extended, evidence_bytes=sources)
+    assert report['quantities']['HUMAN_SECONDS']['value'] == D(7)
+    assert 'TRANSFER_BYTES' not in report['quantities']
+    assert 'IDLE_SECONDS' not in report['quantities']
+
+
 def test_elapsed_and_peak_components_are_never_summed_into_a_whole_account_measurement():
     account,sources = account_fixture(include_whole=False)
     report = validate_work_cost_evidence(account=account,evidence_bytes=sources)

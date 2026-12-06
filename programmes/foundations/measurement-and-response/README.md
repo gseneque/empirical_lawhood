@@ -35,6 +35,7 @@ The [scientific record index](records/README.md) provides the retained document 
 
 | Study | Design | Result | Supported operation | Evidence availability |
 |---|---|---|---|---|
+| Exact thermal RC conductance response | [Frozen definition](workflows/thermal-rc/response-bridge.json) | [History loss on 1,024 held-out roots](records/thermal-rc-response.md) | [Run and read](workflows/thermal-rc/response-guide.md) | Complete root census, portable assessment and original-array audit. |
 | Thermal RC dissipation and voltage memory | [Scientific definition](workflows/thermal-rc/experiment.json) | [Original findings and precision limits](records/thermal-rc-dissipation.md) | [Run guide](workflows/thermal-rc/guide.md) | Exact Gaussian model with separate complete and precision evaluations. |
 | Marked event consequences and compressed history | [Scientific definition](workflows/marked-event-response/experiment.json) | [Event consequences and rate response](records/marked-event-response.md) | [Run guide](workflows/marked-event-response/guide.md) | Four-site chain with disjoint training and evaluation and an independently integrated count. |
 | Analytical observation loss | [Study design](workflows/rc-information/guide.md) | [Findings](../../../paper/SOURCES.md#paper-studies-and-current-software) | [Run guide](workflows/rc-information/guide.md) | Analytical input and calculation are included; no sampled confirmation. |

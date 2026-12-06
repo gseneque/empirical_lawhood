@@ -1,0 +1,375 @@
+{
+  "schema": "el.archive-crank.v1",
+  "domain": "rubisco",
+  "exposure": "public, development-visible retrospective",
+  "volume_uuid": "75f13dbb-18e0-4d6b-8470-78eecc5dcaa2",
+  "provider_fee_AUD": 0,
+  "turns": [
+    {
+      "id": "R1a",
+      "parent": "specificity",
+      "question": "Does the loop clear both gates on its immediate background?",
+      "unit": "construct and shared parent",
+      "rule": "Retain specificity at equality. Turnover must strictly exceed the required gain.",
+      "parameters": {
+        "turnover_ratios": [
+          1,
+          1.01,
+          1.05,
+          1.1,
+          1.2
+        ],
+        "specificity_ratios": [
+          0.95,
+          1,
+          1.05
+        ],
+        "reported_errors": [
+          0,
+          1
+        ]
+      },
+      "inputs": [
+        "specificity"
+      ],
+      "methods": [
+        "joint"
+      ],
+      "requires": [],
+      "linked_returns": [],
+      "predicate": "Clears the strict turnover gain and inclusive specificity gate on the same immediate background."
+    },
+    {
+      "id": "R1b",
+      "parent": "specificity",
+      "question": "Which additional observation could settle each paired enzyme choice?",
+      "unit": "paired construct and preparation",
+      "rule": "A failing known endpoint excludes. Admission requires supported per-site turnover and productive specificity. Calibrate the possible observation on two carbon-equivalent mechanisms.",
+      "parameters": {
+        "turnover_ratio": 1,
+        "specificity_ratio": 1,
+        "co2_uM": 10,
+        "oxygen_uM": 200,
+        "horizon_s": 1,
+        "log_rate_step": 0.0001,
+        "response_tolerance": 1e-06,
+        "quadrature_order": 16
+      },
+      "inputs": [
+        "specificity",
+        "oxygen_summary",
+        "product_controls"
+      ],
+      "methods": [
+        "joint",
+        "four_state",
+        "doob",
+        "marked",
+        "mixed_products"
+      ],
+      "requires": [],
+      "linked_returns": [],
+      "predicate": "Advances under the joint per-active-site and specificity gate on the archived contrasts."
+    },
+    {
+      "id": "R2a",
+      "parent": "host-transfer",
+      "question": "Does returning abundance and activation preserve the leaf ordering of two lines?",
+      "unit": "within-study line pair",
+      "rule": "Compare signed differences with one marginal SE on each operand. Admit an order only for disjoint ranges in both prediction and observation.",
+      "parameters": {
+        "reported_errors": [
+          0,
+          1
+        ],
+        "stages": [
+          "32-day",
+          "pre-bolting"
+        ],
+        "potato_parent_turnover": 3,
+        "potato_candidate_turnover": 3.5,
+        "potato_abundance_ratio": 0.85
+      },
+      "inputs": [
+        "mao",
+        "lines",
+        "host"
+      ],
+      "methods": [],
+      "requires": [],
+      "linked_returns": [],
+      "predicate": "The signed two-line ranking agrees with leaf Vcmax. A touching or missing interval has no signed order."
+    },
+    {
+      "id": "R2b",
+      "parent": "host-transfer",
+      "question": "Does a different observed event change the leading donor?",
+      "unit": "one event per donor, 15 observed events",
+      "rule": "A donor is uniquely best when its lower content exceeds every other upper content. Keep ties and possible leaders.",
+      "parameters": {
+        "reported_errors": [
+          0,
+          1
+        ]
+      },
+      "inputs": [
+        "mao",
+        "lines"
+      ],
+      "methods": [],
+      "requires": [],
+      "linked_returns": [
+        "R2a"
+      ],
+      "predicate": "Exactly one content leader is possible across the selected five line intervals."
+    },
+    {
+      "id": "R2c",
+      "parent": "host-transfer",
+      "question": "Does the selected event retain dry mass against the 32-day control?",
+      "unit": "named event line, 32-day rosette mean",
+      "rule": "Freeze the content winner. Return the same line's dry mass divided by WT dry mass. At equality it retains WT. Missing winners keep their assignments.",
+      "parameters": {
+        "wt_retention": [
+          1,
+          0.9
+        ],
+        "reported_errors": [
+          0,
+          1
+        ]
+      },
+      "inputs": [
+        "mao",
+        "lines"
+      ],
+      "methods": [],
+      "requires": [
+        "R2a",
+        "R2b"
+      ],
+      "linked_returns": [
+        "R2a",
+        "R2b"
+      ],
+      "predicate": "The selected content leader retains at least the specified fraction of WT dry mass."
+    },
+    {
+      "id": "R3a",
+      "parent": "hot-cotton",
+      "question": "Does measured intercellular CO2 remove the hot-leaf discrepancy?",
+      "unit": "plant within cohort and regime",
+      "rule": "Compare signed uptake residual with other plants' typical technical SE. Reopen for a capacity test only when the underprediction exceeds that margin.",
+      "parameters": {
+        "oxygen_fraction": 0.02,
+        "decision_temperature_c": 35,
+        "technical_se_multipliers": [
+          1,
+          2
+        ],
+        "protocol_light": 2000,
+        "control_tolerance": 1e-07
+      },
+      "inputs": [
+        "cotton",
+        "cells",
+        "cotton_roster",
+        "cotton_margin",
+        "temperature_book",
+        "stress_book"
+      ],
+      "methods": [
+        "equivalence"
+      ],
+      "requires": [],
+      "linked_returns": [],
+      "runtime": "r-env",
+      "predicate": "External uptake lies within the technical margin. The 2024 control instead checks reproduction of the original uptake prediction."
+    },
+    {
+      "id": "R3b",
+      "parent": "hot-cotton",
+      "question": "Can either single capacity reach the same plant's residual uptake?",
+      "unit": "same plant, arm, gas, light and conductance",
+      "rule": "With measured Ci frozen, vary one capacity. Keep the other biochemical limits fixed. Certify a finite solution or exclusion only with the numerical and asymptotic bounds.",
+      "parameters": {
+        "capacity_factors": [
+          1,
+          2,
+          4,
+          16,
+          256,
+          65536
+        ],
+        "convergence_tolerance": 0.005,
+        "technical_se_multiplier": 1,
+        "protocol_light": 2000
+      },
+      "inputs": [
+        "cotton",
+        "cells",
+        "cotton_roster",
+        "cotton_margin",
+        "temperature_book",
+        "stress_book"
+      ],
+      "methods": [],
+      "requires": [
+        "R3a"
+      ],
+      "linked_returns": [],
+      "runtime": "r-env",
+      "predicate": "At least one of the two single-capacity increases reaches observed uptake minus its technical margin. Rows without a qualifying shortfall have no feasibility verdict."
+    },
+    {
+      "id": "R4a",
+      "parent": "lineage-search",
+      "question": "What verified hit could one reassigned slot cost?",
+      "unit": "one 44-slot follow-up batch",
+      "rule": "At strict turnover >h the unmeasured probe contributes zero or one. Subtract the known displaced hit.",
+      "parameters": {
+        "thresholds_s_inv": [
+          15,
+          30
+        ],
+        "include_rate_breakpoints": true,
+        "slots": 44
+      },
+      "inputs": [
+        "lineage",
+        "lineage_summary"
+      ],
+      "methods": [],
+      "requires": [],
+      "linked_returns": [],
+      "predicate": "The reassigned slot yields a strictly positive net change in verified hits."
+    },
+    {
+      "id": "R4b",
+      "parent": "lineage-search",
+      "question": "At which distance and assay stage does the evidence disappear?",
+      "unit": "assigned accession and batch",
+      "rule": "Bin comparable aligned residues by identity. Compare raw reading, flags and numeric rate separately. Keep earlier references and sparse strata explicit.",
+      "parameters": {
+        "reference": "WP_011390153.1",
+        "identity_edges": [
+          0,
+          0.25,
+          0.5,
+          0.65,
+          0.8,
+          0.95,
+          1
+        ],
+        "minimum_comparable_residues": 100,
+        "minimum_stratum": 5
+      },
+      "inputs": [
+        "lineage",
+        "alignment",
+        "raw_assays"
+      ],
+      "methods": [],
+      "requires": [],
+      "linked_returns": [],
+      "predicate": "A numerical assay rate is present at the assigned stage and supported reference distance."
+    },
+    {
+      "id": "R5a",
+      "parent": "historical-substitution",
+      "question": "Which gas settings separate the donor explanations at attainable resolution?",
+      "unit": "six donor records and 15 pairs",
+      "rule": "Require disjoint sets of possible ordering verdicts under absolute rate errors. Minimise distinct gas settings over all separable pairs.",
+      "parameters": {
+        "absolute_rate_errors_per_site_s": [
+          0,
+          0.001,
+          0.01,
+          0.05
+        ],
+        "temperature_sets_c": [
+          [
+            0,
+            25
+          ],
+          [
+            0
+          ]
+        ],
+        "oxygen_maxima_uM": [
+          4000,
+          500
+        ]
+      },
+      "inputs": [
+        "ordering"
+      ],
+      "methods": [],
+      "requires": [],
+      "linked_returns": [],
+      "predicate": "Every donor pair has disjoint attainable verdicts under at least one allowed gas setting."
+    },
+    {
+      "id": "R5b",
+      "parent": "historical-substitution",
+      "question": "Which released R package calls change after repair?",
+      "unit": "identifier and native lookup route",
+      "rule": "Assess paired old/repaired outputs at identical inputs. Missing numeric results and lookup errors retain distinct dispositions.",
+      "parameters": {
+        "temperature_c": 25,
+        "co2_uM": [
+          10,
+          100
+        ],
+        "oxygen_uM": [
+          0,
+          250
+        ],
+        "numeric_absolute_tolerance": 1e-12
+      },
+      "inputs": [
+        "cran",
+        "curator_rows",
+        "corrected_rda",
+        "ordering"
+      ],
+      "methods": [],
+      "requires": [],
+      "linked_returns": [],
+      "runtime": "curator-r",
+      "predicate": "A released lookup field, model status or numerical output changes under the repair for this call."
+    },
+    {
+      "id": "RH0",
+      "parent": "host-transfer",
+      "question": "Can a staged choice of assays preserve a decision on exposed positive controls?",
+      "unit": "three paired external preparations among 16 assigned constructs",
+      "rule": "Compare staged and full observation under the same endpoint-read allowance. Report independent delivery, unknown costs and missing outcomes for lineage transfer.",
+      "parameters": {
+        "endpoint_budget": 6,
+        "turnover_ratio": 1,
+        "specificity_ratio": 1,
+        "uses": 1
+      },
+      "inputs": [
+        "potato"
+      ],
+      "methods": [
+        "cost"
+      ],
+      "requires": [
+        "R1b",
+        "R4a",
+        "R4b"
+      ],
+      "linked_returns": [],
+      "predicate": "The staged procedure recovers its specified exposed endpoint service within its allowed endpoint reads."
+    }
+  ],
+  "promotion": {
+    "independent_prospective_uses": 0,
+    "proved_field_method_limit": false,
+    "current_ceiling": "exposed archive or supplied-law control",
+    "end_state_status": "requires additional observations"
+  }
+}

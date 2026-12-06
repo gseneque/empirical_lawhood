@@ -9,7 +9,7 @@ scope and original custody satisfy the later protocol's input contract.
 
 ## Run a complete composition
 
-The [complete composition example](../../scripts/examples/v1_composition.py) first
+The [complete composition example](../../examples/v1_composition.py) first
 runs the mass-balance prediction and assessment. It then authenticates that original
 run and prepares a separate forecast representation derivative, converting kg to g.
 Both investigations use the same public preparation, authoring, execution, reading
@@ -18,7 +18,7 @@ and recovery service. Their specifications, plans and receipts remain separate.
 From the selected source and [base environment](../getting-started.md), run:
 
 ```sh
-uv run --no-sync python scripts/examples/v1_composition.py \
+uv run --no-sync python examples/v1_composition.py \
   --project-root "$PWD" \
   --workspace /absolute/work/el-composed-adverse \
   --case adverse
@@ -69,7 +69,7 @@ documents that separate-source route and the exact unchanged format identities.
 
 A `Calculation` declares exact configuration, input and output record types.
 Call it directly with those types to use the same scientific contract as its
-registered worker. The [temperature domain](../../scripts/examples/v1_domain.py)
+registered worker. The [temperature domain](../../examples/v1_domain.py)
 is a complete example: it validates source units and physical bounds, calls the
 shared `AFFINE` calculation, and constructs the narrower Kelvin result contract.
 

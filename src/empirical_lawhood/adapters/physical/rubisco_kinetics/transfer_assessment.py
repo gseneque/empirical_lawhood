@@ -59,9 +59,14 @@ def observations(evidence, archive):
         raw = t.extractfile(
             "macro/source.003--martin-avila2020-primary-original.html"
         ).read()
-    potato = table(raw, "tbl2", "10.1105/tpc.20.00288")
     ala_raw = (evidence / "sources/ala-primary.html").read_bytes()
     hybrid_raw = (evidence / "sources/hybrid-primary.html").read_bytes()
+    return observations_from_bytes(raw, ala_raw, hybrid_raw)
+
+
+def observations_from_bytes(raw, ala_raw, hybrid_raw):
+    """Read only the three supplied primary tables, preserving their original census."""
+    potato = table(raw, "tbl2", "10.1105/tpc.20.00288")
     ala = table(ala_raw, "T2", "10.1074/jbc.M109.044081")
     screen = table(ala_raw, "T1", "10.1074/jbc.M109.044081")
     hybrid = table(hybrid_raw, "T1", "10.1074/jbc.M110.124230")

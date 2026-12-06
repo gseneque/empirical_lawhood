@@ -8,7 +8,7 @@ import tarfile
 
 import pytest
 
-from scripts import release_check as owner
+from tools.release import committed as owner
 from empirical_lawhood.storage.source_closure import _stream_archive_census
 
 
@@ -60,7 +60,7 @@ def test_release_retains_exact_current_archive_without_git_history_or_ancestor_p
     assert not list(packet.rglob("*.bundle")) and not list(packet.rglob("objects"))
 
 
-@pytest.mark.parametrize("name", ("WTF.md", "WTF-FINALDESIGN.md", "WTF-OPTIMPRIO.md", "docs/plans/old.md", "PROREVIEW/review.md", "docs/applied-el-handoff.md",
+@pytest.mark.parametrize("name", ("WTF.md", "WTF-FINALDESIGN.md", "WTF-OPTIMPRIO.md", "docs/plans/old.md", "handoff/plan-baseline/FOUNDATIONSTORUBISCO.md", "PROREVIEW/review.md", "docs/applied-el-handoff.md",
     "OPTIM.md", "docs/plans/nested/results.json", "docs/plans/inputs.zip", "PROREVIEW/returns.bin",
     "notes/rubisco-implementation-and-scientific-pathway-2026-11-07.md",
     "src/empirical_lawhood/domains/matrix/preparation_applicability/frozen_specification.md"))

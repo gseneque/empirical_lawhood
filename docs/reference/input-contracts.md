@@ -65,7 +65,7 @@ The [results guide](../using/results-and-failures.md) describes the narrower cus
 Every identity and seed in this directory is public, exposed development input.
 These files grant no authority, demonstrate no complete historical census, and
 must not be used as a fresh qualification roster. Reproduce their bytes with
-`uv run --no-sync python scripts/generate_operator_examples.py --check`.
+`uv run --no-sync python scripts/maintain.py generate operator-examples --check`.
 
 | File | Meaning and fields to inspect |
 |---|---|

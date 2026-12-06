@@ -15,7 +15,7 @@ Use explicit external paths for any subsequent execution or retained evidence.
 Run the pure composition example:
 
 ```sh
-uv run --no-sync python scripts/examples/shared_mass_reference.py
+uv run --no-sync python examples/shared_mass_reference.py
 ```
 
 The report identifies one shared service, two providers and separate input handles.

@@ -1,0 +1,8 @@
+{
+  "base": "d364ca6a552279de8c1c6a1b7193c3cea5626eb79353bfa44775b51bc6a299c8",
+  "challenger": "lookahead",
+  "held_opened": false,
+  "primary": "paid repair of previously unmatched sites; same gate, costs and risk",
+  "protocol": "69ef8894fea05f46ac64aa539fb7d65f0b4137f93aa1ab33a5b8fc8fb648a064",
+  "software": "e17f2f8b2da569f503409945becc6c5ed6572d721fb51c0a3ba787b5cd8fa6d2"
+}

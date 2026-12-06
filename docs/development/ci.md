@@ -28,17 +28,17 @@ alone do not select the original CPU dispatch. An exact-input mismatch is a
 refusal to reproduce that exposed example; do not regenerate its frozen hashes
 to fit a different host profile.
 
-The [verification-purpose plugin](../../scripts/test_purposes.py) reports
+The [verification-purpose plugin](../../tools/release/purposes.py) reports
 `conformance` and `numerical` independently of CI/integration/scale cost profiles.
 Numerical cases name their mathematical oracle; required CI references cannot
 silently lose that declaration. The [testing guide](testing.md#verification-purpose-and-execution-profile)
 defines the reviewed subset and its limits. Purpose is retained with each
 selected and executed case, rather than inferred from a filename or a passing build.
 
-The [profile selector](../../scripts/test_profiles.py) assigns bounded CI and scale modules. Other portable modules belong to integration.
+The [profile selector](../../tools/release/profiles.py) assigns bounded CI and scale modules. Other portable modules belong to integration.
 Every push, tag and pull request runs the bounded CI profile and the installed-package checks.
 Branch pushes and pull requests also run eligible cases from changed modules declared `bounded` in the
-[test change decisions](../../scripts/test_change_decisions.json). An edit to a bounded test runs its current bytes.
+[test change decisions](../../tools/release/change_decisions.json). An edit to a bounded test runs its current bytes.
 For a new branch, CI uses the merge base with the default branch when available. Tags run the bounded profile directly.
 A manual integration, scale, native or held job keeps its run when another commit arrives on the same branch.
 
@@ -56,7 +56,7 @@ and preserves the record of any test bodies in the previous revision.
 For a local audit, supply the comparison commit and its exact-source partition manifest or complete portable evidence.
 
 ```sh
-uv run --no-sync python scripts/release_check.py --profile ci \
+uv run --no-sync python scripts/maintain.py release committed --profile ci \
   --changed-tests-base BASE_COMMIT \
   --changed-test-evidence /absolute/passing-profile/release-manifest.json \
   --output-dir /absolute/new-ci-packet
@@ -126,6 +126,6 @@ Use `--offline` only with a separately verified complete local cache.
 
 ## References and research
 
-The [release runner](../../scripts/release_check.py) owns selected-source packets and artifact checks.
-The [test selector](../../scripts/test_profiles.py) owns portable partitions and module shards.
+The [release runner](../../tools/release/committed.py) owns selected-source packets and artifact checks.
+The [test selector](../../tools/release/profiles.py) owns portable partitions and module shards.
 The [scientific integrity guide](../reference/scientific-integrity.md) defines separate evidence and authority boundaries.

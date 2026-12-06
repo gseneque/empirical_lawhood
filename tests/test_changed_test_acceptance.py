@@ -10,7 +10,9 @@ import sys
 
 import pytest
 
-from scripts import test_change_policy, test_profiles, test_purposes
+from tools.release import change_policy as test_change_policy
+from tools.release import profiles as test_profiles
+from tools.release import purposes as test_purposes
 
 
 def git(root, *args):
@@ -28,12 +30,12 @@ def contributor(tmp_path):
     root = tmp_path / "contributor"
     root.mkdir()
     (root / "tests").mkdir()
-    (root / "scripts").mkdir()
-    (root / "scripts/test_change_decisions.json").write_text(json.dumps({
+    (root / "tools/release").mkdir(parents=True)
+    (root / "tools/release/change_decisions.json").write_text(json.dumps({
         "schema": "empirical-lawhood/tests/change-decisions-v1", "modules": {}}))
     (root / "profile_fixture.py").write_bytes(Path(test_profiles.__file__).read_bytes())
-    (root / "test_change_policy.py").write_bytes(Path(test_change_policy.__file__).read_bytes())
-    (root / "scripts/test_purposes.py").write_bytes(Path(test_purposes.__file__).read_bytes())
+    (root / "tools/release/change_policy.py").write_bytes(Path(test_change_policy.__file__).read_bytes())
+    (root / "tools/release/purposes.py").write_bytes(Path(test_purposes.__file__).read_bytes())
     (root / "required_fixture.py").write_bytes((Path(__file__).parent / "conftest.py").read_bytes())
     (root / "conftest.py").write_text(
         "import profile_fixture\nprofile_fixture.CI_FILES = frozenset({'tests/test_core.py'})\n"
@@ -45,7 +47,7 @@ def contributor(tmp_path):
 
 
 def declare(root, name, *, policy="bounded", exclusions=None, role=None):
-    path = root / "scripts/test_change_decisions.json"
+    path = root / "tools/release/change_decisions.json"
     document = json.loads(path.read_text())
     document["modules"][name] = {"profile": "integration", "policy": policy,
         "sha256": sha256((root / name).read_bytes()).hexdigest(), "reason": "Bounded changed adapter control",
@@ -202,7 +204,7 @@ def test_shared_fixture_role_cannot_hide_removed_tests_or_bypass_profile(contrib
 
 @pytest.mark.parametrize("defect", (None, "foreign-source", "collection-only", "changed-log"))
 def test_reused_partition_evidence_requires_exact_source_and_actual_test_bodies(contributor, tmp_path, defect):
-    from scripts.release_portable_evidence import candidate_inventory, release_input_paths
+    from tools.release.portable_evidence import candidate_inventory, release_input_paths
 
     root, base = contributor
     (root / "tests/test_adapter.py").write_text("def test_new_adapter(): pass\n")

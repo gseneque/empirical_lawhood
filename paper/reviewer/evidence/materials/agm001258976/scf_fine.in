@@ -1,0 +1,48 @@
+&CONTROL
+  calculation = 'scf',
+  etot_conv_thr = 1d-08,
+  forc_conv_thr = 1d-06,
+  outdir = 'outdir',
+  prefix = 'qe',
+  pseudo_dir = '/pc2/users/e/e2dm2/software/progs/qe/pp/nc-sr-04_pbesol_stringent_upf/',
+  restart_mode = 'from_scratch',
+  tprnfor = .TRUE.,
+  tstress = .TRUE.,
+/
+&SYSTEM
+  celldm(1) = 8.116544051653893,
+  celldm(3) = 0.7053346949341633,
+  degauss = 0.014699728870262,
+  ecutwfc = 144.0,
+  ibrav = 4,
+  la2f = .TRUE.,
+  occupations = 'smearing',
+  smearing = 'mp',
+  nat = 3,
+  ntyp = 3,
+/
+&ELECTRONS
+  conv_thr = 1d-12,
+  diagonalization = 'david',
+  electron_maxstep = 200,
+  mixing_beta = 0.7,
+  mixing_mode = 'plain',
+/
+&IONS
+  ion_dynamics = 'bfgs',
+/
+&CELL
+  cell_dynamics = 'bfgs',
+  press_conv_thr = 0.05,
+/
+ATOMIC_SPECIES
+  Ge  72.6400 Ge.upf
+  Hf  178.4900 Hf.upf
+  Rh  102.9055 Rh.upf
+ATOMIC_POSITIONS crystal
+  Hf 0.0 0.0 0.5
+  Ge 0.33333333 0.66666667 0.0
+  Rh 0.66666667 0.33333333 0.0
+K_POINTS automatic
+  32 32 40 0 0 0
+

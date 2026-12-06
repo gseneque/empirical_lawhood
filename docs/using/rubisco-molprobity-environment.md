@@ -23,12 +23,12 @@ curl --fail --location --output "$CACHE/chem_data-2026.10.conda" \
 printf '%s  %s\n' 16aa7bd57b53918135fa9c6002417933fbe15f9f185332508d11bc534f1d2d27 "$CACHE/chem_data-2026.10.conda" | sha256sum --check -
 "$CACHE/tools/bin/micromamba" create --yes --no-rc --root-prefix "$CACHE/mamba" \
   --prefix "$PREFIX" --file "$LOCK"
-uv run --no-sync python -B scripts/prepare_molprobity_runtime.py \
+uv run --no-sync python scripts/maintain.py environment molprobity \
   --prefix "$PREFIX" --package-cache "$CACHE/mamba/pkgs" \
   --chem-data "$CACHE/chem_data-2026.10.conda" --lock "$LOCK"
 ```
 
-The check of the original package archives requires the cache used for installation. The preparer checks the installed distribution files against their transaction fingerprints, installs the selected chemistry files and upstream notices, rebuilds CCTBX rotamer and CaBLAM lookup tables, and records the complete installed tree including data, runtime libraries, link targets and modes. The receipt binds its absolute location. Obtain its digest from the final installation return and select that digest at validation and readback. The recipe refuses to alter a sealed installation. The Amber construction environment has its own engine identity. [Preparation script](../../scripts/prepare_molprobity_runtime.py) · [Runtime verification](../../src/empirical_lawhood/adapters/rubisco/rubisco_response/molprobity_runtime.py)
+The check of the original package archives requires the cache used for installation. The preparer checks the installed distribution files against their transaction fingerprints, installs the selected chemistry files and upstream notices, rebuilds CCTBX rotamer and CaBLAM lookup tables, and records the complete installed tree including data, runtime libraries, link targets and modes. The receipt binds its absolute location. Obtain its digest from the final installation return and select that digest at validation and readback. The recipe refuses to alter a sealed installation. The Amber construction environment has its own engine identity. [Preparation script](../../tools/environment/molprobity.py) · [Runtime verification](../../src/empirical_lawhood/adapters/rubisco/rubisco_response/molprobity_runtime.py)
 
 ## Scope of the reference data
 

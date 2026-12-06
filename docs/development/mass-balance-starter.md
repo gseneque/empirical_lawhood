@@ -57,7 +57,7 @@ It does not inspect evidence, check prerequisites or construct a provider.
 Copy the exposed positive, adverse and unevaluable evidence:
 
 ```sh
-uv run --no-sync python scripts/examples/mass_balance_starter.py examples \
+uv run --no-sync python examples/mass_balance_starter.py examples \
   --output-directory "$EL_STARTER_INPUTS/examples"
 ```
 
@@ -71,7 +71,7 @@ The input helper must refuse this file before it creates an input package.
 Prepare the positive input bindings:
 
 ```sh
-uv run --no-sync python scripts/examples/mass_balance_starter.py inputs \
+uv run --no-sync python examples/mass_balance_starter.py inputs \
   --evidence "$EL_STARTER_INPUTS/examples/positive.json" --tolerance-kg 0.01 \
   --project-root "$EL_SOURCE" --output-directory "$EL_STARTER_INPUTS/positive"
 ```
@@ -219,7 +219,7 @@ Retain the prior inputs and results under their original identities.
 Regenerate the selected source projections through their ordered entry point:
 
 ```sh
-uv run --no-sync python scripts/generate_extension_projections.py --json
+uv run --no-sync python scripts/maintain.py generate projections --json
 ```
 
 The [discovery guide](discovery-facets.md) describes each stage and its refusal behavior.
@@ -239,11 +239,11 @@ uv run --no-sync python scripts/check_documentation.py
 ```
 
 Use [bounded conformance](extension-conformance.md) for the selected declarations and executable fixtures.
-The [starter fixture](../../scripts/examples/mass_balance_conformance.py) checks its registered callbacks and exact evidence codec:
+The [starter fixture](../../examples/mass_balance_conformance.py) checks its registered callbacks and exact evidence codec:
 
 ```sh
 uv run --no-sync python -m empirical_lawhood.cli.extension_conformance \
-  --fixture scripts/examples/mass_balance_conformance.py --project-root "$EL_SOURCE" \
+  --fixture examples/mass_balance_conformance.py --project-root "$EL_SOURCE" \
   --output-dir "$EL_STARTER_INPUTS/conformance"
 ```
 

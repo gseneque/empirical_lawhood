@@ -11,7 +11,7 @@ import pytest
 from empirical_lawhood.adapters.composition.reactor_prefix_response.fresh_authoring import fresh_assignment_status, load_fresh_reactor_profile
 from empirical_lawhood.adapters.composition.prepared_response.native_authoring import _prior_census
 from empirical_lawhood.adapters.composition.finite_response_law.native_input import _census
-from scripts.generate_operator_examples import examples
+from tools.generation.operator_examples import examples
 
 DIRECTORY = Path(__file__).resolve().parents[1] / "programmes/foundations/measurement-and-response/workflows/reactor-response/exposed-inputs"
 

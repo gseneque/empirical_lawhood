@@ -4,6 +4,8 @@ SPDX-License-Identifier: CC-BY-4.0
 
 Programme: [Fusion](../../README.md).
 
+For the RC3 held-out law, compiled action and prospective comparison, use the [prospective control protocol and run commands](../../prospective-control.md).
+
 This guide gives instructions for a direct TORAX heat-response development check.
 It tests declared numerical heat and core response within one synthetic preparation.
 Use it to run the input and inspect the bounded energy report.

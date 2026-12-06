@@ -6,6 +6,8 @@ This overview identifies the programme's question, evidence and available operat
 It keeps scientific findings separate from software availability.
 Choose a study below before selecting a run guide.
 
+Select the published workflow by name or JSON specification. [Study operator guide](../../../docs/using/study-operators.md)
+
 ## Scientific question
 
 Can an enzyme change improve carbon-fixation turnover while preserving discrimination between carbon dioxide and oxygen?
@@ -28,6 +30,8 @@ In the gas-free Galdieria study, water left all four initially coordinated
 sites within 28–34 fs and none of the four outer histories reached the joint
 precursor by 60 fs. The natural populations and the joint kinetic effect of
 I95M remain unresolved in both processing assignments. [Precursor release and measured costs](records/gp-precursor-release.md)
+
+The 24 November FTR-00 inventory bound all four original observed-core constructions. The joint turnover and specificity decision remains open for both processing views. [Current computational-testing addendum](records/2026-11-24-computational-testing.md)
 
 ## Studies and evidence
 

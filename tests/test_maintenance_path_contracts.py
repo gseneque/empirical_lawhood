@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pytest
 
-from scripts._descriptor_discovery import (
+from tools.generation.descriptors import (
     discover_descriptors,
     module_name,
     require_safe_output,

@@ -1,0 +1,22 @@
+{
+  "schema": "driven-rotor-history.definition.v1",
+  "first_root": 612290000,
+  "development_roots": 128,
+  "evaluation_roots": 4096,
+  "batch_size": 256,
+  "parameters": {
+    "clock": "relaxation-time",
+    "horizon": "0.1",
+    "issue": "0.05",
+    "nodes": 9,
+    "sensor_variances": [
+      "0",
+      "1",
+      "16"
+    ],
+    "friction_step": "0.02",
+    "family_alpha": "0.05",
+    "numerical_allowance": "1e-10",
+    "loss_margin": "0.01"
+  }
+}

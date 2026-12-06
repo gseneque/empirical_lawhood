@@ -102,7 +102,7 @@ Its twelve dictionary hydrogens are C1 **H11/H12**, C3 **H3**, C4 **H4**, C5
 O2P/O3P/O5P/O6P. All twelve are dictionary roles rather than native observed
 coordinates. A declared keto-RuBP tetraanion removes the **four phosphate
 protons only**, producing **C5H8O11P2, Q=−4**, with eight H and eighteen heavy
-atoms. [ChEBI:57870](https://www.ebi.ac.uk/chebi/CHEBI%3A57870) independently
+atoms. [ChEBI:57870](https://www.ebi.ac.uk/chebi/CHEBI:57870) independently
 records this tetraanion and its four-phosphate-OH deprotonation. That chemical
 record does not establish the bound microstate or its occupancy in 9RUB.
 

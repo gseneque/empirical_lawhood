@@ -7,7 +7,7 @@ The original CCTBX Ramachandran traversal can skip a modified residue and its im
 First export the authenticated dry parent or the four matched children and obtain the original local CCTBX component run. Select one available exported material, its pinned export and the corresponding directory containing the original `components.json` and `ramalyze.jsonl`. Obtain the SHA-256 of `components.json` from the original component return or an independently retained diagnostic handoff. A complete matched campaign keeps one row per material, including unavailable constructions. Use a fresh absolute destination for each available material. [Pinned export and native validation](rubisco-molprobity.md#run-locally-or-transfer-the-pinned-export-to-another-authorized-operator)
 
 ```bash
-uv run --no-sync python scripts/assess_gp_kcx_backbone.py \
+uv run --no-sync empirical-lawhood study rubisco.backbone \
   --export-directory "$validation_export" --export-sha256 "$export_sha256" \
   --material "$material_name" \
   --component-directory "$material_component_directory" --components-sha256 "$components_sha256" \
@@ -15,7 +15,7 @@ uv run --no-sync python scripts/assess_gp_kcx_backbone.py \
   --timeout-seconds 180 --output-directory "$kcx_backbone_output"
 ```
 
-The command checks the selected export's CIF, map and native coordinate digest, all original Ramachandran rows, the installed CCTBX and empirical reference tables, and the source of both the native calculation and the reviewer. It accepts a separately pinned, partial conformation-only component return when its complete Ramachandran rows and input identities are present. The original construction disposition travels with the result. [Supplement operator and independent reader](../../scripts/assess_gp_kcx_backbone.py)
+The command checks the selected export's CIF, map and native coordinate digest, all original Ramachandran rows, the installed CCTBX and empirical reference tables, and the source of both the native calculation and the reviewer. It accepts a separately pinned, partial conformation-only component return when its complete Ramachandran rows and input identities are present. The original construction disposition travels with the result. [Supplement operator and independent reader](../../src/empirical_lawhood/api/domain_composition/rubisco_response/kcx_backbone_read.py)
 
 ## Angles, reference classes and controls
 

@@ -18,6 +18,7 @@ Preserve the original input bytes, numerical precision and source revision.
 Report the independent units and all assigned outcomes, including failures and unevaluable results.
 The [results guide](docs/using/results-and-failures.md) explains what each record supports.
 The [programme index](programmes/README.md) links to published findings and their limits.
+For work on the Quake IGUS, including its shared Python method and adapters, read the [Quake programme guidance](programmes/interactive/quake/AGENTS.md).
 
 ## Change code or documentation
 

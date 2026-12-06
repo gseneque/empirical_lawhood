@@ -1,0 +1,78 @@
+{
+  "schema": "el.archive-extension.v1",
+  "rubisco": {
+    "reference": "rubisco-portfolio/crank/v1-20261201-ready/R1b/readout.json",
+    "reference_sha256": "46023903190183bac76b97ca102931f4be3297eef0a2035cc79d70ea6ef3e257",
+    "states": [
+      "E0",
+      "E*",
+      "EC",
+      "EO"
+    ],
+    "rates_at_10_uM_CO2_200_uM_O2_per_s": [
+      3.2,
+      4.654,
+      11.9,
+      3.2,
+      3.2,
+      1,
+      3.2,
+      3.2
+    ],
+    "train_preparation": "parent stationary",
+    "shifted_preparation": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "clock_s": [
+      0,
+      0.5,
+      1
+    ],
+    "prefix_bin_split_s": 0.25,
+    "train_sites": 2048,
+    "test_sites_per_preparation": 2048,
+    "seed_train_A": 571031,
+    "seed_test_A": 571032,
+    "seed_test_B": 571033,
+    "minimum_train_sites_per_forecast_cell": 8,
+    "minimum_train_events_per_consequence_cell": 8,
+    "minimum_paired_coverage": 0.99,
+    "confidence": 0.95,
+    "practical_mse_gain_counts_squared_per_site": 0.0001,
+    "log_rate_step": 0.0001,
+    "derivative_absolute_tolerance": 1e-06,
+    "oracle_absolute_tolerance_counts": 1e-10
+  },
+  "superconductivity": {
+    "reference": "superconductivity-portfolio/crank/v1-20261201-ready/S5c/decisions.json",
+    "reference_sha256": "5f20778b742d89b11c9b014ddf84820bf859efc608300a53d18fa553b1bec80b",
+    "roster": 242,
+    "primary_strict_gate_K": 5,
+    "slots_per_policy": 4,
+    "redirected_slots": 2,
+    "audit_draws_per_nonempty_reject_stratum": 1,
+    "random_seed": 176197,
+    "expected_published_control_accessions": [
+      "ICSD:617229",
+      "MPDS:S1921345"
+    ],
+    "probe_and_phase_rule": "source accession and prepared phase match; ambient pressure; bulk-sensitive measurement with a documented criterion and usable span across 5 K",
+    "eligibility_fields": [
+      "specimen_id",
+      "phase_evidence",
+      "pressure",
+      "probe",
+      "criterion",
+      "floor_K",
+      "ceiling_K",
+      "source"
+    ],
+    "coverage_denominator": "all assigned unique structure accessions",
+    "prospective_minimum": "a new independently adjudicated eligible measurement",
+    "equal_work_requirement": "common per-resource caps or agreed prices including compute, preparation, staff, instrument and audit",
+    "unique_request_cap": 8
+  }
+}

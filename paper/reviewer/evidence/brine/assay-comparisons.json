@@ -1,0 +1,3758 @@
+{
+  "units": "Source-defined materials and conditions. Repeated controls, multiple gas conditions, and crystal chains are nested.",
+  "cold_run_id": "recursive.84477ec9959f411c03c4fb92",
+  "samples": [
+    {
+      "conditions": "25 C, pH 8.0, recombinant purified R. rubrum, activated and site-normalized. Carboxylation measured by 14CO2 fixation, independent partition assay.",
+      "kc": "149",
+      "ko": "159",
+      "label": "WT",
+      "oxygen_origin": "derived-from-specificity",
+      "oxygen_turnover": "1.4",
+      "replication": "Published table uncertainties retained. Shared WT. Independent preparation count for these cells unassigned in this extraction.",
+      "sample_id": "mueller.wt",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://doi.org/10.1021/bi700820a | Mueller-Cajar, Morell & Whitney (2007), Table 2 | WT",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "9",
+      "study": "mueller",
+      "turnover": "12.3",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C, pH 8.0, recombinant purified R. rubrum, activated and site-normalized. Carboxylation measured by 14CO2 fixation, independent partition assay.",
+      "kc": "204",
+      "ko": "116",
+      "label": "H44N",
+      "oxygen_origin": "derived-from-specificity",
+      "oxygen_turnover": "1",
+      "replication": "Published table uncertainties retained. Shared WT. Independent preparation count for these cells unassigned in this extraction.",
+      "sample_id": "mueller.h44n",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://doi.org/10.1021/bi700820a | Mueller-Cajar, Morell & Whitney (2007), Table 2 | H44N",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "5.5",
+      "study": "mueller",
+      "turnover": "9.8",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C, pH 8.0, recombinant purified R. rubrum, activated and site-normalized. Carboxylation measured by 14CO2 fixation, independent partition assay.",
+      "kc": "301",
+      "ko": "185",
+      "label": "H44Q",
+      "oxygen_origin": "derived-from-specificity",
+      "oxygen_turnover": "1.2",
+      "replication": "Published table uncertainties retained. Shared WT. Independent preparation count for these cells unassigned in this extraction.",
+      "sample_id": "mueller.h44q",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://doi.org/10.1021/bi700820a | Mueller-Cajar, Morell & Whitney (2007), Table 2 | H44Q",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "5.3",
+      "study": "mueller",
+      "turnover": "9.3",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C, pH 8.0, recombinant purified R. rubrum, activated and site-normalized. Carboxylation measured by 14CO2 fixation, independent partition assay.",
+      "kc": "192",
+      "ko": "153",
+      "label": "D117H",
+      "oxygen_origin": "derived-from-specificity",
+      "oxygen_turnover": "1.1",
+      "replication": "Published table uncertainties retained. Shared WT. Independent preparation count for these cells unassigned in this extraction.",
+      "sample_id": "mueller.d117h",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://doi.org/10.1021/bi700820a | Mueller-Cajar, Morell & Whitney (2007), Table 2 | D117H",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "5.3",
+      "study": "mueller",
+      "turnover": "7.5",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C, pH 8.0, recombinant purified R. rubrum, activated and site-normalized. Carboxylation measured by 14CO2 fixation, independent partition assay.",
+      "kc": "196",
+      "ko": "199",
+      "label": "D117V",
+      "oxygen_origin": "derived-from-specificity",
+      "oxygen_turnover": "1.5",
+      "replication": "Published table uncertainties retained. Shared WT. Independent preparation count for these cells unassigned in this extraction.",
+      "sample_id": "mueller.d117v",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://doi.org/10.1021/bi700820a | Mueller-Cajar, Morell & Whitney (2007), Table 2 | D117V",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "5.3",
+      "study": "mueller",
+      "turnover": "7.4",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C, pH 7.95. Fresh leaf extracts. Simultaneous calibrated dissolved CO2/O2 gas consumption. Four constants fit to the same set of assays.",
+      "kc": "9.7",
+      "ko": "244",
+      "label": "Triticum aestivum",
+      "oxygen_origin": "direct-gas-dual-uptake-joint-fit",
+      "oxygen_turnover": "0.83",
+      "replication": "Five separate extractions and assays per species, same points used to fit both gas responses. Published errors retained in the source.",
+      "sample_id": "cousins.wheat",
+      "source": {
+        "filename": "cousins-2010.pdf",
+        "locator": "https://openresearch-repository.anu.edu.au/bitstreams/54f5195a-125a-4a21-9822-fcf09a45c8b2/download | Cousins et al. (2010), Table 2, rows marked This report, Figures 3–4 | Triticum aestivum",
+        "sha256": "fd2b5d92623b390f3eb1dcb5e4e44ef095f7d8f2dca1f57d55ec7d643e751ea4"
+      },
+      "specificity": "114",
+      "study": "cousins",
+      "turnover": "3.8",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C, pH 7.95. Fresh leaf extracts. Simultaneous calibrated dissolved CO2/O2 gas consumption. Four constants fit to the same set of assays.",
+      "kc": "16.2",
+      "ko": "183",
+      "label": "Zea mays",
+      "oxygen_origin": "direct-gas-dual-uptake-joint-fit",
+      "oxygen_turnover": "0.49",
+      "replication": "Five separate extractions and assays per species, same points used to fit both gas responses. Published errors retained in the source.",
+      "sample_id": "cousins.maize",
+      "source": {
+        "filename": "cousins-2010.pdf",
+        "locator": "https://openresearch-repository.anu.edu.au/bitstreams/54f5195a-125a-4a21-9822-fcf09a45c8b2/download | Cousins et al. (2010), Table 2, rows marked This report, Figures 3–4 | Zea mays",
+        "sha256": "fd2b5d92623b390f3eb1dcb5e4e44ef095f7d8f2dca1f57d55ec7d643e751ea4"
+      },
+      "specificity": "108",
+      "study": "cousins",
+      "turnover": "4.7",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "30 C, pH 8. Acid-stable 14C fix plus separately determined phosphoglycolate after 6 min. Saturated Vc is a shared fitted value for the two RuBP settings. CABP binding required extrapolation in the mutant.",
+      "kc": "159",
+      "ko": null,
+      "label": "WT, 2 mM RuBP",
+      "oxygen_origin": "direct-chemical-phosphoglycolate-and-fixed-carbon-product-ratio",
+      "oxygen_turnover": null,
+      "replication": "Four CO2 settings per partition slope. Table 1 gives SEM; independent preparation count unknown. The two RuBP settings share one saturated Vc fit.",
+      "sample_id": "terzaghi.wt-high",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://doi.org/10.1042/bj2350839 | Terzaghi et al. (1986), Table 1 and Figures 4, 5, 6 | WT, 2 mM RuBP",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "7.2",
+      "study": "terzaghi",
+      "turnover": "6.1",
+      "units": "umol min^-1 mg^-1"
+    },
+    {
+      "conditions": "30 C, pH 8. Acid-stable 14C fix plus separately determined phosphoglycolate after 6 min. Saturated Vc is a shared fitted value for the two RuBP settings. CABP binding required extrapolation in the mutant.",
+      "kc": "2354",
+      "ko": null,
+      "label": "M330L, 2 mM RuBP",
+      "oxygen_origin": "direct-chemical-phosphoglycolate-and-fixed-carbon-product-ratio",
+      "oxygen_turnover": null,
+      "replication": "Four CO2 settings per partition slope. Table 1 gives SEM; independent preparation count unknown. The two RuBP settings share one saturated Vc fit.",
+      "sample_id": "terzaghi.m330l-high",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://doi.org/10.1042/bj2350839 | Terzaghi et al. (1986), Table 1 and Figures 4, 5, 6 | M330L, 2 mM RuBP",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "7.7",
+      "study": "terzaghi",
+      "turnover": "1.23",
+      "units": "umol min^-1 mg^-1"
+    },
+    {
+      "conditions": "30 C, pH 8. Acid-stable 14C fix plus separately determined phosphoglycolate after 6 min. Saturated Vc is a shared fitted value for the two RuBP settings. CABP binding required extrapolation in the mutant.",
+      "kc": "159",
+      "ko": null,
+      "label": "WT, 0.094 mM RuBP",
+      "oxygen_origin": "direct-chemical-phosphoglycolate-and-fixed-carbon-product-ratio",
+      "oxygen_turnover": null,
+      "replication": "Four CO2 settings per partition slope. Table 1 gives SEM; independent preparation count unknown. The two RuBP settings share one saturated Vc fit.",
+      "sample_id": "terzaghi.wt-low",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://doi.org/10.1042/bj2350839 | Terzaghi et al. (1986), Table 1 and Figures 4, 5, 6 | WT, 0.094 mM RuBP",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "7.4",
+      "study": "terzaghi",
+      "turnover": "6.1",
+      "units": "umol min^-1 mg^-1"
+    },
+    {
+      "conditions": "30 C, pH 8. Acid-stable 14C fix plus separately determined phosphoglycolate after 6 min. Saturated Vc is a shared fitted value for the two RuBP settings. CABP binding required extrapolation in the mutant.",
+      "kc": "2354",
+      "ko": null,
+      "label": "M330L, 0.094 mM RuBP",
+      "oxygen_origin": "direct-chemical-phosphoglycolate-and-fixed-carbon-product-ratio",
+      "oxygen_turnover": null,
+      "replication": "Four CO2 settings per partition slope. Table 1 gives SEM; independent preparation count unknown. The two RuBP settings share one saturated Vc fit.",
+      "sample_id": "terzaghi.m330l-low",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://doi.org/10.1042/bj2350839 | Terzaghi et al. (1986), Table 1 and Figures 4, 5, 6 | M330L, 0.094 mM RuBP",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "6.3",
+      "study": "terzaghi",
+      "turnover": "1.23",
+      "units": "umol min^-1 mg^-1"
+    },
+    {
+      "conditions": "Purified activated Chlamydomonas Rubisco at 25 C. Simultaneous 3H-RuBP / 14C-bicarbonate branch assay; Vc per mg of purified Rubisco.",
+      "kc": "32",
+      "ko": "544",
+      "label": "WT",
+      "oxygen_origin": "dual-label-product-partition",
+      "oxygen_turnover": null,
+      "replication": "Three separate enzyme preparations, mean ± SD. Shared parent. Revertants have wild-type RbcS1 and mutant RbcS2; delta constructs lack RbcS1.",
+      "sample_id": "du.wt",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://doi.org/10.1073/pnas.260503997 | Du et al. (2000), Table 3 | WT",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "60",
+      "study": "du",
+      "turnover": "138",
+      "units": "umol h^-1 mg^-1"
+    },
+    {
+      "conditions": "Purified activated Chlamydomonas Rubisco at 25 C. Simultaneous 3H-RuBP / 14C-bicarbonate branch assay; Vc per mg of purified Rubisco.",
+      "kc": "43",
+      "ko": "763",
+      "label": "LSU L290F",
+      "oxygen_origin": "dual-label-product-partition",
+      "oxygen_turnover": null,
+      "replication": "Three separate enzyme preparations, mean ± SD. Shared parent. Revertants have wild-type RbcS1 and mutant RbcS2; delta constructs lack RbcS1.",
+      "sample_id": "du.l290f",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://doi.org/10.1073/pnas.260503997 | Du et al. (2000), Table 3 | LSU L290F",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "54",
+      "study": "du",
+      "turnover": "47",
+      "units": "umol h^-1 mg^-1"
+    },
+    {
+      "conditions": "Purified activated Chlamydomonas Rubisco at 25 C. Simultaneous 3H-RuBP / 14C-bicarbonate branch assay; Vc per mg of purified Rubisco.",
+      "kc": "33",
+      "ko": "715",
+      "label": "L290F + RbcS2 N54S",
+      "oxygen_origin": "dual-label-product-partition",
+      "oxygen_turnover": null,
+      "replication": "Three separate enzyme preparations, mean ± SD. Shared parent. Revertants have wild-type RbcS1 and mutant RbcS2; delta constructs lack RbcS1.",
+      "sample_id": "du.n54s",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://doi.org/10.1073/pnas.260503997 | Du et al. (2000), Table 3 | L290F + RbcS2 N54S",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "60",
+      "study": "du",
+      "turnover": "87",
+      "units": "umol h^-1 mg^-1"
+    },
+    {
+      "conditions": "Purified activated Chlamydomonas Rubisco at 25 C. Simultaneous 3H-RuBP / 14C-bicarbonate branch assay; Vc per mg of purified Rubisco.",
+      "kc": "32",
+      "ko": "674",
+      "label": "L290F + RbcS2 A57V",
+      "oxygen_origin": "dual-label-product-partition",
+      "oxygen_turnover": null,
+      "replication": "Three separate enzyme preparations, mean ± SD. Shared parent. Revertants have wild-type RbcS1 and mutant RbcS2; delta constructs lack RbcS1.",
+      "sample_id": "du.a57v",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://doi.org/10.1073/pnas.260503997 | Du et al. (2000), Table 3 | L290F + RbcS2 A57V",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "58",
+      "study": "du",
+      "turnover": "92",
+      "units": "umol h^-1 mg^-1"
+    },
+    {
+      "conditions": "Purified activated Chlamydomonas Rubisco at 25 C. Simultaneous 3H-RuBP / 14C-bicarbonate branch assay; Vc per mg of purified Rubisco.",
+      "kc": "26",
+      "ko": "485",
+      "label": "RbcS1 deletion + RbcS2 N54S",
+      "oxygen_origin": "dual-label-product-partition",
+      "oxygen_turnover": null,
+      "replication": "Three separate enzyme preparations, mean ± SD. Shared parent. Revertants have wild-type RbcS1 and mutant RbcS2; delta constructs lack RbcS1.",
+      "sample_id": "du.delta-n54s",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://doi.org/10.1073/pnas.260503997 | Du et al. (2000), Table 3 | RbcS1 deletion + RbcS2 N54S",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "61",
+      "study": "du",
+      "turnover": "99",
+      "units": "umol h^-1 mg^-1"
+    },
+    {
+      "conditions": "Purified activated Chlamydomonas Rubisco at 25 C. Simultaneous 3H-RuBP / 14C-bicarbonate branch assay; Vc per mg of purified Rubisco.",
+      "kc": "26",
+      "ko": "489",
+      "label": "RbcS1 deletion + RbcS2 A57V",
+      "oxygen_origin": "dual-label-product-partition",
+      "oxygen_turnover": null,
+      "replication": "Three separate enzyme preparations, mean ± SD. Shared parent. Revertants have wild-type RbcS1 and mutant RbcS2; delta constructs lack RbcS1.",
+      "sample_id": "du.delta-a57v",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://doi.org/10.1073/pnas.260503997 | Du et al. (2000), Table 3 | RbcS1 deletion + RbcS2 A57V",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "59",
+      "study": "du",
+      "turnover": "84",
+      "units": "umol h^-1 mg^-1"
+    },
+    {
+      "conditions": "Purified Chlamydomonas Rubisco, within-table comparisons only. Reported Vc per mg. Product-partition assay.",
+      "kc": "35",
+      "ko": "501",
+      "label": "WT",
+      "oxygen_origin": "dual-label-product-partition",
+      "oxygen_turnover": null,
+      "replication": "Three separate enzyme preparations, mean ± SD.",
+      "sample_id": "spreitzer1.wt",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1287997/ | Spreitzer, Peddi & Satagopan (2005), Table 1 | WT",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "63",
+      "study": "spreitzer1",
+      "turnover": "111",
+      "units": "umol h^-1 mg^-1"
+    },
+    {
+      "conditions": "Purified Chlamydomonas Rubisco, within-table comparisons only. Reported Vc per mg. Product-partition assay.",
+      "kc": "46",
+      "ko": "469",
+      "label": "V235I",
+      "oxygen_origin": "dual-label-product-partition",
+      "oxygen_turnover": null,
+      "replication": "Three separate enzyme preparations, mean ± SD.",
+      "sample_id": "spreitzer1.v235i",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1287997/ | Spreitzer, Peddi & Satagopan (2005), Table 1 | V235I",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "58",
+      "study": "spreitzer1",
+      "turnover": "122",
+      "units": "umol h^-1 mg^-1"
+    },
+    {
+      "conditions": "Purified Chlamydomonas Rubisco, within-table comparisons only. Reported Vc per mg. Product-partition assay.",
+      "kc": "32",
+      "ko": "371",
+      "label": "V221C/V235I",
+      "oxygen_origin": "dual-label-product-partition",
+      "oxygen_turnover": null,
+      "replication": "Three separate enzyme preparations, mean ± SD.",
+      "sample_id": "spreitzer1.double",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1287997/ | Spreitzer, Peddi & Satagopan (2005), Table 1 | V221C/V235I",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "62",
+      "study": "spreitzer1",
+      "turnover": "127",
+      "units": "umol h^-1 mg^-1"
+    },
+    {
+      "conditions": "Purified Chlamydomonas Rubisco. Table 2 reports carboxylation turnover per second and separately reports mass-normalized Vc. Oxygen turnover is calculated from partition and carbon constants.",
+      "kc": "39",
+      "ko": "478",
+      "label": "WT",
+      "oxygen_origin": "derived-from-product-specificity",
+      "oxygen_turnover": "0.47",
+      "replication": "Three separate preparations, mean ± SD. The AB loop is a multi-residue replacement.",
+      "sample_id": "spreitzer2.wt",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1287997/ | Spreitzer, Peddi & Satagopan (2005), Table 2 | WT",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "60",
+      "study": "spreitzer2",
+      "turnover": "2.32",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "Purified Chlamydomonas Rubisco. Table 2 reports carboxylation turnover per second and separately reports mass-normalized Vc. Oxygen turnover is calculated from partition and carbon constants.",
+      "kc": "84",
+      "ko": "999",
+      "label": "C256F/K258R/I265V",
+      "oxygen_origin": "derived-from-product-specificity",
+      "oxygen_turnover": "0.23",
+      "replication": "Three separate preparations, mean ± SD. The AB loop is a multi-residue replacement.",
+      "sample_id": "spreitzer2.triple",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1287997/ | Spreitzer, Peddi & Satagopan (2005), Table 2 | C256F/K258R/I265V",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "54",
+      "study": "spreitzer2",
+      "turnover": "1.04",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "Purified Chlamydomonas Rubisco. Table 2 reports carboxylation turnover per second and separately reports mass-normalized Vc. Oxygen turnover is calculated from partition and carbon constants.",
+      "kc": "84",
+      "ko": "1400",
+      "label": "+ V221C/V235I",
+      "oxygen_origin": "derived-from-product-specificity",
+      "oxygen_turnover": "0.29",
+      "replication": "Three separate preparations, mean ± SD. The AB loop is a multi-residue replacement.",
+      "sample_id": "spreitzer2.penta",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1287997/ | Spreitzer, Peddi & Satagopan (2005), Table 2 | + V221C/V235I",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "61",
+      "study": "spreitzer2",
+      "turnover": "1.04",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "Purified Chlamydomonas Rubisco. Table 2 reports carboxylation turnover per second and separately reports mass-normalized Vc. Oxygen turnover is calculated from partition and carbon constants.",
+      "kc": "27",
+      "ko": "424",
+      "label": "Spinach SSU AB loop",
+      "oxygen_origin": "derived-from-product-specificity",
+      "oxygen_turnover": "0.32",
+      "replication": "Three separate preparations, mean ± SD. The AB loop is a multi-residue replacement.",
+      "sample_id": "spreitzer2.abso",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1287997/ | Spreitzer, Peddi & Satagopan (2005), Table 2 | Spinach SSU AB loop",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "61",
+      "study": "spreitzer2",
+      "turnover": "1.19",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "Purified Chlamydomonas Rubisco. Table 2 reports carboxylation turnover per second and separately reports mass-normalized Vc. Oxygen turnover is calculated from partition and carbon constants.",
+      "kc": "29",
+      "ko": "422",
+      "label": "Penta + spinach SSU AB loop",
+      "oxygen_origin": "derived-from-product-specificity",
+      "oxygen_turnover": "0.27",
+      "replication": "Three separate preparations, mean ± SD. The AB loop is a multi-residue replacement.",
+      "sample_id": "spreitzer2.penta-abso",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1287997/ | Spreitzer, Peddi & Satagopan (2005), Table 2 | Penta + spinach SSU AB loop",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "67",
+      "study": "spreitzer2",
+      "turnover": "1.28",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "Independent follow-up comparing Chlamydomonas, transformed Chlamydomonas and spinach. Source-reported carboxylation turnover. The oxygen turnover column is calculated.",
+      "kc": "33",
+      "ko": "422",
+      "label": "Chlamydomonas WT",
+      "oxygen_origin": "derived-from-product-specificity",
+      "oxygen_turnover": "0.61",
+      "replication": "Independent series of measurements; table contains preparation-level SD.",
+      "sample_id": "spreitzer3.wt",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1287997/ | Spreitzer, Peddi & Satagopan (2005), Table 3 | Chlamydomonas WT",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "60",
+      "study": "spreitzer3",
+      "turnover": "2.91",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "Independent follow-up comparing Chlamydomonas, transformed Chlamydomonas and spinach. Source-reported carboxylation turnover. The oxygen turnover column is calculated.",
+      "kc": "23",
+      "ko": "449",
+      "label": "Penta + spinach SSU AB loop",
+      "oxygen_origin": "derived-from-product-specificity",
+      "oxygen_turnover": "0.38",
+      "replication": "Independent series of measurements; table contains preparation-level SD.",
+      "sample_id": "spreitzer3.penta-abso",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1287997/ | Spreitzer, Peddi & Satagopan (2005), Table 3 | Penta + spinach SSU AB loop",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "70",
+      "study": "spreitzer3",
+      "turnover": "1.35",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "Independent follow-up comparing Chlamydomonas, transformed Chlamydomonas and spinach. Source-reported carboxylation turnover. The oxygen turnover column is calculated.",
+      "kc": "21",
+      "ko": "496",
+      "label": "Spinach",
+      "oxygen_origin": "derived-from-product-specificity",
+      "oxygen_turnover": "0.41",
+      "replication": "Independent series of measurements; table contains preparation-level SD.",
+      "sample_id": "spreitzer3.spinach",
+      "source": {
+        "filename": "published-table-cells.json",
+        "locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1287997/ | Spreitzer, Peddi & Satagopan (2005), Table 3 | Spinach",
+        "sha256": "8f60b47f318025e4457348026353f4aa6134945200b4800580f8fe0a5f093181"
+      },
+      "specificity": "81",
+      "study": "spreitzer3",
+      "turnover": "1.42",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C pH 8, purified R. rubrum; 14C-fixation vs CO2 for saturated turnover, separate calibrated simultaneous 32/44 MIMS for specificity. Km for RuBP WT 16.6 ± 0.7, V266T 16 ± 1, A102Y 8 ± 2 µM.",
+      "kc": "148",
+      "ko": null,
+      "label": "WT",
+      "oxygen_origin": "direct-gas-mims-specificity-no-absolute-oxygen-rate",
+      "oxygen_turnover": null,
+      "replication": "Radiometric assays at 3–4 days; MIMS N=3 per mutant. Separate site normalizations and sources of variation apply.",
+      "sample_id": "prywes.wt",
+      "source": {
+        "filename": "prywes-extended-table2.jpg",
+        "locator": "https://doi.org/10.1038/s41586-024-08455-0 | Prywes et al. (2025), Extended Data Table 2 | WT",
+        "sha256": "d4c7f509d183759bfe776f3edc98e6ad40c144be819250a4598995a2bb717bb1"
+      },
+      "specificity": "11",
+      "study": "prywes",
+      "turnover": "9.9",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C pH 8, purified R. rubrum; 14C-fixation vs CO2 for saturated turnover, separate calibrated simultaneous 32/44 MIMS for specificity. Km for RuBP WT 16.6 ± 0.7, V266T 16 ± 1, A102Y 8 ± 2 µM.",
+      "kc": "87",
+      "ko": null,
+      "label": "V266T",
+      "oxygen_origin": "direct-gas-mims-specificity-no-absolute-oxygen-rate",
+      "oxygen_turnover": null,
+      "replication": "Radiometric assays at 3–4 days; MIMS N=3 per mutant. Separate site normalizations and sources of variation apply.",
+      "sample_id": "prywes.v266t",
+      "source": {
+        "filename": "prywes-extended-table2.jpg",
+        "locator": "https://doi.org/10.1038/s41586-024-08455-0 | Prywes et al. (2025), Extended Data Table 2 | V266T",
+        "sha256": "d4c7f509d183759bfe776f3edc98e6ad40c144be819250a4598995a2bb717bb1"
+      },
+      "specificity": "10.8",
+      "study": "prywes",
+      "turnover": "5.1",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C pH 8, purified R. rubrum; 14C-fixation vs CO2 for saturated turnover, separate calibrated simultaneous 32/44 MIMS for specificity. Km for RuBP WT 16.6 ± 0.7, V266T 16 ± 1, A102Y 8 ± 2 µM.",
+      "kc": "53",
+      "ko": null,
+      "label": "A102Y",
+      "oxygen_origin": "direct-gas-mims-specificity-no-absolute-oxygen-rate",
+      "oxygen_turnover": null,
+      "replication": "Radiometric assays at 3–4 days; MIMS N=3 per mutant. Separate site normalizations and sources of variation apply.",
+      "sample_id": "prywes.a102y",
+      "source": {
+        "filename": "prywes-extended-table2.jpg",
+        "locator": "https://doi.org/10.1038/s41586-024-08455-0 | Prywes et al. (2025), Extended Data Table 2 | A102Y",
+        "sha256": "d4c7f509d183759bfe776f3edc98e6ad40c144be819250a4598995a2bb717bb1"
+      },
+      "specificity": "9.2",
+      "study": "prywes",
+      "turnover": "1.71",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C, daily O2/CO2 calibrations, 2 mM RuBP, author DIC convention.",
+      "kc": null,
+      "ko": null,
+      "label": "WT",
+      "oxygen_origin": "direct-gas-mims-specificity",
+      "oxygen_turnover": null,
+      "replication": "Three measurements per mutant; shared WT bar. Graph digitized to 0.1.",
+      "sample_id": "prywes.figwt",
+      "source": {
+        "filename": "prywes-extended-9.jpg",
+        "locator": "Extended Data Fig. 9a, measured WT bar x=145; axis (576,0),(7,18); 1 px = 0.032 specificity units.",
+        "sha256": "6ef3b7f7c5e665b4ecf8614396bae02694ab668cae0ddded8f5ae81d30b20ac5"
+      },
+      "specificity": "11.1",
+      "study": "prywes-fig9",
+      "turnover": null,
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C, daily O2/CO2 calibrations, 2 mM RuBP, author DIC convention.",
+      "kc": null,
+      "ko": null,
+      "label": "H44N",
+      "oxygen_origin": "direct-gas-mims-specificity",
+      "oxygen_turnover": null,
+      "replication": "Three measurements per mutant; shared WT bar. Graph digitized to 0.1.",
+      "sample_id": "prywes.h44n",
+      "source": {
+        "filename": "prywes-extended-9.jpg",
+        "locator": "Extended Data Fig. 9a, measured H44N bar x=234; axis (576,0),(7,18); 1 px = 0.032 specificity units.",
+        "sha256": "6ef3b7f7c5e665b4ecf8614396bae02694ab668cae0ddded8f5ae81d30b20ac5"
+      },
+      "specificity": "6.9",
+      "study": "prywes-fig9",
+      "turnover": null,
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C, daily O2/CO2 calibrations, 2 mM RuBP, author DIC convention.",
+      "kc": null,
+      "ko": null,
+      "label": "D117V",
+      "oxygen_origin": "direct-gas-mims-specificity",
+      "oxygen_turnover": null,
+      "replication": "Three measurements per mutant; shared WT bar. Graph digitized to 0.1.",
+      "sample_id": "prywes.d117v",
+      "source": {
+        "filename": "prywes-extended-9.jpg",
+        "locator": "Extended Data Fig. 9a, measured D117V bar x=323; axis (576,0),(7,18); 1 px = 0.032 specificity units.",
+        "sha256": "6ef3b7f7c5e665b4ecf8614396bae02694ab668cae0ddded8f5ae81d30b20ac5"
+      },
+      "specificity": "6.6",
+      "study": "prywes-fig9",
+      "turnover": null,
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C, matched ecotype and metal as labelled; 2-PGA coupled readout and O2 optode in separate assays.",
+      "kc": "14.13",
+      "ko": "307.7",
+      "label": "ambient-mg",
+      "oxygen_origin": "oxygen-optode-fit-specificity-derived",
+      "oxygen_turnover": "0.98",
+      "replication": "Source Figure 3 uses n=4–20; Table S3 estimates ±SE. Assay covariance not supplied.",
+      "sample_id": "plantago.ambient-mg",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Table S3, column 2, original estimates and standard errors",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "specificity": "53.16",
+      "study": "plantago",
+      "turnover": "2.4",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C, matched ecotype and metal as labelled; 2-PGA coupled readout and O2 optode in separate assays.",
+      "kc": "18.91",
+      "ko": "290.6",
+      "label": "ambient-mn",
+      "oxygen_origin": "oxygen-optode-fit-specificity-derived",
+      "oxygen_turnover": "1.64",
+      "replication": "Source Figure 3 uses n=4–20; Table S3 estimates ±SE. Assay covariance not supplied.",
+      "sample_id": "plantago.ambient-mn",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Table S3, column 3, original estimates and standard errors",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "specificity": "41.85",
+      "study": "plantago",
+      "turnover": "4.46",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C, matched ecotype and metal as labelled; 2-PGA coupled readout and O2 optode in separate assays.",
+      "kc": "14.51",
+      "ko": "318.3",
+      "label": "spring-mg",
+      "oxygen_origin": "oxygen-optode-fit-specificity-derived",
+      "oxygen_turnover": "0.63",
+      "replication": "Source Figure 3 uses n=4–20; Table S3 estimates ±SE. Assay covariance not supplied.",
+      "sample_id": "plantago.spring-mg",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Table S3, column 4, original estimates and standard errors",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "specificity": "48.42",
+      "study": "plantago",
+      "turnover": "1.41",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C, matched ecotype and metal as labelled; 2-PGA coupled readout and O2 optode in separate assays.",
+      "kc": "16.22",
+      "ko": "311.7",
+      "label": "spring-mn",
+      "oxygen_origin": "oxygen-optode-fit-specificity-derived",
+      "oxygen_turnover": "0.69",
+      "replication": "Source Figure 3 uses n=4–20; Table S3 estimates ±SE. Assay covariance not supplied.",
+      "sample_id": "plantago.spring-mn",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Table S3, column 5, original estimates and standard errors",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "specificity": "39.08",
+      "study": "plantago",
+      "turnover": "1.36",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C, pH 8, 14C-CABP active-site normalization, oligomer L6, cell-wise independent assay counts in Table 1.",
+      "kc": "172",
+      "ko": "92",
+      "label": "Gallionella sp. wild-type",
+      "oxygen_origin": "derived-from-specificity",
+      "oxygen_turnover": "0.38",
+      "replication": "Published mean ± SEM, n=4–6 depending on endpoint. WT shared by both mutants.",
+      "sample_id": "gallionella.wt",
+      "source": {
+        "filename": "gallionella.xml",
+        "locator": "Table 1, Gallionella sp. wild-type; Kinetic measurements, including origin of oxygen turnover",
+        "sha256": "75d94fc4b27e72e27feca7cd3f44b9685c2209f1bd45d8e0b5ace0fe01d95064"
+      },
+      "specificity": "22",
+      "study": "gallionella",
+      "turnover": "15.7",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C, pH 8, 14C-CABP active-site normalization, oligomer L2, cell-wise independent assay counts in Table 1.",
+      "kc": "170",
+      "ko": "155",
+      "label": "R98A",
+      "oxygen_origin": "derived-from-specificity",
+      "oxygen_turnover": "0.39",
+      "replication": "Published mean ± SEM, n=4–6 depending on endpoint. WT shared by both mutants.",
+      "sample_id": "gallionella.r98a",
+      "source": {
+        "filename": "gallionella.xml",
+        "locator": "Table 1, R98A; Kinetic measurements, including origin of oxygen turnover",
+        "sha256": "75d94fc4b27e72e27feca7cd3f44b9685c2209f1bd45d8e0b5ace0fe01d95064"
+      },
+      "specificity": "25.7",
+      "study": "gallionella",
+      "turnover": "11.1",
+      "units": "s^-1"
+    },
+    {
+      "conditions": "25 C, pH 8, 14C-CABP active-site normalization, oligomer L2, cell-wise independent assay counts in Table 1.",
+      "kc": "198",
+      "ko": "198",
+      "label": "R131A",
+      "oxygen_origin": "derived-from-specificity",
+      "oxygen_turnover": "0.5",
+      "replication": "Published mean ± SEM, n=4–6 depending on endpoint. WT shared by both mutants.",
+      "sample_id": "gallionella.r131a",
+      "source": {
+        "filename": "gallionella.xml",
+        "locator": "Table 1, R131A; Kinetic measurements, including origin of oxygen turnover",
+        "sha256": "75d94fc4b27e72e27feca7cd3f44b9685c2209f1bd45d8e0b5ace0fe01d95064"
+      },
+      "specificity": "24.9",
+      "study": "gallionella",
+      "turnover": "12.3",
+      "units": "s^-1"
+    }
+  ],
+  "contrasts": [
+    {
+      "joint_direction": "BOTH_LOWER",
+      "pair": {
+        "change": "single substitution",
+        "changed": "mueller.h44n",
+        "parent": "mueller.wt"
+      },
+      "rate_ratio": "0.7967479674796747967479674797",
+      "rate_units": "s^-1",
+      "specificity_ratio": "0.6111111111111111111111111111"
+    },
+    {
+      "joint_direction": "BOTH_LOWER",
+      "pair": {
+        "change": "single substitution",
+        "changed": "mueller.h44q",
+        "parent": "mueller.wt"
+      },
+      "rate_ratio": "0.7560975609756097560975609756",
+      "rate_units": "s^-1",
+      "specificity_ratio": "0.5888888888888888888888888889"
+    },
+    {
+      "joint_direction": "BOTH_LOWER",
+      "pair": {
+        "change": "single substitution",
+        "changed": "mueller.d117h",
+        "parent": "mueller.wt"
+      },
+      "rate_ratio": "0.609756097560975609756097561",
+      "rate_units": "s^-1",
+      "specificity_ratio": "0.5888888888888888888888888889"
+    },
+    {
+      "joint_direction": "BOTH_LOWER",
+      "pair": {
+        "change": "single substitution",
+        "changed": "mueller.d117v",
+        "parent": "mueller.wt"
+      },
+      "rate_ratio": "0.6016260162601626016260162602",
+      "rate_units": "s^-1",
+      "specificity_ratio": "0.5888888888888888888888888889"
+    },
+    {
+      "joint_direction": "BOTH_LOWER",
+      "pair": {
+        "change": "single substitution",
+        "changed": "prywes.a102y",
+        "parent": "prywes.wt"
+      },
+      "rate_ratio": "0.1727272727272727272727272727",
+      "rate_units": "s^-1",
+      "specificity_ratio": "0.8363636363636363636363636364"
+    },
+    {
+      "joint_direction": "BOTH_LOWER",
+      "pair": {
+        "change": "single substitution",
+        "changed": "prywes.v266t",
+        "parent": "prywes.wt"
+      },
+      "rate_ratio": "0.5151515151515151515151515152",
+      "rate_units": "s^-1",
+      "specificity_ratio": "0.9818181818181818181818181818"
+    },
+    {
+      "joint_direction": "UNEVALUABLE",
+      "pair": {
+        "change": "single substitution; oxygen-specificity assay only",
+        "changed": "prywes.h44n",
+        "parent": "prywes.figwt"
+      },
+      "rate_ratio": null,
+      "rate_units": "s^-1",
+      "specificity_ratio": "0.6216216216216216216216216216"
+    },
+    {
+      "joint_direction": "UNEVALUABLE",
+      "pair": {
+        "change": "single substitution; oxygen-specificity assay only",
+        "changed": "prywes.d117v",
+        "parent": "prywes.figwt"
+      },
+      "rate_ratio": null,
+      "rate_units": "s^-1",
+      "specificity_ratio": "0.5945945945945945945945945946"
+    },
+    {
+      "joint_direction": "TRADEOFF_OR_TIE",
+      "pair": {
+        "change": "single substitution",
+        "changed": "gallionella.r98a",
+        "parent": "gallionella.wt"
+      },
+      "rate_ratio": "0.7070063694267515923566878981",
+      "rate_units": "s^-1",
+      "specificity_ratio": "1.168181818181818181818181818"
+    },
+    {
+      "joint_direction": "TRADEOFF_OR_TIE",
+      "pair": {
+        "change": "single substitution",
+        "changed": "gallionella.r131a",
+        "parent": "gallionella.wt"
+      },
+      "rate_ratio": "0.7834394904458598726114649682",
+      "rate_units": "s^-1",
+      "specificity_ratio": "1.131818181818181818181818182"
+    },
+    {
+      "joint_direction": "TRADEOFF_OR_TIE",
+      "pair": {
+        "change": "single substitution at source RuBP setting",
+        "changed": "terzaghi.m330l-high",
+        "parent": "terzaghi.wt-high"
+      },
+      "rate_ratio": "0.2016393442622950819672131148",
+      "rate_units": "umol min^-1 mg^-1",
+      "specificity_ratio": "1.069444444444444444444444444"
+    },
+    {
+      "joint_direction": "BOTH_LOWER",
+      "pair": {
+        "change": "single substitution at source RuBP setting",
+        "changed": "terzaghi.m330l-low",
+        "parent": "terzaghi.wt-low"
+      },
+      "rate_ratio": "0.2016393442622950819672131148",
+      "rate_units": "umol min^-1 mg^-1",
+      "specificity_ratio": "0.8513513513513513513513513514"
+    },
+    {
+      "joint_direction": "BOTH_LOWER",
+      "pair": {
+        "change": "single substitution",
+        "changed": "du.l290f",
+        "parent": "du.wt"
+      },
+      "rate_ratio": "0.340579710144927536231884058",
+      "rate_units": "umol h^-1 mg^-1",
+      "specificity_ratio": "0.9"
+    },
+    {
+      "joint_direction": "BOTH_HIGHER",
+      "pair": {
+        "change": "single RbcS2 suppressor in presence of wild-type RbcS1",
+        "changed": "du.n54s",
+        "parent": "du.l290f"
+      },
+      "rate_ratio": "1.851063829787234042553191489",
+      "rate_units": "umol h^-1 mg^-1",
+      "specificity_ratio": "1.111111111111111111111111111"
+    },
+    {
+      "joint_direction": "BOTH_HIGHER",
+      "pair": {
+        "change": "single RbcS2 suppressor in presence of wild-type RbcS1",
+        "changed": "du.a57v",
+        "parent": "du.l290f"
+      },
+      "rate_ratio": "1.957446808510638297872340426",
+      "rate_units": "umol h^-1 mg^-1",
+      "specificity_ratio": "1.074074074074074074074074074"
+    },
+    {
+      "joint_direction": "TRADEOFF_OR_TIE",
+      "pair": {
+        "change": "small-subunit deletion and edit",
+        "changed": "du.delta-n54s",
+        "parent": "du.wt"
+      },
+      "rate_ratio": "0.7173913043478260869565217391",
+      "rate_units": "umol h^-1 mg^-1",
+      "specificity_ratio": "1.016666666666666666666666667"
+    },
+    {
+      "joint_direction": "BOTH_LOWER",
+      "pair": {
+        "change": "small-subunit deletion and edit",
+        "changed": "du.delta-a57v",
+        "parent": "du.wt"
+      },
+      "rate_ratio": "0.6086956521739130434782608696",
+      "rate_units": "umol h^-1 mg^-1",
+      "specificity_ratio": "0.9833333333333333333333333333"
+    },
+    {
+      "joint_direction": "TRADEOFF_OR_TIE",
+      "pair": {
+        "change": "published parent contrast",
+        "changed": "spreitzer1.v235i",
+        "parent": "spreitzer1.wt"
+      },
+      "rate_ratio": "1.099099099099099099099099099",
+      "rate_units": "umol h^-1 mg^-1",
+      "specificity_ratio": "0.9206349206349206349206349206"
+    },
+    {
+      "joint_direction": "TRADEOFF_OR_TIE",
+      "pair": {
+        "change": "published parent contrast",
+        "changed": "spreitzer1.double",
+        "parent": "spreitzer1.wt"
+      },
+      "rate_ratio": "1.144144144144144144144144144",
+      "rate_units": "umol h^-1 mg^-1",
+      "specificity_ratio": "0.9841269841269841269841269841"
+    },
+    {
+      "joint_direction": "BOTH_HIGHER",
+      "pair": {
+        "change": "incremental V221C on V235I parent",
+        "changed": "spreitzer1.double",
+        "parent": "spreitzer1.v235i"
+      },
+      "rate_ratio": "1.040983606557377049180327869",
+      "rate_units": "umol h^-1 mg^-1",
+      "specificity_ratio": "1.068965517241379310344827586"
+    },
+    {
+      "joint_direction": "BOTH_LOWER",
+      "pair": {
+        "change": "published construct",
+        "changed": "spreitzer2.triple",
+        "parent": "spreitzer2.wt"
+      },
+      "rate_ratio": "0.4482758620689655172413793103",
+      "rate_units": "s^-1",
+      "specificity_ratio": "0.9"
+    },
+    {
+      "joint_direction": "TRADEOFF_OR_TIE",
+      "pair": {
+        "change": "published construct",
+        "changed": "spreitzer2.penta",
+        "parent": "spreitzer2.wt"
+      },
+      "rate_ratio": "0.4482758620689655172413793103",
+      "rate_units": "s^-1",
+      "specificity_ratio": "1.016666666666666666666666667"
+    },
+    {
+      "joint_direction": "TRADEOFF_OR_TIE",
+      "pair": {
+        "change": "published construct",
+        "changed": "spreitzer2.abso",
+        "parent": "spreitzer2.wt"
+      },
+      "rate_ratio": "0.5129310344827586206896551724",
+      "rate_units": "s^-1",
+      "specificity_ratio": "1.016666666666666666666666667"
+    },
+    {
+      "joint_direction": "TRADEOFF_OR_TIE",
+      "pair": {
+        "change": "published construct",
+        "changed": "spreitzer2.penta-abso",
+        "parent": "spreitzer2.wt"
+      },
+      "rate_ratio": "0.5517241379310344827586206897",
+      "rate_units": "s^-1",
+      "specificity_ratio": "1.116666666666666666666666667"
+    },
+    {
+      "joint_direction": "BOTH_HIGHER",
+      "pair": {
+        "change": "spinach small-subunit loop on pentamutant",
+        "changed": "spreitzer2.penta-abso",
+        "parent": "spreitzer2.penta"
+      },
+      "rate_ratio": "1.230769230769230769230769231",
+      "rate_units": "s^-1",
+      "specificity_ratio": "1.098360655737704918032786885"
+    },
+    {
+      "joint_direction": "TRADEOFF_OR_TIE",
+      "pair": {
+        "change": "second-series construct or natural species reference",
+        "changed": "spreitzer3.penta-abso",
+        "parent": "spreitzer3.wt"
+      },
+      "rate_ratio": "0.4639175257731958762886597938",
+      "rate_units": "s^-1",
+      "specificity_ratio": "1.166666666666666666666666667"
+    },
+    {
+      "joint_direction": "TRADEOFF_OR_TIE",
+      "pair": {
+        "change": "second-series construct or natural species reference",
+        "changed": "spreitzer3.spinach",
+        "parent": "spreitzer3.wt"
+      },
+      "rate_ratio": "0.4879725085910652920962199313",
+      "rate_units": "s^-1",
+      "specificity_ratio": "1.35"
+    },
+    {
+      "joint_direction": "TRADEOFF_OR_TIE",
+      "pair": {
+        "change": "natural species comparison",
+        "changed": "cousins.maize",
+        "parent": "cousins.wheat"
+      },
+      "rate_ratio": "1.236842105263157894736842105",
+      "rate_units": "s^-1",
+      "specificity_ratio": "0.9473684210526315789473684211"
+    },
+    {
+      "joint_direction": "TRADEOFF_OR_TIE",
+      "pair": {
+        "change": "replace metal within ecotype",
+        "changed": "plantago.ambient-mn",
+        "parent": "plantago.ambient-mg"
+      },
+      "rate_ratio": "1.858333333333333333333333333",
+      "rate_units": "s^-1",
+      "specificity_ratio": "0.787246049661399548532731377"
+    },
+    {
+      "joint_direction": "BOTH_LOWER",
+      "pair": {
+        "change": "replace metal within ecotype",
+        "changed": "plantago.spring-mn",
+        "parent": "plantago.spring-mg"
+      },
+      "rate_ratio": "0.9645390070921985815602836879",
+      "rate_units": "s^-1",
+      "specificity_ratio": "0.807104502271788517141676993"
+    }
+  ],
+  "independent_assay_replay": [
+    {
+      "abs_log_error": "0.0170527883827193945844361781",
+      "carry_parent_abs_log_error": "0.4754236967150747535613428393",
+      "edit": "h44n",
+      "observed_fraction": "0.6216216216216216216216216216",
+      "predicted_fraction": "0.6111111111111111111111111111"
+    },
+    {
+      "abs_log_error": "0.009642297492234641775092817896",
+      "carry_parent_abs_log_error": "0.5198754592859085908889199716",
+      "edit": "d117v",
+      "observed_fraction": "0.5945945945945945945945945946",
+      "predicted_fraction": "0.5888888888888888888888888889"
+    }
+  ],
+  "single_gas_rates_and_NMR_specificity": [
+    {
+      "carbon_rate": "3.99",
+      "carbon_um": "45",
+      "condition": "H2O/h-RuBP",
+      "enzyme": "Tobacco",
+      "oxygen_rate": "0.72",
+      "oxygen_um": "200",
+      "product_specificity": "76.3",
+      "source": {
+        "filename": "bathellier-author.pdf",
+        "locator": "Figures 3 and 4, author PDF pages 18 and 19. Digitized at 1250 px. Fig. 3: single-gas uptake per CABP site; Fig. 4: independent mixed-gas 31P-NMR product partition. n=4, displayed SD.",
+        "sha256": "43347d43de923d100c0564c53823e0788f20608406ee49ef773d7d110090d07e"
+      }
+    },
+    {
+      "carbon_rate": "2.4",
+      "carbon_um": "45",
+      "condition": "D2O/h-RuBP",
+      "enzyme": "Tobacco",
+      "oxygen_rate": "0.47",
+      "oxygen_um": "200",
+      "product_specificity": "70.2",
+      "source": {
+        "filename": "bathellier-author.pdf",
+        "locator": "Figures 3 and 4, author PDF pages 18 and 19. Digitized at 1250 px. Fig. 3: single-gas uptake per CABP site; Fig. 4: independent mixed-gas 31P-NMR product partition. n=4, displayed SD.",
+        "sha256": "43347d43de923d100c0564c53823e0788f20608406ee49ef773d7d110090d07e"
+      }
+    },
+    {
+      "carbon_rate": "1.48",
+      "carbon_um": "45",
+      "condition": "H2O/d-RuBP",
+      "enzyme": "Tobacco",
+      "oxygen_rate": "0.32",
+      "oxygen_um": "200",
+      "product_specificity": "78.1",
+      "source": {
+        "filename": "bathellier-author.pdf",
+        "locator": "Figures 3 and 4, author PDF pages 18 and 19. Digitized at 1250 px. Fig. 3: single-gas uptake per CABP site; Fig. 4: independent mixed-gas 31P-NMR product partition. n=4, displayed SD.",
+        "sha256": "43347d43de923d100c0564c53823e0788f20608406ee49ef773d7d110090d07e"
+      }
+    },
+    {
+      "carbon_rate": "1.38",
+      "carbon_um": "45",
+      "condition": "D2O/d-RuBP",
+      "enzyme": "Tobacco",
+      "oxygen_rate": "0.4",
+      "oxygen_um": "200",
+      "product_specificity": "84.5",
+      "source": {
+        "filename": "bathellier-author.pdf",
+        "locator": "Figures 3 and 4, author PDF pages 18 and 19. Digitized at 1250 px. Fig. 3: single-gas uptake per CABP site; Fig. 4: independent mixed-gas 31P-NMR product partition. n=4, displayed SD.",
+        "sha256": "43347d43de923d100c0564c53823e0788f20608406ee49ef773d7d110090d07e"
+      }
+    },
+    {
+      "carbon_rate": "5.52",
+      "carbon_um": "150",
+      "condition": "H2O/h-RuBP",
+      "enzyme": "R. rubrum",
+      "oxygen_rate": "0.58",
+      "oxygen_um": "200",
+      "product_specificity": "9.9",
+      "source": {
+        "filename": "bathellier-author.pdf",
+        "locator": "Figures 3 and 4, author PDF pages 18 and 19. Digitized at 1250 px. Fig. 3: single-gas uptake per CABP site; Fig. 4: independent mixed-gas 31P-NMR product partition. n=4, displayed SD.",
+        "sha256": "43347d43de923d100c0564c53823e0788f20608406ee49ef773d7d110090d07e"
+      }
+    },
+    {
+      "carbon_rate": "1.62",
+      "carbon_um": "150",
+      "condition": "D2O/h-RuBP",
+      "enzyme": "R. rubrum",
+      "oxygen_rate": "0.59",
+      "oxygen_um": "200",
+      "product_specificity": "6.8",
+      "source": {
+        "filename": "bathellier-author.pdf",
+        "locator": "Figures 3 and 4, author PDF pages 18 and 19. Digitized at 1250 px. Fig. 3: single-gas uptake per CABP site; Fig. 4: independent mixed-gas 31P-NMR product partition. n=4, displayed SD.",
+        "sha256": "43347d43de923d100c0564c53823e0788f20608406ee49ef773d7d110090d07e"
+      }
+    },
+    {
+      "carbon_rate": "3.64",
+      "carbon_um": "150",
+      "condition": "H2O/d-RuBP",
+      "enzyme": "R. rubrum",
+      "oxygen_rate": "0.55",
+      "oxygen_um": "200",
+      "product_specificity": "9.8",
+      "source": {
+        "filename": "bathellier-author.pdf",
+        "locator": "Figures 3 and 4, author PDF pages 18 and 19. Digitized at 1250 px. Fig. 3: single-gas uptake per CABP site; Fig. 4: independent mixed-gas 31P-NMR product partition. n=4, displayed SD.",
+        "sha256": "43347d43de923d100c0564c53823e0788f20608406ee49ef773d7d110090d07e"
+      }
+    },
+    {
+      "carbon_rate": "1.55",
+      "carbon_um": "150",
+      "condition": "D2O/d-RuBP",
+      "enzyme": "R. rubrum",
+      "oxygen_rate": "0.44",
+      "oxygen_um": "200",
+      "product_specificity": "7.4",
+      "source": {
+        "filename": "bathellier-author.pdf",
+        "locator": "Figures 3 and 4, author PDF pages 18 and 19. Digitized at 1250 px. Fig. 3: single-gas uptake per CABP site; Fig. 4: independent mixed-gas 31P-NMR product partition. n=4, displayed SD.",
+        "sha256": "43347d43de923d100c0564c53823e0788f20608406ee49ef773d7d110090d07e"
+      }
+    }
+  ],
+  "absolute_test": [
+    [
+      "carbon-uptake",
+      "6.17056856187291",
+      "5.52",
+      "0.117856623527701086956521739"
+    ],
+    [
+      "oxygen-uptake",
+      "0.7799442896935933",
+      "0.58",
+      "0.344731533954471206896551724"
+    ],
+    [
+      "product-specificity",
+      "9",
+      "9.9",
+      "-0.0909090909090909090909090909"
+    ]
+  ],
+  "plantago_reported_contrasts": [
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mn-Mg",
+      "estimate": "0.444",
+      "lower": "0.358",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 3. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.53"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Spr-Amb",
+      "estimate": "-0.996",
+      "lower": "-1.084",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 4. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.909"
+    },
+    {
+      "adjusted_p": "0.000000000539",
+      "channel": "carboxylation",
+      "contrast": "0.1 21-0.04 21",
+      "estimate": "0.297",
+      "lower": "0.21",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 5. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.383"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mn:Amb-Mg:Amb",
+      "estimate": "0.64",
+      "lower": "0.464",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 6. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.816"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mg:Spr-Mg:Amb",
+      "estimate": "-0.808",
+      "lower": "-0.974",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 7. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.642"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mn:Spr-Mg:Amb",
+      "estimate": "-0.528",
+      "lower": "-0.692",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 8. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.363"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mg:Spr-Mn:Amb",
+      "estimate": "-1.448",
+      "lower": "-1.608",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 9. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-1.287"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mn:Spr-Mn:Amb",
+      "estimate": "-1.168",
+      "lower": "-1.326",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 10. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-1.009"
+    },
+    {
+      "adjusted_p": "0.00000742",
+      "channel": "carboxylation",
+      "contrast": "Mn:Spr-Mg:Spr",
+      "estimate": "0.28",
+      "lower": "0.133",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 11. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.428"
+    },
+    {
+      "adjusted_p": "0.0000000474",
+      "channel": "carboxylation",
+      "contrast": "Mn:0.04 21-Mg:0.04 21",
+      "estimate": "0.348",
+      "lower": "0.195",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 12. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.501"
+    },
+    {
+      "adjusted_p": "0.019523",
+      "channel": "carboxylation",
+      "contrast": "Mg:0.1 21-Mg:0.04 21",
+      "estimate": "0.185",
+      "lower": "0.021",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 13. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.349"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mn:0.1 21-Mg:0.04 21",
+      "estimate": "0.747",
+      "lower": "0.587",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 14. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.908"
+    },
+    {
+      "adjusted_p": "0.045481",
+      "channel": "carboxylation",
+      "contrast": "Mg:0.1 21-Mn:0.04 21",
+      "estimate": "-0.163",
+      "lower": "-0.3233",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 15. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.002"
+    },
+    {
+      "adjusted_p": "0.00000000128",
+      "channel": "carboxylation",
+      "contrast": "Mn:0.1 21-Mn:0.04 21",
+      "estimate": "0.399",
+      "lower": "0.242",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 16. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.557"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mn:0.1 21-Mg:0.1 21",
+      "estimate": "0.562",
+      "lower": "0.394",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 17. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.73"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Spr:0.04 21-Amb:0.04 21",
+      "estimate": "-0.683",
+      "lower": "-0.836",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 18. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.53"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Amb:0.1 21-Amb:0.04 21",
+      "estimate": "0.812",
+      "lower": "0.63",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 19. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.995"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Spr:0.1 21-Amb:0.04 21",
+      "estimate": "-0.712",
+      "lower": "-0.863",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 20. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.561"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Amb:0.1 21-Spr:0.04 21",
+      "estimate": "1.495",
+      "lower": "1.316",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 21. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "1.675"
+    },
+    {
+      "adjusted_p": "0.96",
+      "channel": "carboxylation",
+      "contrast": "Spr:0.1 21-Spr:0.04 21",
+      "estimate": "-0.028",
+      "lower": "-0.176",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 22. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.119"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Spr:0.1 21-Amb:0.1 21",
+      "estimate": "-1.524",
+      "lower": "-1.702",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 23. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-1.346"
+    },
+    {
+      "adjusted_p": "0.000000728",
+      "channel": "carboxylation",
+      "contrast": "Mn:Amb:0.04 21-Mg:Amb:0.04 21",
+      "estimate": "0.485",
+      "lower": "0.223",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 24. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.746"
+    },
+    {
+      "adjusted_p": "0.0000000135",
+      "channel": "carboxylation",
+      "contrast": "Mg:Spr:0.04 21-Mg:Amb:0.04 21",
+      "estimate": "-0.545",
+      "lower": "-0.806",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 25. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.283"
+    },
+    {
+      "adjusted_p": "0.004545",
+      "channel": "carboxylation",
+      "contrast": "Mn:Spr:0.04 21-Mg:Amb:0.04 21",
+      "estimate": "-0.315",
+      "lower": "-0.569",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 26. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.06"
+    },
+    {
+      "adjusted_p": "0.000000294",
+      "channel": "carboxylation",
+      "contrast": "Mg:Amb:0.1 21-Mg:Amb:0.04 21",
+      "estimate": "0.608",
+      "lower": "0.289",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 27. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.926"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mn:Amb:0.1 21-Mg:Amb:0.04 21",
+      "estimate": "1.468",
+      "lower": "1.171",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 28. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "1.765"
+    },
+    {
+      "adjusted_p": "0.00000000051",
+      "channel": "carboxylation",
+      "contrast": "Mg:Spr:0.1 21-Mg:Amb:0.04 21",
+      "estimate": "-0.623",
+      "lower": "-0.877",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 29. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.368"
+    },
+    {
+      "adjusted_p": "0.004756",
+      "channel": "carboxylation",
+      "contrast": "Mn:Spr:0.1 21-Mg:Amb:0.04 21",
+      "estimate": "-0.314",
+      "lower": "-0.568",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 30. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.059"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mg:Spr:0.04 21-Mn:Amb:0.04 21",
+      "estimate": "-1.03",
+      "lower": "-1.287",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 31. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.773"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mn:Spr:0.04 21-Mn:Amb:0.04 21",
+      "estimate": "-0.8",
+      "lower": "-1.05",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 32. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.55"
+    },
+    {
+      "adjusted_p": "0.935601",
+      "channel": "carboxylation",
+      "contrast": "Mg:Amb:0.1 21-Mn:Amb:0.04 21",
+      "estimate": "0.123",
+      "lower": "-0.192",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 33. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.438"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mn:Amb:0.1 21-Mn:Amb:0.04 21",
+      "estimate": "0.983",
+      "lower": "0.69",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 34. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "1.277"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mg:Spr:0.1 21-Mn:Amb:0.04 21",
+      "estimate": "-1.108",
+      "lower": "-1.358",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 35. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.858"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mn:Spr:0.1 21-Mn:Amb:0.04 21",
+      "estimate": "-0.799",
+      "lower": "-1.049",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 36. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.549"
+    },
+    {
+      "adjusted_p": "0.096767",
+      "channel": "carboxylation",
+      "contrast": "Mn:Spr:0.04 21-Mg:Spr:0.04 21",
+      "estimate": "0.23",
+      "lower": "-0.02",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 37. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.48"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mg:Amb:0.1 21-Mg:Spr:0.04 21",
+      "estimate": "1.153",
+      "lower": "0.838",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 38. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "1.468"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mn:Amb:0.1 21-Mg:Spr:0.04 21",
+      "estimate": "2.013",
+      "lower": "1.72",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 39. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "2.306"
+    },
+    {
+      "adjusted_p": "0.980934",
+      "channel": "carboxylation",
+      "contrast": "Mg:Spr:0.1 21-Mg:Spr:0.04 21",
+      "estimate": "-0.078",
+      "lower": "-0.328",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 40. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.172"
+    },
+    {
+      "adjusted_p": "0.093709",
+      "channel": "carboxylation",
+      "contrast": "Mn:Spr:0.1 21-Mg:Spr:0.04 21",
+      "estimate": "0.231",
+      "lower": "-0.019",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 41. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.481"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mg:Amb:0.1 21-Mn:Spr:0.04 21",
+      "estimate": "0.923",
+      "lower": "0.613",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 42. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "1.232"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mn:Amb:0.1 21-Mn:Spr:0.04 21",
+      "estimate": "1.783",
+      "lower": "1.496",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 43. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "2.07"
+    },
+    {
+      "adjusted_p": "0.003086",
+      "channel": "carboxylation",
+      "contrast": "Mg:Spr:0.1 21-Mn:Spr:0.04 21",
+      "estimate": "-0.308",
+      "lower": "-0.551",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 44. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.066"
+    },
+    {
+      "adjusted_p": "1",
+      "channel": "carboxylation",
+      "contrast": "Mn:Spr:0.1 21-Mn:Spr:0.04 21",
+      "estimate": "0.001",
+      "lower": "-0.241",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 45. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.244"
+    },
+    {
+      "adjusted_p": "0.000000000504",
+      "channel": "carboxylation",
+      "contrast": "Mn:Amb:0.1 21-Mg:Amb:0.1 21",
+      "estimate": "0.86",
+      "lower": "0.515",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 46. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "1.205"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mg:Spr:0.1 21-Mg:Amb:0.1 21",
+      "estimate": "-1.231",
+      "lower": "-1.54",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 47. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.922"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mn:Spr:0.1 21-Mg:Amb:0.1 21",
+      "estimate": "-0.921",
+      "lower": "-1.231",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 48. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.612"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mg:Spr:0.1 21-Mn:Amb:0.1 21",
+      "estimate": "-2.091",
+      "lower": "-2.378",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 49. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-1.804"
+    },
+    {
+      "adjusted_p": "0.0000000005",
+      "channel": "carboxylation",
+      "contrast": "Mn:Spr:0.1 21-Mn:Amb:0.1 21",
+      "estimate": "-1.782",
+      "lower": "-2.069",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 50. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-1.495"
+    },
+    {
+      "adjusted_p": "0.002938",
+      "channel": "carboxylation",
+      "contrast": "Mn:Spr:0.1 21-Mg:Spr:0.1 21",
+      "estimate": "0.309",
+      "lower": "0.067",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S1, row 51. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.552"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Mn-Mg",
+      "estimate": "0.172",
+      "lower": "0.111",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 3. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.234"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Spr-Amb",
+      "estimate": "-0.244",
+      "lower": "-0.305",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 4. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.182"
+    },
+    {
+      "adjusted_p": "0.438",
+      "channel": "oxygenation",
+      "contrast": "0.04 30-0.04 21",
+      "estimate": "0.053",
+      "lower": "-0.049",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 5. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.155"
+    },
+    {
+      "adjusted_p": "0.284",
+      "channel": "oxygenation",
+      "contrast": "0.1 21-0.04 21",
+      "estimate": "-0.054",
+      "lower": "-0.138",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 6. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.03"
+    },
+    {
+      "adjusted_p": "0.028",
+      "channel": "oxygenation",
+      "contrast": "0.1 21-0.04 30",
+      "estimate": "-0.107",
+      "lower": "-0.205",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 7. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.01"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Mn:Amb-Mg:Amb",
+      "estimate": "0.24",
+      "lower": "0.127",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 8. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.352"
+    },
+    {
+      "adjusted_p": "0.003",
+      "channel": "oxygenation",
+      "contrast": "Mg:Spr-Mg:Amb",
+      "estimate": "-0.159",
+      "lower": "-0.276",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 9. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.041"
+    },
+    {
+      "adjusted_p": "0.263",
+      "channel": "oxygenation",
+      "contrast": "Mn:Spr-Mg:Amb",
+      "estimate": "-0.083",
+      "lower": "-0.2",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 10. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.035"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Mg:Spr-Mn:Amb",
+      "estimate": "-0.398",
+      "lower": "-0.511",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 11. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.286"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Mn:Spr-Mn:Amb",
+      "estimate": "-0.323",
+      "lower": "-0.435",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 12. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.21"
+    },
+    {
+      "adjusted_p": "0.341",
+      "channel": "oxygenation",
+      "contrast": "Mn:Spr-Mg:Spr",
+      "estimate": "0.076",
+      "lower": "-0.042",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 13. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.193"
+    },
+    {
+      "adjusted_p": "0.005",
+      "channel": "oxygenation",
+      "contrast": "Mn:0.04 21-Mg:0.04 21",
+      "estimate": "0.197",
+      "lower": "0.041",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 14. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.352"
+    },
+    {
+      "adjusted_p": "0.948",
+      "channel": "oxygenation",
+      "contrast": "Mg:0.04 30-Mg:0.04 21",
+      "estimate": "0.055",
+      "lower": "-0.124",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 15. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.235"
+    },
+    {
+      "adjusted_p": "0.002",
+      "channel": "oxygenation",
+      "contrast": "Mn:0.04 30-Mg:0.04 21",
+      "estimate": "0.251",
+      "lower": "0.068",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 16. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.434"
+    },
+    {
+      "adjusted_p": "0.996",
+      "channel": "oxygenation",
+      "contrast": "Mg:0.1 21-Mg:0.04 21",
+      "estimate": "-0.027",
+      "lower": "-0.178",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 17. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.125"
+    },
+    {
+      "adjusted_p": "0.202",
+      "channel": "oxygenation",
+      "contrast": "Mn:0.1 21-Mg:0.04 21",
+      "estimate": "0.119",
+      "lower": "-0.031",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 18. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.268"
+    },
+    {
+      "adjusted_p": "0.169",
+      "channel": "oxygenation",
+      "contrast": "Mg:0.04 30-Mn:0.04 21",
+      "estimate": "-0.141",
+      "lower": "-0.312",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 19. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.03"
+    },
+    {
+      "adjusted_p": "0.945",
+      "channel": "oxygenation",
+      "contrast": "Mn:0.04 30-Mn:0.04 21",
+      "estimate": "0.055",
+      "lower": "-0.12",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 20. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.229"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Mg:0.1 21-Mn:0.04 21",
+      "estimate": "-0.223",
+      "lower": "-0.364",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 21. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.082"
+    },
+    {
+      "adjusted_p": "0.594",
+      "channel": "oxygenation",
+      "contrast": "Mn:0.1 21-Mn:0.04 21",
+      "estimate": "-0.078",
+      "lower": "-0.217",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 22. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.062"
+    },
+    {
+      "adjusted_p": "0.051",
+      "channel": "oxygenation",
+      "contrast": "Mn:0.04 30-Mg:0.04 30",
+      "estimate": "0.196",
+      "lower": "-0.001",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 23. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.392"
+    },
+    {
+      "adjusted_p": "0.719",
+      "channel": "oxygenation",
+      "contrast": "Mg:0.1 21-Mg:0.04 30",
+      "estimate": "-0.082",
+      "lower": "-0.249",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 24. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.085"
+    },
+    {
+      "adjusted_p": "0.876",
+      "channel": "oxygenation",
+      "contrast": "Mn:0.1 21-Mg:0.04 30",
+      "estimate": "0.064",
+      "lower": "-0.102",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 25. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.229"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Mg:0.1 21-Mn:0.04 30",
+      "estimate": "-0.278",
+      "lower": "-0.449",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 26. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.107"
+    },
+    {
+      "adjusted_p": "0.219",
+      "channel": "oxygenation",
+      "contrast": "Mn:0.1 21-Mn:0.04 30",
+      "estimate": "-0.132",
+      "lower": "-0.302",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 27. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.037"
+    },
+    {
+      "adjusted_p": "0.026",
+      "channel": "oxygenation",
+      "contrast": "Mn:0.1 21-Mg:0.1 21",
+      "estimate": "0.145",
+      "lower": "0.011",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 28. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.28"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Spr:0.04 21-Amb:0.04 21",
+      "estimate": "-0.274",
+      "lower": "-0.433",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 29. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.115"
+    },
+    {
+      "adjusted_p": "0.936",
+      "channel": "oxygenation",
+      "contrast": "Amb:0.04 30-Amb:0.04 21",
+      "estimate": "0.06",
+      "lower": "-0.125",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 30. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.246"
+    },
+    {
+      "adjusted_p": "0.002",
+      "channel": "oxygenation",
+      "contrast": "Spr:0.04 30-Amb:0.04 21",
+      "estimate": "-0.213",
+      "lower": "-0.372",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 31. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.054"
+    },
+    {
+      "adjusted_p": "0.584",
+      "channel": "oxygenation",
+      "contrast": "Amb:0.1 21-Amb:0.04 21",
+      "estimate": "-0.076",
+      "lower": "-0.212",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 32. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.059"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Spr:0.1 21-Amb:0.04 21",
+      "estimate": "-0.297",
+      "lower": "-0.435",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 33. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.159"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Amb:0.04 30-Spr:0.04 21",
+      "estimate": "0.334",
+      "lower": "0.133",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 34. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.536"
+    },
+    {
+      "adjusted_p": "0.917",
+      "channel": "oxygenation",
+      "contrast": "Spr:0.04 30-Spr:0.04 21",
+      "estimate": "0.061",
+      "lower": "-0.116",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 35. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.239"
+    },
+    {
+      "adjusted_p": "0.005",
+      "channel": "oxygenation",
+      "contrast": "Amb:0.1 21-Spr:0.04 21",
+      "estimate": "0.198",
+      "lower": "0.041",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 36. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.354"
+    },
+    {
+      "adjusted_p": "0.998",
+      "channel": "oxygenation",
+      "contrast": "Spr:0.1 21-Spr:0.04 21",
+      "estimate": "-0.023",
+      "lower": "-0.181",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 37. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.136"
+    },
+    {
+      "adjusted_p": "0.002",
+      "channel": "oxygenation",
+      "contrast": "Spr:0.04 30-Amb:0.04 30",
+      "estimate": "-0.273",
+      "lower": "-0.475",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 38. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.072"
+    },
+    {
+      "adjusted_p": "0.267",
+      "channel": "oxygenation",
+      "contrast": "Amb:0.1 21-Amb:0.04 30",
+      "estimate": "-0.137",
+      "lower": "-0.32",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 39. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.047"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Spr:0.1 21-Amb:0.04 30",
+      "estimate": "-0.357",
+      "lower": "-0.542",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 40. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.172"
+    },
+    {
+      "adjusted_p": "0.125",
+      "channel": "oxygenation",
+      "contrast": "Amb:0.1 21-Spr:0.04 30",
+      "estimate": "0.137",
+      "lower": "-0.02",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 41. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.293"
+    },
+    {
+      "adjusted_p": "0.642",
+      "channel": "oxygenation",
+      "contrast": "Spr:0.1 21-Spr:0.04 30",
+      "estimate": "-0.084",
+      "lower": "-0.242",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 42. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.074"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Spr:0.1 21-Amb:0.1 21",
+      "estimate": "-0.221",
+      "lower": "-0.355",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 43. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.086"
+    },
+    {
+      "adjusted_p": "0.008",
+      "channel": "oxygenation",
+      "contrast": "Mn:Amb:0.04 21-Mg:Amb:0.04 21",
+      "estimate": "0.268",
+      "lower": "0.039",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 44. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.496"
+    },
+    {
+      "adjusted_p": "0.54",
+      "channel": "oxygenation",
+      "contrast": "Mg:Spr:0.04 21-Mg:Amb:0.04 21",
+      "estimate": "-0.182",
+      "lower": "-0.454",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 45. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.091"
+    },
+    {
+      "adjusted_p": "0.991",
+      "channel": "oxygenation",
+      "contrast": "Mn:Spr:0.04 21-Mg:Amb:0.04 21",
+      "estimate": "-0.092",
+      "lower": "-0.356",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 46. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.173"
+    },
+    {
+      "adjusted_p": "1",
+      "channel": "oxygenation",
+      "contrast": "Mg:Amb:0.04 30-Mg:Amb:0.04 21",
+      "estimate": "0.052",
+      "lower": "-0.259",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 47. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.362"
+    },
+    {
+      "adjusted_p": "0.018",
+      "channel": "oxygenation",
+      "contrast": "Mn:Amb:0.04 30-Mg:Amb:0.04 21",
+      "estimate": "0.341",
+      "lower": "0.03",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 48. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.651"
+    },
+    {
+      "adjusted_p": "0.952",
+      "channel": "oxygenation",
+      "contrast": "Mg:Spr:0.04 30-Mg:Amb:0.04 21",
+      "estimate": "-0.115",
+      "lower": "-0.379",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 49. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.15"
+    },
+    {
+      "adjusted_p": "1",
+      "channel": "oxygenation",
+      "contrast": "Mn:Spr:0.04 30-Mg:Amb:0.04 21",
+      "estimate": "-0.033",
+      "lower": "-0.306",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 50. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.239"
+    },
+    {
+      "adjusted_p": "1",
+      "channel": "oxygenation",
+      "contrast": "Mg:Amb:0.1 21-Mg:Amb:0.04 21",
+      "estimate": "-0.038",
+      "lower": "-0.273",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 51. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.197"
+    },
+    {
+      "adjusted_p": "0.463",
+      "channel": "oxygenation",
+      "contrast": "Mn:Amb:0.1 21-Mg:Amb:0.04 21",
+      "estimate": "0.16",
+      "lower": "-0.069",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 52. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.389"
+    },
+    {
+      "adjusted_p": "0.245",
+      "channel": "oxygenation",
+      "contrast": "Mg:Spr:0.1 21-Mg:Amb:0.04 21",
+      "estimate": "-0.19",
+      "lower": "-0.424",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 53. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.045"
+    },
+    {
+      "adjusted_p": "0.84",
+      "channel": "oxygenation",
+      "contrast": "Mn:Spr:0.1 21-Mg:Amb:0.04 21",
+      "estimate": "-0.124",
+      "lower": "-0.358",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 54. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.111"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Mg:Spr:0.04 21-Mn:Amb:0.04 21",
+      "estimate": "-0.449",
+      "lower": "-0.706",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 55. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.193"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Mn:Spr:0.04 21-Mn:Amb:0.04 21",
+      "estimate": "-0.359",
+      "lower": "-0.607",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 56. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.111"
+    },
+    {
+      "adjusted_p": "0.398",
+      "channel": "oxygenation",
+      "contrast": "Mg:Amb:0.04 30-Mn:Amb:0.04 21",
+      "estimate": "-0.216",
+      "lower": "-0.512",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 57. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.081"
+    },
+    {
+      "adjusted_p": "1",
+      "channel": "oxygenation",
+      "contrast": "Mn:Amb:0.04 30-Mn:Amb:0.04 21",
+      "estimate": "0.073",
+      "lower": "-0.223",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 58. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.37"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Mg:Spr:0.04 30-Mn:Amb:0.04 21",
+      "estimate": "-0.382",
+      "lower": "-0.63",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 59. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.135"
+    },
+    {
+      "adjusted_p": "0.008",
+      "channel": "oxygenation",
+      "contrast": "Mn:Spr:0.04 30-Mn:Amb:0.04 21",
+      "estimate": "-0.301",
+      "lower": "-0.557",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 60. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.044"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Mg:Amb:0.1 21-Mn:Amb:0.04 21",
+      "estimate": "-0.306",
+      "lower": "-0.522",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 61. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.09"
+    },
+    {
+      "adjusted_p": "0.863",
+      "channel": "oxygenation",
+      "contrast": "Mn:Amb:0.1 21-Mn:Amb:0.04 21",
+      "estimate": "-0.107",
+      "lower": "-0.317",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 62. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.102"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Mg:Spr:0.1 21-Mn:Amb:0.04 21",
+      "estimate": "-0.457",
+      "lower": "-0.673",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 63. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.241"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Mn:Spr:0.1 21-Mn:Amb:0.04 21",
+      "estimate": "-0.391",
+      "lower": "-0.607",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 64. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.175"
+    },
+    {
+      "adjusted_p": "0.997",
+      "channel": "oxygenation",
+      "contrast": "Mn:Spr:0.04 21-Mg:Spr:0.04 21",
+      "estimate": "0.09",
+      "lower": "-0.199",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 65. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.379"
+    },
+    {
+      "adjusted_p": "0.452",
+      "channel": "oxygenation",
+      "contrast": "Mg:Amb:0.04 30-Mg:Spr:0.04 21",
+      "estimate": "0.233",
+      "lower": "-0.098",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 66. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.565"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Mn:Amb:0.04 30-Mg:Spr:0.04 21",
+      "estimate": "0.522",
+      "lower": "0.191",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 67. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.854"
+    },
+    {
+      "adjusted_p": "1",
+      "channel": "oxygenation",
+      "contrast": "Mg:Spr:0.04 30-Mg:Spr:0.04 21",
+      "estimate": "0.067",
+      "lower": "-0.222",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 68. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.356"
+    },
+    {
+      "adjusted_p": "0.88",
+      "channel": "oxygenation",
+      "contrast": "Mn:Spr:0.04 30-Mg:Spr:0.04 21",
+      "estimate": "0.148",
+      "lower": "-0.148",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 69. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.445"
+    },
+    {
+      "adjusted_p": "0.802",
+      "channel": "oxygenation",
+      "contrast": "Mg:Amb:0.1 21-Mg:Spr:0.04 21",
+      "estimate": "0.144",
+      "lower": "-0.118",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 70. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.406"
+    },
+    {
+      "adjusted_p": "0.001",
+      "channel": "oxygenation",
+      "contrast": "Mn:Amb:0.1 21-Mg:Spr:0.04 21",
+      "estimate": "0.342",
+      "lower": "0.085",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 71. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.598"
+    },
+    {
+      "adjusted_p": "1",
+      "channel": "oxygenation",
+      "contrast": "Mg:Spr:0.1 21-Mg:Spr:0.04 21",
+      "estimate": "-0.008",
+      "lower": "-0.27",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 72. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.254"
+    },
+    {
+      "adjusted_p": "1",
+      "channel": "oxygenation",
+      "contrast": "Mn:Spr:0.1 21-Mg:Spr:0.04 21",
+      "estimate": "0.058",
+      "lower": "-0.204",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 73. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.32"
+    },
+    {
+      "adjusted_p": "0.946",
+      "channel": "oxygenation",
+      "contrast": "Mg:Amb:0.04 30-Mn:Spr:0.04 21",
+      "estimate": "0.143",
+      "lower": "-0.181",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 74. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.468"
+    },
+    {
+      "adjusted_p": "0.001",
+      "channel": "oxygenation",
+      "contrast": "Mn:Amb:0.04 30-Mn:Spr:0.04 21",
+      "estimate": "0.432",
+      "lower": "0.108",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 75. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.757"
+    },
+    {
+      "adjusted_p": "1",
+      "channel": "oxygenation",
+      "contrast": "Mg:Spr:0.04 30-Mn:Spr:0.04 21",
+      "estimate": "-0.023",
+      "lower": "-0.304",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 76. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.258"
+    },
+    {
+      "adjusted_p": "1",
+      "channel": "oxygenation",
+      "contrast": "Mn:Spr:0.04 30-Mn:Spr:0.04 21",
+      "estimate": "0.058",
+      "lower": "-0.23",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 77. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.347"
+    },
+    {
+      "adjusted_p": "1",
+      "channel": "oxygenation",
+      "contrast": "Mg:Amb:0.1 21-Mn:Spr:0.04 21",
+      "estimate": "0.054",
+      "lower": "-0.2",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 78. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.307"
+    },
+    {
+      "adjusted_p": "0.043",
+      "channel": "oxygenation",
+      "contrast": "Mn:Amb:0.1 21-Mn:Spr:0.04 21",
+      "estimate": "0.252",
+      "lower": "0.004",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 79. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.5"
+    },
+    {
+      "adjusted_p": "0.98",
+      "channel": "oxygenation",
+      "contrast": "Mg:Spr:0.1 21-Mn:Spr:0.04 21",
+      "estimate": "-0.098",
+      "lower": "-0.351",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 80. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.156"
+    },
+    {
+      "adjusted_p": "1",
+      "channel": "oxygenation",
+      "contrast": "Mn:Spr:0.1 21-Mn:Spr:0.04 21",
+      "estimate": "-0.032",
+      "lower": "-0.285",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 81. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.221"
+    },
+    {
+      "adjusted_p": "0.264",
+      "channel": "oxygenation",
+      "contrast": "Mn:Amb:0.04 30-Mg:Amb:0.04 30",
+      "estimate": "0.289",
+      "lower": "-0.074",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 82. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.652"
+    },
+    {
+      "adjusted_p": "0.862",
+      "channel": "oxygenation",
+      "contrast": "Mg:Spr:0.04 30-Mg:Amb:0.04 30",
+      "estimate": "-0.167",
+      "lower": "-0.491",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 83. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.158"
+    },
+    {
+      "adjusted_p": "0.999",
+      "channel": "oxygenation",
+      "contrast": "Mn:Spr:0.04 30-Mg:Amb:0.04 30",
+      "estimate": "-0.085",
+      "lower": "-0.416",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 84. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.246"
+    },
+    {
+      "adjusted_p": "0.998",
+      "channel": "oxygenation",
+      "contrast": "Mg:Amb:0.1 21-Mg:Amb:0.04 30",
+      "estimate": "-0.09",
+      "lower": "-0.391",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 85. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.211"
+    },
+    {
+      "adjusted_p": "0.987",
+      "channel": "oxygenation",
+      "contrast": "Mn:Amb:0.1 21-Mg:Amb:0.04 30",
+      "estimate": "0.108",
+      "lower": "-0.188",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 86. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.405"
+    },
+    {
+      "adjusted_p": "0.255",
+      "channel": "oxygenation",
+      "contrast": "Mg:Spr:0.1 21-Mg:Amb:0.04 30",
+      "estimate": "-0.241",
+      "lower": "-0.542",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 87. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.06"
+    },
+    {
+      "adjusted_p": "0.733",
+      "channel": "oxygenation",
+      "contrast": "Mn:Spr:0.1 21-Mg:Amb:0.04 30",
+      "estimate": "-0.175",
+      "lower": "-0.476",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 88. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.126"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Mg:Spr:0.04 30-Mn:Amb:0.04 30",
+      "estimate": "-0.456",
+      "lower": "-0.78",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 89. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.131"
+    },
+    {
+      "adjusted_p": "0.013",
+      "channel": "oxygenation",
+      "contrast": "Mn:Spr:0.04 30-Mn:Amb:0.04 30",
+      "estimate": "-0.374",
+      "lower": "-0.705",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 90. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.043"
+    },
+    {
+      "adjusted_p": "0.003",
+      "channel": "oxygenation",
+      "contrast": "Mg:Amb:0.1 21-Mn:Amb:0.04 30",
+      "estimate": "-0.379",
+      "lower": "-0.68",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 91. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.078"
+    },
+    {
+      "adjusted_p": "0.674",
+      "channel": "oxygenation",
+      "contrast": "Mn:Amb:0.1 21-Mn:Amb:0.04 30",
+      "estimate": "-0.181",
+      "lower": "-0.477",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 92. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.116"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Mg:Spr:0.1 21-Mn:Amb:0.04 30",
+      "estimate": "-0.53",
+      "lower": "-0.831",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 93. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.229"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Mn:P75:0.1 21-Mn:P131:0.04 30",
+      "estimate": "-0.464",
+      "lower": "-0.765",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 94. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.164"
+    },
+    {
+      "adjusted_p": "0.999",
+      "channel": "oxygenation",
+      "contrast": "Mn:P75:0.04 30-Mg:P75:0.04 30",
+      "estimate": "0.082",
+      "lower": "-0.207",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 95. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.371"
+    },
+    {
+      "adjusted_p": "0.997",
+      "channel": "oxygenation",
+      "contrast": "Mg:P131:0.1 21-Mg:P75:0.04 30",
+      "estimate": "0.077",
+      "lower": "-0.177",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 96. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.33"
+    },
+    {
+      "adjusted_p": "0.016",
+      "channel": "oxygenation",
+      "contrast": "Mn:P131:0.1 21-Mg:P75:0.04 30",
+      "estimate": "0.275",
+      "lower": "0.027",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 97. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.523"
+    },
+    {
+      "adjusted_p": "0.998",
+      "channel": "oxygenation",
+      "contrast": "Mg:P75:0.1 21-Mg:P75:0.04 30",
+      "estimate": "-0.075",
+      "lower": "-0.328",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 98. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.179"
+    },
+    {
+      "adjusted_p": "1",
+      "channel": "oxygenation",
+      "contrast": "Mn:P75:0.1 21-Mg:P75:0.04 30",
+      "estimate": "-0.009",
+      "lower": "-0.262",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 99. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.245"
+    },
+    {
+      "adjusted_p": "1",
+      "channel": "oxygenation",
+      "contrast": "Mg:P131:0.1 21-Mn:P75:0.04 30",
+      "estimate": "-0.005",
+      "lower": "-0.267",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 100. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.257"
+    },
+    {
+      "adjusted_p": "0.345",
+      "channel": "oxygenation",
+      "contrast": "Mn:P131:0.1 21-Mn:P75:0.04 30",
+      "estimate": "0.193",
+      "lower": "-0.063",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 101. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.45"
+    },
+    {
+      "adjusted_p": "0.702",
+      "channel": "oxygenation",
+      "contrast": "Mg:P75:0.1 21-Mn:P75:0.04 30",
+      "estimate": "-0.156",
+      "lower": "-0.418",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 102. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.106"
+    },
+    {
+      "adjusted_p": "0.992",
+      "channel": "oxygenation",
+      "contrast": "Mn:P75:0.1 21-Mn:P75:0.04 30",
+      "estimate": "-0.09",
+      "lower": "-0.352",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 103. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.171"
+    },
+    {
+      "adjusted_p": "0.106",
+      "channel": "oxygenation",
+      "contrast": "Mn:P131:0.1 21-Mg:P131:0.1 21",
+      "estimate": "0.198",
+      "lower": "-0.018",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 104. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.414"
+    },
+    {
+      "adjusted_p": "0.504",
+      "channel": "oxygenation",
+      "contrast": "Mg:P75:0.1 21-Mg:P131:0.1 21",
+      "estimate": "-0.152",
+      "lower": "-0.374",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 105. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.071"
+    },
+    {
+      "adjusted_p": "0.98",
+      "channel": "oxygenation",
+      "contrast": "Mn:P75:0.1 21-Mg:P131:0.1 21",
+      "estimate": "-0.086",
+      "lower": "-0.308",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 106. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.137"
+    },
+    {
+      "adjusted_p": "0",
+      "channel": "oxygenation",
+      "contrast": "Mg:P75:0.1 21-Mn:P131:0.1 21",
+      "estimate": "-0.35",
+      "lower": "-0.566",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 107. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.134"
+    },
+    {
+      "adjusted_p": "0.001",
+      "channel": "oxygenation",
+      "contrast": "Mn:P75:0.1 21-Mn:P131:0.1 21",
+      "estimate": "-0.284",
+      "lower": "-0.5",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 108. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "-0.068"
+    },
+    {
+      "adjusted_p": "0.998",
+      "channel": "oxygenation",
+      "contrast": "Mn:P75:0.1 21-Mg:P75:0.1 21",
+      "estimate": "0.066",
+      "lower": "-0.156",
+      "source": {
+        "filename": "plantago-si.docx",
+        "locator": "Supplement Table S2, row 109. Source spelling and adjusted P-value preserved.",
+        "sha256": "eaa59298ee194d98ba92968c5d9f4f72b94c28ef9625a6db22a07efdf186a9ea"
+      },
+      "upper": "0.288"
+    }
+  ],
+  "gas_predictions": [
+    {
+      "carbon_at_10_200": "0.3550589132368694",
+      "largest_absolute_equation_residual": "0.00000000000000011102230246251565",
+      "oxygen_at_10_200": "0.7574299667762022",
+      "oxygen_only_at_200": "0.7799442896935933",
+      "oxygen_origin": "derived-from-specificity",
+      "sample_id": "mueller.wt",
+      "specificity_from_rates": "9.375359539789073118642277099"
+    },
+    {
+      "carbon_at_10_200": "0.17322930635133488",
+      "largest_absolute_equation_residual": "0",
+      "oxygen_at_10_200": "0.6217237596001463",
+      "oxygen_only_at_200": "0.6329113924050632",
+      "oxygen_origin": "derived-from-specificity",
+      "sample_id": "mueller.h44n",
+      "specificity_from_rates": "5.572549019607843110132333718"
+    },
+    {
+      "carbon_at_10_200": "0.14613326538412535",
+      "largest_absolute_equation_residual": "0.00000000000000011102230246251565",
+      "oxygen_at_10_200": "0.6135813479424131",
+      "oxygen_only_at_200": "0.6233766233766235",
+      "oxygen_origin": "derived-from-specificity",
+      "sample_id": "mueller.h44q",
+      "specificity_from_rates": "4.763289036544849550118014012"
+    },
+    {
+      "carbon_at_10_200": "0.16557008051250977",
+      "largest_absolute_equation_residual": "0.00000000000000011102230246251565",
+      "oxygen_at_10_200": "0.6094710414682712",
+      "oxygen_only_at_200": "0.623229461756374",
+      "oxygen_origin": "derived-from-specificity",
+      "sample_id": "mueller.d117h",
+      "specificity_from_rates": "5.433238636363636880105081353"
+    },
+    {
+      "carbon_at_10_200": "0.18362969798239276",
+      "largest_absolute_equation_residual": "0.000000000000000027755575615628914",
+      "oxygen_at_10_200": "0.7332219368032521",
+      "oxygen_only_at_200": "0.7518796992481203",
+      "oxygen_origin": "derived-from-specificity",
+      "sample_id": "mueller.d117v",
+      "specificity_from_rates": "5.008843537414967778596300153"
+    },
+    {
+      "carbon_at_10_200": "1.374281140688919",
+      "largest_absolute_equation_residual": "0.0000000000000002220446049250313",
+      "oxygen_at_10_200": "0.2386612912788285",
+      "oxygen_only_at_200": "0.3738738738738739",
+      "oxygen_origin": "direct-gas-dual-uptake-joint-fit",
+      "sample_id": "cousins.wheat",
+      "specificity_from_rates": "115.1658179108185069720977162"
+    },
+    {
+      "carbon_at_10_200": "1.070495108655067",
+      "largest_absolute_equation_residual": "0.00000000000000005551115123125783",
+      "oxygen_at_10_200": "0.19759539989545216",
+      "oxygen_only_at_200": "0.25587467362924277",
+      "oxygen_origin": "direct-gas-dual-uptake-joint-fit",
+      "sample_id": "cousins.maize",
+      "specificity_from_rates": "108.3522297808012311155342796"
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "direct-chemical-phosphoglycolate-and-fixed-carbon-product-ratio",
+      "sample_id": "terzaghi.wt-high",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "direct-chemical-phosphoglycolate-and-fixed-carbon-product-ratio",
+      "sample_id": "terzaghi.m330l-high",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "direct-chemical-phosphoglycolate-and-fixed-carbon-product-ratio",
+      "sample_id": "terzaghi.wt-low",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "direct-chemical-phosphoglycolate-and-fixed-carbon-product-ratio",
+      "sample_id": "terzaghi.m330l-low",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "dual-label-product-partition",
+      "sample_id": "du.wt",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "dual-label-product-partition",
+      "sample_id": "du.l290f",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "dual-label-product-partition",
+      "sample_id": "du.n54s",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "dual-label-product-partition",
+      "sample_id": "du.a57v",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "dual-label-product-partition",
+      "sample_id": "du.delta-n54s",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "dual-label-product-partition",
+      "sample_id": "du.delta-a57v",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "dual-label-product-partition",
+      "sample_id": "spreitzer1.wt",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "dual-label-product-partition",
+      "sample_id": "spreitzer1.v235i",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "dual-label-product-partition",
+      "sample_id": "spreitzer1.double",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": "0.3551854461597591",
+      "largest_absolute_equation_residual": "0.000000000000000013877787807814457",
+      "oxygen_at_10_200": "0.11741720581641149",
+      "oxygen_only_at_200": "0.13864306784660765",
+      "oxygen_origin": "derived-from-product-specificity",
+      "sample_id": "spreitzer2.wt",
+      "specificity_from_rates": "60.49972722313147850155066432"
+    },
+    {
+      "carbon_at_10_200": "0.09384857189312232",
+      "largest_absolute_equation_residual": "0.000000000000000013877787807814457",
+      "oxygen_at_10_200": "0.0349032572760284",
+      "oxygen_only_at_200": "0.0383653044203503",
+      "oxygen_origin": "derived-from-product-specificity",
+      "sample_id": "spreitzer2.triple",
+      "specificity_from_rates": "53.77639751552794732092897651"
+    },
+    {
+      "carbon_at_10_200": "0.0981132075471698",
+      "largest_absolute_equation_residual": "0.000000000000000013877787807814457",
+      "oxygen_at_10_200": "0.032830188679245274",
+      "oxygen_only_at_200": "0.03625",
+      "oxygen_origin": "derived-from-product-specificity",
+      "sample_id": "spreitzer2.penta",
+      "specificity_from_rates": "59.77011494252874515523847272"
+    },
+    {
+      "carbon_at_10_200": "0.23926403641881638",
+      "largest_absolute_equation_residual": "0.000000000000000013877787807814457",
+      "oxygen_at_10_200": "0.0819423368740516",
+      "oxygen_only_at_200": "0.10256410256410256",
+      "oxygen_origin": "derived-from-product-specificity",
+      "sample_id": "spreitzer2.abso",
+      "specificity_from_rates": "58.3981481481481413231138546"
+    },
+    {
+      "carbon_at_10_200": "0.242681283134154",
+      "largest_absolute_equation_residual": "0.00000000000000005551115123125783",
+      "oxygen_at_10_200": "0.07035672567166862",
+      "oxygen_only_at_200": "0.08681672025723473",
+      "oxygen_origin": "derived-from-product-specificity",
+      "sample_id": "spreitzer2.penta-abso",
+      "specificity_from_rates": "68.98595146871007963523782028"
+    },
+    {
+      "carbon_at_10_200": "0.49624989897357147",
+      "largest_absolute_equation_residual": "0.00000000000000005551115123125783",
+      "oxygen_at_10_200": "0.16269296047846116",
+      "oxygen_only_at_200": "0.19614147909967847",
+      "oxygen_origin": "derived-from-product-specificity",
+      "sample_id": "spreitzer3.wt",
+      "specificity_from_rates": "61.00447093889716844163983289"
+    },
+    {
+      "carbon_at_10_200": "0.31217489828500805",
+      "largest_absolute_equation_residual": "0.00000000000000005551115123125783",
+      "oxygen_at_10_200": "0.09002420559303703",
+      "oxygen_only_at_200": "0.11710323574730354",
+      "oxygen_origin": "derived-from-product-specificity",
+      "sample_id": "spreitzer3.penta-abso",
+      "specificity_from_rates": "69.35354691075516323726583241"
+    },
+    {
+      "carbon_at_10_200": "0.3597874948917041",
+      "largest_absolute_equation_residual": "0.00000000000000005551115123125783",
+      "oxygen_at_10_200": "0.0879648549243972",
+      "oxygen_only_at_200": "0.11781609195402297",
+      "oxygen_origin": "derived-from-product-specificity",
+      "sample_id": "spreitzer3.spinach",
+      "specificity_from_rates": "81.8025551684088403020294852"
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "direct-gas-mims-specificity-no-absolute-oxygen-rate",
+      "sample_id": "prywes.wt",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "direct-gas-mims-specificity-no-absolute-oxygen-rate",
+      "sample_id": "prywes.v266t",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "direct-gas-mims-specificity-no-absolute-oxygen-rate",
+      "sample_id": "prywes.a102y",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "direct-gas-mims-specificity",
+      "sample_id": "prywes.figwt",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "direct-gas-mims-specificity",
+      "sample_id": "prywes.h44n",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": null,
+      "largest_absolute_equation_residual": null,
+      "oxygen_at_10_200": null,
+      "oxygen_only_at_200": null,
+      "oxygen_origin": "direct-gas-mims-specificity",
+      "sample_id": "prywes.d117v",
+      "specificity_from_rates": null
+    },
+    {
+      "carbon_at_10_200": "0.7204119951211616",
+      "largest_absolute_equation_residual": "0.00000000000000011102230246251565",
+      "oxygen_at_10_200": "0.2701720577738267",
+      "oxygen_only_at_200": "0.3860547567461099",
+      "oxygen_origin": "oxygen-optode-fit-specificity-derived",
+      "sample_id": "plantago.ambient-mg",
+      "specificity_from_rates": "53.32986697863856817909613167"
+    },
+    {
+      "carbon_at_10_200": "1.0638182960435996",
+      "largest_absolute_equation_residual": "0.00000000000000011102230246251565",
+      "oxygen_at_10_200": "0.5090991349924313",
+      "oxygen_only_at_200": "0.6685690990623726",
+      "oxygen_origin": "oxygen-optode-fit-specificity-derived",
+      "sample_id": "plantago.ambient-mn",
+      "specificity_from_rates": "41.79218635126595632663337101"
+    },
+    {
+      "carbon_at_10_200": "0.4193036075097819",
+      "largest_absolute_equation_residual": "0.00000000000000016653345369377348",
+      "oxygen_at_10_200": "0.17080902165668105",
+      "oxygen_only_at_200": "0.24310245031834843",
+      "oxygen_origin": "oxygen-optode-fit-specificity-derived",
+      "sample_id": "plantago.spring-mg",
+      "specificity_from_rates": "49.09618981982866419049144939"
+    },
+    {
+      "carbon_at_10_200": "0.3713062902007169",
+      "largest_absolute_equation_residual": "0.00000000000000005551115123125783",
+      "oxygen_at_10_200": "0.1960588866872551",
+      "oxygen_only_at_200": "0.2696892710572601",
+      "oxygen_origin": "oxygen-optode-fit-specificity-derived",
+      "sample_id": "plantago.spring-mn",
+      "specificity_from_rates": "37.87701710180667263403784217"
+    },
+    {
+      "carbon_at_10_200": "0.2824182699827937",
+      "largest_absolute_equation_residual": "0",
+      "oxygen_at_10_200": "0.2555920538088534",
+      "oxygen_only_at_200": "0.2602739726027397",
+      "oxygen_origin": "derived-from-specificity",
+      "sample_id": "gallionella.wt",
+      "specificity_from_rates": "22.09914320685434957576304628"
+    },
+    {
+      "carbon_at_10_200": "0.2779483037156704",
+      "largest_absolute_equation_residual": "0.00000000000000005551115123125783",
+      "oxygen_at_10_200": "0.21421647819063008",
+      "oxygen_only_at_200": "0.21971830985915494",
+      "oxygen_origin": "derived-from-specificity",
+      "sample_id": "gallionella.r98a",
+      "specificity_from_rates": "25.95022624434388420400892693"
+    },
+    {
+      "carbon_at_10_200": "0.3014705882352941",
+      "largest_absolute_equation_residual": "0.000000000000000027755575615628914",
+      "oxygen_at_10_200": "0.24509803921568626",
+      "oxygen_only_at_200": "0.25125628140703515",
+      "oxygen_origin": "derived-from-specificity",
+      "sample_id": "gallionella.r131a",
+      "specificity_from_rates": "24.60000000000000001632"
+    }
+  ],
+  "crystal_states": [
+    {
+      "aa222": "ALA",
+      "aa290": "LEU",
+      "chains": [
+        "A",
+        "C",
+        "E",
+        "G"
+      ],
+      "pdb": "1GK8",
+      "source": {
+        "filename": "1gk8.cif",
+        "locator": "Model 1, author-numbered large-subunit alpha carbons 222 and 290; chains are nested crystallographic copies.",
+        "sha256": "b3c65659ce6af11f22ebc67149b6227d5f411002fc6b79f53a652dfdc27848c5"
+      }
+    },
+    {
+      "aa222": "ALA",
+      "aa290": "PHE",
+      "chains": [
+        "A",
+        "B",
+        "E",
+        "H",
+        "K",
+        "O",
+        "R",
+        "V"
+      ],
+      "pdb": "1UWA",
+      "source": {
+        "filename": "1uwa.cif",
+        "locator": "Model 1, author-numbered large-subunit alpha carbons 222 and 290; chains are nested crystallographic copies.",
+        "sha256": "d492e34d794b8a7644b541437ba9fef7daeb9020ff9b29e0ea016b69b5bf2155"
+      }
+    },
+    {
+      "aa222": "THR",
+      "aa290": "PHE",
+      "chains": [
+        "A",
+        "B",
+        "E",
+        "H",
+        "K",
+        "O",
+        "R",
+        "V"
+      ],
+      "pdb": "1UW9",
+      "source": {
+        "filename": "1uw9.cif",
+        "locator": "Model 1, author-numbered large-subunit alpha carbons 222 and 290; chains are nested crystallographic copies.",
+        "sha256": "abdd52548ba4411d7ba26d781d8f4a27a2dee43dc7e4336eab07f69efa94025d"
+      }
+    }
+  ],
+  "5RUB_contact": [
+    {
+      "atoms": "ND1-OD1",
+      "chain": "A",
+      "distance_angstrom": "2.818",
+      "source": {
+        "filename": "rrubrum-5rub.cif",
+        "locator": "5RUB, model 1; author chain and residue numbers; nearest imidazole N / carboxylate O at HIS44 and ASP117.",
+        "sha256": "8d3f3dbe1d9d7fd5406938383ec3b0a36c4cb799469485a1c7939c34683b97e4"
+      }
+    },
+    {
+      "atoms": "ND1-OD2",
+      "chain": "B",
+      "distance_angstrom": "2.615",
+      "source": {
+        "filename": "rrubrum-5rub.cif",
+        "locator": "5RUB, model 1; author chain and residue numbers; nearest imidazole N / carboxylate O at HIS44 and ASP117.",
+        "sha256": "8d3f3dbe1d9d7fd5406938383ec3b0a36c4cb799469485a1c7939c34683b97e4"
+      }
+    }
+  ],
+  "isotope_comparison": {
+    "equilibrium": "1.033",
+    "kinetic_model": "1.021",
+    "measured": "1.021",
+    "source": {
+      "filename": "bathellier-author.pdf",
+      "locator": "Discussion, Fig. 6 and SI Fig. S4. Observed 16O/18O effect, published Marcus calculation at selected redox parameters, and equilibrium reference.",
+      "sha256": "43347d43de923d100c0564c53823e0788f20608406ee49ef773d7d110090d07e"
+    }
+  }
+}

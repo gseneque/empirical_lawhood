@@ -22,7 +22,7 @@ The source declaration supplies no physical independence or qualification.
 Run the authoring recipe from the selected checkout:
 
 ```sh
-uv run --no-sync python scripts/examples/assigned_opportunity_assessment.py author \
+uv run --no-sync python examples/assigned_opportunity_assessment.py author \
   --project-root /selected/checkout \
   --operator-profile /work/operator-profile.json \
   --output-directory /selected/artifact-root/opportunity-positive \
@@ -37,7 +37,7 @@ uv run --no-sync empirical-lawhood \
   campaign recursive-development-run \
   --authoring-dir /selected/artifact-root/opportunity-positive/wave
 
-uv run --no-sync python scripts/examples/assigned_opportunity_assessment.py read \
+uv run --no-sync python examples/assigned_opportunity_assessment.py read \
   --project-root /selected/checkout \
   --operator-profile /work/operator-profile.json \
   --authoring-directory /selected/artifact-root/opportunity-positive/wave

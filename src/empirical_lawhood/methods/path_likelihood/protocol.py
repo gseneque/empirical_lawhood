@@ -384,7 +384,10 @@ def validate_instance(
         raise ValueError("authored path allocation or original causal graph changed")
 
 
-def extension(spec_type, acquire, evaluate, guide, order, *, additional_definitions=()):
+def extension(
+    spec_type, acquire, evaluate, guide, order, *, additional_definitions=(),
+    primary_definitions=None,
+):
     from .workers import operation_declarations
 
     ns = spec_type.FAMILY
@@ -401,11 +404,10 @@ def extension(spec_type, acquire, evaluate, guide, order, *, additional_definiti
         ).hexdigest(),
     )
     directory = guide.rsplit("/", 1)[0]
-    definitions = (
+    definitions = tuple(primary_definitions or (
         ("experiment.json", "Complete numerical experiment"),
         ("smoke.json", "Small numerical control"),
-        *additional_definitions,
-    )
+    )) + tuple(additional_definitions)
     inputs = tuple(
         WorkflowInput(f"{directory}/{filename}", role, spec_type.definition_schema_id())
         for filename, role in definitions

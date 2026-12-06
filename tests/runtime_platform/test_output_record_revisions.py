@@ -184,7 +184,7 @@ def _issued_owners():
     from empirical_lawhood.execution.executable_bindings import ExecutableBindingContribution, ExecutableBindingRole, ExecutableCapabilityBinding, ExecutableRecordTypeBinding, compose_executable_binding_aggregate
     from empirical_lawhood.execution.extension_bundles import ExtensionBundleContribution, ExtensionComponentKind, ExtensionContributionKind, compose_extension_bundle_aggregate
     from empirical_lawhood.execution.study_issue import StudyExtensionDecoderRegistration
-    from scripts.generate_executable_binding_aggregate import LoadedExecutableDescriptor, _codec_registrations
+    from tools.generation.bindings import LoadedExecutableDescriptor, _codec_registrations
     bindings, descriptors, discoveries = [], [], []
     for suffix, kind in (('a', Earlier), ('b', Current)):
         implementation = sha256(('disclosed revision owner '+suffix).encode()).hexdigest()

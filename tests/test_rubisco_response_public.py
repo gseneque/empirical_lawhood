@@ -26,7 +26,7 @@ from empirical_lawhood.design.experiment_inputs import ExperimentInputBinding, E
 from empirical_lawhood.execution.capabilities import CapabilityRegistry
 from empirical_lawhood.execution.experiment_preparation import DependencyKind, ExecutionSelection
 from empirical_lawhood.execution.recursive_compiler import compile_recursive_wave
-from scripts.generate_rubisco_response_experiment import projections
+from tools.generation.rubisco_examples import response_study
 
 ROOT = Path(__file__).resolve().parents[1]
 EXAMPLE = ROOT / "programmes/biology/photosynthesis/workflows/rubisco-response"
@@ -64,7 +64,7 @@ def _selection(directory, original):
 
 
 def test_public_projections_validate_without_claiming_external_prerequisites():
-    for name, raw in projections().items():
+    for name, raw in response_study().items():
         assert (EXAMPLE / name).read_bytes() == raw
         consumer = {"study.json": "rubisco-response-study",
                     "experiment.json": "rubisco-response-experiment",

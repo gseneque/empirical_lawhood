@@ -1,0 +1,1511 @@
+{
+  "schema": "el.quake.experimental-inheritance-review.v1",
+  "license": "CC-BY-4.0",
+  "review_date": "2026-11-26",
+  "review_kind": "retained-source inspection, no scientific re-execution",
+  "source_archive_sha256": "23a395700e169b0c393f4b0a2b436351f201bc78b2120ac578f75cf055e2b62f",
+  "claims": "Method-informed implementation decisions. No original scientific authority, no new Quake evidence, no inherited world-specific coefficients.",
+  "new_scientific_acquisitions": 0,
+  "scientific_experiments_rerun": 0,
+  "source_files": [
+    {
+      "path": "programmes/shared-records/joint-description-results.md",
+      "size_bytes": 8464,
+      "sha256": "89d4859d20b8838110dbd447f5438767546ec6b45a4db2749a5ba1a948af3c76"
+    },
+    {
+      "path": "programmes/shared-records/joint-description-results.json",
+      "size_bytes": 65075,
+      "sha256": "184b14fc922718e5ca48928a7f36dfcd5df1d74fa6c3611f5afeaefc4162620f"
+    },
+    {
+      "path": "docs/release/preprint-recursive-migration.md",
+      "size_bytes": 5759,
+      "sha256": "198327b3c5ca8e79f196ba37d39d665585b5c11a84076ae8215ce5cbbbad3edd"
+    },
+    {
+      "path": "programmes/foundations/README.md",
+      "size_bytes": 4255,
+      "sha256": "33db67495cfeef14a1a9b166ca3fd5e8beadac99457f463b200d3c8c31522224"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/preparation-and-reuse-results.md",
+      "size_bytes": 40037,
+      "sha256": "1eafe43466edf92e7319462e5c4d4d98eb109ac594f066f84bf0b033ee190b31"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/preparation-and-reuse-r24-roots.md",
+      "size_bytes": 29670,
+      "sha256": "3ccc02ed3ea82e2b304a1d2dfa4a6f1dbb93f4a198da821b81debe237d7329e7"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/guide.md",
+      "size_bytes": 11326,
+      "sha256": "ee60042b720d927f31b71f8de8e50c969e6027b77b36bfa62f3befcffa99a308"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-path-thermodynamics.md",
+      "size_bytes": 9267,
+      "sha256": "ac3473bf7724b3633d73d5570f26fb8c8b20d8d176ab8529e0c6a6518e976d31"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-path-preparation.json",
+      "size_bytes": 80768,
+      "sha256": "e3937b549d8d7163ae242836f443ef49d274dc5dd4139a703bfbe257070840fb"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-path-cycle.json",
+      "size_bytes": 296057,
+      "sha256": "a079a99bedb2d046f02ec1c548addc7ed3d68c0108e48ef1002adc4c15a51fd4"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-orientation-receiver.md",
+      "size_bytes": 5906,
+      "sha256": "70756bb6e1869b3ac1f59638a518d5e6265f036ad8d017fe414145f31184a8be"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-orientation-receiver.json",
+      "size_bytes": 73855,
+      "sha256": "76c095b84dbfcc4e5332b8004e8a6255a1322c275c6d7dbdfb6e87ebbeef12db"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-projected-memory.md",
+      "size_bytes": 8610,
+      "sha256": "6c6bc6043dcb6dbe21409da4f3c095356bfc6ec489e1ed102380a27b12864130"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-projected-memory.json",
+      "size_bytes": 368398,
+      "sha256": "2449418ce9dc4449c042ec3ceb8eb65eacc1fcfa513e146fb2eb19a5fb855dbb"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-projected-memory-diagnostics.json",
+      "size_bytes": 54553,
+      "sha256": "ad6f0cf706df25aa758d55e9bb82fa871b658a20f83c781c2196757475543974"
+    },
+    {
+      "path": "programmes/foundations/measurement-and-response/records/thermal-rc-dissipation.md",
+      "size_bytes": 6826,
+      "sha256": "4f4804d699871655250f0dcbdaccbdb5fce0c125ec8742ba13c7f0bd2a2efe34"
+    },
+    {
+      "path": "programmes/foundations/measurement-and-response/records/thermal-rc-paths.json",
+      "size_bytes": 82451,
+      "sha256": "1fc38f08dde51cd6b9c4de39f83e2987643ddadfe77ed34f992a4c48d9e70d5c"
+    },
+    {
+      "path": "programmes/foundations/measurement-and-response/records/thermal-rc-correlation.json",
+      "size_bytes": 41780,
+      "sha256": "d4215523bd868ce42fc166cac21118be435bd1d7e74796291f51eead58fa86d1"
+    },
+    {
+      "path": "programmes/foundations/measurement-and-response/records/marked-event-response.md",
+      "size_bytes": 5628,
+      "sha256": "61a9cf4fbda82db13e2f5110138a2c638f8399a88e175c966695bd4b98a99245"
+    },
+    {
+      "path": "programmes/foundations/measurement-and-response/records/marked-event-response.json",
+      "size_bytes": 639939,
+      "sha256": "f99acb978844045d7574ba0c1b63331d5bf9219e70f19a8e2b864a8a09a47c2d"
+    },
+    {
+      "path": "programmes/foundations/measurement-and-response/records/marked-event-response-diagnostics.json",
+      "size_bytes": 84411,
+      "sha256": "52ffe4416d16634c4c05f6cfe05afc81a21e32811b9acb1c6129df88d999bd07"
+    },
+    {
+      "path": "programmes/foundations/measurement-and-response/records/thermal-rc-response.md",
+      "size_bytes": 10931,
+      "sha256": "d03bd20e9a5a8c895caa61f3ba0b3dbffeab9192e6d612669b2a6c7a0b15adc6"
+    },
+    {
+      "path": "programmes/foundations/measurement-and-response/records/thermal-rc-response.json",
+      "size_bytes": 83482,
+      "sha256": "8e5e3c71a3caede863d26d89018c8af0eabcbc37a6179803d282b2116d8798ea"
+    },
+    {
+      "path": "programmes/foundations/measurement-and-response/records/thermal-rc-response-audit.json",
+      "size_bytes": 1224,
+      "sha256": "43ea55f5463646e5bf71e64395258b2ee0764688f90a6a40e832e85b4b59fd4d"
+    },
+    {
+      "path": "programmes/foundations/measurement-and-response/records/thermal-rc-response-roots.csv",
+      "size_bytes": 156292,
+      "sha256": "badc550d75b3680a5a5837527cb18a45f30d82726dba9dc30f74de7fd9ddc0bc"
+    },
+    {
+      "path": "programmes/foundations/measurement-and-response/workflows/thermal-rc/response-guide.md",
+      "size_bytes": 8761,
+      "sha256": "bcc4310dd9b2bbff1f60ab0c1fc184301d9b60d8135159743dc9fcf7c11f9a7b"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r23.json",
+      "size_bytes": 56376,
+      "sha256": "a706c66215de527a8bc5336f7d31a058d38fce7c000d440de0b238c41ac7871a"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r23.zip",
+      "size_bytes": 1304595,
+      "sha256": "725bfe70cd753f1eb40f6bc7c024a1ceed9effe4b3a9732d724a5c8ce2ffb853"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r24.json",
+      "size_bytes": 149258,
+      "sha256": "d9dc7fcf0b49925b0a84bda397d935a71e2f1e9bb19d8b2fe08ecac702b33ea3"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r24.zip",
+      "size_bytes": 15549437,
+      "sha256": "ad87ca25cd1f7ccb44458c205de58d6acf58efc0efd5050129c92562c473d585"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r25.json",
+      "size_bytes": 1956,
+      "sha256": "572bcd7a3454fc2af732e25ae5b93435a45f873f8f48957215e8d476f9ec3969"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r25.zip",
+      "size_bytes": 1097980,
+      "sha256": "ae77cc93aff132296362d39e918941623311a05790756bd93794a620e34422fc"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r26.json",
+      "size_bytes": 1737,
+      "sha256": "7641fc6fe16734bbd159e24cb689ccb3f6e5be6f39e37ac5d54a9ec36c300ada"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r26.zip",
+      "size_bytes": 1440087,
+      "sha256": "0b27f93bf68b85497a8f030f2782a031a2eb7d17bc7a1fac65cb046b9b244f28"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r27.json",
+      "size_bytes": 8282,
+      "sha256": "c869b4b96a39cbcf6331d664e3e3d5ebee6d48502f775b18e6f3befd7dd598a6"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r27.zip",
+      "size_bytes": 1814716,
+      "sha256": "e0933965e3bbdb9ecc61a502857067a9bc0f0a590d9f8b9d1d47f1c5d11db858"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/release-results.md",
+      "size_bytes": 2627,
+      "sha256": "ece3abd52b9b17f1e8237ed28dd9cb5802958806d38a22ad734f07dfc220d839",
+      "review_role": "documentary source"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/workflows/classical-series/history.md",
+      "size_bytes": 16557,
+      "sha256": "022a2d52639c5aaedb930d7206c29fb69b68423bf2ee27bb9e1d2676b87f616c",
+      "review_role": "documentary source"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-e1-occurrence.md",
+      "size_bytes": 5667,
+      "sha256": "858cfeb51b35f8351b59a084b4ea5388c7db9a4fdb5034e5248c4038e0d57e7b",
+      "review_role": "documentary source"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-e2-e3-decision.md",
+      "size_bytes": 11818,
+      "sha256": "df45e9c21964d92e6e0b78b287696318dd69dfbbed2ce61f672a3af3ae56f333",
+      "review_role": "documentary source"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-programme.md",
+      "size_bytes": 16895,
+      "sha256": "2506d7a0fa98cdc10213cd0df168edffe9560a8a59506c4a77653b37d042456c",
+      "review_role": "documentary source"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-sci01-retained-refresh-v1.md",
+      "size_bytes": 10473,
+      "sha256": "8285db1473cbc3297bf42ea3bcea39c6f3ef85c565a917de69dd174f4bde995b",
+      "review_role": "documentary source"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-sci01-matched-accounting-v1.md",
+      "size_bytes": 6501,
+      "sha256": "91f0e2aefadcd5e5aa974525842efadf8ca5f4456682d98c88440fa3c85c165a",
+      "review_role": "documentary source"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/workflows/matrix-preparation-shortcut/protocol-b-v1.md",
+      "size_bytes": 17123,
+      "sha256": "526d5cbeb7ac10ab2c973c9ac9dc926834ff4dde2182cfd63ddac32c1bb3589f",
+      "review_role": "documentary source"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-sci02b-development-result.md",
+      "size_bytes": 10609,
+      "sha256": "02f1c94e7564990172bfc16395e76fb6570d10f06d28aa3307a318894ae6ab33",
+      "review_role": "documentary source"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-sci02c-result.md",
+      "size_bytes": 12856,
+      "sha256": "cca0ec4523bff1bf5243a2cd47b42243275942e8c5e269bba9d6a9b9aa30db88",
+      "review_role": "documentary source"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-sci02d-result.md",
+      "size_bytes": 15510,
+      "sha256": "bee2cf44052384917d2900d33a0de93762cd461665f7553cc98123f751fc0303",
+      "review_role": "documentary source"
+    },
+    {
+      "path": "paper/manuscript.md",
+      "size_bytes": 70802,
+      "sha256": "dcce819ca073c680a89434eec8101422f1dcbee886e768e28a91056ee617bc3d",
+      "review_role": "documentary source"
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/empirical-lawhood.constructed-preparation-applicability.md",
+      "size_bytes": 8080,
+      "sha256": "ed2c272b84e2958cb60dcb8408a49a3d7d2d1b65cd77ddb1377ae605a9cbcc38",
+      "review_role": "documentary source"
+    }
+  ],
+  "r01_r22_totals": {
+    "calibration_roots": 680,
+    "evaluation_roots": 484,
+    "calibration_rows": 13464,
+    "evaluation_rows": 9612,
+    "authenticated_tasks": 120,
+    "satisfied_suppliers": 180,
+    "supported_evaluation_rows": 8738,
+    "unsupported_evaluation_rows": 874,
+    "measured_original_cpu_seconds": "1377.9512739009999788866"
+  },
+  "r01_r22_scope": "EXPOSED_DEVELOPMENT",
+  "r01_r22_families": [
+    {
+      "family": "R01",
+      "entry": "COMPLETED",
+      "question": "When does mean-voltage compression lose control-relevant contrast, and when do independent branch laws already suffice?",
+      "source_kind": "analytical-simulator",
+      "calibration_roots": 16,
+      "evaluation_roots": 32,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 576,
+          "status": "supported"
+        }
+      ],
+      "selected_description": "independent-branches",
+      "arms_meeting_authored_criteria": [
+        "independent-branches",
+        "interface",
+        "joint",
+        "memory"
+      ],
+      "assigned_evaluation_action_menus": 96,
+      "complete_evaluation_action_menus": 96,
+      "run_id": "recursive.c0922efbe2468991f5caf4ea",
+      "producing_commit": "21da716d9a17cfec2230194541854ccd16011441",
+      "producing_tree": "f94381066c43689c814fabcc27cd6b0482dacfda",
+      "product_sha256": {
+        "assessment": "f544ed49ced6b1df2c4104342653d37b205d452802b3b83fff4a3b09459e5f36",
+        "calibration": "210ac273e0c32556b82ce16c71bfd541093fbdde3c54d1b5ba9d88611aa4ab53",
+        "forecast": "34a6cc9b6e818eb97d89dfe76f85a606dd821e7e31ba4ba519b9bf576e80c051",
+        "model": "b26695ba6b48d6866ed4576cb72e3b2260dd69a498845a68871bf6cf7227c00f",
+        "outcomes": "fb32e66afcda301486c6b3737a8135e66f153f39a5475d0df12421961b552f38",
+        "predictors": "0a0415cbbbd9f68c5d433ccc16298d38be5e3634fd3eddf91636b8a0c7997ba8"
+      }
+    },
+    {
+      "family": "R02",
+      "entry": "COMPLETED",
+      "question": "For coupled RC preparations, which finite information descriptions meet receiver accuracy and control utility at each horizon?",
+      "source_kind": "linear-physical-simulator",
+      "calibration_roots": 16,
+      "evaluation_roots": 32,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 576,
+          "status": "supported"
+        }
+      ],
+      "selected_description": "interface",
+      "arms_meeting_authored_criteria": [
+        "joint",
+        "memory"
+      ],
+      "assigned_evaluation_action_menus": 96,
+      "complete_evaluation_action_menus": 96,
+      "run_id": "recursive.466296a6c130618e49a893c7",
+      "producing_commit": "21da716d9a17cfec2230194541854ccd16011441",
+      "producing_tree": "f94381066c43689c814fabcc27cd6b0482dacfda",
+      "product_sha256": {
+        "assessment": "1c5c48845fa9d0e1a5acda084404abe047aefd67267a5962cb86af2c2f6b1bb2",
+        "calibration": "1779d81f260af2fa4abd1dd1a446bb1a05fae15871a243f7b849788b8302a50d",
+        "forecast": "ae6be0a24fd6f3a6e8709a8690e9f275b61a5787f3e5d19e4bdf855d90de780d",
+        "model": "bd0eda0ebc4a61c35a4c06b449a0046efb66e4e72f4ee9df04e1af2e396f05ff",
+        "outcomes": "5de9c7c7f4803a5be739d73601d809db295a84bef5be2f815bf7653265896422",
+        "predictors": "4835a3d00f8d5f61deb77f5b6ee75721baa02a283f0a2ddb9d9ba6ca91b398b3"
+      }
+    },
+    {
+      "family": "R03",
+      "entry": "COMPLETED",
+      "question": "Which preparation and action scope admits a useful geometry description, and where does removing cross-sector information move its prediction error?",
+      "source_kind": "fresh-six-matrix-q2-baoab-native-simulation",
+      "calibration_roots": 48,
+      "evaluation_roots": 32,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 1344,
+          "status": "supported"
+        }
+      ],
+      "selected_description": "joint",
+      "arms_meeting_authored_criteria": [
+        "joint",
+        "local-interface"
+      ],
+      "assigned_evaluation_action_menus": 64,
+      "complete_evaluation_action_menus": 64,
+      "run_id": "recursive.667c3eeedf71277a28551198",
+      "producing_commit": "a183f964b27b321770071da73f75e543e2c9078e",
+      "producing_tree": "e039873e7653aaedadec36f77a3ae00432887cfe",
+      "product_sha256": {
+        "assessment": "6cbc20170aaf2706af9a6a34a50b5af2a895363c2e78286e95e0adb97d741ffe",
+        "calibration": "61a475e8acd9041b8a3b943fb5f3a4f29e90d45a8db42555a65c0b8bbd3c5e11",
+        "forecast": "2d047756904daa73f07717c356866b22a8bf782d523e84dac045634a29f8a1aa",
+        "model": "d4aa405405ad0a731f4d8b6571233d5ecfe70c871f64a4eb3f9a72ba048e3be2",
+        "outcomes": "dab33c70ed6bb66651400fbb8e4324696d36c32a29b7dd56d881b4320b11e0f3",
+        "predictors": "6a4455535e0394eefa4bcbb432e6e1435fedb0bec21c78f3b97ce5b98fc3e316"
+      }
+    },
+    {
+      "family": "R04",
+      "entry": "COMPLETED",
+      "question": "Given a checkpoint selected only from its past, is a local, interface-augmented, remembered or joint description sufficient for conditional commitment?",
+      "source_kind": "fresh-six-matrix-q2-baoab-native-simulation",
+      "calibration_roots": 48,
+      "evaluation_roots": 32,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 216,
+          "status": "supported"
+        },
+        {
+          "reason": "CONDITIONAL_NONENTRY_NO_PAST_ADMITTED_EVENT",
+          "rows": 168,
+          "status": "unsupported"
+        }
+      ],
+      "selected_description": "local",
+      "arms_meeting_authored_criteria": [],
+      "assigned_evaluation_action_menus": 64,
+      "complete_evaluation_action_menus": 36,
+      "run_id": "recursive.c7beb1310ea5bf201d1776f0",
+      "producing_commit": "a183f964b27b321770071da73f75e543e2c9078e",
+      "producing_tree": "e039873e7653aaedadec36f77a3ae00432887cfe",
+      "product_sha256": {
+        "assessment": "95ee82d67320e42e31c928aa9b66979e37b0d3d5f05942e3ced0732deea084fd",
+        "calibration": "fb6c393a2fef626bfbd36edad99fb88403fbf295022b7c5b25bcd45171144c12",
+        "forecast": "4431ace00a006d4794ae817b209b87085b5c745063ceaa6656c3fdc50014b4a2",
+        "model": "05cac57d02add6cf5fe274f6dcfd6fa16b3a699f0933e1afc55383fc6d5a3c08",
+        "outcomes": "adcbcc3718b39d8799f14a0aad5513c43fdc40914bc26525a9453ea4b2a649bc",
+        "predictors": "9707ebf19f2c3810ff4e7877957c1836577db6e248a46a060165bbcf8bdde162"
+      }
+    },
+    {
+      "family": "R05",
+      "entry": "COMPLETED",
+      "question": "Does approximate algebra persist prospectively, and which joint, interface or memory information is needed when a scalar geometry summary is inadequate?",
+      "source_kind": "fresh-six-matrix-q2-baoab-native-simulation",
+      "calibration_roots": 48,
+      "evaluation_roots": 32,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 360,
+          "status": "supported"
+        },
+        {
+          "reason": "CONDITIONAL_NONENTRY_ORIGIN_ALGEBRA_NOT_ADMITTED",
+          "rows": 600,
+          "status": "unsupported"
+        }
+      ],
+      "selected_description": "local",
+      "arms_meeting_authored_criteria": [],
+      "assigned_evaluation_action_menus": 64,
+      "complete_evaluation_action_menus": 24,
+      "run_id": "recursive.91c7e70b8c18c597764bcd93",
+      "producing_commit": "a183f964b27b321770071da73f75e543e2c9078e",
+      "producing_tree": "e039873e7653aaedadec36f77a3ae00432887cfe",
+      "product_sha256": {
+        "assessment": "4108e41d0ff3ad810c7019686162e7f30c95cf93b94f2cfd3a8c9b01746f67a6",
+        "calibration": "a5312c26738378b5ff2d5fbaadd3d7980d693188d8796477d3e6fcb624f60130",
+        "forecast": "941f233fa82426fc5293d6374db4b6cf2608ef94f622f288f30a832c7711b22f",
+        "model": "3d60855ee3529d6bae22d6d3c881a48cdd84db37d99970821fe8faa2799a845a",
+        "outcomes": "af96f68c5df4db6e2cdef8b4437297a1a86838afd05b592c6d4b4d3f74feb161",
+        "predictors": "6c9e1df2ed2a49d542439d0d3c5b638d3804b1da77f70b410188917805a0fcbd"
+      }
+    },
+    {
+      "family": "R06",
+      "entry": "COMPLETED",
+      "question": "When full passive response is decomposed into scalar directions, how much omitted operator coupling must be restored as interface information or memory?",
+      "source_kind": "fresh-six-matrix-q2-baoab-native-simulation",
+      "calibration_roots": 48,
+      "evaluation_roots": 32,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 1920,
+          "status": "supported"
+        }
+      ],
+      "selected_description": "scalar",
+      "arms_meeting_authored_criteria": [
+        "joint-operator",
+        "operator-memory",
+        "scalar"
+      ],
+      "assigned_evaluation_action_menus": 64,
+      "complete_evaluation_action_menus": 64,
+      "run_id": "recursive.fa3dbeaad11ded4ff41625cf",
+      "producing_commit": "603b6e833e648e3febd2ed5fa08a6428ab29fbe8",
+      "producing_tree": "40732eabad6a5f13f0ac7a82b591baeed0edd84e",
+      "product_sha256": {
+        "assessment": "191d763720d9063d5ac364549c250731cedba40460cc4cbe31163a442495e438",
+        "calibration": "ca621d2dd075db33a1110e94c022e63286db418c98f61b7346fd406dfd3fdeb3",
+        "forecast": "256adc4eefa61c35522eab55c63c5125b4a70fad5c1e73aba86017ca4daa7b08",
+        "model": "a00599edd92bc13da4287d4d66eebfccd7f4c3bfc287c41b1ba50843e3b1d7d4",
+        "outcomes": "22884983c43b6ea06421c6b273c20d3fd1b804d9208e4971154f933363ca030e",
+        "predictors": "59264fbe494e43e62457f59fb44fb5fd45c5e3b48bf6d09ffd0ef30fff77dee9"
+      }
+    },
+    {
+      "family": "R07",
+      "entry": "COMPLETED",
+      "question": "When does a full coupled origin Hessian predict signed finite response economically better than a local scalar curvature, and can interface information repair the reduction?",
+      "source_kind": "fresh-six-matrix-q2-baoab-native-simulation",
+      "calibration_roots": 48,
+      "evaluation_roots": 32,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 384,
+          "status": "supported"
+        }
+      ],
+      "selected_description": "local-mechanism",
+      "arms_meeting_authored_criteria": [
+        "interface-mechanism",
+        "joint-mechanism",
+        "local-mechanism",
+        "memory-mechanism"
+      ],
+      "assigned_evaluation_action_menus": 64,
+      "complete_evaluation_action_menus": 64,
+      "run_id": "recursive.e499854896f5453a021fdf8e",
+      "producing_commit": "a183f964b27b321770071da73f75e543e2c9078e",
+      "producing_tree": "e039873e7653aaedadec36f77a3ae00432887cfe",
+      "product_sha256": {
+        "assessment": "ddf6d12b931306ebc29715c1a0643577a3a604c3e3d78e9bba0ecd5139e12d1e",
+        "calibration": "f050b4763f862cc960e52df5f34518d3e7836472d0b44736430642d139dc9c01",
+        "forecast": "1ea86aee94cd3c84361d235ddee40c7146a758ddd5d78e6fa89a2f9e0a429442",
+        "model": "e050e3b9507a66d5ef35c51df01faf7800150b29d6cfcf63f76f70362b5f99ed",
+        "outcomes": "dd7717946d05e6200c898613f205b9a1b3e82fe824787ce73492d7d514c12c8a",
+        "predictors": "e59eebed69a10fbcf4ed0271a74e45f32b6ee0c67340fff04d1de9a7dcfa4403"
+      }
+    },
+    {
+      "family": "R08",
+      "entry": "COMPLETED",
+      "question": "Can a radial preparation-increment law remain useful after other-sector dynamics are removed, or is their influence paid as interface data, memory or error?",
+      "source_kind": "fresh-six-matrix-q2-baoab-native-simulation",
+      "calibration_roots": 48,
+      "evaluation_roots": 32,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 192,
+          "status": "supported"
+        }
+      ],
+      "selected_description": "local-mechanism",
+      "arms_meeting_authored_criteria": [
+        "interface-mechanism",
+        "joint-mechanism",
+        "local-mechanism",
+        "memory-mechanism"
+      ],
+      "assigned_evaluation_action_menus": 64,
+      "complete_evaluation_action_menus": 64,
+      "run_id": "recursive.31826f8d8754fce5797375a0",
+      "producing_commit": "a183f964b27b321770071da73f75e543e2c9078e",
+      "producing_tree": "e039873e7653aaedadec36f77a3ae00432887cfe",
+      "product_sha256": {
+        "assessment": "ded8627ce99b3aa3f62679fd7b2fbedf98ab396a4bf9af78e83cd8655fab68ca",
+        "calibration": "c811bbb3d49223584e42cab631004883eb3e971b84d1678921395a804f2d4917",
+        "forecast": "e7e3cb34b3014fed8d71c40bdba2337ef57ec77b6a47a224c9b0e2e6fa3190a4",
+        "model": "568c553e229d538691e0fee1b77c65f3190bb9a82a8d7a0011f1f7086516f3ae",
+        "outcomes": "59f6a052ed53bcf28631c109f5bcfa2840097d50574cf20edfa55fbede4fd26f",
+        "predictors": "bbbcb526ff7436513528b7e461cfbe72a34c806349a030d599c5c76c4ba333bb"
+      }
+    },
+    {
+      "family": "R09",
+      "entry": "COMPLETED",
+      "question": "Can an increment description meet absolute-state decisions without carrying its baseline and declared preparation support?",
+      "source_kind": "fresh-six-matrix-q2-baoab-native-simulation",
+      "calibration_roots": 48,
+      "evaluation_roots": 32,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 192,
+          "status": "supported"
+        }
+      ],
+      "selected_description": "interface-mechanism",
+      "arms_meeting_authored_criteria": [
+        "interface-mechanism",
+        "joint-mechanism",
+        "memory-mechanism"
+      ],
+      "assigned_evaluation_action_menus": 64,
+      "complete_evaluation_action_menus": 64,
+      "run_id": "recursive.017798a73be0525fae58bf08",
+      "producing_commit": "a183f964b27b321770071da73f75e543e2c9078e",
+      "producing_tree": "e039873e7653aaedadec36f77a3ae00432887cfe",
+      "product_sha256": {
+        "assessment": "4b2874d2d2101760f24d43caa49300743e38d87558a39a17c729831b7c2bffeb",
+        "calibration": "48975433de1993dd79ec08ac56bec5817992fb0e18dbea057cc0b845079b4b34",
+        "forecast": "14c0d3abb756f68e994dc485baa114ad2929df61943bafdc9b438e654173239d",
+        "model": "1cfd14440ec3efabcc222511ccff289e506196d3b81f4f55a65c62cb9c568a12",
+        "outcomes": "cc58a688064dbe7910a15626a9fac5177eebb063cac915c3d1c8b65d80ca5a3f",
+        "predictors": "e600938126a03a144959feb12ec591c55227c27835e3b176351a902a528afa17"
+      }
+    },
+    {
+      "family": "R10",
+      "entry": "COMPLETED",
+      "question": "Can a causally forecast handoff supply the joint description needed by an unchanged lower response mechanism, and what does its decomposition cost?",
+      "source_kind": "fresh-six-matrix-q2-baoab-native-simulation",
+      "calibration_roots": 48,
+      "evaluation_roots": 32,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 192,
+          "status": "supported"
+        }
+      ],
+      "selected_description": "local-mechanism",
+      "arms_meeting_authored_criteria": [
+        "interface-mechanism",
+        "joint-mechanism",
+        "local-mechanism",
+        "memory-mechanism"
+      ],
+      "assigned_evaluation_action_menus": 64,
+      "complete_evaluation_action_menus": 64,
+      "run_id": "recursive.ecb713eb494a4167e6ba4ac5",
+      "producing_commit": "a183f964b27b321770071da73f75e543e2c9078e",
+      "producing_tree": "e039873e7653aaedadec36f77a3ae00432887cfe",
+      "product_sha256": {
+        "assessment": "98266fa93b830b2c7238768987a08094fcc029381e2d434e645d9aa4fadc04e0",
+        "calibration": "43e3a0e96641e00b7535461138fe241944b0d9f18bbd7577c6734337d43b1147",
+        "forecast": "a131391c34e856526c0b47ebe475f437b7b386906b4872fc9d99bc6f72e57a04",
+        "model": "e9309f1360a0e582cf3d7823eba72f1bb57e82c82087403d1f2d562e27a1b4c6",
+        "outcomes": "87f146f510074244070d55545b6e11763a5285566e5f4c05f197cc2838841441",
+        "predictors": "ca8b56bff881650782765aeefed3ef08f9a2e29dc434d9844aa0121b736a14ca"
+      }
+    },
+    {
+      "family": "R11",
+      "entry": "COMPLETED",
+      "question": "Can a parent preparation supply conditions for an unchanged lower response mechanism, with interface and memory costs included?",
+      "source_kind": "fresh-six-matrix-q2-baoab-native-simulation",
+      "calibration_roots": 48,
+      "evaluation_roots": 32,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 384,
+          "status": "supported"
+        }
+      ],
+      "selected_description": "local-mechanism",
+      "arms_meeting_authored_criteria": [
+        "interface-mechanism",
+        "joint-mechanism",
+        "local-mechanism",
+        "memory-mechanism"
+      ],
+      "assigned_evaluation_action_menus": 64,
+      "complete_evaluation_action_menus": 64,
+      "run_id": "recursive.d8e6b0d0ea55eb28c9ae6b55",
+      "producing_commit": "a183f964b27b321770071da73f75e543e2c9078e",
+      "producing_tree": "e039873e7653aaedadec36f77a3ae00432887cfe",
+      "product_sha256": {
+        "assessment": "002b07fc5969a2e0675ecd96040d9ac32c0ab9dec19d482136f3d460611f8023",
+        "calibration": "11e26a9f4f092c41f99f9252652e63362c2375948177cf9b3a32e6e11b8ceeb3",
+        "forecast": "0d83cfaeedd411c346a847c9c1db6b19a6ae53cfe04aa77090849969ed464ef4",
+        "model": "2b77651b5178b33831a466239504ab1832aeac971cb4db61026a5d255b098199",
+        "outcomes": "d845e5fdc9f0566f2c53066539d0ab9e352a7e2321550b730112d52d8bc191cf",
+        "predictors": "76f3a414b0c4c51294178a0d1f05aff2ddbbe2216901081383376d92d506cf5e"
+      }
+    },
+    {
+      "family": "R12",
+      "entry": "COMPLETED",
+      "question": "Are apparent description savings stable under physically paired native timestep refinement, including failed preparation and response outcomes?",
+      "source_kind": "fresh-six-matrix-q2-baoab-native-simulation",
+      "calibration_roots": 48,
+      "evaluation_roots": 32,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 384,
+          "status": "supported"
+        }
+      ],
+      "selected_description": "local-mechanism",
+      "arms_meeting_authored_criteria": [
+        "interface-mechanism",
+        "joint-mechanism",
+        "local-mechanism",
+        "memory-mechanism"
+      ],
+      "assigned_evaluation_action_menus": 64,
+      "complete_evaluation_action_menus": 64,
+      "run_id": "recursive.37b05bd8d22ee677856e93c7",
+      "producing_commit": "a183f964b27b321770071da73f75e543e2c9078e",
+      "producing_tree": "e039873e7653aaedadec36f77a3ae00432887cfe",
+      "product_sha256": {
+        "assessment": "2ce83b9be5342c178332854bdf7efb5b7e1b63e46311f7b359d537d9473ecbfd",
+        "calibration": "2e4ce32c8e141ff17a5466dbe7e319f5850adf51f1e6598419a5b92433e208a2",
+        "forecast": "54d7e8e13f1885b1734035ba8021a47e10103edbd5fdac5cbc5aa8bd8a87058a",
+        "model": "9090bf9a982f6f6aa3c3693f3f2f72ae91c1831f5e47b5ee6db49616654c2b0c",
+        "outcomes": "08b4693bf0e65ae3a5f427e7e46b787fef776f4b8744a66aefecd995ce70c147",
+        "predictors": "cd0837f0eee294488e5d76d50940ce361e09ffc34568cbb6dbaa58c9afbf15ea"
+      }
+    },
+    {
+      "family": "R13",
+      "entry": "COMPLETED",
+      "question": "Which preparation, history and current-action coordinates preserve useful firing-rate selection?",
+      "source_kind": "recorded-archive",
+      "calibration_roots": 12,
+      "evaluation_roots": 6,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 14,
+          "status": "supported"
+        },
+        {
+          "reason": "UNLOGGED_ACTION_NO_COUNTERFACTUAL",
+          "rows": 22,
+          "status": "unsupported"
+        }
+      ],
+      "selected_description": "minimal",
+      "arms_meeting_authored_criteria": [],
+      "assigned_evaluation_action_menus": 12,
+      "complete_evaluation_action_menus": 0,
+      "run_id": "recursive.76484564a478ff8470031a22",
+      "producing_commit": "21da716d9a17cfec2230194541854ccd16011441",
+      "producing_tree": "f94381066c43689c814fabcc27cd6b0482dacfda",
+      "product_sha256": {
+        "assessment": "eb0d5e5fd15a661b6186c63f03560142624be57dc42996c071a5468c0bf7fafe",
+        "calibration": "4a3a44fc5a81190d9892643424a34420ac1f75225caa869b309492b538ab6e36",
+        "forecast": "b42f3398ce9bc1c7d5e270e78cdc566e53589140e5218cd3c95be6650afbc44c",
+        "model": "693b73647536d3a357f08a1f512f70c7202c2766364c5e690088799c35c191d5",
+        "outcomes": "eedeea7033c1e06af99f0a77b7a5eed4019079a12a3286402c0b8bcaeba9b8da",
+        "predictors": "99328a09e4dd8bc386e7769c5f3f374b3e9f6db1d6c951b188d6d48e22b020dc"
+      }
+    },
+    {
+      "family": "R14",
+      "entry": "BLOCKED_BEFORE_ACQUISITION",
+      "question": "How much state, history and action-sign information is required for useful mirror displacement predictions?"
+    },
+    {
+      "family": "R15",
+      "entry": "COMPLETED",
+      "question": "Which joint description maintains voltage and capacity error promises across recorded cells?",
+      "source_kind": "recorded-archive",
+      "calibration_roots": 12,
+      "evaluation_roots": 6,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 24,
+          "status": "supported"
+        },
+        {
+          "reason": "UNLOGGED_ACTION_NO_COUNTERFACTUAL",
+          "rows": 48,
+          "status": "unsupported"
+        }
+      ],
+      "selected_description": "interface",
+      "arms_meeting_authored_criteria": [],
+      "assigned_evaluation_action_menus": 12,
+      "complete_evaluation_action_menus": 0,
+      "run_id": "recursive.6e69227b6e0ffd986a8260f3",
+      "producing_commit": "51bd67bc2d0235603eb5c2c685710a4aa02c5110",
+      "producing_tree": "21ee548c0192c5bb63dc9cf6712365341ba44a96",
+      "product_sha256": {
+        "assessment": "359062de5011750c41f077df90d1ec75aa266f8651f89ac7f6973ed15d8cec7d",
+        "calibration": "55e730599c244f683ad29fe26f9d1513589a78defa473d2f0f1d310a7bac2e29",
+        "forecast": "744ae9c996123b211e303bbec976f4347c31e8d2b7cb213222374f6cc82a2f02",
+        "model": "aca0e214b415b0b7483cce717434a7d1efe3226d49a226a167138ba8e9b93404",
+        "outcomes": "fbfaefcf91aa25233b74c644b8d6d0b6b423722e7c64ebeeb3c237762f2e71c0",
+        "predictors": "96d4e235a5d10f265e07b3410c28d10d2a7c73946f606962d1f0a2fd646aea6c"
+      }
+    },
+    {
+      "family": "R16",
+      "entry": "BLOCKED_BEFORE_ACQUISITION",
+      "question": "Which state and interface coordinates preserve the complex divertor response across requested modulation frequencies?"
+    },
+    {
+      "family": "R17",
+      "entry": "COMPLETED",
+      "question": "How much coupled preparation information is needed to forecast and select effective heating actions in Gym-TORAX?",
+      "source_kind": "fresh-native-simulation",
+      "calibration_roots": 12,
+      "evaluation_roots": 6,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 36,
+          "status": "supported"
+        }
+      ],
+      "selected_description": "minimal",
+      "arms_meeting_authored_criteria": [
+        "additive",
+        "interface",
+        "joint",
+        "minimal"
+      ],
+      "assigned_evaluation_action_menus": 12,
+      "complete_evaluation_action_menus": 12,
+      "run_id": "recursive.c534a7284ec2ee992a166d9c",
+      "producing_commit": "21da716d9a17cfec2230194541854ccd16011441",
+      "producing_tree": "f94381066c43689c814fabcc27cd6b0482dacfda",
+      "product_sha256": {
+        "assessment": "3a83c645f7ec079c61c7bd5066033cd5b14be4f53c35fad0ae41f92def213b72",
+        "calibration": "9d2dc118f06604510569d6d3615e7004fbf35b9435cfc9f46421572eb42c7d18",
+        "forecast": "93366743036d599af43704993c541725a8ed668b7a9ad399ebf0b7b6633a0adb",
+        "model": "fac1a8a3d81275fff5c60b8d1dc4056898a36fed41b4884ca06408b238650c5d",
+        "outcomes": "53d1056423342542da90696f8bebc430d79d25ce10ed59e7bdf8c6d16570638c",
+        "predictors": "8aa9b304658a807b9ca644b2d39e013c598e32c401635ac722bd6ee1b79c498e"
+      }
+    },
+    {
+      "family": "R18",
+      "entry": "COMPLETED",
+      "question": "Which preparation/history description supports useful current-action selection without violating voltage or temperature limits?",
+      "source_kind": "fresh-native-simulation",
+      "calibration_roots": 12,
+      "evaluation_roots": 6,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 108,
+          "status": "supported"
+        }
+      ],
+      "selected_description": "additive",
+      "arms_meeting_authored_criteria": [
+        "additive",
+        "interface",
+        "joint"
+      ],
+      "assigned_evaluation_action_menus": 12,
+      "complete_evaluation_action_menus": 12,
+      "run_id": "recursive.aa0bc8eca69c43d645a2bf60",
+      "producing_commit": "21da716d9a17cfec2230194541854ccd16011441",
+      "producing_tree": "f94381066c43689c814fabcc27cd6b0482dacfda",
+      "product_sha256": {
+        "assessment": "902738ce5b1cf1c024ad03579b9831b0c7c6628d5449c87a45087183f064b28d",
+        "calibration": "5e0082d9204563167c90e2d0b0a49c251dbb9395b933cd6c54acb54b3c290661",
+        "forecast": "334f5065ac02a28f1c6617446bb63ff6c728289505bee8c621094fb131e91ab4",
+        "model": "11bbdef99e075642d9f4306025f88bf04ef245b1c70a2325b6d780f94f8fd5c4",
+        "outcomes": "e68a99b8fa64af9adfded0f69c17d07e6e27484bf45f9742440c24642b23bbfd",
+        "predictors": "460a979b4632adc35bdacdb196de6b9f339362e02554071dca56970be3bf4111"
+      }
+    },
+    {
+      "family": "R19",
+      "entry": "COMPLETED",
+      "question": "When does an SPMe continuation preserve the DFN voltage/temperature promise, and where do state/history omissions cause costly error?",
+      "source_kind": "fresh-native-simulation",
+      "calibration_roots": 12,
+      "evaluation_roots": 6,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 72,
+          "status": "supported"
+        }
+      ],
+      "selected_description": "minimal",
+      "arms_meeting_authored_criteria": [
+        "additive",
+        "interface",
+        "joint",
+        "minimal"
+      ],
+      "assigned_evaluation_action_menus": 12,
+      "complete_evaluation_action_menus": 12,
+      "run_id": "recursive.ea886702cd17b20ab5f17136",
+      "producing_commit": "21da716d9a17cfec2230194541854ccd16011441",
+      "producing_tree": "f94381066c43689c814fabcc27cd6b0482dacfda",
+      "product_sha256": {
+        "assessment": "4d8042aa5fb6a689a1fb9c0535751cea2aaa8f37f69035f6c0fbfa85b2e162f4",
+        "calibration": "e1083339a8707f832f97c3626935f1d63a541d1c1dcf07309e90c210137e8d81",
+        "forecast": "deead6e467aea8148dbadb475de5e94153fbd35901c3cdc3fb4bb4cfcb81295d",
+        "model": "bce7457f4981963e729d172df4dd5723a9fa563fcfe75754c1ee7baa8fe0e303",
+        "outcomes": "07d5a59176411f1000271c88929f153e2d542690a4af4ad41a84df64b3afbfe7",
+        "predictors": "72b5eef472e6b02a6013207b03647ace2e92df4388f590a18cbd71ea3b376385"
+      }
+    },
+    {
+      "family": "R20",
+      "entry": "COMPLETED",
+      "question": "Which observed description supports prospective response prediction and economically useful bounded action selection?",
+      "source_kind": "pinned-native-reactor-action-panel",
+      "calibration_roots": 48,
+      "evaluation_roots": 32,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 864,
+          "status": "supported"
+        }
+      ],
+      "selected_description": "partitioned",
+      "arms_meeting_authored_criteria": [
+        "interface",
+        "joint",
+        "memory",
+        "partitioned"
+      ],
+      "assigned_evaluation_action_menus": 96,
+      "complete_evaluation_action_menus": 96,
+      "run_id": "recursive.3c8e30c5e15c024f4a77758e",
+      "producing_commit": "a183f964b27b321770071da73f75e543e2c9078e",
+      "producing_tree": "e039873e7653aaedadec36f77a3ae00432887cfe",
+      "product_sha256": {
+        "assessment": "dce6305b6fb80641a8f7a390a01e874fb5e7cc0a08e5335decaedf06354260d2",
+        "calibration": "96ff72fb915e17b72e94e571f34c9f875994d7ca9002548b14b14e97713457e0",
+        "forecast": "fcf36fefe02a3f9b16a05cd4fb9a7ac0bb2f0e567a84bcd3c106e26facb9691e",
+        "model": "c26a10aa5d7b1910f603b8ac74ffdfa13512f113b16764f74c48a194fb09b2b2",
+        "outcomes": "133154b46f5c6b388025f10d75ea43b94f992cd6a8165397820c684f34f8a0a9",
+        "predictors": "e206ef441e8b60f50fea6b417c6f05a4316d835e114a57d657664d9e28a436d5"
+      }
+    },
+    {
+      "family": "R21",
+      "entry": "COMPLETED",
+      "question": "On identical fresh reactor roots, do interface or memory descriptions preserve policy utility under switching preparation history?",
+      "source_kind": "pinned-native-reactor-action-panel",
+      "calibration_roots": 48,
+      "evaluation_roots": 32,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 864,
+          "status": "supported"
+        }
+      ],
+      "selected_description": "memory",
+      "arms_meeting_authored_criteria": [
+        "interface",
+        "joint",
+        "memory",
+        "partitioned"
+      ],
+      "assigned_evaluation_action_menus": 96,
+      "complete_evaluation_action_menus": 96,
+      "run_id": "recursive.f63a4517ca2fe1c9be754782",
+      "producing_commit": "a183f964b27b321770071da73f75e543e2c9078e",
+      "producing_tree": "e039873e7653aaedadec36f77a3ae00432887cfe",
+      "product_sha256": {
+        "assessment": "bb270ac841f225aca8913e07e1dc9095324f42ec82b9342c4e47670783792014",
+        "calibration": "89bc12559f87146603bb772fca296409196045d2c348a899c9700f1097fd66e5",
+        "forecast": "9adcc522e7ca43c9f03f037a046b571b1f1092e58356949ebd5248da646e2dc3",
+        "model": "cee2bd8a8c306b99982b27259816d4d4f6003e8c3c360bd7f4c7897e45af764a",
+        "outcomes": "1cbf91c5600b9a1b4c99c326b2d549af3285fcddef60a639ff14ec99bf53baa6",
+        "predictors": "8202c1e13e35d67bfddcce2d3447c31bede74a34900a7bdb1e8914febb307704"
+      }
+    },
+    {
+      "family": "R22",
+      "entry": "COMPLETED",
+      "question": "Which recorded-state information and declared transport assumptions preserve separate physical and simulated heating-response predictions?",
+      "source_kind": "archive-and-native",
+      "calibration_roots": 12,
+      "evaluation_roots": 6,
+      "evaluation_census": [
+        {
+          "reason": "",
+          "rows": 36,
+          "status": "supported"
+        },
+        {
+          "reason": "MEASURED_NBI_MATCHES_NO_FULL_PREFIX_FOR_OPTION",
+          "rows": 36,
+          "status": "unsupported"
+        }
+      ],
+      "selected_description": "minimal",
+      "arms_meeting_authored_criteria": [],
+      "assigned_evaluation_action_menus": 12,
+      "complete_evaluation_action_menus": 0,
+      "run_id": "recursive.efe4d83057606769d9d5423e",
+      "producing_commit": "d9093e5b58e37160713cce62319c38cdb4b35149",
+      "producing_tree": "cae52760e1d66869f495dfc8cc152c2c6907e390",
+      "product_sha256": {
+        "assessment": "3bb85561a9d1978d198efccdd41f04fcd28283f926de587fb955a32808382673",
+        "calibration": "0c8886bfc77aa3222ca7d6b1fe5bb03163a2ec02e0e7f02b573e64d54af27955",
+        "forecast": "cf3d986ef593aa61d879b4dd36c1a48d48d634cbd9d66f26610fb12b8566d9ca",
+        "model": "cf9c644d21a0fead140cbde20d0ce17055a7b1ff9a46afec80d7e40f656d9c40",
+        "outcomes": "d65fd97f4253821ceed7fbbfd39fb1c98ad9e416159e4eb94af4bda9e8091d05",
+        "predictors": "9f5285d7dd8510eada8514963019e72a39b2a40e5fbdfb846247ec5540a96c1e"
+      }
+    }
+  ],
+  "r23_r27_original_report_members": [
+    {
+      "study": "R23",
+      "archive": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r23.zip",
+      "member": "Q/report",
+      "original_source": {
+        "path": "r23/artifacts/Q-repaired-results/report.canonical.json",
+        "sha256": "efff34f0a8954f035c2246be887fa94c740748f4030aada070bc0c77041d54e5",
+        "size": 5987,
+        "source": "series"
+      },
+      "digest_and_size_match": true,
+      "schema": "empirical-lawhood/constructed-preparation-applicability/report",
+      "read_fields": [
+        "allocation_sha256",
+        "complete",
+        "constructor_crossings",
+        "constructor_qualified",
+        "covered_counts",
+        "covered_effect",
+        "covered_interval",
+        "design_sha256",
+        "disposition",
+        "effect",
+        "effective_seed_ids",
+        "false_admissions",
+        "full_valid_counts",
+        "joint_counts",
+        "losses",
+        "lower_sha256",
+        "measurement_sha256s",
+        "numerical_maxima",
+        "p",
+        "phase",
+        "root_ids",
+        "source_sha256",
+        "support_counts",
+        "wins"
+      ],
+      "selected_fields": {
+        "phase": "Q",
+        "disposition": "QUALIFIED",
+        "root_ids": [
+          "matrix.r23.rc2.repeat.q.r000",
+          "matrix.r23.rc2.repeat.q.r001",
+          "matrix.r23.rc2.repeat.q.r002",
+          "matrix.r23.rc2.repeat.q.r003",
+          "matrix.r23.rc2.repeat.q.r004",
+          "matrix.r23.rc2.repeat.q.r005",
+          "matrix.r23.rc2.repeat.q.r006",
+          "matrix.r23.rc2.repeat.q.r007"
+        ],
+        "covered_counts": [
+          0,
+          1993,
+          0
+        ],
+        "full_valid_counts": [
+          0,
+          8,
+          0
+        ],
+        "false_admissions": [
+          0,
+          0,
+          0
+        ],
+        "constructor_qualified": true
+      }
+    },
+    {
+      "study": "R23",
+      "archive": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r23.zip",
+      "member": "E/report",
+      "original_source": {
+        "path": "r23/artifacts/E-results/report.canonical.json",
+        "sha256": "a2689ba7bb7959505b73af487264c393976cbd65f4bf6b8ca8ec459543d65cf4",
+        "size": 17196,
+        "source": "series"
+      },
+      "digest_and_size_match": true,
+      "schema": "empirical-lawhood/constructed-preparation-applicability/report",
+      "read_fields": [
+        "allocation_sha256",
+        "complete",
+        "constructor_crossings",
+        "constructor_qualified",
+        "covered_counts",
+        "covered_effect",
+        "covered_interval",
+        "design_sha256",
+        "disposition",
+        "effect",
+        "effective_seed_ids",
+        "false_admissions",
+        "full_valid_counts",
+        "joint_counts",
+        "losses",
+        "lower_sha256",
+        "measurement_sha256s",
+        "numerical_maxima",
+        "p",
+        "phase",
+        "root_ids",
+        "source_sha256",
+        "support_counts",
+        "wins"
+      ],
+      "selected_fields": {
+        "phase": "E",
+        "disposition": "SUPPORTED",
+        "root_ids": [
+          "matrix.r23.rc2.e.r000",
+          "matrix.r23.rc2.e.r001",
+          "matrix.r23.rc2.e.r002",
+          "matrix.r23.rc2.e.r003",
+          "matrix.r23.rc2.e.r004",
+          "matrix.r23.rc2.e.r005",
+          "matrix.r23.rc2.e.r006",
+          "matrix.r23.rc2.e.r007",
+          "matrix.r23.rc2.e.r008",
+          "matrix.r23.rc2.e.r009",
+          "matrix.r23.rc2.e.r010",
+          "matrix.r23.rc2.e.r011",
+          "matrix.r23.rc2.e.r012",
+          "matrix.r23.rc2.e.r013",
+          "matrix.r23.rc2.e.r014",
+          "matrix.r23.rc2.e.r015",
+          "matrix.r23.rc2.e.r016",
+          "matrix.r23.rc2.e.r017",
+          "matrix.r23.rc2.e.r018",
+          "matrix.r23.rc2.e.r019",
+          "matrix.r23.rc2.e.r020",
+          "matrix.r23.rc2.e.r021",
+          "matrix.r23.rc2.e.r022",
+          "matrix.r23.rc2.e.r023",
+          "matrix.r23.rc2.e.r024",
+          "matrix.r23.rc2.e.r025",
+          "matrix.r23.rc2.e.r026",
+          "matrix.r23.rc2.e.r027",
+          "matrix.r23.rc2.e.r028",
+          "matrix.r23.rc2.e.r029",
+          "matrix.r23.rc2.e.r030",
+          "matrix.r23.rc2.e.r031"
+        ],
+        "covered_counts": [
+          0,
+          7966,
+          0
+        ],
+        "full_valid_counts": [
+          0,
+          32,
+          0
+        ],
+        "false_admissions": [
+          0,
+          0,
+          0
+        ],
+        "constructor_qualified": false
+      }
+    },
+    {
+      "study": "R24",
+      "archive": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r24.zip",
+      "member": "qualification",
+      "original_source": {
+        "path": "r24/artifacts/runs/r24.m2.run-34baba7f9c4fd64d55b2007648491099/outputs/finite-response-law.calibration.qualify/report.json",
+        "sha256": "36f9673be23b4a7cf4afc53e0755887ad14841ba440b491202cc8e2c5938ade5",
+        "size": 570567,
+        "source": "series"
+      },
+      "digest_and_size_match": true,
+      "schema": "empirical-lawhood/methods/finite-response-law/finite-response-law-assigned-qualification-report",
+      "read_fields": [
+        "calibration",
+        "config",
+        "families",
+        "publications",
+        "qualifications",
+        "report_id"
+      ]
+    },
+    {
+      "study": "R24",
+      "archive": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r24.zip",
+      "member": "retained/cohort",
+      "original_source": {
+        "path": "r24/artifacts/runs/finite.run-cca4a3b32dce3e9594b7af7201b64044/outputs/finite-response-law.prospective-evaluation.cohort/product.canonical.json",
+        "sha256": "5b8095893c52a189190a1a66a4fed5d893d445dbdf1515ab96091b6b92e122a2",
+        "size": 2742452,
+        "source": "series"
+      },
+      "digest_and_size_match": true,
+      "schema": "empirical-lawhood/methods/finite-response-law/finite-response-law-evaluation-cohort",
+      "read_fields": [
+        "cached_qualified",
+        "config",
+        "generic",
+        "lower_qualified",
+        "operands",
+        "qualification",
+        "statistics_json"
+      ]
+    },
+    {
+      "study": "R24",
+      "archive": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r24.zip",
+      "member": "disjoint/cohort",
+      "original_source": {
+        "path": "r24/artifacts/runs/r24.e3.run-c1fdb43386ca870895ad0f3de37298c9/outputs/finite-response-law.prospective-evaluation.cohort/product.canonical.json",
+        "sha256": "df9182a50e3c2303b0c7905401399278b32adf2dc76a1fee32d4d4e5e6d79ca6",
+        "size": 2684113,
+        "source": "series"
+      },
+      "digest_and_size_match": true,
+      "schema": "empirical-lawhood/methods/finite-response-law/finite-response-law-evaluation-cohort",
+      "read_fields": [
+        "cached_qualified",
+        "config",
+        "generic",
+        "lower_qualified",
+        "operands",
+        "qualification",
+        "statistics_json"
+      ]
+    },
+    {
+      "study": "R25",
+      "archive": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r25.zip",
+      "member": "cohort",
+      "original_source": {
+        "path": "r25/artifacts/development-closed-panel-01/cohort.canonical.json",
+        "sha256": "bdb5b36a29678a3705e55d498de69fc12b2951c109a2c53d1cb35d2abb171674",
+        "size": 446778,
+        "source": "series"
+      },
+      "digest_and_size_match": true,
+      "schema": "empirical-lawhood/waveform-preparation/cohort",
+      "read_fields": [
+        "bootstrap_seed",
+        "disposition",
+        "fitted",
+        "master_seed",
+        "role",
+        "rows",
+        "statistics_json"
+      ],
+      "selected_fields": {
+        "role": "development",
+        "disposition": "HEADROOM_BELOW_THRESHOLD"
+      }
+    },
+    {
+      "study": "R26",
+      "archive": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r26.zip",
+      "member": "closeout",
+      "original_source": {
+        "path": "r26/artifacts/confirmation-closed-panel-01/scientific-result.json",
+        "sha256": "c9269e38a94eb0dc82345b7e4eefb733c84283f66b033e2d7355ebe35ac9c28b",
+        "size": 1008879,
+        "source": "series"
+      },
+      "digest_and_size_match": true,
+      "schema": null,
+      "read_fields": [
+        "analysis_files",
+        "assigned_roots",
+        "checked_original_reductions",
+        "code",
+        "control",
+        "declared_population_scope",
+        "evaluator",
+        "evidence_scope",
+        "framework_evidence_ceiling",
+        "framework_outcome_access",
+        "freshness_claim",
+        "full_census_evaluated",
+        "global_freshness_established",
+        "lock",
+        "new_native_acquisitions",
+        "original_successful_receipts",
+        "outcome_blind_authority_granted",
+        "parent_authentication_scope",
+        "plan",
+        "population_role",
+        "population_summaries",
+        "preserved_original_refusals",
+        "reconstructed_products",
+        "source",
+        "source_report_status",
+        "source_run",
+        "source_terminal_sha256",
+        "source_terminal_status",
+        "specification"
+      ]
+    },
+    {
+      "study": "R27",
+      "archive": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r27.zip",
+      "member": "original-fit-audit",
+      "original_source": {
+        "path": "r27/artifacts/original-tier2-screen-01/analytic-operands.json",
+        "sha256": "0de9cc0732162da2e1488be6a8a33f80f075b812802d106b6ce227ff2a97fa49",
+        "size": 3443576,
+        "source": "series"
+      },
+      "digest_and_size_match": true,
+      "schema": null,
+      "read_fields": [
+        "adequacy_net_roots",
+        "admissions",
+        "conjuncts",
+        "fits",
+        "fixed",
+        "gates_passed",
+        "headroom_roots",
+        "joint_improvement",
+        "joint_successes",
+        "ratios",
+        "selected"
+      ],
+      "selected_fields": {
+        "headroom_roots": 0,
+        "adequacy_net_roots": 0,
+        "joint_improvement": 0.00048828125,
+        "gates_passed": false,
+        "admissions": [
+          12108,
+          12105
+        ]
+      }
+    }
+  ],
+  "synthesis_original_runs": [
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-path-preparation.json",
+      "study": "matrix-path-thermodynamics",
+      "run_id": "recursive.bbc8d17d82eb32792d795411",
+      "evidence_scope": "PREDECLARED_NUMERICAL_DEVELOPMENT_WITH_DISJOINT_EVALUATION",
+      "producer": {
+        "dependency_lock_sha256": "0985fd23a5732acc441b67ddb7b535e9cb1c5dd958b73aefcade35365f97b712",
+        "execution_plan_sha256": "b8e9b1c3cf82c7d8af98725c9d010bc1935423be69b146990ca0802de4b2d6cc",
+        "new_native_contact_count": 0,
+        "observed_producing_checkout_clean": true,
+        "observed_producing_git_head": "7c26e4e501a805266e95f1aeedbe960ea6a5e4ef",
+        "packet_sha256": "29d62cdf94f92a1681ced00d3fb4a3f9c21ca5ef712f87bc431883c240147499",
+        "producing_code_sha256": "7cfd7ca628d008a08517c613a96adc7725737cb39cbcf37b41dd16c5ac705d75",
+        "qualification": "NOT_ESTABLISHED",
+        "scientific_authority": "NONE",
+        "task_count": 67
+      },
+      "evaluation_assigned": 4096,
+      "evaluation_evaluable": 4096
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-path-cycle.json",
+      "study": "matrix-path-thermodynamics",
+      "run_id": "recursive.88a7b4aee4dc72c06e5e1141",
+      "evidence_scope": "PREDECLARED_NUMERICAL_DEVELOPMENT_WITH_DISJOINT_EVALUATION",
+      "producer": {
+        "dependency_lock_sha256": "0985fd23a5732acc441b67ddb7b535e9cb1c5dd958b73aefcade35365f97b712",
+        "execution_plan_sha256": "f16480add227290df576959f53da654144b44d5ad48881a9a27a3923d8a71754",
+        "new_native_contact_count": 0,
+        "observed_producing_checkout_clean": true,
+        "observed_producing_git_head": "3e1c2a9d81275d71527c0be5464ac7749518cabf",
+        "packet_sha256": "091a38406d23ca49430ad8d0ee1ed4595824f91f3f6ac812e3adddb6c128ca7b",
+        "producing_code_sha256": "d120e2333d5eb777128d1a7d9cd0c14a2c4dc684595987c13588ba8e40cf01bd",
+        "qualification": "NOT_ESTABLISHED",
+        "scientific_authority": "NONE",
+        "task_count": 74
+      },
+      "evaluation_assigned": 128,
+      "evaluation_evaluable": 128
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-orientation-receiver.json",
+      "study": "matrix-orientation-response",
+      "run_id": "recursive.3632f08c9f1b2abf0e8ea933",
+      "evidence_scope": "PREDECLARED_NUMERICAL_DEVELOPMENT_WITH_DISJOINT_EVALUATION",
+      "producer": {
+        "dependency_lock_sha256": "0985fd23a5732acc441b67ddb7b535e9cb1c5dd958b73aefcade35365f97b712",
+        "execution_plan_sha256": "cd930f4f2232df64aed2c1517256441e8eecc854d73625ac39b0c1cb6b6a2e76",
+        "new_native_contact_count": 0,
+        "observed_producing_checkout_clean": true,
+        "observed_producing_git_head": "967781c2dccf6f37ca67890114fd4f50554f676a",
+        "packet_sha256": "a593151487d37a4e6a7922fe571311919fc727f518349fa965bd8daeb335f725",
+        "producing_code_sha256": "975794e6029ffb9235274d0277ea28b24396376c42800fe9cfef9f9ee970bab6",
+        "qualification": "NOT_ESTABLISHED",
+        "scientific_authority": "NONE",
+        "task_count": 54
+      },
+      "evaluation_assigned": 24,
+      "evaluation_evaluable": 24
+    },
+    {
+      "path": "programmes/foundations/emergent-structure/records/matrix-projected-memory.json",
+      "study": "matrix-projected-memory",
+      "run_id": "recursive.c181b2d126b9e0f8b9ad6cd5",
+      "evidence_scope": "PREDECLARED_NUMERICAL_DEVELOPMENT_WITH_DISJOINT_EVALUATION",
+      "producer": {
+        "dependency_lock_sha256": "0985fd23a5732acc441b67ddb7b535e9cb1c5dd958b73aefcade35365f97b712",
+        "execution_plan_sha256": "a0709b15dfb99215628a033df9063a818fb78a1c46c303260fb21343b75415c0",
+        "new_native_contact_count": 0,
+        "observed_producing_checkout_clean": true,
+        "observed_producing_git_head": "967781c2dccf6f37ca67890114fd4f50554f676a",
+        "packet_sha256": "d940dfa78a497e100e4c55ffd43ed9eef886629e8c4571e28c1b3deac747108d",
+        "producing_code_sha256": "975794e6029ffb9235274d0277ea28b24396376c42800fe9cfef9f9ee970bab6",
+        "qualification": "NOT_ESTABLISHED",
+        "scientific_authority": "NONE",
+        "task_count": 80
+      },
+      "evaluation_assigned": 128,
+      "evaluation_evaluable": 128
+    },
+    {
+      "path": "programmes/foundations/measurement-and-response/records/thermal-rc-paths.json",
+      "study": "thermal-rc",
+      "run_id": "recursive.6bbc06cb884e320b792c6a46",
+      "evidence_scope": "PREDECLARED_NUMERICAL_DEVELOPMENT_WITH_DISJOINT_EVALUATION",
+      "producer": {
+        "dependency_lock_sha256": "0985fd23a5732acc441b67ddb7b535e9cb1c5dd958b73aefcade35365f97b712",
+        "execution_plan_sha256": "eb7cb944b9f0fe238c050342ce5a55ba69dd7659e7e1ddd85a89e5dd4076320b",
+        "new_native_contact_count": 0,
+        "observed_producing_checkout_clean": true,
+        "observed_producing_git_head": "3e1c2a9d81275d71527c0be5464ac7749518cabf",
+        "packet_sha256": "d9d226ad80df5d0d066d53f90c60b549e227599e5644e7e6bc9c4d6af0cc5e1c",
+        "producing_code_sha256": "d120e2333d5eb777128d1a7d9cd0c14a2c4dc684595987c13588ba8e40cf01bd",
+        "qualification": "NOT_ESTABLISHED",
+        "scientific_authority": "NONE",
+        "task_count": 70
+      },
+      "evaluation_assigned": 65536,
+      "evaluation_evaluable": 65536
+    },
+    {
+      "path": "programmes/foundations/measurement-and-response/records/thermal-rc-correlation.json",
+      "study": "thermal-rc",
+      "run_id": "recursive.84354262b215e9949b15ed93",
+      "evidence_scope": "PREDECLARED_NUMERICAL_DEVELOPMENT_WITH_DISJOINT_EVALUATION",
+      "producer": {
+        "dependency_lock_sha256": "0985fd23a5732acc441b67ddb7b535e9cb1c5dd958b73aefcade35365f97b712",
+        "execution_plan_sha256": "a6a29945e9424f0d28d6c64ec76c048b3928c760aa0f469564e0fffa38a141ab",
+        "new_native_contact_count": 0,
+        "observed_producing_checkout_clean": true,
+        "observed_producing_git_head": "7c26e4e501a805266e95f1aeedbe960ea6a5e4ef",
+        "packet_sha256": "4cd709aff5628cb80136287d6b4c48be855c8443f0070940c7a948656ed20b94",
+        "producing_code_sha256": "7cfd7ca628d008a08517c613a96adc7725737cb39cbcf37b41dd16c5ac705d75",
+        "qualification": "NOT_ESTABLISHED",
+        "scientific_authority": "NONE",
+        "task_count": 35
+      },
+      "evaluation_assigned": 1048576,
+      "evaluation_evaluable": 1048576
+    },
+    {
+      "path": "programmes/foundations/measurement-and-response/records/marked-event-response.json",
+      "study": "marked-event-response",
+      "run_id": "recursive.19da237db13825752696cdb7",
+      "evidence_scope": "PREDECLARED_NUMERICAL_DEVELOPMENT_WITH_DISJOINT_EVALUATION",
+      "producer": {
+        "dependency_lock_sha256": "0985fd23a5732acc441b67ddb7b535e9cb1c5dd958b73aefcade35365f97b712",
+        "execution_plan_sha256": "c8e6014e1d8629a7582d3c7d7a682e8d2424bdb10a349e50106c695c4f815d8c",
+        "new_native_contact_count": 0,
+        "observed_producing_checkout_clean": true,
+        "observed_producing_git_head": "967781c2dccf6f37ca67890114fd4f50554f676a",
+        "packet_sha256": "90ae7546d1ce468a0700b872705216c8308e2fc3cf470ab1bd8660294d0f14cf",
+        "producing_code_sha256": "975794e6029ffb9235274d0277ea28b24396376c42800fe9cfef9f9ee970bab6",
+        "qualification": "NOT_ESTABLISHED",
+        "scientific_authority": "NONE",
+        "task_count": 144
+      },
+      "evaluation_assigned": 4096,
+      "evaluation_evaluable": 4096
+    }
+  ],
+  "ftr01": {
+    "run_id": "recursive.98905c3253bcb466ccc617e0",
+    "producer": {
+      "dependency_lock_sha256": "0985fd23a5732acc441b67ddb7b535e9cb1c5dd958b73aefcade35365f97b712",
+      "execution_plan_sha256": "acea87ff72555279c9d98220963f2283b04031869985b8f875a9c84b6bcbc08d",
+      "new_native_contact_count": 0,
+      "observed_producing_checkout_clean": true,
+      "observed_producing_git_head": "4f500041a8122d041ddb43700faffd555e8a1136",
+      "packet_sha256": "618eeec71c3626786e59ef21255f659ed9c88d235480b367937f9faee5cecd1e",
+      "producing_code_sha256": "a8a7a181e50809089203710b0426bdb680ee66187b7ffdd03bbdc0eb7a5f9902",
+      "qualification": "NOT_ESTABLISHED",
+      "scientific_authority": "NONE",
+      "task_count": 68
+    },
+    "evidence_scope": "PREDECLARED_NUMERICAL_DEVELOPMENT_WITH_DISJOINT_EVALUATION",
+    "evaluation": {
+      "assigned": 1024,
+      "evaluable": 1024,
+      "disposition": "HISTORY_RELEVANT_COMPACT_FILTER_ADEQUATE",
+      "history_loss": {
+        "alpha": 0.025,
+        "degrees_of_freedom": 1024,
+        "estimate": 0.030222252687519546,
+        "independent_roots": 1024,
+        "lower": 0.02879399583861737,
+        "mean_assumption": "KNOWN_ZERO_GAUSSIAN",
+        "upper": 0.03179400401046203
+      },
+      "response_margin": 0.01,
+      "numerical_checks": {
+        "control_present_reference_max_error": 0.0,
+        "dense_reference_max_error": 1.1102230246251565e-16,
+        "filter_reference_max_error": 1.249000902703301e-16,
+        "grounded_prefix_log_ratio_max": 1.0658141036401503e-14,
+        "pass": true,
+        "prefix_full_present_history_log_ratio_max_error": 6.217248937900877e-14
+      },
+      "simultaneous_sampler_checks_pass": true
+    }
+  },
+  "historical_review": {
+    "report": "programmes/interactive/quake/historical-inheritance.md",
+    "scope": "E1–E6, SCI01, SCI02 and successors B/C/D, and earlier forecast/preparation reuse capstones; documentary inspection of retained original source records.",
+    "raw_custody": "Original E-series and SCI raw custody is external to this supplied source snapshot. Historical counts are retained documentary findings, not a reconstruction from external operands.",
+    "reacquisition_performed": false,
+    "scientific_reexecution_performed": false
+  }
+}

@@ -32,7 +32,7 @@ class OriginalPublicationPreservationTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory(prefix="paper-preservation-")
         self.addCleanup(self.temp.cleanup)
         self.base = Path(self.temp.name) / "paper"
-        shutil.copytree(PAPER, self.base)
+        shutil.copytree(PAPER, self.base, ignore=shutil.ignore_patterns("private", "__pycache__"))
         self.owner = patch.object(validator, "BASE", self.base)
         self.owner.start()
         self.addCleanup(self.owner.stop)
@@ -73,6 +73,52 @@ class OriginalPublicationPreservationTests(unittest.TestCase):
         manifest_path.write_text(json.dumps(manifest))
         with self.assertRaisesRegex(ValueError, "Predecessor paper payload must remain external"):
             validator.check_manifest()
+
+    def test_editorial_sidecar_cannot_be_promoted_by_adding_it_to_the_selection(self):
+        edition = self.base / "reviewer"
+        manifest = edition / "selection.json"
+        spec = json.loads(manifest.read_bytes())
+        spec["reviewer_files"].append("editorial-notes.md")
+        manifest.write_text(json.dumps(spec))
+        (edition / "editorial-notes.md").write_text("private working note")
+        with self.assertRaisesRegex(ValueError, "Unselected reviewer file"):
+            validator.check_current_edition_only()
+
+    def test_private_paper_is_outside_public_inventory_and_reviewer_zip(self):
+        from reviewer_packet import selection
+
+        private = self.base / "private/journal.pdf"
+        private.parent.mkdir(exist_ok=True)
+        private.write_bytes(b"local journal submission")
+        self.assertNotIn("private/journal.pdf", validator.packaged_files())
+        manifest = self.base / "reviewer/selection.json"
+        spec = json.loads(manifest.read_bytes())
+        for excluded in ("paper/private/journal.pdf", "paper/v1.0.0/manuscript.pdf"):
+            with self.subTest(path=excluded):
+                spec["repository_files"] = [excluded]
+                manifest.write_text(json.dumps(spec))
+                with self.assertRaisesRegex(ValueError, "Unselected repository file"):
+                    list(selection(self.base.parent))
+
+    def test_journal_target_requires_an_independent_source(self):
+        import build_pdfs
+
+        self.enterContext(patch.object(build_pdfs, "BASE", self.base))
+        for target in ("preprint", "zenodo"):
+            with self.assertRaisesRegex(ValueError, "scheduled for the final release"):
+                build_pdfs.revised_source(target)
+        with self.assertRaisesRegex(ValueError, "independent journal edition"):
+            build_pdfs.revised_source("journal")
+        with self.assertRaisesRegex(ValueError, "external journal workspace"):
+            build_pdfs.revised_source("journal", self.base / "reviewer")
+        journal = Path(self.temp.name) / "journal"
+        journal.mkdir()
+        manifest = {"edition": "1.0.0", "kind": "journal",
+                    "destinations": {"journal": ["manuscript.pdf", "supplement.pdf"]}}
+        (journal / "submission.json").write_text(json.dumps(manifest))
+        self.assertEqual(build_pdfs.revised_source("journal", journal)[0], journal)
+        with self.assertRaisesRegex(ValueError, "only to the private journal"):
+            build_pdfs.revised_source("preprint", journal)
 
     def test_unselected_pdf_with_generic_name_refuses(self):
         (self.base / "source/legacy.pdf").write_bytes(b"excluded predecessor payload")

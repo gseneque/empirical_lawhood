@@ -15,7 +15,7 @@ from empirical_lawhood.science.response.receiver_geometry_control import Ambigui
 from empirical_lawhood.science.identity.references import ArtifactIdentity, NamedDecimal
 from empirical_lawhood.science.records.serialization import CanonicalRecord, require_sorted_unique_ids, require_sorted_unique_strings, require_unique_ids, validate_stable_id
 from empirical_lawhood.science.models.time import ClockCoordinate, InformationCutoff
-from empirical_lawhood.design.controller_study import CandidateGateReceipt, AtlasControllerStudy, AdmissionControllerStudy, DeliveryControllerStudy, ControllerInstanceBinding, NativeCandidateKind, ImplementationBinding, ImplementationRole, ControllerActionBinding, StageAwareDeliveryEquivalenceSpec
+from empirical_lawhood.design.controller_study import CandidateGateReceipt, AtlasControllerStudy, AdmissionControllerStudy, DeliveryControllerStudy, ControllerInstanceBinding, NativeCandidateKind, ImplementationBinding, ImplementationRole, ControllerActionBinding, DeliveryEquivalenceSpec, StageAwareDeliveryEquivalenceSpec
 from empirical_lawhood.design.evidence_geometry import AtlasGateReceipt, AdmissionCoordinateGateReceipt, GatePredicateSpec, LawMemberEvaluationBinding, ReceiptAdmissionPlannedCoordinate, derive_admission_gate_observation, validate_law_evaluation_binding
 from empirical_lawhood.execution.controller_compiler import CompiledCellAction, CompiledAtlasControllerStudy, CompiledAdmissionControllerStudy, CompiledDeliveryControllerStudy, FINITE_COMPILED_COMMITMENT_SCHEMAS, ActHoldCompiledCellAction, CompiledAdmissionHoldFibre, HoldFibreDisposition
 
@@ -546,6 +546,24 @@ class DeliveryPortResult(CanonicalRecord):
             OperationalDeliveryState.TERMINATED,
         }:
             raise ValueError("delivery port returned an invalid failure state")
+
+    @classmethod
+    def from_observations(
+        cls,
+        result_id: str,
+        expected: OccurrenceActionWord,
+        observed: tuple[ObservedActionOccurrence, ...],
+        *,
+        equivalence: DeliveryEquivalenceSpec | StageAwareDeliveryEquivalenceSpec,
+    ) -> DeliveryPortResult:
+        """Preserve the native events and terminate a delivery that fails its frozen rule."""
+        if isinstance(equivalence, StageAwareDeliveryEquivalenceSpec):
+            reasons = _stage_aware_delivery_reason_codes(expected, observed, equivalence)
+        elif isinstance(equivalence, DeliveryEquivalenceSpec) and equivalence.stage_value_tolerance.value == 0:
+            reasons = _delivery_reason_codes(expected, observed)
+        else:
+            raise ValueError("delivery requires exact or stage-specific value tolerances")
+        return cls(result_id, observed, OperationalDeliveryState.TERMINATED if reasons else None)
 
 
 class NativeDeliveryPort(Protocol):

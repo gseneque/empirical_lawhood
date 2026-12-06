@@ -21,8 +21,8 @@ Select explicit input, artifact and scratch roots on suitable storage.
 Verify its actual mount, access mode and capacity before use.
 Use the [environment and storage guide](environments.md#select-storage-and-reuse-an-environment) to select operational paths for a new run.
 
-Run an external script with the documented `scripts/run_operator.py` launcher.
-`scripts.operator_records.make_storage_profile` requires the selected external
+Run your selected local file with `uv run --no-sync python scripts/maintain.py example external-recipe PATH`.
+`empirical_lawhood.api.operator_handoff.make_storage_profile` requires the selected external
 root and actual mount, expected device/volume (explicit `None` is allowed where
 the contract permits it), filesystem types, space floor, access mode and task
 limit. It fixes the registered backend and strict containment policy, creates

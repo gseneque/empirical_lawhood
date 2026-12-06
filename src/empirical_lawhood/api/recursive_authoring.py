@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 from empirical_lawhood.api.authoring_handoff import preflight_authoring_output_directory
-from empirical_lawhood.storage.numerical_provenance import observe_implementation_source
+from empirical_lawhood.storage.numerical_provenance import implementation_binding
 from empirical_lawhood.api.recursive_operations import operation_catalog_for_draft, operation_catalog
 from empirical_lawhood.storage.contracts.artifacts import artifact_custody_limits
 from empirical_lawhood.storage.bounded_io import bounded_file_sha256, read_bounded_bytes
@@ -189,12 +189,6 @@ def explain_recursive_draft(draft):
 
     return {**explain(draft), "native_contact": "none", "scientific_execution_performed": False,
             "scientific_authority": "NONE", "qualification": "NOT_ESTABLISHED"}
-
-
-def implementation_binding(project_root, *, _admitted_source=None):
-    rows, code, lock, head, clean = (observe_implementation_source(project_root) if _admitted_source is None else
-        observe_implementation_source(project_root, _admitted_source=_admitted_source))
-    return RecursiveImplementationBinding(rows, code, lock, head, clean)
 
 
 def author_recursive_wave(*, draft, project_root, artifact_writer, output_dir, input_bindings=(), contribution_dir=None, contribution_dirs=None, origins=None,

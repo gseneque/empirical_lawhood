@@ -16,7 +16,9 @@ import zipfile
 from urllib.parse import unquote, urlsplit
 sys.dont_write_bytecode = True
 import pymupdf
+from reviewer_packet import reviewer_files
 from storage import add_storage_arguments, external_directory
+from write_manifest import public_files
 BASE = Path(__file__).resolve().parents[1]
 ARCHIVE_SHA256 = "69bf607bb2a0c7f1c3980872c89ca432d6df2a864988b6d336d72777835ef30b"
 SELECTED_ARCHIVE_SHA256 = "9e3ea52ae38cf9113f21dc4f479ac6f51f64e0a0d58a1f70fb977674c15df1b5"
@@ -47,7 +49,7 @@ MAINTAINED_FILES = {
     "source/claim-evidence-inventory.json", "source/evidence-manifest.json",
     "source/pdf-compatibility.tex", "source/pdf-preflight.json", "source/reported-values.json",
     "source/source-preservation.json", "source/storage.py", "source/tests/test_validate_bundle.py",
-    "source/validate_bundle.py", "source/write_manifest.py",
+    "source/validate_bundle.py", "source/write_manifest.py", "source/reviewer_packet.py",
     "editions/v0.60-deposit/Empirical_Lawhood_Manuscript_v0.60.pdf",
     "editions/v0.60-deposit/zenodo-record.json", SELECTED_ARCHIVE,
 }
@@ -66,11 +68,7 @@ def read_json(relative: str) -> dict:
     return json.loads((BASE/relative).read_text())
 
 def packaged_files() -> set[str]:
-    require(not any(p.is_symlink() for p in BASE.rglob('*')),
-            'Publication files must be regular local files without compatibility links.')
-    return {p.relative_to(BASE).as_posix() for p in BASE.rglob('*') if p.is_file()
-            and p != BASE/'bundle-manifest.json' and '__pycache__' not in p.parts
-            and p.name != '.DS_Store'}
+    return {p.relative_to(BASE).as_posix() for p in public_files(BASE)}
 
 def anchors(text: str) -> set[str]:
     result = set(re.findall(r'<a\s+id=[\"\']([^\"\']+)[\"\']', text))
@@ -94,7 +92,7 @@ def lower_binomial(successes: int, trials: int, tail: float = .05) -> float:
 
 def check_manifest() -> int:
     manifest = read_json("bundle-manifest.json")
-    require(manifest["edition"] == "v0.60", "Unexpected selected paper edition.")
+    require(manifest["editions"] == ["0.60"], "Unexpected selected paper edition.")
     expected = {r["path"]: r for r in manifest["files"]}
     require(len(expected) == len(manifest["files"]), "Duplicate manifest path.")
     require(packaged_files() == set(expected), "Publication inventory differs.")
@@ -107,6 +105,8 @@ def check_manifest() -> int:
 
 def check_current_edition_only() -> None:
     allowed = MAINTAINED_FILES | set(ALIASES.values()) | {"editions/v0.60/"+name for name in SELECTED_MEMBERS}
+    selection = read_json("reviewer/selection.json")
+    allowed.update("reviewer/" + name for name in reviewer_files(BASE / "reviewer", selection))
     for rel in packaged_files():
         require(not rel.startswith("sources/")
                 and not re.search(r"v0\.(?!60(?:[^0-9]|$))[0-9]|editorial_history|(?:^|/)changes/", rel),
@@ -115,6 +115,7 @@ def check_current_edition_only() -> None:
         if rel.startswith("editions/v0.60/"):
             require(rel.removeprefix("editions/v0.60/") in SELECTED_MEMBERS,
                     f"Unselected supplied payload: {rel}")
+    require(allowed == packaged_files(), "Selected paper member missing")
     require(not (BASE/"editions/Empirical_Lawhood_v0.60_Source_Bundle.zip").exists(),
             "Complete original ZIP must remain external.")
 
@@ -310,7 +311,7 @@ def main() -> None:
     arithmetic = check_summary_arithmetic()
     qa = check_author_qa()
     output.mkdir(parents=True,exist_ok=True)
-    result = {"edition":"0.60","result":"PASS_LOCAL_CANONICAL_SELECTION_AND_AUTHOR_QA",
+    result = {"editions":read_json("bundle-manifest.json")["editions"],"result":"PASS_LOCAL_CANONICAL_SELECTION_AND_AUTHOR_QA",
               "scope":"Original publication preservation, references, reported-summary arithmetic and exact selected visual review. No paper regeneration, native reproduction or new scientific qualification.",
               "packaged_files":file_count,"canonical_inputs":canonical_count,"local_links":links,
               "pdfs":qa,"arithmetic":arithmetic,"navigation_corrections":[],

@@ -32,6 +32,7 @@ dependencies = [
 empirical-lawhood = "empirical_lawhood.cli.entry:main"
 
 [dependency-groups]
+quake-reel = ["pillow==12.3.0"]
 dev = [
     "pytest>=8.3,<10",
     "ruff>=0.12,<1",
@@ -138,7 +139,8 @@ exclude = [
   "/PREPRINTNOVELTY.md", "/RECCHAIN-CURRENT.md", "/RECURARCH.md", "/RUBISCO-FINALSE.md", "/RUBISCO-FINALSE-UPDATED.md", "/RUBISCO-LOOP.md",
   "/RUBISCO-PRIZE-REFINED-PLAN.md", "/THEMATRIX-AUDIT-EXPDESIGN.md", "/THEMATRIX-LEAN.md",
   "/THEMATRIX-MIDFIXES.md", "/THEMATRIX-OPTIM-DEFERRED.md", "/THEMATRIX-OPTIM.md",
-  "/THEMATRIX.md", "/WTF.md", "/WTF-FINALDESIGN.md", "/WTF-OPTIMPRIO.md", "/docs/plans", "/PROREVIEW", "/docs/blog", "/notes",
+  "/THEMATRIX.md", "/WTF.md", "/WTF-FINALDESIGN.md", "/WTF-OPTIMPRIO.md", "/docs/plans", "/PROREVIEW", "/handoff", "/docs/blog", "/notes",
+  "/paper-drafts", "/paper/private", "/paper-igus", "/1.0.0-LOCAL-CHECKLIST.md",
   "/FINAL*.md", "/DERPCHAIN*.md", "/LOWFRICTION*.md", "/SCIREVIEW*.md", "/DOCFINALISE*.md",
   "/docs/development/maintainer-environment.md",
   "/docs/release/documentation-audit.md",
@@ -169,10 +171,10 @@ exclude = [
 packages = ["src/empirical_lawhood"]
 
 [tool.hatch.build.hooks.custom]
-path = "scripts/hatch_build.py"
+path = "tools/release/build_hook.py"
 
 [tool.hatch.metadata.hooks.custom]
-path = "scripts/hatch_metadata.py"
+path = "tools/release/metadata_hook.py"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -186,3 +188,7 @@ markers = [
 
 [tool.ruff.lint]
 select = ["F", "E9"]
+
+[tool.ruff.lint.per-file-ignores]
+# Both panel re-exports are part of the hash-bound v1 archive producer.
+"src/empirical_lawhood/methods/doob_response/geometry.py" = ["F401"]

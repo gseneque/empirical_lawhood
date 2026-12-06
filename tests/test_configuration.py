@@ -35,8 +35,13 @@ def test_registry_exactly_accounts_for_public_inputs_without_widening_roots():
     declared = {item.path: item for workflow in list_workflows() for item in workflow.inputs
                 if item.path.startswith("programmes/")}
     specialized = set(declared) - registered
-    assert registered <= actual
-    assert actual == registered | specialized
+    # The catalogue test accounts for every JSON file, including retained
+    # numerical source and Quake operator records. This registry owns the
+    # declared inputs and the separately invoked FAIR-MAST source selection.
+    assert registered - set(declared) == {
+        "programmes/energy/fusion/workflows/fair-mast-source/fair-mast-level2.json",
+    }
+    assert registered | set(declared) <= actual
     for path in specialized:
         declaration = declared[path]
         assert declaration.role.strip()

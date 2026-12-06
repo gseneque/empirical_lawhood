@@ -1,0 +1,210 @@
+{
+  "schema": "el.quake.post-encounter.reference.v1",
+  "cases": [
+    {
+      "encounter": "quake-encounter-06-20261127",
+      "source_commit": "3927e54784096d96b61adc1bd0c44570b86fc941",
+      "last_checkpoint_sha256": "0e90bf05da6d4081a2cdd718fbf27e948d768494a2cc4f31a37a192313923bbe",
+      "expected": {
+        "last_primary_sequence": 137164,
+        "epochs": 47,
+        "segments": 5985,
+        "delivered": 129021,
+        "requests.online-el": 1076,
+        "requests.runtime_auto_respawn": 135,
+        "opportunities": null,
+        "inquiries.omission": null,
+        "inquiries.trial_dispositions.procedure-supply.occurred": 1,
+        "forecasts.paired_cases": null
+      },
+      "historical_evidence": {
+        "encounter-06-scientific-audit.md": "cdc0175e29a1f13ea2673e765554be539f99e8f031ab68560da9fbbf42d75b0c",
+        "encounter-06-census.jsonl": "ffa92b01e2b38f106ed7a08f7c1fa3970ca9f51e15de1f8d45b5e62d15c0f367"
+      }
+    },
+    {
+      "encounter": "quake-encounter-07-24h",
+      "source_commit": "e9bc231b9820d80e46661c2bd1a6c97f4ac84b36",
+      "last_checkpoint_sha256": "4bd6b34a71d969f2457c06565aff4a86f246389262ae7a91edd0d4d6c3819859",
+      "expected": {
+        "last_primary_sequence": 46783,
+        "requests": {
+          "online-el": 387,
+          "runtime_auto_respawn": 41
+        },
+        "opportunities": null,
+        "forecasts.paired_cases": null
+      },
+      "historical_evidence": {
+        "encounter-07-preliminary-scientific-evidence.zip": "f24a546b35a1c56142dcf62d3405c7823efca296334fd85ee9c0ac70bb4e81e0"
+      }
+    },
+    {
+      "encounter": "quake-encounter-08-24h",
+      "source_commit": "219a1b477acc04fcb91543a5731f335329ba948c",
+      "last_checkpoint_sha256": "1beb42ac0e27f0aefa46bae66aa12163f29ce185863427c90022fd3b5b61ad07",
+      "expected": {
+        "last_primary_sequence": 749741,
+        "requests": {
+          "online-el": 5798,
+          "runtime_auto_respawn": 595
+        },
+        "terminal_dispositions": {
+          "online-el": {
+            "partially_applied": 4244,
+            "applied": 1483,
+            "refused": 59,
+            "not_applied": 11,
+            "open-at-cutoff": 1
+          },
+          "runtime_auto_respawn": {
+            "partially_applied": 576,
+            "applied": 18,
+            "refused": 1
+          }
+        },
+        "opportunities": {
+          "observation": 2511,
+          "contact": 5798,
+          "pending-request": 10697,
+          "respawn-assistance": 595,
+          "hold": 3799,
+          "unavailable-context": 1,
+          "stale": 73,
+          "assistance": 2
+        },
+        "inquiries.scene_trials": 1602,
+        "inquiries.scored_scenes": 104,
+        "forecasts.alternative_outcomes.paired": 518,
+        "inquiries.omission": null,
+        "forecasts.common_support_refinements": {
+          "better": 83,
+          "equal": 340,
+          "worse": 95
+        },
+        "forecasts.paired_cases": 518
+      },
+      "historical_evidence": {
+        "encounter-08-preliminary-scientific-evidence.zip": "03696a029f8599497226f16895bdc5e456d5e02c47e91307b7bfde1fefe439f2"
+      }
+    },
+    {
+      "encounter": "quake-encounter-09-24h",
+      "source_commit": "125fc5e5b309f4ec47819bc345b597c9fc81fd62",
+      "last_checkpoint_sha256": "791bfc6a40f1dda2233e315e35a250000831977e04e2e84094652bf298da0021",
+      "expected": {
+        "last_primary_sequence": 613848,
+        "requests": {
+          "online-el": 7003,
+          "runtime_auto_respawn": 732
+        },
+        "terminal_dispositions": {
+          "online-el": {
+            "refused": 93,
+            "partially_applied": 5746,
+            "applied": 1129,
+            "not_applied": 35
+          },
+          "runtime_auto_respawn": {
+            "partially_applied": 726,
+            "applied": 5,
+            "not_applied": 1
+          }
+        },
+        "opportunities": {
+          "contact": 7003,
+          "observation": 3033,
+          "hold": 1708,
+          "pending-request": 7663,
+          "respawn-assistance": 732,
+          "stale": 59,
+          "unavailable-context": 5
+        },
+        "inquiries.scene_trials": 2179,
+        "inquiries.scored_scenes": 374,
+        "inquiries.return_routes.reserved": 231,
+        "inquiries.return_routes.measured": 206,
+        "inquiries.return_routes.used_outcomes": {
+          "absent": 8,
+          "occurred": 8
+        },
+        "inquiries.omission.nominated": 137,
+        "inquiries.omission.assigned": 138,
+        "inquiries.omission.matched_pairs": 0,
+        "forecasts.receivers.s7.assigned": 2278,
+        "forecasts.receivers.s7.admitted": 1629,
+        "forecasts.receivers.s7.baseline_closer_than_actor": 1629,
+        "forecasts.receivers.s7.mean_baseline_error": {
+          "value": 0.0018288066154465942,
+          "absolute_tolerance": 1e-11
+        },
+        "motion.assigned": 79,
+        "motion.complete.count": 76,
+        "motion.earlier_velocity.count": 75,
+        "motion.earlier_velocity.closer": 19,
+        "one_decision_replays.prerequisite-return-ended.changed_contact": 16,
+        "one_decision_replays.prerequisite-early-service.changed_contact": 190,
+        "one_decision_replays.prerequisite-early-service.reproduced": 211,
+        "one_decision_replays.prerequisite-return-ended.reproduced": 16,
+        "one_decision_replays.component-arm-assigned.changed_contact": 88,
+        "one_decision_replays.component-arm-assigned.reproduced": 138,
+        "inquiries.scene_cells": [
+          {
+            "membership": "some absent",
+            "fresh": false,
+            "scored": 0,
+            "selected": 421
+          },
+          {
+            "membership": "all present",
+            "fresh": false,
+            "scored": 0,
+            "selected": 1345
+          },
+          {
+            "membership": "all present",
+            "fresh": true,
+            "scored": 373,
+            "selected": 410
+          },
+          {
+            "membership": "unresolved",
+            "fresh": false,
+            "scored": 0,
+            "selected": 1
+          },
+          {
+            "membership": "unresolved",
+            "fresh": true,
+            "scored": 1,
+            "selected": 2
+          }
+        ],
+        "motion.complete.mean_absolute_quake_units.persistence": {
+          "value": 42.09514402088366,
+          "absolute_tolerance": 1e-09
+        },
+        "motion.complete.mean_absolute_quake_units.velocity": {
+          "value": 19.216637511053797,
+          "absolute_tolerance": 1e-09
+        },
+        "motion.complete.mean_absolute_quake_units.gravity": {
+          "value": 30.83358198232485,
+          "absolute_tolerance": 1e-09
+        },
+        "forecasts.paired_cases": 0,
+        "native.demo.first_positive_attack_by_weapon.rl.id": "el.1951",
+        "native.demo.first_positive_attack_by_weapon.rl.server_applied_ms": 250,
+        "native.demo.first_positive_attack_by_weapon.rl.trial": "trial.2491",
+        "native.demo.first_positive_attack_by_weapon.rl.trial_outcome": "absent",
+        "native.demo.first_positive_attack_by_weapon.rl.living_body.samples": 2312,
+        "native.demo.first_positive_attack_by_weapon.rl.living_body.min_z": 168.03125,
+        "native.demo.first_positive_attack_by_weapon.rl.living_body.max_z": 168.03125
+      },
+      "historical_evidence": {
+        "encounter-09-scientific-evidence.zip": "2ba831b7ed30940d9edd634020d6dc23cef2de24d197a7d4c00342e5a64b09e9",
+        "encounter-09-physics-readouts.json": "8b76fd27346d7e0fd496abafe5aafe54988b32fbe75b7e80074dc58618f8ef70"
+      }
+    }
+  ]
+}

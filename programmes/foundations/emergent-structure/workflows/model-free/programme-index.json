@@ -2,7 +2,7 @@
   "confirmation_policy": "Complete typed choices, authenticated parent readout, operator measured ceilings, family allocation and disjoint roots required before confirmatory authoring; planning definitions deliberately lack final pilot-dependent choices.",
   "independent_unit": "seed/root, with recipes, coordinates, ports and future noise nested",
   "order_policy": "Researcher selects an authored definition through the shared recursive service. This index is an inventory, not a scheduler.",
-  "public_entry": "scripts/examples/model_free_matrix.py",
+  "public_entry": "src/empirical_lawhood/cli/study_commands/matrix_model_free.py",
   "schema": "matrix-model-free-programme-index.v1",
   "stages": [
     {

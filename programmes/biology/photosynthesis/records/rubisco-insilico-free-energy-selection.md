@@ -116,7 +116,7 @@ historical thresholds are not automatic new settings.
 
 Original supplementary inputs from the
 [protonation study](https://doi.org/10.1021/acscatal.2c01677) are available in
-its [supporting information](https://doi.org/10.1021/acscatal.2c01677.s001)
+its [supporting information](https://pubs.acs.org/doi/10.1021/acscatal.2c01677?goto=supporting-info)
 and [input archive](https://doi.org/10.5281/zenodo.6791151). The separately
 retained original 8RUC structure and archive support explicit atom/state
 mapping. Their spinach L2 construction lacks SSUs and cannot itself represent

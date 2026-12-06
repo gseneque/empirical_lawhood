@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 import re
 import subprocess
+import sys
 from urllib.parse import unquote, urlsplit
 import zipfile
 
@@ -239,6 +240,19 @@ def current_paper_citation_errors(
     return errors
 
 
+def checkout_command_errors(name: str, content: str, inventory: set[str]) -> list[str]:
+    """Verify documented checkout imports and public Python launch commands."""
+    errors = []
+    for number, line in enumerate(content.splitlines(), 1):
+        for module in re.findall(r"(?:\bfrom\s+|\bimport\s+|-p\s+|\x60)scripts\.([a-zA-Z_]\w*)", line):
+            if f"scripts/{module}.py" not in inventory:
+                errors.append(f"{name}:{number}: missing checkout module scripts.{module}")
+        command = re.search(r"""(?:^|[\s"\x60/])python(?:3)?["']?\s+["']?(?:\$[A-Za-z_]+/)?(tools/[\w/]+\.py)\b""", line)
+        if command:
+            errors.append(f"{name}:{number}: use scripts/maintain.py for {command[1]}")
+    return errors
+
+
 def main() -> None:
     from empirical_lawhood.storage.source_policy import is_work_plan_path
 
@@ -257,6 +271,7 @@ def main() -> None:
     names = sorted(name for name in inventory if name.endswith(".md"))
     errors = []
     frozen_sources = 0
+    subprocess.run([sys.executable, "paper/source/reviewer_packet.py", "--check"], cwd=root, check=True)
     frozen_editions = frozen_edition_documents(root)
     frozen_scientific_links = frozen_scientific_link_targets(root)
     paper_metadata = json.loads((root / "paper/metadata.json").read_text(encoding="utf-8"))
@@ -270,6 +285,7 @@ def main() -> None:
             frozen_sources += 1
             continue
         content = path.read_text(encoding="utf-8")
+        errors.extend(checkout_command_errors(name, content, inventory))
         errors.extend(current_paper_citation_errors(root, name, content, paper_metadata))
         errors.extend(local_anchor_errors(root, name, content))
         html = _HTMLTargets()

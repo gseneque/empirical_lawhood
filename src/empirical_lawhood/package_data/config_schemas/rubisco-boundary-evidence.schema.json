@@ -1,0 +1,184 @@
+{
+  "$defs": {
+    "BoundaryEvidence_25cc6605c481": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/rubisco-boundary/evidence"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "context_json": {
+              "description": "context json; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "evidence_scope": {
+              "description": "evidence scope; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "independent_unit_ids": {
+              "description": "independent unit ids; constructor checks semantics and units.",
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "observations": {
+              "description": "observations; constructor checks semantics and units.",
+              "items": {
+                "$ref": "#/$defs/BoundaryObservation_d62f002c8568"
+              },
+              "type": "array"
+            },
+            "original_source_json": {
+              "description": "original source json; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "original_source_sha256": {
+              "description": "original source sha256; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "record_id": {
+              "description": "record id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "scope": {
+              "$ref": "#/$defs/BoundaryScope_8f1679f567ac",
+              "description": "scope; constructor checks semantics and units."
+            }
+          },
+          "required": [
+            "record_id",
+            "scope",
+            "independent_unit_ids",
+            "observations",
+            "context_json",
+            "original_source_json",
+            "original_source_sha256",
+            "evidence_scope"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    },
+    "BoundaryObservation_d62f002c8568": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/rubisco-boundary/observation"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "outcome_json": {
+              "description": "outcome json; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "prefix_json": {
+              "description": "prefix json; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "unit_id": {
+              "description": "unit id; constructor checks semantics and units.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "unit_id",
+            "prefix_json",
+            "outcome_json"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    },
+    "BoundaryScope_8f1679f567ac": {
+      "additionalProperties": false,
+      "properties": {
+        "schema": {
+          "const": "empirical-lawhood/rubisco-boundary/scope"
+        },
+        "value": {
+          "additionalProperties": false,
+          "properties": {
+            "clock_id": {
+              "description": "clock id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "condition": {
+              "description": "condition; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "host_json": {
+              "description": "host json; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "population_id": {
+              "description": "population id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "receiver_id": {
+              "description": "receiver id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "source_id": {
+              "description": "source id; constructor checks semantics and units.",
+              "type": "string"
+            },
+            "units": {
+              "description": "units; constructor checks semantics and units.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "population_id",
+            "source_id",
+            "receiver_id",
+            "clock_id",
+            "units",
+            "condition",
+            "host_json"
+          ],
+          "type": "object"
+        },
+        "version": {
+          "const": "1.0.0"
+        }
+      },
+      "required": [
+        "schema",
+        "version",
+        "value"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "urn:empirical-lawhood:configuration:rubisco-boundary-evidence",
+  "$ref": "#/$defs/BoundaryEvidence_25cc6605c481",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "Structural projection only. Typed owner decides lexical/semantic acceptance; no external prerequisites or authority are checked.",
+  "title": "Rubisco Boundary Evidence",
+  "x-consumer": "rubisco-boundary-evidence",
+  "x-consumer-maximum-bytes": 67108864,
+  "x-disposition": "editable",
+  "x-preparation-allowed": true
+}

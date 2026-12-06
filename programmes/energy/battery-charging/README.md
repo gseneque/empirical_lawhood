@@ -6,6 +6,8 @@ This overview identifies the programme's question, evidence and available operat
 It keeps scientific findings separate from software availability.
 Choose a study below before selecting a run guide.
 
+Select the published workflow by name or JSON specification. [Study operator guide](../../../docs/using/study-operators.md)
+
 ## Scientific question
 
 Which state and response knowledge permits a dependable charging decision as the battery changes?

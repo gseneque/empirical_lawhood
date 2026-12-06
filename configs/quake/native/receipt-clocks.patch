@@ -1,0 +1,100 @@
+--- a/ezquake/src/el_bridge.c
++++ b/ezquake/src/el_bridge.c
+@@ -12,6 +12,7 @@
+ #include <fcntl.h>
+ #include <errno.h>
+ #include <math.h>
++#include <time.h>
+ #include <stdlib.h>
+ 
+ extern int MakeChar(int value);
+@@ -133,6 +134,11 @@
+     json_object_set_new(record, "sequence", json_integer(++sequence));
+     json_object_set_new(record, "bridge_instance", json_string(bridge_instance));
+     json_object_set_new(record, "client_time", json_real(Sys_DoubleTime()));
++    if (!strcmp(type, "receipt")) {
++        struct timespec t;
++        if (clock_gettime(CLOCK_MONOTONIC, &t)) Sys_Error("EL client receipt clock");
++        json_object_set_new(record, "receipt_monotonic_ns", json_integer((json_int_t)t.tv_sec * 1000000000 + t.tv_nsec));
++    }
+     json_object_set_new(record, "world_instance", world_instance[0] ? json_string(world_instance) : json_null());
+     json_object_set_new(record, "world_generation", json_integer(world_generation));
+     json_object_set_new(record, "connection_generation", json_integer(connection_generation));
+--- a/mvdsv/src/el_guard.c
++++ b/mvdsv/src/el_guard.c
+@@ -8,6 +8,7 @@
+ #include <stdint.h>
+ #include <stdlib.h>
+ #include <stdio.h>
++#include <time.h>
+ 
+ struct el_guard_state {
+     int userid, world, body, command_sequence, request_sequence;
+@@ -49,6 +50,30 @@
+     }
+     state->body = generation;
+     return state;
++}
++
++/* Investigator-only event clock. The ordinary protocol carries no server timestamps from this file. */
++static client_t *dispatching;
++static void EL_Clock(client_t *client, struct el_guard_state *s, const char *phase)
++{
++    static FILE *out;
++    const char *path = getenv("EL_RECEIPT_TIMELINE");
++    struct timespec t;
++    if (!path || !*path) return;
++    if (clock_gettime(CLOCK_MONOTONIC, &t)) Sys_Error("EL server receipt clock");
++    if (!out) out = fopen(path, "wx");
++    if (!out || fprintf(out, "%s %d %d %d %d %d %.17g %lld %s %d\n",
++        boot_id, s->userid, (int)(client-svs.clients), s->body, s->request_sequence,
++        s->command_sequence, sv.time, (long long)t.tv_sec * 1000000000 + t.tv_nsec,
++        phase, s->applied_ms) < 0 || fflush(out)) Sys_Error("EL server receipt timing write");
++}
++
++void EL_ClockDispatchFinish(client_t *client)
++{
++    if (client == dispatching) {
++        dispatching = NULL;
++        EL_Clock(client, EL_State(client), "dispatch-end");
++    }
+ }
+ 
+ qbool EL_GuardCommand(client_t *client, const char *text)
+@@ -143,6 +168,7 @@
+         if (!state->applied_ms && command->msec > 0) state->first_integration_time = sv.time;
+         if (command->msec > 0) state->last_integration_time = sv.time;
+         state->applied_ms += command->msec;
++        if (command->msec > 0) EL_Clock(client, state, "integrated");
+         if (command->impulse) state->impulse_used = 1;
+     }
+ }
+@@ -160,6 +186,8 @@
+             if (!state->enabled_command || state->body != state->admitted_body || state->command_sequence != client->netchan.incoming_sequence ||
+                 state->expires < sv.time || state->last_command_request >= state->request_sequence) return false;
+             state->last_command_request = state->request_sequence;
++            dispatching = client;
++            EL_Clock(client, state, "dispatch-begin");
+             return true;
+         }
+     }
+--- a/mvdsv/src/el_guard.h
++++ b/mvdsv/src/el_guard.h
+@@ -3,6 +3,7 @@
+ #define EL_GUARD_H
+ qbool EL_GuardEnabled(client_t *client);
+ qbool EL_GuardCommand(client_t *client, const char *text);
++void EL_ClockDispatchFinish(client_t *client);
+ qbool EL_GuardOrdinaryCommand(client_t *client, const char *text);
+ void EL_GuardContext(client_t *client, sizebuf_t *message);
+ void EL_GuardMove(client_t *client, usercmd_t *command);
+--- a/mvdsv/src/sv_user.c
++++ b/mvdsv/src/sv_user.c
+@@ -3547,6 +3547,7 @@
+ 		Con_Printf("Bad user command: %s\n", Cmd_Argv(0));
+ 
+ out:
++	EL_ClockDispatchFinish(sv_client);
+ 	SV_EndRedirect ();
+ }
+ 

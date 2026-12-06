@@ -49,7 +49,7 @@ Foundations and memory-only reanalysis declare a null instrument and can use the
 editable definitions directly.
 
 ```sh
-uv run --no-sync python scripts/examples/model_free_receiver_inputs.py \
+uv run --no-sync empirical-lawhood study matrix.receivers \
   --project-root "$PROJECT" --original-authoring-directory "$SCI02C_AUTHORED" \
   --read-profile "$SCI02C_PROFILE" --artifact-root-contract "$SCI02C_ACCESS" \
   --output-directory "$SELECTED" \
@@ -59,11 +59,11 @@ uv run --no-sync python scripts/examples/model_free_receiver_inputs.py \
   --definition "$TEMPLATES/receiver-benchmark.json" \
   --definition "$TEMPLATES/receiver-audit.json"
 
-uv run --no-sync python scripts/examples/model_free_matrix.py \
+uv run --no-sync empirical-lawhood study matrix.model-free \
   --operation confirm --prepare-only --project-root "$PROJECT" \
   --definition "$SELECTED/receiver-response.json" --parent-workspace "$PILOT" \
   --workspace "$RESPONSE" --maximum-parallel-tasks 4 --metrics-json "$PREPARE_METRICS"
-uv run --no-sync python scripts/examples/model_free_matrix.py \
+uv run --no-sync empirical-lawhood study matrix.model-free \
   --operation execute --project-root "$PROJECT" --workspace "$RESPONSE" \
   --maximum-parallel-tasks 4 --metrics-json "$EXECUTE_METRICS"
 ```
@@ -158,7 +158,7 @@ are deliberately incomplete planning inputs until those choices are made.
 Choose absolute paths for the checkout and fresh workspace:
 
 ```sh
-uv run --no-sync python scripts/examples/model_free_matrix.py \
+uv run --no-sync empirical-lawhood study matrix.model-free \
   --operation prepare --project-root /absolute/empirical_lawhood \
   --workspace /absolute/runs/model-free-pilot \
   --definition programmes/foundations/emergent-structure/workflows/model-free/pilot.json
@@ -170,7 +170,7 @@ selection and source snapshot beneath `scratch/inputs`. Inspect
 Preparation performs no native acquisition.
 
 ```sh
-uv run --no-sync python scripts/examples/model_free_matrix.py \
+uv run --no-sync empirical-lawhood study matrix.model-free \
   --operation execute --project-root /absolute/empirical_lawhood \
   --workspace /absolute/runs/model-free-pilot
 ```
@@ -282,7 +282,7 @@ Then use the authenticated public deployment route with the fresh seeds in
 `population.json`:
 
 ```sh
-uv run --no-sync python scripts/examples/model_free_matrix.py \
+uv run --no-sync empirical-lawhood study matrix.model-free \
   --operation deploy-population --prepare-only \
   --project-root /absolute/empirical_lawhood \
   --workspace /absolute/runs/model-free-population-sparse \
@@ -416,7 +416,7 @@ decision. A declaration grants no automatic success: assessment still uses each
 implemented interval, numerical premise and receiver status.
 
 ```sh
-uv run --no-sync python scripts/examples/model_free_matrix.py \
+uv run --no-sync empirical-lawhood study matrix.model-free \
   --operation confirm --prepare-only --project-root /absolute/empirical_lawhood \
   --workspace /absolute/runs/model-free-confirmation \
   --parent-workspace /absolute/runs/model-free-pilot \
@@ -458,7 +458,7 @@ and structural budgets. A complete-root CAL maximum freezes the residual radius.
 CONF predictions are committed before the actual response future is read.
 
 ```sh
-uv run --no-sync python scripts/examples/classical_matrix_series.py \
+uv run --no-sync empirical-lawhood study matrix.classical \
   --operation prepare --project-root /absolute/empirical_lawhood \
   --workspace /absolute/runs/model-free-relation-comparator \
   --definition programmes/foundations/emergent-structure/workflows/model-free/relation-benchmark.json

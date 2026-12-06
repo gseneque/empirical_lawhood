@@ -24,14 +24,14 @@ The example has three independent units and an explicit tolerance in kg.
 From the selected source root, run:
 
 ```sh
-uv run --no-sync python scripts/examples/v1_investigation.py \
+uv run --no-sync python examples/v1_investigation.py \
   --project-root "$PWD" \
   --workspace /absolute/work/el-first-positive \
   --case positive --tolerance-kg 0.01
 ```
 
 Replace the workspace path with your new explicit destination.
-The [complete starter](../../scripts/examples/v1_investigation.py) uses only documented public contracts.
+The [complete starter](../../examples/v1_investigation.py) uses only documented public contracts.
 It creates a local storage profile, prepares inputs, derives the plan, executes it, reads retained results and checks completed recovery.
 The output reports the exact profile, authoring directory and diagnostic paths.
 The starter displays progress on stderr and writes `scratch/progress.json` for
@@ -61,12 +61,12 @@ A successful result read authenticates original products and does not repeat eit
 Run another case in a separate new workspace:
 
 ```sh
-uv run --no-sync python scripts/examples/v1_investigation.py \
+uv run --no-sync python examples/v1_investigation.py \
   --project-root "$PWD" \
   --workspace /absolute/work/el-first-adverse \
   --case adverse --tolerance-kg 0.01
 
-uv run --no-sync python scripts/examples/v1_investigation.py \
+uv run --no-sync python examples/v1_investigation.py \
   --project-root "$PWD" \
   --workspace /absolute/work/el-first-unevaluable \
   --case unevaluable --tolerance-kg 0.01
@@ -113,7 +113,7 @@ with Path("/absolute/work/my-evidence.json").open("xb") as stream:
 Choose an existing writable parent for the evidence file, then run:
 
 ```sh
-uv run --no-sync python scripts/examples/v1_investigation.py \
+uv run --no-sync python examples/v1_investigation.py \
   --project-root "$PWD" \
   --workspace /absolute/work/el-my-evidence \
   --evidence /absolute/work/my-evidence.json --tolerance-kg 0.01

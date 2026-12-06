@@ -1,0 +1,42 @@
+{
+  "world": "quake-igus/series-15/encounter-15/worlds/L05-parent",
+  "seal_sha256": "83ae93e34dd2afe539232725cac50de68a85296e99be8a5f6ba9f5ec7acf620f",
+  "files_sha256": {
+    "events.00006.gz": "0890421ccfcace73e0d3d965ef6562cac87ae88a7f36b5498bb0a139f78c33c4",
+    "events.00014.gz": "cdd25885bef6fe1162e0a399c2ca568305f102651376d287e4ef6259aa8306fc"
+  },
+  "encounter": "E15",
+  "lineage": "L05",
+  "participant": "C",
+  "decision_prefix": "h022d95afd689952f7e23117b74",
+  "receipt": {
+    "sender": "B",
+    "packet": 4120,
+    "letter": "x",
+    "substitution": "q"
+  },
+  "contrast": {
+    "decision": 34,
+    "action": "u0",
+    "mode": "contrast",
+    "height_gate": 0,
+    "replay_action": "u0",
+    "replay_mode": "prepare"
+  },
+  "question_origin": 179,
+  "preparation": {
+    "decision": 225,
+    "cited_decision": 34,
+    "action": "u5",
+    "without_repair": "u0",
+    "height_gate": 1
+  },
+  "test": {
+    "decision": 226,
+    "action": "u2",
+    "dose_ms": 130,
+    "dose_match": true,
+    "receiver": false
+  },
+  "entry_replay": "../evidence/quake-e15/replay.py"
+}

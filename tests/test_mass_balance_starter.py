@@ -168,7 +168,7 @@ def test_adapter_workflow_projection_is_inert_and_has_one_owner(monkeypatch):
     from empirical_lawhood.methods.mass_balance_starter.workflow import WORKFLOW_DECLARATIONS
     from empirical_lawhood.execution.recursive_provider import RecursiveOperationProvider
     from empirical_lawhood.execution.workflow_descriptors import WorkflowDeclaration
-    from scripts import generate_extension_bundle_aggregate as generator
+    from tools.generation import extensions as generator
 
     def refuse(*a, **kw):
         pytest.fail("discovery invoked an execution or preparation owner")

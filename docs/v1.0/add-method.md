@@ -15,11 +15,11 @@ It uses finite Decimal values with explicit bounds and arithmetic precision.
 ## Run the minimal method
 
 ```sh
-uv run --no-sync python scripts/examples/v1_method.py
-uv run --no-sync python scripts/examples/v1_method.py --value 4 --scale 2 --offset 1
+uv run --no-sync python examples/v1_method.py
+uv run --no-sync python examples/v1_method.py --value 4 --scale 2 --offset 1
 ```
 
-The [complete starter](../../scripts/examples/v1_method.py) prints `6.5` and `9`, respectively.
+The [complete starter](../../examples/v1_method.py) prints `6.5` and `9`, respectively.
 It calculates `value * scale + offset` at Decimal precision 50.
 The same declared input/output checks apply to direct calls and the shared worker.
 The output includes the exact canonical result and static applicability description.
@@ -51,9 +51,9 @@ Copy the starter into its `extension.py` and add `__init__.py`:
 
 ```sh
 mkdir -p src/empirical_lawhood/methods/tutorial_affine
-cp scripts/examples/v1_method.py src/empirical_lawhood/methods/tutorial_affine/extension.py
+cp examples/v1_method.py src/empirical_lawhood/methods/tutorial_affine/extension.py
 touch src/empirical_lawhood/methods/tutorial_affine/__init__.py
-uv run --no-sync python scripts/generate_extension_projections.py --json
+uv run --no-sync python scripts/maintain.py generate projections --json
 ```
 
 The generator discovers `EXTENSION` in the new owner.
@@ -66,7 +66,7 @@ Inspect the installed declaration through discovery:
 
 ```sh
 uv run --no-sync empirical-lawhood capability show tutorial.affine --version 1.0.0 --format json
-uv run --no-sync python scripts/generate_extension_projections.py --check --json
+uv run --no-sync python scripts/maintain.py generate projections --check --json
 ```
 
 Discovery performs no scientific calculation.

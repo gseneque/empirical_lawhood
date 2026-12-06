@@ -74,7 +74,7 @@ Its result establishes software prerequisites only.
 Create the canonical input bindings:
 
 ```sh
-uv run --no-sync python scripts/examples/isolated_native_starter.py \
+uv run --no-sync python examples/isolated_native_starter.py \
   --project-root "$EL_SOURCE" --operator-profile "$EL_PROFILE" \
   --worker-python "$EL_STARTER_WORKER_ENV/bin/python" --last-integer 64 \
   --output-directory "$EL_STARTER_INPUTS" --scratch-directory "$EL_STARTER_SCRATCH"
@@ -219,7 +219,7 @@ Inspect the disclosed declaration and codec fixture through the existing [confor
 
 ```sh
 uv run --no-sync python -m empirical_lawhood.cli.extension_conformance \
-  --fixture scripts/examples/isolated_native_conformance.py --project-root "$EL_SOURCE" \
+  --fixture examples/isolated_native_conformance.py --project-root "$EL_SOURCE" \
   --output-dir /absolute/external/checks/new-isolated-starter-conformance
 ```
 

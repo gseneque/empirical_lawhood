@@ -9,17 +9,17 @@ Run the temperature-domain starter, then select the integration profile your sou
 ## Prerequisites
 
 Use the [base environment](../getting-started.md).
-Keep the supplied `v1_method.py` beside `v1_domain.py` in `scripts/examples/`.
+Keep the supplied `v1_method.py` beside `v1_domain.py` in `examples/`.
 The minimal domain uses supplied values and requires no native engine or instrument.
 
 ## Run the complete domain example
 
 ```sh
-uv run --no-sync python scripts/examples/v1_domain.py --celsius 0
-uv run --no-sync python scripts/examples/v1_domain.py --celsius 100
+uv run --no-sync python examples/v1_domain.py --celsius 0
+uv run --no-sync python examples/v1_domain.py --celsius 100
 ```
 
-The [complete starter](../../scripts/examples/v1_domain.py) returns `273.15 K` and `373.15 K`, respectively.
+The [complete starter](../../examples/v1_domain.py) returns `273.15 K` and `373.15 K`, respectively.
 Its `CelsiusReading` requires the exact source unit `degC` and a finite physical value.
 Its `KelvinReading` requires the exact destination unit `K` and a nonnegative temperature.
 The transformation composes the companion reusable affine method.
@@ -27,7 +27,7 @@ The transformation composes the companion reusable affine method.
 Try the invalid physical boundary:
 
 ```sh
-uv run --no-sync python scripts/examples/v1_domain.py --celsius -274
+uv run --no-sync python examples/v1_domain.py --celsius -274
 ```
 
 This command must refuse before it produces a converted result.
@@ -48,7 +48,7 @@ Then add the domain package:
 
 ```sh
 mkdir -p src/empirical_lawhood/domains/temperature
-cp scripts/examples/v1_domain.py src/empirical_lawhood/domains/temperature/extension.py
+cp examples/v1_domain.py src/empirical_lawhood/domains/temperature/extension.py
 touch src/empirical_lawhood/domains/temperature/__init__.py
 ```
 
@@ -66,9 +66,9 @@ It needs no unused native, lifecycle, inquiry or presentation hook.
 Regenerate and inspect:
 
 ```sh
-uv run --no-sync python scripts/generate_extension_projections.py --json
+uv run --no-sync python scripts/maintain.py generate projections --json
 uv run --no-sync empirical-lawhood capability show tutorial.celsius-to-kelvin --version 1.0.0 --format json
-uv run --no-sync python scripts/generate_extension_projections.py --check --json
+uv run --no-sync python scripts/maintain.py generate projections --check --json
 ```
 
 The domain uses the shared registries and scheduler when selected by an investigation.

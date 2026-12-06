@@ -106,7 +106,7 @@ CONFIGURATION_DECLARATIONS = (ConfigurationDeclaration(consumer='operational-con
                           disposition='helper',
                           maximum_bytes=65536,
                           requires_canonical=False,
-                          command='scripts/generate_operator_examples.py',
+                          command='tools/generation/operator_examples.py',
                           owner='documentary helper',
                           supplied_inputs=('programmes/foundations/measurement-and-response/workflows/reactor-response/exposed-inputs/exposed-inventory.json',)),
  ConfigurationDeclaration(consumer='operator-artifact-root-access',

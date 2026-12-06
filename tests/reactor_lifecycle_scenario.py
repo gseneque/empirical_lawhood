@@ -40,7 +40,7 @@ from empirical_lawhood.execution.operator_profile import OperatorStorageAccessMo
 from empirical_lawhood.storage.artifacts import ExternalArtifactPlane, GuardedExternalRoot
 from empirical_lawhood.api.reactor_source_provenance import authenticate_reactor_authoring_source
 from empirical_lawhood.execution.plans import CandidateExecutionPlan
-from scripts.operator_records import (
+from empirical_lawhood.api.operator_handoff import (
     authorize_reviewed, export_record, freeze_for_review, identity, open_stores,
     publish_reviewed_authority, read_record,
 )

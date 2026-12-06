@@ -51,7 +51,7 @@ def _prefix_request():
     {'model_files': {name: {**files, 'topology': '../outside'} for name, files in _prefix_request()['model_files'].items()}},
 ))
 def test_prefix_selection_refuses_before_original_custody(changed, monkeypatch):
-    from scripts import operate_preparation_response as recipe
+    from empirical_lawhood.api.domain_composition.rubisco_response import preparation_operations as recipe
     from empirical_lawhood.api.application_contracts import ApplicationError
     monkeypatch.setattr(recipe, 'prepare_response_prefix_from_files', lambda **kwargs: pytest.fail('invalid selection reached custody'))
     with pytest.raises(ApplicationError):
@@ -68,7 +68,7 @@ def test_prefix_selection_refuses_before_original_custody(changed, monkeypatch):
     {'unknown_setting': 'must refuse'},
 ))
 def test_continuation_selection_refuses_before_original_custody(changed, monkeypatch):
-    from scripts import operate_preparation_response as recipe
+    from empirical_lawhood.api.domain_composition.rubisco_response import preparation_operations as recipe
     from empirical_lawhood.api.application_contracts import ApplicationError
     request = _response_request()
     del request['stage']
@@ -85,7 +85,7 @@ def test_continuation_selection_refuses_before_original_custody(changed, monkeyp
     {'coordinate_tolerance_angstrom': 0.000001}, {'coordinate_tolerance_angstrom': '0.01'},
 ))
 def test_environment_design_selection_refuses_before_original_custody(changed, monkeypatch):
-    from scripts import operate_preparation_response as recipe
+    from empirical_lawhood.api.domain_composition.rubisco_response import preparation_operations as recipe
     from empirical_lawhood.api.application_contracts import ApplicationError
     request = dict(output_directory='/selected/new-environment', design_file='/selected/design.json',
         model_files=_prefix_request()['model_files'], region='SELECTED_COMMON_PROTEIN_RESIDUES',
@@ -162,7 +162,7 @@ def test_prefix_configuration_preserves_exact_design_and_refuses_changed_plan(pr
     {'human_reason': ''},
 ))
 def test_operator_request_refuses_before_original_custody(changed, monkeypatch):
-    from scripts import operate_preparation_response as recipe
+    from empirical_lawhood.api.domain_composition.rubisco_response import preparation_operations as recipe
     from empirical_lawhood.api.application_contracts import ApplicationError
     monkeypatch.setattr(recipe, 'prefix_case', lambda *args: pytest.fail('invalid request reached scientific read'))
     with pytest.raises(ApplicationError):
@@ -170,7 +170,7 @@ def test_operator_request_refuses_before_original_custody(changed, monkeypatch):
 
 
 def test_operator_later_stage_requires_both_original_diagnostic_locators():
-    from scripts.operate_preparation_response import validate_request
+    from empirical_lawhood.api.domain_composition.rubisco_response.preparation_operations import validate_request
     from empirical_lawhood.api.application_contracts import ApplicationError
     request = _response_request()
     assert validate_request('prepare-response', request) == request
@@ -186,7 +186,7 @@ def test_operator_later_stage_requires_both_original_diagnostic_locators():
 @pytest.mark.parametrize('stage', ('diagnostic', 'initial-primary', 'environment-diagnostic', 'challenge', 'additional-refinement'))
 def test_operator_response_preparation_reads_each_selected_parent_once(monkeypatch, stage):
     """The thin caller reuses one parent's record, not an access decision."""
-    from scripts import operate_preparation_response as recipe
+    from empirical_lawhood.api.domain_composition.rubisco_response import preparation_operations as recipe
     request, reads = _response_request(), []
     request['stage'] = stage
     if stage not in ('diagnostic', 'initial-primary'):
@@ -220,7 +220,7 @@ def test_operator_response_preparation_reads_each_selected_parent_once(monkeypat
 
 
 def test_operator_return_checks_current_root_before_writing(tmp_path):
-    from scripts.operate_preparation_response import retain
+    from empirical_lawhood.api.domain_composition.rubisco_response.preparation_operations import retain
     destination = tmp_path / 'selected' / 'operation-return.json'
     calls = []
     def resolve(relative, **kwargs):
@@ -354,7 +354,7 @@ def _read_once(reader, *, directory, artifact_writer, monkeypatch):
 
 def _fork(root, plane, original_root, previous, design, prepared, bindings, parents, supplier, name, completed=(),
           human_choice='acquire', minimum_supplied=0):
-    from scripts.operate_preparation_response import author_prepared_supplier
+    from empirical_lawhood.api.domain_composition.rubisco_response.preparation_operations import author_prepared_supplier
     from empirical_lawhood.api.recursive_operations import inquiry_selection_scope
     from empirical_lawhood.domains.rubisco.rubisco_response.preparation_supply_policy import supply_owners
     with inquiry_selection_scope(prepared['draft']):

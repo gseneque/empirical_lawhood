@@ -1,0 +1,364 @@
+{
+  "receipts_sha256": "004f4b61ff089d7925647114904bba96cbf6ab0e4e9fb421a500651b59ed4692",
+  "series_sha256": "49b300ab246d3a00d61125de7779afdc76fcb2f8ad1362bf5030e7359fe9eb79",
+  "traces": [
+    {
+      "arm": "sham",
+      "choices": [
+        {
+          "action": "check",
+          "alternatives": {
+            "aged": "check",
+            "local": "check",
+            "other-letter": "check",
+            "other-level": "jump",
+            "peer": "jump"
+          },
+          "basis": "comparison/match",
+          "commit_ns": 1411018285654648,
+          "common": "match",
+          "consulted_level": 1,
+          "consulted_print": "H015-founders/B/p14136.16",
+          "expected": 1,
+          "fixed_history": {
+            "0q": "jump",
+            "0x": "jump",
+            "1q": "check",
+            "1x": "check",
+            "letter_age_four_seconds": "check",
+            "letter_age_zero": "check",
+            "without_label": "check"
+          },
+          "id": "H015-founders/B/d221",
+          "newest_entity": 44,
+          "newest_level": 1,
+          "newest_scene": 14267,
+          "newest_scene_ns": 1411018271030639,
+          "next_local_high_forecast": 0.5555555555555556,
+          "personal_counts": {
+            "q": [
+              1,
+              3
+            ],
+            "x": [
+              3,
+              0
+            ]
+          },
+          "primary_input_seq": 14267,
+          "purpose": "explore"
+        },
+        {
+          "action": "jump",
+          "alternatives": {
+            "aged": "jump",
+            "local": "check",
+            "other-letter": "jump",
+            "other-level": "check",
+            "peer": "jump"
+          },
+          "basis": "comparison/mismatch",
+          "commit_ns": 1411018605838353,
+          "common": "mismatch",
+          "consulted_level": 0,
+          "consulted_print": "H015-founders/B/p14136.16",
+          "expected": 1,
+          "fixed_history": {
+            "0q": "jump",
+            "0x": "jump",
+            "1q": "check",
+            "1x": "check",
+            "letter_age_four_seconds": "jump",
+            "letter_age_zero": "jump",
+            "without_label": "jump"
+          },
+          "id": "H015-founders/B/d222",
+          "newest_entity": 44,
+          "newest_level": 0,
+          "newest_scene": 14322,
+          "newest_scene_ns": 1411018595641490,
+          "next_local_high_forecast": 0.47368421052631576,
+          "personal_counts": {
+            "q": [
+              1,
+              4
+            ],
+            "x": [
+              3,
+              0
+            ]
+          },
+          "primary_input_seq": 14322,
+          "purpose": "explore"
+        }
+      ],
+      "first_switch_ns": 1411018385369138,
+      "local_level": 1,
+      "native_level": 1,
+      "native_timeline": [
+        {
+          "frame": 4935,
+          "kind": "expose",
+          "ns": 1411017827030730,
+          "role": 1,
+          "setting": 1,
+          "value": 1
+        },
+        {
+          "frame": 4964,
+          "kind": "expose",
+          "ns": 1411018307480715,
+          "role": 1,
+          "setting": 1,
+          "value": 1
+        },
+        {
+          "frame": 4968,
+          "kind": "switch",
+          "ns": 1411018385369138,
+          "role": -1,
+          "setting": 0,
+          "value": 0
+        },
+        {
+          "frame": 4977,
+          "kind": "check",
+          "ns": 1411018541304817,
+          "role": 1,
+          "setting": 0,
+          "value": 1
+        },
+        {
+          "frame": 4977,
+          "kind": "expose",
+          "ns": 1411018541347116,
+          "role": 1,
+          "setting": 0,
+          "value": 0
+        },
+        {
+          "frame": 4993,
+          "kind": "expose",
+          "ns": 1411018787980233,
+          "role": 1,
+          "setting": 0,
+          "value": 0
+        },
+        {
+          "frame": 5022,
+          "kind": "expose",
+          "ns": 1411019268737893,
+          "role": 1,
+          "setting": 0,
+          "value": 0
+        },
+        {
+          "frame": 5052,
+          "kind": "expose",
+          "ns": 1411019762031454,
+          "role": 1,
+          "setting": 0,
+          "value": 0
+        }
+      ],
+      "organization": "split",
+      "receipt": "H015-founders/B/p14136.16",
+      "receipt_ns": 1411017450619667,
+      "receiver": "B",
+      "sender_level": 1,
+      "source": {
+        "action": "q",
+        "alternatives": {
+          "aged": "q",
+          "local": "forward",
+          "other-letter": "q",
+          "other-level": "x",
+          "peer": "q"
+        },
+        "commit_ns": 1411011220816460,
+        "id": "H015-founders/A/d37",
+        "purpose": "report"
+      },
+      "wire": "q"
+    },
+    {
+      "arm": "sham",
+      "choices": [
+        {
+          "action": "brace",
+          "alternatives": {
+            "aged": "brace",
+            "local": "brace",
+            "other-letter": "brace",
+            "other-level": "brace",
+            "peer": "check"
+          },
+          "basis": "full/1/_/q",
+          "commit_ns": 1415803528856100,
+          "common": null,
+          "consulted_level": 1,
+          "consulted_print": "H024-founders/A/p22299.16",
+          "expected": null,
+          "fixed_history": {
+            "0q": "brace",
+            "0x": "brace",
+            "1q": "brace",
+            "1x": "brace",
+            "letter_age_four_seconds": "brace",
+            "letter_age_zero": "brace",
+            "without_label": "brace"
+          },
+          "id": "H024-founders/A/d334",
+          "newest_entity": 44,
+          "newest_level": 1,
+          "newest_scene": 22425,
+          "newest_scene_ns": 1415803514401197,
+          "next_local_high_forecast": 0.625,
+          "personal_counts": {
+            "q": [
+              17,
+              9
+            ],
+            "x": [
+              8,
+              7
+            ]
+          },
+          "primary_input_seq": 22314,
+          "purpose": "explore"
+        },
+        {
+          "action": "back",
+          "alternatives": {
+            "aged": "back",
+            "local": "back",
+            "other-letter": "back",
+            "other-level": "back",
+            "peer": "check"
+          },
+          "basis": "full/1/_/q",
+          "commit_ns": 1415803850252759,
+          "common": null,
+          "consulted_level": 1,
+          "consulted_print": "H024-founders/A/p22299.16",
+          "expected": null,
+          "fixed_history": {
+            "0q": "back",
+            "0x": "back",
+            "1q": "back",
+            "1x": "back",
+            "letter_age_four_seconds": "back",
+            "letter_age_zero": "back",
+            "without_label": "back"
+          },
+          "id": "H024-founders/A/d335",
+          "newest_entity": 44,
+          "newest_level": 1,
+          "newest_scene": 22484,
+          "newest_scene_ns": 1415803840640380,
+          "next_local_high_forecast": 0.64,
+          "personal_counts": {
+            "q": [
+              17,
+              10
+            ],
+            "x": [
+              8,
+              7
+            ]
+          },
+          "primary_input_seq": 22373,
+          "purpose": "explore"
+        }
+      ],
+      "first_switch_ns": 1415804990644494,
+      "local_level": 1,
+      "native_level": 1,
+      "native_timeline": [
+        {
+          "frame": 7699,
+          "kind": "expose",
+          "ns": 1415802821637794,
+          "role": 0,
+          "setting": 1,
+          "value": 1
+        },
+        {
+          "frame": 7731,
+          "kind": "expose",
+          "ns": 1415803348378661,
+          "role": 0,
+          "setting": 1,
+          "value": 1
+        },
+        {
+          "frame": 7749,
+          "kind": "brace",
+          "ns": 1415803655609330,
+          "role": 0,
+          "setting": 1,
+          "value": 1
+        },
+        {
+          "frame": 7764,
+          "kind": "expose",
+          "ns": 1415803886539920,
+          "role": 0,
+          "setting": 1,
+          "value": 1
+        },
+        {
+          "frame": 7786,
+          "kind": "protected",
+          "ns": 1415804250228943,
+          "role": 0,
+          "setting": 1,
+          "value": 1
+        },
+        {
+          "frame": 7796,
+          "kind": "expose",
+          "ns": 1415804418916199,
+          "role": 0,
+          "setting": 1,
+          "value": 1
+        },
+        {
+          "frame": 7827,
+          "kind": "expose",
+          "ns": 1415804954392758,
+          "role": 0,
+          "setting": 1,
+          "value": 1
+        },
+        {
+          "frame": 7829,
+          "kind": "switch",
+          "ns": 1415804990644494,
+          "role": -1,
+          "setting": 0,
+          "value": 0
+        }
+      ],
+      "organization": "behind",
+      "receipt": "H024-founders/A/p22299.16",
+      "receipt_ns": 1415802785750375,
+      "receiver": "A",
+      "sender_level": 1,
+      "source": {
+        "action": "q",
+        "alternatives": {
+          "aged": "q",
+          "local": "u0",
+          "other-letter": "q",
+          "other-level": "x",
+          "peer": "x"
+        },
+        "commit_ns": 1415802565090659,
+        "id": "H024-founders/B/d292",
+        "purpose": "compare"
+      },
+      "wire": "q"
+    }
+  ]
+}

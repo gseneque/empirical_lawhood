@@ -1,0 +1,54 @@
+{
+  "files": {
+    "ezquake": {
+      "CMakeLists.txt": "234cfa728f140b19036c4bfaaebcd80671aaa22e625b8de8bf05258df9ebb3a6",
+      "src/cl_cam.c": "0e57d4c4e8f0b4ffbe7389375576fcfb6805ffcb4386922d1276bf98c88cf1d0",
+      "src/cl_input.c": "94bbc28c044e0f3a7e5d23655478d803b9cedef62635e8969524eabbca0197ff",
+      "src/cl_main.c": "911b7efcc70b7d52252fcc4e312a9d3c00e97752614b6e53ec9ac98a9bfadc86",
+      "src/cl_parse.c": "15df32f69c145d5995a9857425dc2d6d6c20f59dcd07356c33a4a67b021b481a",
+      "src/el_bridge.c": "e06ca7924b51537c1528d29444685fc61f2092eccc71a29e1f740e9873f3852d",
+      "src/el_bridge.h": "7243232fc33bd48a09d35f96e7da21beef12448d090f15328435dcb29115c8e3",
+      "src/el_commands.h": "b4ee8b4f74d95d18621fcfea389936bf3707fb1b90d603ab722c4bbed6ac601f",
+      "src/el_observer.c": "0c568cd7a8e15d7739446aab7127e682c05bbd5223b3347f102e8c5bef5e1652",
+      "src/el_observer.h": "82256b28258b7b9c336dfb565c3ab21cb414fffb92ddac4a6e362d3de0a6ea9e"
+    },
+    "ktx": {
+      "CMakeLists.txt": "7efc74b9d3c333f678756519c2d2ba5f1ef7130b8d1a1dce57ea9fd2b73c1613",
+      "include/progs.h": "a80a2c9cbd76821abddd588ea7fe79c988fe4a256db6d58a592e9dd7515d341a",
+      "src/client.c": "6d10bcb9527e0bcc00eb6a19196b50ccbfe45da3a7a3df7c2b681b307cfca1ce",
+      "src/el_gallery.c": "7ff1c57aac0a8c6cea209afeab91a8875baf8ff8a9e5d02d2d918c6d5a2a646f",
+      "src/g_main.c": "bcdea2c7f35a14199bb050d30c0fc55de580b0d06e7c9b72de3eb8bdd7d1bf02",
+      "src/g_spawn.c": "ade76959b2e9558aa50679ff3c50d0b77aadb35586bb33077fea4a4e00e5d1b6",
+      "src/world.c": "884a88508d46264d8bf28b6eee2527f810a4cdc9474688548a501fb2083be1fa"
+    },
+    "mvdsv": {
+      "CMakeLists.txt": "77528a9ce832fbbcc1a6acf96efeebc997040b46d852a6c5a695ce6d64d1e238",
+      "src/el_commands.h": "b4ee8b4f74d95d18621fcfea389936bf3707fb1b90d603ab722c4bbed6ac601f",
+      "src/el_guard.c": "5486365157ca3b43cfe4e3da6773d4b580e20ec9f84c96f8dc8c9424df9d86c6",
+      "src/el_guard.h": "f2ebf2edc41d64a3b82a0bdf36d3db5cab630fff90829a9157fac82645091df8",
+      "src/sv_send.c": "c6802fdae2d3023482fef63827059aed63715d4babb3cd53cc7925a4f1ab6be5",
+      "src/sv_user.c": "9322fb8b857f68e5c58ccfb746e7013185ce309e97b56aba19f798152b7bb759"
+    }
+  },
+  "pins": {
+    "assets": "Operator supplies legitimate Quake id1/pak0.pak and pak1.pak; DM6 is registered-game content. No game assets are redistributed.",
+    "ezquake": {
+      "commit": "f45e596cf063801b2b053692fac368d1eccec51f",
+      "license": "GPL-2.0-or-later",
+      "url": "https://github.com/QW-Group/ezquake-source.git"
+    },
+    "ktx": {
+      "commit": "b1b23a985dc2f1452ea2a6286760deada739de1b",
+      "license": "GPL-2.0-or-later",
+      "url": "https://github.com/QW-Group/ktx.git"
+    },
+    "mvdsv": {
+      "commit": "c1f9a5eff8c3dc4890207863719292eceb510daa",
+      "license": "GPL-2.0-or-later",
+      "url": "https://github.com/QW-Group/mvdsv.git"
+    },
+    "platform": "Linux x86_64, CMake, SDL2/OpenGL",
+    "schema": "el.quake.native-pins.v1"
+  },
+  "schema": "el.quake.native-source-manifest.v1"
+}

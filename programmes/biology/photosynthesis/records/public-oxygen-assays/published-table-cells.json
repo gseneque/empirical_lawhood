@@ -1,0 +1,375 @@
+{
+  "mueller": {
+    "citation": "Mueller-Cajar, Morell & Whitney (2007), Table 2",
+    "url": "https://doi.org/10.1021/bi700820a",
+    "provenance": "Selected printed table cells transcribed from the primary article, checked against Prywes Supplementary Data 1 and the primary table footnotes. kcat,O is calculated. The primary table gives 1.5 for D117V, while the later workbook gives 1.4.",
+    "conditions": "25 C, pH 8.0, recombinant purified R. rubrum, activated and site-normalized. Carboxylation measured by 14CO2 fixation, independent partition assay.",
+    "replication": "Published table uncertainties retained. Shared WT. Independent preparation count for these cells unassigned in this extraction.",
+    "units": "s^-1",
+    "origin": "derived-from-specificity",
+    "columns": [
+      "id",
+      "label",
+      "turnover",
+      "specificity",
+      "kc",
+      "ko",
+      "kcatO"
+    ],
+    "rows": [
+      [
+        "wt",
+        "WT",
+        "12.3 ± 0.3",
+        "9.0 ± 0.3",
+        "149 ± 8",
+        "159 ± 25",
+        "1.4"
+      ],
+      [
+        "h44n",
+        "H44N",
+        "9.8 ± 0.4",
+        "5.5 ± 0.3",
+        "204 ± 18",
+        "116 ± 25",
+        "1.0"
+      ],
+      [
+        "h44q",
+        "H44Q",
+        "9.3 ± 0.6",
+        "5.3 ± 0.1",
+        "301 ± 38",
+        "185 ± 58",
+        "1.2"
+      ],
+      [
+        "d117h",
+        "D117H",
+        "7.5 ± 0.2",
+        "5.3 ± 0.1",
+        "192 ± 10",
+        "153 ± 35",
+        "1.1"
+      ],
+      [
+        "d117v",
+        "D117V",
+        "7.4 ± 0.3",
+        "5.3 ± 0.1",
+        "196 ± 18",
+        "199 ± 51",
+        "1.5"
+      ]
+    ]
+  },
+  "cousins": {
+    "citation": "Cousins et al. (2010), Table 2, rows marked This report, Figures 3–4",
+    "url": "https://openresearch-repository.anu.edu.au/bitstreams/54f5195a-125a-4a21-9822-fcf09a45c8b2/download",
+    "file": "cousins-2010.pdf",
+    "conditions": "25 C, pH 7.95. Fresh leaf extracts. Simultaneous calibrated dissolved CO2/O2 gas consumption. Four constants fit to the same set of assays.",
+    "replication": "Five separate extractions and assays per species, same points used to fit both gas responses. Published errors retained in the source.",
+    "units": "s^-1",
+    "origin": "direct-gas-dual-uptake-joint-fit",
+    "rows": [
+      [
+        "wheat",
+        "Triticum aestivum",
+        "3.8 ± 0.1",
+        "114 ± 4",
+        "9.7 ± 0.3",
+        "244 ± 20",
+        "0.83 ± 0.09"
+      ],
+      [
+        "maize",
+        "Zea mays",
+        "4.7 ± 0.3",
+        "108 ± 6",
+        "16.2 ± 1.7",
+        "183 ± 19",
+        "0.49 ± 0.11"
+      ]
+    ]
+  },
+  "terzaghi": {
+    "citation": "Terzaghi et al. (1986), Table 1 and Figures 4, 5, 6",
+    "url": "https://doi.org/10.1042/bj2350839",
+    "provenance": "Selected numeric cells of the publisher's open article. Figure 6 compares four CO2 concentrations under 100% O2. Additional numbers for the O2-inhibition estimate (µM) are WT 167 ± 21 and M330L 6000 ± 1321. These are not an independently measured oxygenase Km.",
+    "conditions": "30 C, pH 8. Acid-stable 14C fix plus separately determined phosphoglycolate after 6 min. Saturated Vc is a shared fitted value for the two RuBP settings. CABP binding required extrapolation in the mutant.",
+    "replication": "Four CO2 settings per partition slope. Table 1 gives SEM; independent preparation count unknown. The two RuBP settings share one saturated Vc fit.",
+    "units": "umol min^-1 mg^-1",
+    "origin": "direct-chemical-phosphoglycolate-and-fixed-carbon-product-ratio",
+    "rows": [
+      [
+        "wt-high",
+        "WT, 2 mM RuBP",
+        "6.1",
+        "7.2 ± 0.07",
+        "159 ± 20",
+        null,
+        null
+      ],
+      [
+        "m330l-high",
+        "M330L, 2 mM RuBP",
+        "1.23",
+        "7.7 ± 0.09",
+        "2354 ± 471",
+        null,
+        null
+      ],
+      [
+        "wt-low",
+        "WT, 0.094 mM RuBP",
+        "6.1",
+        "7.4 ± 0.3",
+        "159 ± 20",
+        null,
+        null
+      ],
+      [
+        "m330l-low",
+        "M330L, 0.094 mM RuBP",
+        "1.23",
+        "6.3 ± 0.06",
+        "2354 ± 471",
+        null,
+        null
+      ]
+    ]
+  },
+  "du": {
+    "citation": "Du et al. (2000), Table 3",
+    "url": "https://doi.org/10.1073/pnas.260503997",
+    "provenance": "Selected numeric cells from the primary table. Revertants still express the other small-subunit gene RbcS1; mutant SSU occupancy of individual holoenzymes is unresolved.",
+    "conditions": "Purified activated Chlamydomonas Rubisco at 25 C. Simultaneous 3H-RuBP / 14C-bicarbonate branch assay; Vc per mg of purified Rubisco.",
+    "replication": "Three separate enzyme preparations, mean ± SD. Shared parent. Revertants have wild-type RbcS1 and mutant RbcS2; delta constructs lack RbcS1.",
+    "units": "umol h^-1 mg^-1",
+    "origin": "dual-label-product-partition",
+    "rows": [
+      [
+        "wt",
+        "WT",
+        "138 ± 13",
+        "60 ± 1",
+        "32 ± 3",
+        "544 ± 38",
+        null
+      ],
+      [
+        "l290f",
+        "LSU L290F",
+        "47 ± 1",
+        "54 ± 1",
+        "43 ± 2",
+        "763 ± 41",
+        null
+      ],
+      [
+        "n54s",
+        "L290F + RbcS2 N54S",
+        "87 ± 1",
+        "60 ± 3",
+        "33 ± 4",
+        "715 ± 37",
+        null
+      ],
+      [
+        "a57v",
+        "L290F + RbcS2 A57V",
+        "92 ± 3",
+        "58 ± 1",
+        "32 ± 1",
+        "674 ± 79",
+        null
+      ],
+      [
+        "delta-n54s",
+        "RbcS1 deletion + RbcS2 N54S",
+        "99 ± 8",
+        "61 ± 1",
+        "26 ± 2",
+        "485 ± 47",
+        null
+      ],
+      [
+        "delta-a57v",
+        "RbcS1 deletion + RbcS2 A57V",
+        "84 ± 7",
+        "59 ± 1",
+        "26 ± 3",
+        "489 ± 87",
+        null
+      ]
+    ]
+  },
+  "spreitzer1": {
+    "citation": "Spreitzer, Peddi & Satagopan (2005), Table 1",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1287997/",
+    "conditions": "Purified Chlamydomonas Rubisco, within-table comparisons only. Reported Vc per mg. Product-partition assay.",
+    "replication": "Three separate enzyme preparations, mean ± SD.",
+    "units": "umol h^-1 mg^-1",
+    "origin": "dual-label-product-partition",
+    "rows": [
+      [
+        "wt",
+        "WT",
+        "111 ± 6",
+        "63 ± 2",
+        "35 ± 2",
+        "501 ± 18",
+        null
+      ],
+      [
+        "v235i",
+        "V235I",
+        "122 ± 4",
+        "58 ± 3",
+        "46 ± 11",
+        "469 ± 26",
+        null
+      ],
+      [
+        "double",
+        "V221C/V235I",
+        "127 ± 34",
+        "62 ± 3",
+        "32 ± 3",
+        "371 ± 13",
+        null
+      ]
+    ]
+  },
+  "spreitzer2": {
+    "citation": "Spreitzer, Peddi & Satagopan (2005), Table 2",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1287997/",
+    "conditions": "Purified Chlamydomonas Rubisco. Table 2 reports carboxylation turnover per second and separately reports mass-normalized Vc. Oxygen turnover is calculated from partition and carbon constants.",
+    "replication": "Three separate preparations, mean ± SD. The AB loop is a multi-residue replacement.",
+    "units": "s^-1",
+    "origin": "derived-from-product-specificity",
+    "rows": [
+      [
+        "wt",
+        "WT",
+        "2.32 ± 0.14",
+        "60 ± 1",
+        "39 ± 2",
+        "478 ± 20",
+        "0.47"
+      ],
+      [
+        "triple",
+        "C256F/K258R/I265V",
+        "1.04 ± 0.32",
+        "54 ± 2",
+        "84 ± 19",
+        "999 ± 359",
+        "0.23"
+      ],
+      [
+        "penta",
+        "+ V221C/V235I",
+        "1.04 ± 0.14",
+        "61 ± 2",
+        "84 ± 6",
+        "1400 ± 172",
+        "0.29"
+      ],
+      [
+        "abso",
+        "Spinach SSU AB loop",
+        "1.19 ± 0.20",
+        "61 ± 1",
+        "27 ± 4",
+        "424 ± 108",
+        "0.32"
+      ],
+      [
+        "penta-abso",
+        "Penta + spinach SSU AB loop",
+        "1.28 ± 0.09",
+        "67 ± 1",
+        "29 ± 6",
+        "422 ± 53",
+        "0.27"
+      ]
+    ]
+  },
+  "spreitzer3": {
+    "citation": "Spreitzer, Peddi & Satagopan (2005), Table 3",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1287997/",
+    "conditions": "Independent follow-up comparing Chlamydomonas, transformed Chlamydomonas and spinach. Source-reported carboxylation turnover. The oxygen turnover column is calculated.",
+    "replication": "Independent series of measurements; table contains preparation-level SD.",
+    "units": "s^-1",
+    "origin": "derived-from-product-specificity",
+    "rows": [
+      [
+        "wt",
+        "Chlamydomonas WT",
+        "2.91 ± 0.16",
+        "60 ± 2",
+        "33 ± 1",
+        "422 ± 41",
+        "0.61"
+      ],
+      [
+        "penta-abso",
+        "Penta + spinach SSU AB loop",
+        "1.35 ± 0.20",
+        "70 ± 2",
+        "23 ± 1",
+        "449 ± 110",
+        "0.38"
+      ],
+      [
+        "spinach",
+        "Spinach",
+        "1.42 ± 0.14",
+        "81 ± 3",
+        "21 ± 1",
+        "496 ± 40",
+        "0.41"
+      ]
+    ]
+  },
+  "prywes": {
+    "citation": "Prywes et al. (2025), Extended Data Table 2",
+    "url": "https://doi.org/10.1038/s41586-024-08455-0",
+    "file": "prywes-extended-table2.jpg",
+    "conditions": "25 C pH 8, purified R. rubrum; 14C-fixation vs CO2 for saturated turnover, separate calibrated simultaneous 32/44 MIMS for specificity. Km for RuBP WT 16.6 ± 0.7, V266T 16 ± 1, A102Y 8 ± 2 µM.",
+    "replication": "Radiometric assays at 3–4 days; MIMS N=3 per mutant. Separate site normalizations and sources of variation apply.",
+    "units": "s^-1",
+    "origin": "direct-gas-mims-specificity-no-absolute-oxygen-rate",
+    "rows": [
+      [
+        "wt",
+        "WT",
+        "9.9 ± 0.4",
+        "11 ± 1",
+        "148 ± 10",
+        null,
+        null
+      ],
+      [
+        "v266t",
+        "V266T",
+        "5.1 ± 0.1",
+        "10.8 ± 0.6",
+        "87 ± 5",
+        null,
+        null
+      ],
+      [
+        "a102y",
+        "A102Y",
+        "1.71 ± 0.04",
+        "9.2 ± 2",
+        "53 ± 3",
+        null,
+        null
+      ]
+    ]
+  }
+}

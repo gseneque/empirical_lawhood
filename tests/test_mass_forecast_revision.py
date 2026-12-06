@@ -8,7 +8,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from scripts.examples.mass_forecast_conformance import CONFORMANCE_SELECTION, disclosed_source
+from examples.mass_forecast_conformance import CONFORMANCE_SELECTION, disclosed_source
 from empirical_lawhood.methods.mass_balance_revision import bindings, design, experiment, science
 from empirical_lawhood.methods.mass_balance_revision.records import MAX_BYTES, ForecastUpgradeSource, ForecastUpgradeSpecification, GramPrediction, MassForecastV2
 from empirical_lawhood.science.records.decoding import decode_canonical_bytes

@@ -20,7 +20,7 @@ from pathlib import Path
 assert "numpy" not in sys.modules
 from empirical_lawhood.cli.entry import require_single_thread_bootstrap
 assert require_single_thread_bootstrap()["OPENBLAS_NUM_THREADS"] == "1"
-from scripts.operator_records import read_record
+from empirical_lawhood.api.operator_handoff import read_record
 from empirical_lawhood.api.composition import create_cli_api
 from empirical_lawhood.execution.operator_profile import OperatorStorageProfile
 profile = read_record(Path(os.environ["PROFILE"]), OperatorStorageProfile)
@@ -39,7 +39,7 @@ else:
                OPENBLAS_NUM_THREADS="7", OMP_NUM_THREADS="9")
     result = subprocess.run(
         ["uv", "run", "--project", str(ROOT), "--no-sync", "python",
-         str(ROOT / "scripts/run_operator.py"), str(script), "retained-identity"],
+         str(ROOT / "scripts/maintain.py"), "example", "external-recipe", str(script), "retained-identity"],
         cwd=tmp_path, env=env, text=True, capture_output=True, timeout=40,
     )
     assert result.returncode == 0, result.stderr

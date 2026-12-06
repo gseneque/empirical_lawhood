@@ -1,6 +1,5 @@
 # SPDX-License-Identifier: MPL-2.0
 """Dry coordinator checks with exposed receiver fixtures; no native entry."""
-import importlib.util
 from pathlib import Path
 import subprocess
 import sys
@@ -19,12 +18,8 @@ def episode(monkeypatch):
     return _episode.__wrapped__(monkeypatch)
 
 
-def launcher():
-    path = Path(__file__).resolve().parents[1] / 'scripts/run_applied_el_broad_programme.py'
-    spec = importlib.util.spec_from_file_location('exposed_battery_broad_programme', path)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
+from empirical_lawhood.api.applied_programmes import battery
+
 
 
 class ExposedProgramme:
@@ -63,7 +58,7 @@ class ExposedProgramme:
 def install_dry_ports(monkeypatch, module, programme):
     import empirical_lawhood.api.recursive_authoring as authoring
     import empirical_lawhood.api.recursive_inquiry as inquiry
-    monkeypatch.setattr(module, '_battery_source_intake', lambda p: BatteryInquirySource())
+    monkeypatch.setattr(module, '_battery_source_intake', lambda p, *, manufacturer_source_path: BatteryInquirySource())
     monkeypatch.setattr(authoring, 'load_authored_wave', lambda *, directory, **kw:
                         (None, programme.drafts[directory.name], None, None))
 
@@ -75,10 +70,10 @@ def install_dry_ports(monkeypatch, module, programme):
 
 def test_three_actual_product_steps_act_before_export_exact_prior_and_shared_costs(episode, tmp_path, monkeypatch):
     supplier, later, reused, _ = episode
-    module = launcher()
+    module = battery
     programme = ExposedProgramme(tmp_path, {'battery-supply': supplier, 'battery-use': later, 'battery-reuse': reused})
     install_dry_ports(monkeypatch, module, programme)
-    assert module.run_battery(programme) == (later, reused)
+    assert module.run_battery(programme, tmp_path / "selected.pdf") == (later, reused)
     assert programme.events == [('wave', 'battery-supply'), ('decision', 'battery-supply', 'ACT'),
         ('export', 'battery-supply'), ('wave', 'battery-use'), ('decision', 'battery-use', 'ACT'),
         ('export', 'battery-use'), ('wave', 'battery-reuse'), ('decision', 'battery-reuse', 'STOP')]
@@ -108,10 +103,10 @@ def test_negative_supplier_is_committed_stop_without_export_or_unentered_native_
     from tests.test_battery_thermal_inquiry import _exposed_trace
     monkeypatch.setattr(native, 'acquire', lambda config: _exposed_trace(config, technical=config.model_view == 'oregan-dfn-refined'))
     supplier = science.supply(BatteryInquirySource())
-    module = launcher()
+    module = battery
     programme = ExposedProgramme(tmp_path, {'battery-supply': supplier})
     install_dry_ports(monkeypatch, module, programme)
-    assert module.run_battery(programme) == ()
+    assert module.run_battery(programme, tmp_path / "selected.pdf") == ()
     assert programme.events == [('wave', 'battery-supply'), ('decision', 'battery-supply', 'STOP')]
     assert programme.report['battery_terminal']['remaining_selected_phases'] == ('use', 'reuse')
     assert programme.report['battery_terminal']['remaining_phases_status'] == 'NONATTEMPT'
@@ -119,7 +114,7 @@ def test_negative_supplier_is_committed_stop_without_export_or_unentered_native_
 
 
 def test_source_intake_authenticates_protocol_before_native_import_or_distribution_access(tmp_path, monkeypatch):
-    module = launcher()
+    module = battery
     project = tmp_path / 'project'
     protocol = project / 'programmes/energy/battery-charging/records/battery-thermal-inquiry-selection.json'
     protocol.parent.mkdir(parents=True)
@@ -129,7 +124,7 @@ def test_source_intake_authenticates_protocol_before_native_import_or_distributi
     import importlib.metadata
     monkeypatch.setattr(importlib.metadata, 'distribution', lambda name: (_ for _ in ()).throw(AssertionError('unverified source cannot discover provider')))
     with pytest.raises(ValueError, match='original source differs before native entry'):
-        module._battery_source_intake(programme)
+        module._battery_source_intake(programme, manufacturer_source_path=tmp_path / "original.pdf")
 
 
 def test_complete_original_source_intake_copies_exact_installed_bytes_without_native_import(tmp_path, monkeypatch):
@@ -142,7 +137,7 @@ def test_complete_original_source_intake_copies_exact_installed_bytes_without_na
     # retained stock; this test does not claim an installed scientific engine.
     monkeypatch.setattr(importlib.metadata, 'distribution', lambda name: stock_distribution(stock)
                         if name == 'pybamm' else pytest.fail('unexpected distribution discovery'))
-    module = launcher()
+    module = battery
     programme = N(root=tmp_path, project=Path(__file__).resolve().parents[1], report={})
     ordinary_import = builtins.__import__
     def guarded_import(name, *args, **kwargs):
@@ -179,7 +174,7 @@ def test_exact_source_intake_refuses_changed_stock_or_metadata(tmp_path, monkeyp
     monkeypatch.setattr(importlib.metadata, 'distribution', lambda name: stock_distribution(stock, version=version))
     programme = N(root=tmp_path, project=Path(__file__).resolve().parents[1], report={})
     with pytest.raises(ValueError, match='source.*differs|source is missing or a link|distribution version differs'):
-        launcher()._battery_source_intake(programme, manufacturer_source_path=original)
+        battery._battery_source_intake(programme, manufacturer_source_path=original)
     assert programme.report == {}
 
 
@@ -205,9 +200,7 @@ def distribution(name):
     discovery.append(name)
     return stock_distribution(stock)
 importlib.metadata.distribution = distribution
-spec = importlib.util.spec_from_file_location('pure_battery_launcher', repo / 'scripts/run_applied_el_broad_programme.py')
-module = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(module)
+from empirical_lawhood.api.applied_programmes import battery as module
 programme = SimpleNamespace(root=root, project=repo, report={})
 source = module._battery_source_intake(programme, manufacturer_source_path=stock / 'm50-original.pdf')
 assert discovery == ['pybamm'] and 'pybamm' not in sys.modules

@@ -14,7 +14,7 @@ from empirical_lawhood.api.workflows import show_workflow
 from empirical_lawhood.execution.local.execution import LocalProcessExecutor
 from empirical_lawhood.science.records.decoding import decode_canonical_bytes
 from empirical_lawhood.domains.rubisco.rubisco_prediction.kinetic_assay_bridge import KineticJointTargetAssessment
-from scripts.generate_rubisco_kinetic_example import examples
+from tools.generation.rubisco_examples import kinetic_inputs
 from tests.test_recursive_public_service import _plane
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,9 +26,9 @@ def test_public_inputs_are_strict_declared_and_exposed_not_measured():
     assert tuple(sorted(Path(row.path).name for row in workflow.inputs)) == (
         "assumptions.json", "campaign.json", "comparison.json", "draft.json",
         "experiment-sources.json", "experiment.json", "query.json", "supply.json")
-    assert {str(EXAMPLE / name) for name in examples()} <= {str(ROOT / row.path) for row in workflow.inputs}
+    assert {str(EXAMPLE / name) for name in kinetic_inputs()} <= {str(ROOT / row.path) for row in workflow.inputs}
     assert "zero fresh biological units" in workflow.scientific_ceiling
-    for name, payload in examples().items():
+    for name, payload in kinetic_inputs().items():
         assert (EXAMPLE / name).read_bytes() == payload
         consumer = "recursive-inquiry" if name == "draft.json" else "rubisco-kinetic-" + name.removesuffix(".json")
         report = validate_configuration(EXAMPLE / name, consumer=consumer)

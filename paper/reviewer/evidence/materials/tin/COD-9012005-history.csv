@@ -1,0 +1,3 @@
+COD_id,revision,declared_IT,declared_HM,symmetry_operators,generated_conventional_sites,off_center_quarter_z,sha256
+9012005,212581,225,I 41/a m d :,192,"0,0,0|0,1/2,1/2|1/2,0,1/2|1/2,1/2,0",False,44664f52fb670255f2958b0f906ff27aece0350dc7a1ac608e4002c1d9ee76a9
+9012005,279509,141,I 41/a m d :1,32,"0,0,0|0,1/2,1/4|1/2,0,3/4|1/2,1/2,1/2",True,fdbe8b4e76b8ad67a9e73593dcb18dd2c7f0e414f487a1d22a3830c70fab0837

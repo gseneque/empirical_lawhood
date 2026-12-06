@@ -32,7 +32,7 @@ Run each selected preparation or reading operation as follows:
 
 ```sh
 export PYTHONDONTWRITEBYTECODE=1
-uv run --no-sync python scripts/operate_gp_construction.py select-engines \
+uv run --no-sync empirical-lawhood study rubisco.construction select-engines \
   --context /absolute/external/inputs/construction-context.json \
   --operator-profile /absolute/path/to/operator-profile.json \
   --request /absolute/external/inputs/select-engines.json
@@ -152,7 +152,7 @@ For the CAP-bound 1BWV parent, the `first-shell` selection transfers the coordin
 Select the retained, uncompressed [1BWV coordinates](https://files.rcsb.org/download/1BWV.cif) and [PDB-REDO coordinates](https://pdb-redo.eu/db/1bwv/1bwv_final.cif). Supply a new output file.
 
 ```sh
-uv run --no-sync python3 scripts/select_gp_crystal_sites.py \
+uv run --no-sync empirical-lawhood study rubisco.crystal-sites \
   --deposition "$original_1bwv" --refinement "$redo_1bwv" \
   --selection first-shell --output "$new_site_selection"
 ```
@@ -162,7 +162,7 @@ The printed SHA-256 identifies the exact source and selected assembly coordinate
 ## References and research
 
 The [public preparation owner](../../../../../src/empirical_lawhood/api/domain_composition/rubisco_response/construction_preparation.py) binds tools and original parent custody.
-The [operator recipe](../../../../../scripts/operate_gp_construction.py) composes supported APIs and retains returned paths.
+The [operator recipe](../../../../../src/empirical_lawhood/api/domain_composition/rubisco_response/construction_operations.py) composes supported APIs and retains returned paths.
 The [common-parent contract](constructed-geometry-repair.md) and [initial-model contract](initial-gp-amber.md) own scientific selections and assessment limits.
 
 ## Independent all-atom structural validation

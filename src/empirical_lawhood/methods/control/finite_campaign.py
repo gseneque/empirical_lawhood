@@ -7,6 +7,7 @@ from empirical_lawhood.science.identity.provenance import ObjectIdentity
 from empirical_lawhood.science.identity.references import NamedDecimal
 from empirical_lawhood.science.models.systems import SystemSpec
 from empirical_lawhood.design.controller_study import ActHoldActionCandidate, CandidatePriorityOrientation, DeliveryControllerStudy, ActHoldControllerSynthesisPlan, DeliveryEquivalenceSpec, ActHoldActionCandidateChart, ControllerInstanceBinding, ImplementationBinding, ImplementationRole, NativeCandidateKind, OnlineSupportMonitorSpec, ControllerActionBinding, ReidentificationTriggerSpec
+from empirical_lawhood.design.controller_study import StageAwareDeliveryEquivalenceSpec
 from empirical_lawhood.design.evidence_geometry import ReceiptAdmissionAdmissionCandidateCell
 from empirical_lawhood.design.finite_admission import FiniteCertificateAdmissionSpec, FiniteCertificateReachabilitySpec, FiniteCertificateAdmissionReceiptCorpus, derive_finite_certificate_admission_comparison, derive_finite_certificate_reachability_comparison
 from empirical_lawhood.execution.controller_runtime import RuntimeObservation
@@ -33,12 +34,14 @@ def finite_control_study(
     frozen_recipe: ObjectIdentity,
     compiler_release_id: str,
     decision_budget_seconds: D,
+    delivery_equivalence: DeliveryEquivalenceSpec | StageAwareDeliveryEquivalenceSpec | None = None,
     prospective_evaluation: ObjectIdentity | None = None,
 ) -> DeliveryControllerStudy:
     """No fitted parameters or selector here; refusal remains a valid outcome.
 
     Causal action evidence and installed implementation identities must be
     supplied by their actual owners, not a reference-world fixture.
+    Delivery uses exact native events unless the study supplies a stage-specific rule.
     """
     stem = corpus.corpus_id
     plan = corpus.plan
@@ -156,6 +159,13 @@ def finite_control_study(
         ObjectIdentity.from_record(observation.observation_id, observation),
         plan.information_cutoff,
     )
+    if delivery_equivalence is None:
+        delivery_equivalence = DeliveryEquivalenceSpec(
+            f"{stem}.delivery-equivalence",
+            True,
+            True,
+            NamedDecimal("exact-per-event-native-value", D(0), "per-event-native-unit"),
+        )
     request = DeliveryControllerAuthoringRequest(
         f"{stem}.authoring",
         f"{stem}.programme",
@@ -167,12 +177,7 @@ def finite_control_study(
         synthesis,
         implementations,
         None,
-        DeliveryEquivalenceSpec(
-            f"{stem}.delivery-equivalence",
-            True,
-            True,
-            NamedDecimal("exact-per-event-native-value", D(0), "per-event-native-unit"),
-        ),
+        delivery_equivalence,
         False,
         instance,
         prospective_evaluation,

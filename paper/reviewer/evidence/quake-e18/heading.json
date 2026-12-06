@@ -1,0 +1,44 @@
+{
+  "counts": {
+    "persistence_correct": 147,
+    "prior_only_single_memory_changed_motor": 1,
+    "prior_sector_correct": 33,
+    "prior_sector_only": 3,
+    "tests": 178
+  },
+  "historical_forecast_only": [
+    {
+      "cited_preparation_changed_motor": true,
+      "dose": 195,
+      "motor": "veer-left",
+      "observed": 3,
+      "preparation": "A.1.553",
+      "question": "A.1.313",
+      "start_sector": 2,
+      "test": "A.1.554",
+      "world": "S002-coop-fresh"
+    },
+    {
+      "cited_preparation_changed_motor": false,
+      "dose": 195,
+      "motor": "veer-left",
+      "observed": 8,
+      "preparation": "D.2.579",
+      "question": "D.2.426",
+      "start_sector": 7,
+      "test": "D.2.580",
+      "world": "S006-coop-fresh"
+    },
+    {
+      "cited_preparation_changed_motor": false,
+      "dose": 194,
+      "motor": "veer-right",
+      "observed": 6,
+      "preparation": "A.1.1003",
+      "question": "A.1.723",
+      "start_sector": 7,
+      "test": "A.1.1004",
+      "world": "S006-ffa-open"
+    }
+  ]
+}

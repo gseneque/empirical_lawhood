@@ -1,0 +1,12 @@
+{
+  "EPW": {
+    "archive.json": "9a3bf185bc5d665712b445167983c18276238439763b1b361fd344ed8bbb4cee",
+    "database-lock.json": "1a7300419fcb7ce04b5968934213ce56bb9793455e00ce1ead5bc72a35769f56",
+    "object-lock.json": "d07f710101cff54ee495fb22688ae733a634e465a3af34c50d6772d958fddbac"
+  },
+  "QE": {
+    "archive.json": "c49593e40eb6ee5f18e7d63c47666a05bebc82349ddfd3bdb8658d2a130515b6",
+    "database-lock.json": "f2208fc7398057ea6e5cf00bd38048534912fb060bccf623b6e3502066693cb6",
+    "object-lock.json": "1797f9916a1d31038b15ce03dc51cf7395a3e928fcb7d102245a539e8bee6c91"
+  }
+}

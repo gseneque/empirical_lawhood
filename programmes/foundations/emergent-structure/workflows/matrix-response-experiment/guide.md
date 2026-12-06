@@ -87,7 +87,7 @@ uv run --no-sync empirical-lawhood campaign experiment-prepare \
 ```
 
 The output parent must already exist. An occupied output refuses without overwrite.
-For operational phase counters, add `--progress-file /absolute/operational/e3-progress.json`.
+For operational phase counters, place the global option `--progress-file /absolute/operational/e3-progress.json` before `campaign`.
 Select a new file outside the scientific package and any operational attempt directory.
 Read it with `empirical-lawhood progress --file /absolute/operational/e3-progress.json`.
 The [progress interface](../../../../../docs/using/results-and-failures.md#monitor-an-operation) explains phase percentages, unknown totals and stale snapshots.
@@ -97,7 +97,7 @@ scientific entry. `config validate` and `config prepare` use the derived
 `matrix-response-experiment` consumer for strict values/canonical copies only.
 The selected calibration target is the maximum of PRIMARY/FINE per endpoint,
 followed by one max15 score per independent root; original paired values remain.
-Use `scripts/generate_matrix_experiment_examples.py` to regenerate source-owned
+Use `uv run --no-sync python scripts/maintain.py generate matrix-examples` to regenerate source-owned
 examples, with `--check` for drift. New selections do not allocate genuine units.
 
 To resolve exposed inputs, supply `--sources /absolute/selected/sources.json`.

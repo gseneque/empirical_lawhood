@@ -9,8 +9,8 @@ import zipfile
 
 import pytest
 
-from scripts import release_check as release
-from scripts import release_portable_evidence as evidence
+from tools.release import committed as release
+from tools.release import portable_evidence as evidence
 from empirical_lawhood.storage import source_policy
 
 
@@ -243,6 +243,7 @@ def test_actual_build_backend_excludes_work_records_and_preserves_supported_scie
     assert all(excluded.match_file(name) for name in source_policy.RETIRED_AUDIT_FILES)
     assert excluded.match_file("frontend/ui-v2-prototype/serve.py")
     assert excluded.match_file("docs/plans/preserved-specification.md")
+    assert excluded.match_file("handoff/plan-baseline/FOUNDATIONSTORUBISCO.md")
     assert excluded.match_file("PROREVIEW/THEMATRIX-FINALDESIGN-UPDATED.md")
     assert excluded.match_file("notes/retained-report.pdf")
     assert excluded.match_file("notes/_support/build_report.py")
