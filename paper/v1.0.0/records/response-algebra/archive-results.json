@@ -1,0 +1,880 @@
+{
+  "archive_root": "/media/chevre/SEMIOS/icf-yolo",
+  "boptest": {
+    "disposition": "STOPPED",
+    "physically_realized_port_count": 0,
+    "response_word_generation_authorized": false
+  },
+  "documents": {
+    "docs/plans/response-algebra-structural-universality-tranche-v1.md": {
+      "bytes": 80179,
+      "revision": "refs/tags/archive/pre-experiment-document-retirement-2026-07-26",
+      "sha256": "a8110bfab0e0b7c58cea1938008d1cb72bfe6546b7f33a9b2019abf9059aea52"
+    },
+    "docs/results/boptest-delivered-action-words-v1.md": {
+      "bytes": 7350,
+      "revision": "refs/tags/archive/pre-experiment-document-retirement-2026-07-26",
+      "sha256": "fd7726f36209ac3bc2d2ec20dd2756d6408a185399da46a0077c5114c4f2e678"
+    },
+    "docs/results/gym-torax-response-algebra-v1.md": {
+      "bytes": 13666,
+      "revision": "refs/tags/archive/pre-experiment-document-retirement-2026-07-26",
+      "sha256": "52f6fb6ca78428369b60613454f88c02011f2c8fc533f2bd98f17d16370e5fff"
+    },
+    "docs/results/pybamm-electrothermal-response-algebra-v1.md": {
+      "bytes": 11127,
+      "revision": "refs/tags/archive/pre-experiment-document-retirement-2026-07-26",
+      "sha256": "13a843e15c1185f520b847d7db556a68ebf84aa4a19c2ce17d03ed7e4d6b51d9"
+    },
+    "docs/results/response-algebra-method-conformance-v1.md": {
+      "bytes": 9366,
+      "revision": "refs/tags/archive/pre-experiment-document-retirement-2026-07-26",
+      "sha256": "63fa7415d9fd849d18868175ac9b9166b64e2a09c622315cff2b880f1cd45f56"
+    },
+    "docs/results/response-algebra-posthoc-analysis-tranche-v1.md": {
+      "bytes": 18733,
+      "revision": "refs/tags/archive/pre-experiment-document-retirement-2026-07-26",
+      "sha256": "4f56ad26bc39c7c7137a0967937b68099b8f2dd9333b9febcb32cab6397a8718"
+    },
+    "docs/results/response-algebra-structural-universality-synthesis-v1.md": {
+      "bytes": 14736,
+      "revision": "refs/tags/archive/pre-experiment-document-retirement-2026-07-26",
+      "sha256": "11687c299922d90fd34d76b0621f96b9c34f9bf8637241cc761883bee674472b"
+    },
+    "docs/results/staged-gym-torax-multiaxis-pybamm-boptest-successor-v8-closeout-v1.md": {
+      "bytes": 28865,
+      "revision": "0872aa23326c733312a064acc4564d685f4d7072",
+      "sha256": "dc420fa0fb5badafc60b89847bba86f51c3671144b37205a78777f37eff81ac7"
+    }
+  },
+  "empirical": {
+    "gym": {
+      "archived": {
+        "class_dispositions": {
+          "closed-noncommutative": "OPPOSED",
+          "gym-torax-stationary-semigroup-composition-null-at-resolution": "OPPOSED",
+          "history-augmented-noncommutative": "OPPOSED",
+          "hybrid-switching-noncommutative": "OPPOSED",
+          "material-affine-commutative": "OPPOSED",
+          "nonlinear-commutative": "OPPOSED",
+          "projected-or-unclosed": "OPPOSED",
+          "response-null": "MATCHED",
+          "temporal-cocycle-composition-null-at-resolution": "MATCHED"
+        },
+        "metrics": {
+          "controlled-order.inner-log-te.lower": "0.000000208174460796425",
+          "controlled-order.inner-log-te.mean": "0.000000269733801146662",
+          "controlled-order.inner-log-te.upper": "0.000000338787664945032",
+          "controlled-order.inner-log-ti.lower": "0.000000168136545943461",
+          "controlled-order.inner-log-ti.mean": "0.000000342061449794725",
+          "controlled-order.inner-log-ti.upper": "0.000000526775736013156",
+          "controlled-order.inner-q.lower": "0.0000000417866027173826",
+          "controlled-order.inner-q.mean": "0.000000064882973919526",
+          "controlled-order.inner-q.upper": "0.0000000869462448663261",
+          "controlled-order.shell-mean-log-ne.lower": "0.00000251848160339553",
+          "controlled-order.shell-mean-log-ne.mean": "0.00000260249202015001",
+          "controlled-order.shell-mean-log-ne.upper": "0.00000270060480096265",
+          "generator.bracket-frobenius": "0",
+          "generator.dose-scaling-relative-error": "0",
+          "port-a.inner-log-te.lower": "0.0000190542066425108",
+          "port-a.inner-log-te.mean": "0.0000193314837917217",
+          "port-a.inner-log-te.upper": "0.0000195356236503181",
+          "port-a.inner-log-ti.lower": "0.0000227146822590452",
+          "port-a.inner-log-ti.mean": "0.0000229007685450903",
+          "port-a.inner-log-ti.upper": "0.0000230772911506509",
+          "port-a.inner-q.lower": "0.0000110814745718576",
+          "port-a.inner-q.mean": "0.0000112642759562918",
+          "port-a.inner-q.upper": "0.0000114372859444873",
+          "port-a.shell-mean-log-ne.lower": "0.000108453457252734",
+          "port-a.shell-mean-log-ne.mean": "0.000108520996867467",
+          "port-a.shell-mean-log-ne.upper": "0.000108578887326213",
+          "port-b.inner-log-te.lower": "0.0000654767224918853",
+          "port-b.inner-log-te.mean": "0.0000705121757845761",
+          "port-b.inner-log-te.upper": "0.0000753086398738908",
+          "port-b.inner-log-ti.lower": "0.0000506932030373761",
+          "port-b.inner-log-ti.mean": "0.0000516355714232734",
+          "port-b.inner-log-ti.upper": "0.0000525197275664237",
+          "port-b.inner-q.lower": "0.0000896732982014599",
+          "port-b.inner-q.mean": "0.0000898734121296772",
+          "port-b.inner-q.upper": "0.0000900500309640446",
+          "port-b.shell-mean-log-ne.lower": "0.000263534730875169",
+          "port-b.shell-mean-log-ne.mean": "0.000268403500665982",
+          "port-b.shell-mean-log-ne.upper": "0.000273566363623502",
+          "raw-order.inner-log-te.lower": "0.0000142049396008342",
+          "raw-order.inner-log-te.mean": "0.0000143394482383282",
+          "raw-order.inner-log-te.upper": "0.0000145189486053687",
+          "raw-order.inner-log-ti.lower": "0.00000304873229719782",
+          "raw-order.inner-log-ti.mean": "0.00000361580433908918",
+          "raw-order.inner-log-ti.upper": "0.00000416521707616487",
+          "raw-order.inner-q.lower": "0.00000404122877718469",
+          "raw-order.inner-q.mean": "0.00000429736049562905",
+          "raw-order.inner-q.upper": "0.00000455260991188584",
+          "raw-order.shell-mean-log-ne.lower": "0.0000656988175471573",
+          "raw-order.shell-mean-log-ne.mean": "0.0000673832423533372",
+          "raw-order.shell-mean-log-ne.upper": "0.0000690539232581348",
+          "simultaneous.inner-log-te.lower": "0.0000000841120019532775",
+          "simultaneous.inner-log-te.mean": "0.000000222894104765873",
+          "simultaneous.inner-log-te.upper": "0.000000416813189552112",
+          "simultaneous.inner-log-ti.lower": "0.00000011846612172813",
+          "simultaneous.inner-log-ti.mean": "0.000000182834910544827",
+          "simultaneous.inner-log-ti.upper": "0.000000272847101651097",
+          "simultaneous.inner-q.lower": "0.000000172139413002574",
+          "simultaneous.inner-q.mean": "0.000000185570801863877",
+          "simultaneous.inner-q.upper": "0.00000020444800000625",
+          "simultaneous.shell-mean-log-ne.lower": "0.000000160408672890584",
+          "simultaneous.shell-mean-log-ne.mean": "0.000000253282286954056",
+          "simultaneous.shell-mean-log-ne.upper": "0.000000374519841991449",
+          "temporal.affine-closure-rmse": "0.00018491771942019",
+          "temporal.stationarity-frobenius": "1.33109983424301",
+          "temporal.wrong-horizon-rmse": "0.0112517386602631"
+        },
+        "pair_label": "NO_MATERIAL_RESPONSE",
+        "signature": {
+          "action_quotient": "PARTIALLY_COLLAPSED",
+          "admission_annotation": "NOT_TESTED",
+          "algebra_closure": "NOT_APPLICABLE",
+          "evidence_link_ids": [],
+          "metrics": [],
+          "port_materiality": "NULL",
+          "reason_codes": [],
+          "receiver_visibility": "FAITHFUL_AT_TESTED_RESOLUTION",
+          "representation": "DETERMINISTIC_FINITE",
+          "sequential_composition": "BELOW_RESOLUTION",
+          "signature_id": "signature.gym-torax-response-algebra-v1",
+          "simultaneous_composition": "BELOW_RESOLUTION",
+          "state_sufficiency": "MARKOV_SUFFICIENT",
+          "temporal_composition": "NONSTATIONARY_COCYCLE"
+        },
+        "unit_count": 12
+      },
+      "metric_count": 65,
+      "metric_differences": {},
+      "nonnumeric_result_fields_equal": {
+        "case_token": true,
+        "independent_unit_ids": true,
+        "method_key": true,
+        "method_version": true,
+        "pair_label": true,
+        "reason_codes": true,
+        "result_id": true,
+        "signature": true,
+        "smooth_lie_eligible": true
+      },
+      "replayed": true
+    },
+    "gym_current": {
+      "archived": {
+        "class_dispositions": {
+          "closed-noncommutative": "OPPOSED",
+          "gym-torax-stationary-semigroup-composition-null-at-resolution": "OPPOSED",
+          "history-augmented-noncommutative": "OPPOSED",
+          "hybrid-switching-noncommutative": "OPPOSED",
+          "material-affine-commutative": "OPPOSED",
+          "nonlinear-commutative": "OPPOSED",
+          "projected-or-unclosed": "OPPOSED",
+          "response-null": "MATCHED",
+          "temporal-cocycle-composition-null-at-resolution": "MATCHED"
+        },
+        "metrics": {
+          "controlled-order.inner-log-te.lower": "0.000000208174460796425",
+          "controlled-order.inner-log-te.mean": "0.000000269733801146662",
+          "controlled-order.inner-log-te.upper": "0.000000338787664945032",
+          "controlled-order.inner-log-ti.lower": "0.000000168136545943461",
+          "controlled-order.inner-log-ti.mean": "0.000000342061449794725",
+          "controlled-order.inner-log-ti.upper": "0.000000526775736013156",
+          "controlled-order.inner-q.lower": "0.0000000417866027173826",
+          "controlled-order.inner-q.mean": "0.000000064882973919526",
+          "controlled-order.inner-q.upper": "0.0000000869462448663261",
+          "controlled-order.shell-mean-log-ne.lower": "0.00000251848160339553",
+          "controlled-order.shell-mean-log-ne.mean": "0.00000260249202015001",
+          "controlled-order.shell-mean-log-ne.upper": "0.00000270060480096265",
+          "generator.bracket-frobenius": "0",
+          "generator.dose-scaling-relative-error": "0",
+          "port-a.inner-log-te.lower": "0.0000190542066425108",
+          "port-a.inner-log-te.mean": "0.0000193314837917217",
+          "port-a.inner-log-te.upper": "0.0000195356236503181",
+          "port-a.inner-log-ti.lower": "0.0000227146822590452",
+          "port-a.inner-log-ti.mean": "0.0000229007685450903",
+          "port-a.inner-log-ti.upper": "0.0000230772911506509",
+          "port-a.inner-q.lower": "0.0000110814745718576",
+          "port-a.inner-q.mean": "0.0000112642759562918",
+          "port-a.inner-q.upper": "0.0000114372859444873",
+          "port-a.shell-mean-log-ne.lower": "0.000108453457252734",
+          "port-a.shell-mean-log-ne.mean": "0.000108520996867467",
+          "port-a.shell-mean-log-ne.upper": "0.000108578887326213",
+          "port-b.inner-log-te.lower": "0.0000654767224918853",
+          "port-b.inner-log-te.mean": "0.0000705121757845761",
+          "port-b.inner-log-te.upper": "0.0000753086398738908",
+          "port-b.inner-log-ti.lower": "0.0000506932030373761",
+          "port-b.inner-log-ti.mean": "0.0000516355714232734",
+          "port-b.inner-log-ti.upper": "0.0000525197275664237",
+          "port-b.inner-q.lower": "0.0000896732982014599",
+          "port-b.inner-q.mean": "0.0000898734121296772",
+          "port-b.inner-q.upper": "0.0000900500309640446",
+          "port-b.shell-mean-log-ne.lower": "0.000263534730875169",
+          "port-b.shell-mean-log-ne.mean": "0.000268403500665982",
+          "port-b.shell-mean-log-ne.upper": "0.000273566363623502",
+          "raw-order.inner-log-te.lower": "0.0000142049396008342",
+          "raw-order.inner-log-te.mean": "0.0000143394482383282",
+          "raw-order.inner-log-te.upper": "0.0000145189486053687",
+          "raw-order.inner-log-ti.lower": "0.00000304873229719782",
+          "raw-order.inner-log-ti.mean": "0.00000361580433908918",
+          "raw-order.inner-log-ti.upper": "0.00000416521707616487",
+          "raw-order.inner-q.lower": "0.00000404122877718469",
+          "raw-order.inner-q.mean": "0.00000429736049562905",
+          "raw-order.inner-q.upper": "0.00000455260991188584",
+          "raw-order.shell-mean-log-ne.lower": "0.0000656988175471573",
+          "raw-order.shell-mean-log-ne.mean": "0.0000673832423533372",
+          "raw-order.shell-mean-log-ne.upper": "0.0000690539232581348",
+          "simultaneous.inner-log-te.lower": "0.0000000841120019532775",
+          "simultaneous.inner-log-te.mean": "0.000000222894104765873",
+          "simultaneous.inner-log-te.upper": "0.000000416813189552112",
+          "simultaneous.inner-log-ti.lower": "0.00000011846612172813",
+          "simultaneous.inner-log-ti.mean": "0.000000182834910544827",
+          "simultaneous.inner-log-ti.upper": "0.000000272847101651097",
+          "simultaneous.inner-q.lower": "0.000000172139413002574",
+          "simultaneous.inner-q.mean": "0.000000185570801863877",
+          "simultaneous.inner-q.upper": "0.00000020444800000625",
+          "simultaneous.shell-mean-log-ne.lower": "0.000000160408672890584",
+          "simultaneous.shell-mean-log-ne.mean": "0.000000253282286954056",
+          "simultaneous.shell-mean-log-ne.upper": "0.000000374519841991449",
+          "temporal.affine-closure-rmse": "0.00018491771942019",
+          "temporal.stationarity-frobenius": "1.33109983424301",
+          "temporal.wrong-horizon-rmse": "0.0112517386602631"
+        },
+        "pair_label": "NO_MATERIAL_RESPONSE",
+        "signature": {
+          "action_quotient": "PARTIALLY_COLLAPSED",
+          "admission_annotation": "NOT_TESTED",
+          "algebra_closure": "NOT_APPLICABLE",
+          "evidence_link_ids": [],
+          "metrics": [],
+          "port_materiality": "NULL",
+          "reason_codes": [],
+          "receiver_visibility": "FAITHFUL_AT_TESTED_RESOLUTION",
+          "representation": "DETERMINISTIC_FINITE",
+          "sequential_composition": "BELOW_RESOLUTION",
+          "signature_id": "signature.gym-torax-response-algebra-v1",
+          "simultaneous_composition": "BELOW_RESOLUTION",
+          "state_sufficiency": "MARKOV_SUFFICIENT",
+          "temporal_composition": "NONSTATIONARY_COCYCLE"
+        },
+        "unit_count": 12
+      },
+      "primary_disposition": "OPPOSED",
+      "scientific_status": "SUPPORTED"
+    },
+    "pybamm": {
+      "archived": {
+        "class_dispositions": {
+          "closed-noncommutative": "UNEVALUABLE",
+          "history-augmented-noncommutative": "UNEVALUABLE",
+          "hybrid-switching-noncommutative": "UNEVALUABLE",
+          "material-affine-commutative": "UNEVALUABLE",
+          "nonlinear-commutative": "UNEVALUABLE",
+          "projected-or-unclosed": "UNEVALUABLE",
+          "response-null": "OPPOSED",
+          "temporal-cocycle-composition-null-at-resolution": "UNEVALUABLE"
+        },
+        "metrics": {
+          "controlled-order.cell-temperature.lower": "0.0213675671627712",
+          "controlled-order.cell-temperature.mean": "0.0222295990622499",
+          "controlled-order.cell-temperature.upper": "0.0230686993449483",
+          "controlled-order.terminal-voltage.lower": "0.0000295772598284449",
+          "controlled-order.terminal-voltage.mean": "0.0000322674864264294",
+          "controlled-order.terminal-voltage.upper": "0.000034934288904348",
+          "generator.bracket-frobenius": "0",
+          "generator.dose-scaling-relative-error": "0",
+          "port-a.cell-temperature.lower": "1.01520025835469",
+          "port-a.cell-temperature.mean": "1.04034056593619",
+          "port-a.cell-temperature.upper": "1.0653414090767",
+          "port-a.terminal-voltage.lower": "0.0203814408853173",
+          "port-a.terminal-voltage.mean": "0.0240937132462019",
+          "port-a.terminal-voltage.upper": "0.0281952520392968",
+          "port-b.cell-temperature.lower": "1.11340941948517",
+          "port-b.cell-temperature.mean": "1.11597350775483",
+          "port-b.cell-temperature.upper": "1.11855319529985",
+          "port-b.terminal-voltage.lower": "0.00157611507237194",
+          "port-b.terminal-voltage.mean": "0.00162660084724064",
+          "port-b.terminal-voltage.upper": "0.00167967985455374",
+          "raw-order.cell-temperature.lower": "0.0445817999029503",
+          "raw-order.cell-temperature.mean": "0.0472440368172471",
+          "raw-order.cell-temperature.upper": "0.0494684219789789",
+          "raw-order.terminal-voltage.lower": "0.00256408682184198",
+          "raw-order.terminal-voltage.mean": "0.00303899138567121",
+          "raw-order.terminal-voltage.upper": "0.00352442538860624",
+          "simultaneous.cell-temperature.lower": "0.00845030243460982",
+          "simultaneous.cell-temperature.mean": "0.00871677798650694",
+          "simultaneous.cell-temperature.upper": "0.00902659211536161",
+          "simultaneous.terminal-voltage.lower": "0.0000389042871876868",
+          "simultaneous.terminal-voltage.mean": "0.0000435346907473599",
+          "simultaneous.terminal-voltage.upper": "0.0000481104720683731",
+          "temporal.affine-closure-rmse": "0.0235824835671113",
+          "temporal.stationarity-frobenius": "0.351965424722602",
+          "temporal.wrong-horizon-rmse": "0.898857334160882"
+        },
+        "pair_label": "UNEVALUABLE",
+        "signature": {
+          "action_quotient": "FAITHFUL_PORTS",
+          "admission_annotation": "NOT_TESTED",
+          "algebra_closure": "UNEVALUABLE",
+          "evidence_link_ids": [],
+          "metrics": [],
+          "port_materiality": "MATERIAL",
+          "reason_codes": [
+            "TEMPORAL_OR_COMPOSITION_UNEVALUABLE"
+          ],
+          "receiver_visibility": "FAITHFUL_AT_TESTED_RESOLUTION",
+          "representation": "DETERMINISTIC_FINITE",
+          "sequential_composition": "UNEVALUABLE",
+          "signature_id": "signature.pybamm-electrothermal-v1",
+          "simultaneous_composition": "ADDITIVE_EQUIVALENT",
+          "state_sufficiency": "MARKOV_SUFFICIENT",
+          "temporal_composition": "STATIONARY_SEMIGROUP"
+        },
+        "unit_count": 8
+      },
+      "metric_count": 35,
+      "metric_differences": {},
+      "nonnumeric_result_fields_equal": {
+        "case_token": true,
+        "independent_unit_ids": true,
+        "method_key": true,
+        "method_version": true,
+        "pair_label": true,
+        "reason_codes": true,
+        "result_id": true,
+        "signature": true,
+        "smooth_lie_eligible": true
+      },
+      "replayed": true
+    },
+    "pybamm_current": {
+      "archived": {
+        "class_dispositions": {
+          "closed-noncommutative": "UNEVALUABLE",
+          "history-augmented-noncommutative": "UNEVALUABLE",
+          "hybrid-switching-noncommutative": "UNEVALUABLE",
+          "material-affine-commutative": "UNEVALUABLE",
+          "nonlinear-commutative": "UNEVALUABLE",
+          "projected-or-unclosed": "UNEVALUABLE",
+          "response-null": "OPPOSED",
+          "temporal-cocycle-composition-null-at-resolution": "UNEVALUABLE"
+        },
+        "metrics": {
+          "controlled-order.cell-temperature.lower": "0.0213675671627712",
+          "controlled-order.cell-temperature.mean": "0.0222295990622499",
+          "controlled-order.cell-temperature.upper": "0.0230686993449483",
+          "controlled-order.terminal-voltage.lower": "0.0000295772598284449",
+          "controlled-order.terminal-voltage.mean": "0.0000322674864264294",
+          "controlled-order.terminal-voltage.upper": "0.000034934288904348",
+          "generator.bracket-frobenius": "0",
+          "generator.dose-scaling-relative-error": "0",
+          "port-a.cell-temperature.lower": "1.01520025835469",
+          "port-a.cell-temperature.mean": "1.04034056593619",
+          "port-a.cell-temperature.upper": "1.0653414090767",
+          "port-a.terminal-voltage.lower": "0.0203814408853173",
+          "port-a.terminal-voltage.mean": "0.0240937132462019",
+          "port-a.terminal-voltage.upper": "0.0281952520392968",
+          "port-b.cell-temperature.lower": "1.11340941948517",
+          "port-b.cell-temperature.mean": "1.11597350775483",
+          "port-b.cell-temperature.upper": "1.11855319529985",
+          "port-b.terminal-voltage.lower": "0.00157611507237194",
+          "port-b.terminal-voltage.mean": "0.00162660084724064",
+          "port-b.terminal-voltage.upper": "0.00167967985455374",
+          "raw-order.cell-temperature.lower": "0.0445817999029503",
+          "raw-order.cell-temperature.mean": "0.0472440368172471",
+          "raw-order.cell-temperature.upper": "0.0494684219789789",
+          "raw-order.terminal-voltage.lower": "0.00256408682184198",
+          "raw-order.terminal-voltage.mean": "0.00303899138567121",
+          "raw-order.terminal-voltage.upper": "0.00352442538860624",
+          "simultaneous.cell-temperature.lower": "0.00845030243460982",
+          "simultaneous.cell-temperature.mean": "0.00871677798650694",
+          "simultaneous.cell-temperature.upper": "0.00902659211536161",
+          "simultaneous.terminal-voltage.lower": "0.0000389042871876868",
+          "simultaneous.terminal-voltage.mean": "0.0000435346907473599",
+          "simultaneous.terminal-voltage.upper": "0.0000481104720683731",
+          "temporal.affine-closure-rmse": "0.0235824835671113",
+          "temporal.stationarity-frobenius": "0.351965424722602",
+          "temporal.wrong-horizon-rmse": "0.898857334160882"
+        },
+        "pair_label": "UNEVALUABLE",
+        "signature": {
+          "action_quotient": "FAITHFUL_PORTS",
+          "admission_annotation": "NOT_TESTED",
+          "algebra_closure": "UNEVALUABLE",
+          "evidence_link_ids": [],
+          "metrics": [],
+          "port_materiality": "MATERIAL",
+          "reason_codes": [
+            "TEMPORAL_OR_COMPOSITION_UNEVALUABLE"
+          ],
+          "receiver_visibility": "FAITHFUL_AT_TESTED_RESOLUTION",
+          "representation": "DETERMINISTIC_FINITE",
+          "sequential_composition": "UNEVALUABLE",
+          "signature_id": "signature.pybamm-electrothermal-v1",
+          "simultaneous_composition": "ADDITIVE_EQUIVALENT",
+          "state_sufficiency": "MARKOV_SUFFICIENT",
+          "temporal_composition": "STATIONARY_SEMIGROUP"
+        },
+        "unit_count": 8
+      },
+      "primary_disposition": "UNEVALUABLE",
+      "scientific_status": "UNEVALUABLE"
+    }
+  },
+  "historical_ra3": {
+    "case-001": {
+      "all_ten_signature_axes_equal": true,
+      "metrics_with_roundoff_or_other_differences": {},
+      "pair_equal": true,
+      "translated_invocation_equals_rc3_generated": true
+    },
+    "case-002": {
+      "all_ten_signature_axes_equal": true,
+      "metrics_with_roundoff_or_other_differences": {},
+      "pair_equal": true,
+      "translated_invocation_equals_rc3_generated": true
+    },
+    "case-003": {
+      "all_ten_signature_axes_equal": true,
+      "metrics_with_roundoff_or_other_differences": {},
+      "pair_equal": true,
+      "translated_invocation_equals_rc3_generated": true
+    },
+    "case-004": {
+      "all_ten_signature_axes_equal": true,
+      "metrics_with_roundoff_or_other_differences": {},
+      "pair_equal": true,
+      "translated_invocation_equals_rc3_generated": true
+    },
+    "case-005": {
+      "all_ten_signature_axes_equal": true,
+      "metrics_with_roundoff_or_other_differences": {},
+      "pair_equal": true,
+      "translated_invocation_equals_rc3_generated": true
+    },
+    "case-006": {
+      "all_ten_signature_axes_equal": true,
+      "metrics_with_roundoff_or_other_differences": {},
+      "pair_equal": true,
+      "translated_invocation_equals_rc3_generated": true
+    },
+    "case-007": {
+      "all_ten_signature_axes_equal": true,
+      "metrics_with_roundoff_or_other_differences": {},
+      "pair_equal": true,
+      "translated_invocation_equals_rc3_generated": true
+    },
+    "case-008": {
+      "all_ten_signature_axes_equal": true,
+      "metrics_with_roundoff_or_other_differences": {},
+      "pair_equal": true,
+      "translated_invocation_equals_rc3_generated": true
+    },
+    "case-009": {
+      "all_ten_signature_axes_equal": true,
+      "metrics_with_roundoff_or_other_differences": {},
+      "pair_equal": true,
+      "translated_invocation_equals_rc3_generated": true
+    },
+    "case-010": {
+      "all_ten_signature_axes_equal": true,
+      "metrics_with_roundoff_or_other_differences": {},
+      "pair_equal": true,
+      "translated_invocation_equals_rc3_generated": true
+    }
+  },
+  "issued_frozen_cards": {
+    "case-001": {
+      "closed-noncommutative": "OPPOSED",
+      "history-augmented-noncommutative": "OPPOSED",
+      "hybrid-switching-noncommutative": "OPPOSED",
+      "material-affine-commutative": "OPPOSED",
+      "nonlinear-commutative": "OPPOSED",
+      "projected-or-unclosed": "OPPOSED",
+      "response-null": "MATCHED",
+      "stationary-semigroup-composition-null-at-resolution": "MATCHED"
+    },
+    "case-002": {
+      "closed-noncommutative": "OPPOSED",
+      "history-augmented-noncommutative": "OPPOSED",
+      "hybrid-switching-noncommutative": "OPPOSED",
+      "material-affine-commutative": "OPPOSED",
+      "nonlinear-commutative": "OPPOSED",
+      "projected-or-unclosed": "OPPOSED",
+      "response-null": "OPPOSED",
+      "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+    },
+    "case-003": {
+      "closed-noncommutative": "OPPOSED",
+      "history-augmented-noncommutative": "OPPOSED",
+      "hybrid-switching-noncommutative": "OPPOSED",
+      "material-affine-commutative": "MATCHED",
+      "nonlinear-commutative": "OPPOSED",
+      "projected-or-unclosed": "OPPOSED",
+      "response-null": "OPPOSED",
+      "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+    },
+    "case-004": {
+      "closed-noncommutative": "OPPOSED",
+      "history-augmented-noncommutative": "OPPOSED",
+      "hybrid-switching-noncommutative": "OPPOSED",
+      "material-affine-commutative": "OPPOSED",
+      "nonlinear-commutative": "MATCHED",
+      "projected-or-unclosed": "OPPOSED",
+      "response-null": "OPPOSED",
+      "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+    },
+    "case-005": {
+      "closed-noncommutative": "MATCHED",
+      "history-augmented-noncommutative": "OPPOSED",
+      "hybrid-switching-noncommutative": "OPPOSED",
+      "material-affine-commutative": "OPPOSED",
+      "nonlinear-commutative": "OPPOSED",
+      "projected-or-unclosed": "OPPOSED",
+      "response-null": "OPPOSED",
+      "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+    },
+    "case-006": {
+      "closed-noncommutative": "OPPOSED",
+      "history-augmented-noncommutative": "MATCHED",
+      "hybrid-switching-noncommutative": "OPPOSED",
+      "material-affine-commutative": "OPPOSED",
+      "nonlinear-commutative": "OPPOSED",
+      "projected-or-unclosed": "OPPOSED",
+      "response-null": "OPPOSED",
+      "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+    },
+    "case-007": {
+      "closed-noncommutative": "OPPOSED",
+      "history-augmented-noncommutative": "OPPOSED",
+      "hybrid-switching-noncommutative": "OPPOSED",
+      "material-affine-commutative": "MATCHED",
+      "nonlinear-commutative": "OPPOSED",
+      "projected-or-unclosed": "OPPOSED",
+      "response-null": "OPPOSED",
+      "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+    },
+    "case-008": {
+      "closed-noncommutative": "MATCHED",
+      "history-augmented-noncommutative": "UNEVALUABLE",
+      "hybrid-switching-noncommutative": "OPPOSED",
+      "material-affine-commutative": "UNEVALUABLE",
+      "nonlinear-commutative": "OPPOSED",
+      "projected-or-unclosed": "OPPOSED",
+      "response-null": "OPPOSED",
+      "stationary-semigroup-composition-null-at-resolution": "UNEVALUABLE"
+    },
+    "case-009": {
+      "closed-noncommutative": "OPPOSED",
+      "history-augmented-noncommutative": "OPPOSED",
+      "hybrid-switching-noncommutative": "OPPOSED",
+      "material-affine-commutative": "MATCHED",
+      "nonlinear-commutative": "OPPOSED",
+      "projected-or-unclosed": "OPPOSED",
+      "response-null": "OPPOSED",
+      "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+    },
+    "case-010": {
+      "closed-noncommutative": "UNEVALUABLE",
+      "history-augmented-noncommutative": "UNEVALUABLE",
+      "hybrid-switching-noncommutative": "MATCHED",
+      "material-affine-commutative": "OPPOSED",
+      "nonlinear-commutative": "OPPOSED",
+      "projected-or-unclosed": "MATCHED",
+      "response-null": "OPPOSED",
+      "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+    }
+  },
+  "pybamm_v8_endpoint_recalculation": {
+    "view.pybamm.casadi-coarse": {
+      "capacity": "0E-29",
+      "temperature": "-0.0064570519040000000000000000"
+    },
+    "view.pybamm.idaklu-refined": {
+      "capacity": "0E-29",
+      "temperature": "-0.0068729227882222222222222222"
+    }
+  },
+  "receipt_implementation": "5ebd4beb7914de78b7b06a85bd0e5ac01051577c",
+  "schema_pairs": {
+    "icf-yolo/kernel/action-letter/v1@1.0.0": "empirical-lawhood/kernel/action-letter@1.0.0",
+    "icf-yolo/kernel/action-stage-value/v1@1.0.0": "empirical-lawhood/kernel/action-stage-value@1.0.0",
+    "icf-yolo/kernel/action-word/v1@1.0.0": "empirical-lawhood/kernel/letter-action-word@1.0.0",
+    "icf-yolo/kernel/named-decimal/v1@1.0.0": "empirical-lawhood/kernel/named-decimal@1.0.0",
+    "icf-yolo/methods/response-algebra-affine-transition/v1@1.0.0": "empirical-lawhood/methods/affine-transition@1.0.0",
+    "icf-yolo/methods/response-algebra-delivered-generator/v1@1.0.0": "empirical-lawhood/methods/delivered-generator-record@1.0.0",
+    "icf-yolo/methods/response-algebra-delivered-word/v1@1.0.0": "empirical-lawhood/methods/delivered-word-record@1.0.0",
+    "icf-yolo/methods/response-algebra-discrete-transition/v1@1.0.0": "empirical-lawhood/methods/discrete-transition@1.0.0",
+    "icf-yolo/methods/response-algebra-generator-transition/v1@1.0.0": "empirical-lawhood/methods/generator-transition@1.0.0",
+    "icf-yolo/methods/response-algebra-input/v1@1.0.0": "empirical-lawhood/methods/response-algebra-method-input@1.0.0",
+    "icf-yolo/methods/response-algebra-method-config/v1@1.0.0": "empirical-lawhood/methods/response-algebra-method-config@1.0.0",
+    "icf-yolo/methods/response-algebra-receiver-criterion/v1@1.0.0": "empirical-lawhood/methods/receiver-equivalence-criterion@1.0.0",
+    "icf-yolo/methods/response-algebra-state-vector/v1@1.0.0": "empirical-lawhood/methods/state-vector@1.0.0",
+    "icf-yolo/methods/response-algebra-state-view/v1@1.0.0": "empirical-lawhood/methods/state-view-spec@1.0.0",
+    "icf-yolo/methods/response-algebra-word-response/v1@1.0.0": "empirical-lawhood/methods/word-response@1.0.0",
+    "icf-yolo/reference/response-algebra-invocation/v1@1.0.0": "empirical-lawhood/reference-worlds/truth-blind-response-algebra-invocation@1.0.0"
+  },
+  "score": {
+    "case_scores": [
+      {
+        "case_token": "case-001",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-001"
+      },
+      {
+        "case_token": "case-002",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-002"
+      },
+      {
+        "case_token": "case-003",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-003"
+      },
+      {
+        "case_token": "case-004",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-004"
+      },
+      {
+        "case_token": "case-005",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-005"
+      },
+      {
+        "case_token": "case-006",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-006"
+      },
+      {
+        "case_token": "case-007",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-007"
+      },
+      {
+        "case_token": "case-008",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-008"
+      },
+      {
+        "case_token": "case-009",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-009"
+      },
+      {
+        "case_token": "case-010",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-010"
+      }
+    ],
+    "failed_cases": 0,
+    "false_positive_noncommutativity": 0,
+    "gate_passed": true,
+    "maximum_allowed_false_positives": 0,
+    "maximum_allowed_missed_material_cases": 0,
+    "minimum_required_passed_cases": 10,
+    "missed_material_noncommutativity": 0,
+    "passed_cases": 10,
+    "score_id": "response-algebra-conformance-score-v1"
+  },
+  "source": "ef165bb1e735d393ecde6ed892c7304bbc414714",
+  "verified_artifacts": {
+    "boptest_delivered_action_words_v1/attempt-001/p0-assessment.json": {
+      "bytes": 16536,
+      "publication_marker_sha256": "4d8c2bd06fe430d8db659db41b2b429f0c8a8391db1397ee97aa31ab7e44f9a3",
+      "sha256": "ad82c60e8dfde2d51e04191585944f9ab318e532f478fed696fea4c308d91d0b"
+    },
+    "gym_torax_temporal_composition_confirmation_v1/attempt-003/development/method-config.json": {
+      "bytes": 10634,
+      "publication_marker_sha256": "917f6da16273e25289cac46cf087439e2c1638f9e04bda4af636423755d1ac86",
+      "sha256": "2646ab3fe75a973ef594cb7a373c89129fbc95b327ee0ac2e62772a6272f9b4c"
+    },
+    "gym_torax_temporal_composition_confirmation_v1/attempt-004/evaluation/sealed-combined-method-input.json": {
+      "bytes": 4523279,
+      "publication_marker_sha256": "b4754523acd58a729fef155a91882e2a5bf5bccd0c94f43fac777ee15a657f92",
+      "sha256": "03e8e76a6a87b77d1921a47bfe3063a0c2eb8deb5d97209269fc864d618eca27"
+    },
+    "gym_torax_temporal_composition_confirmation_v1/attempt-004/revealed/evaluation-output.json": {
+      "bytes": 16936,
+      "publication_marker_sha256": "a183f732596623c5bbee9becb7781908ca5d3b198b1d6703d99540bcf6349d85",
+      "sha256": "d966cd34e0b46af429d2ce65138bf3263f2967319c522a4ebfb29b874d22a080"
+    },
+    "ose-v8-staged-hybrid-v1/analysis/posthoc-v1/descriptive-analysis.json": {
+      "bytes": 99106,
+      "publication_marker_sha256": "655f151dadc925239b7debb29ea5c0afcb206c538bf399d9cdaed1ecf8f84a41",
+      "sha256": "b90a3d9eb5525d73e7db5e27255a97f5b7739d192911373cdb16ca39a2e011e4"
+    },
+    "ose-v8-staged-hybrid-v1/pybamm/evaluation/v1/control/design.json": {
+      "bytes": 35004,
+      "publication_marker_sha256": "63234f0703d10dd88c1dd1782fc2bdc6cdeb290a230a1af7210e229444944911",
+      "sha256": "f49739e778ed806f2782e6f61bfaf03dbd92f5562badd124e8b7195aa84e773a"
+    },
+    "pybamm_electrothermal_response_algebra_v1/ra8/attempt-005/evaluation/sealed-combined-method-input.json": {
+      "bytes": 1927672,
+      "publication_marker_sha256": "7f6d3b93ef43df16bdc54c4a02a3bfc6808662fd8692733c712082e1bce2362b",
+      "sha256": "c52dcd1de2e60f72be67dc46f30f67b93fb99bd7e8df922605b65310aed96645"
+    },
+    "pybamm_electrothermal_response_algebra_v1/ra8/attempt-005/freeze/method-config.json": {
+      "bytes": 2716,
+      "publication_marker_sha256": "ed7fd981852a3f1e2763d2563647c84c617be09c9b75985384df51d0e26dd4f7",
+      "sha256": "5f261957c2b8e762fb4fb7a1eae4dd00f1ed6df2d5f644db97f82ea2d5ee82fe"
+    },
+    "pybamm_electrothermal_response_algebra_v1/ra8/attempt-005/reveal/evaluation-output.json": {
+      "bytes": 11052,
+      "publication_marker_sha256": "64ae1ec338f59471994121d1922ca1882d76e6c97eba2392a35208f636177241",
+      "sha256": "48c7ed1e713ae66d90ffbea74dd5d47d25b4a86d40f998788a1f9f90b9f86a8c"
+    },
+    "pybamm_electrothermal_response_algebra_v1/ra8/attempt-005/reveal/terminal-summary-v2.json": {
+      "bytes": 1259,
+      "publication_marker_sha256": "fbbeb79dc72961a0fd557d1606647df83eba1b2d6f17100634dda356589622c0",
+      "sha256": "f1d9afcd5bda696de1385b3ee5483c6a2c91ce17271d6a9f5bc667029a9fb454"
+    },
+    "response_algebra_method_conformance_v1/privileged-truth/score.json": {
+      "bytes": 2235,
+      "publication_marker_sha256": "656fc22d13116e8372bc1e032854ecd4006517169a6cdb48e8791ef43862c11f",
+      "sha256": "febf591c4446bcf6f84956501a24b1a7db7b15fd4563af7559004f9a2f5474b2"
+    },
+    "response_algebra_method_conformance_v1/privileged-truth/summary.json": {
+      "bytes": 69461,
+      "publication_marker_sha256": "ef0e568484f6ad02fa4d02c0a259d8e479a9acd20f91d4dcd1a8459a75d4523e",
+      "sha256": "effec1cd30b62c51866707aae7d3c4ec0758d4a119c9409a57bfcd13d70e4280"
+    },
+    "response_algebra_method_conformance_v1/receipts/truth-known-method-conformance/attempt-001.json": {
+      "bytes": 81572,
+      "publication_marker_sha256": "1d1d187efffe3001f8e000b6e4c2e51de89c7f02c2fa9d7157257ef2e04c7622",
+      "sha256": "dd1c71869fa7f925b2742fd7e5923dc62da0755d133deba417cccd5b69a43087"
+    },
+    "response_algebra_method_conformance_v1/sealed-inputs/case-001.json": {
+      "bytes": 1059133,
+      "publication_marker_sha256": "f4b5720d8de214e5d3954302d171872e77c486781fbdd3402a7628cb6ed98e33",
+      "sha256": "22b69d041a47ea9bf80a57359b47d50408ca8180cffcb26165ec36a222bfad8c"
+    },
+    "response_algebra_method_conformance_v1/sealed-inputs/case-002.json": {
+      "bytes": 1058847,
+      "publication_marker_sha256": "f4b5720d8de214e5d3954302d171872e77c486781fbdd3402a7628cb6ed98e33",
+      "sha256": "6405ba09ed239abfc22eb82601563ae30676fe09cc9f35b90047e1a8f0d86d58"
+    },
+    "response_algebra_method_conformance_v1/sealed-inputs/case-003.json": {
+      "bytes": 1058907,
+      "publication_marker_sha256": "f4b5720d8de214e5d3954302d171872e77c486781fbdd3402a7628cb6ed98e33",
+      "sha256": "ea42b549268ebbda1168e589f95448a66fc50812f9124eefbe1fb3786b1ca553"
+    },
+    "response_algebra_method_conformance_v1/sealed-inputs/case-004.json": {
+      "bytes": 1058675,
+      "publication_marker_sha256": "f4b5720d8de214e5d3954302d171872e77c486781fbdd3402a7628cb6ed98e33",
+      "sha256": "774bcc0b4387d6c43b426c9b43286bb329d52576c6f7801d24204fcf648e3ee1"
+    },
+    "response_algebra_method_conformance_v1/sealed-inputs/case-005.json": {
+      "bytes": 3151978,
+      "publication_marker_sha256": "f4b5720d8de214e5d3954302d171872e77c486781fbdd3402a7628cb6ed98e33",
+      "sha256": "6a4ca69fc2590ca210538321b9a9dfd6eee19c9878fa9571783b61c41d39ac8f"
+    },
+    "response_algebra_method_conformance_v1/sealed-inputs/case-006.json": {
+      "bytes": 1474448,
+      "publication_marker_sha256": "f4b5720d8de214e5d3954302d171872e77c486781fbdd3402a7628cb6ed98e33",
+      "sha256": "253854fe51207574bb208f2c51c07df7451ccea1a4213fade05d03fb18685478"
+    },
+    "response_algebra_method_conformance_v1/sealed-inputs/case-007.json": {
+      "bytes": 1057299,
+      "publication_marker_sha256": "f4b5720d8de214e5d3954302d171872e77c486781fbdd3402a7628cb6ed98e33",
+      "sha256": "eb60e89eb0ff5253dc89fa969db9cde3f3227c506384c4d67cb3e3b3c03178ab"
+    },
+    "response_algebra_method_conformance_v1/sealed-inputs/case-008.json": {
+      "bytes": 1011245,
+      "publication_marker_sha256": "f4b5720d8de214e5d3954302d171872e77c486781fbdd3402a7628cb6ed98e33",
+      "sha256": "70ac50b63a91cee3d13126fd076e2bf975d8b58e0d5fbe49c2c914cb58dbc7a1"
+    },
+    "response_algebra_method_conformance_v1/sealed-inputs/case-009.json": {
+      "bytes": 3671116,
+      "publication_marker_sha256": "f4b5720d8de214e5d3954302d171872e77c486781fbdd3402a7628cb6ed98e33",
+      "sha256": "807859c39dd4415fb72165791802f05ea6f183a22f5b2560f9a3b85ad4657315"
+    },
+    "response_algebra_method_conformance_v1/sealed-inputs/case-010.json": {
+      "bytes": 954551,
+      "publication_marker_sha256": "f4b5720d8de214e5d3954302d171872e77c486781fbdd3402a7628cb6ed98e33",
+      "sha256": "e759d6e237ae44b3a46d5fcbe463f139c5a97a09df8bf8501725441103aa01dc"
+    },
+    "response_algebra_method_conformance_v1/sealed-results/case-001.json": {
+      "bytes": 6358,
+      "publication_marker_sha256": "e39357cd9b18144bd81c0609c05b14115605b7a44f35322bad465ba406a9c214",
+      "sha256": "11cf94454bea113736608fcd02e79fbba5ef78fc29222e9b4d970a435770758e"
+    },
+    "response_algebra_method_conformance_v1/sealed-results/case-002.json": {
+      "bytes": 6613,
+      "publication_marker_sha256": "e39357cd9b18144bd81c0609c05b14115605b7a44f35322bad465ba406a9c214",
+      "sha256": "328a46da7ffe1481d8ce58fe2e480372988682de9392755e03549ee2aa1a9d62"
+    },
+    "response_algebra_method_conformance_v1/sealed-results/case-003.json": {
+      "bytes": 6581,
+      "publication_marker_sha256": "e39357cd9b18144bd81c0609c05b14115605b7a44f35322bad465ba406a9c214",
+      "sha256": "a38a5decb179b72d1de1ca5c171ed68d0133958bf4d7ef1c6cef2d545fab9db9"
+    },
+    "response_algebra_method_conformance_v1/sealed-results/case-004.json": {
+      "bytes": 6617,
+      "publication_marker_sha256": "e39357cd9b18144bd81c0609c05b14115605b7a44f35322bad465ba406a9c214",
+      "sha256": "2a064c5ec509f4270012fb6a450e4ea592ff531ad3ba8b59f0ee4f030a96bc45"
+    },
+    "response_algebra_method_conformance_v1/sealed-results/case-005.json": {
+      "bytes": 8728,
+      "publication_marker_sha256": "e39357cd9b18144bd81c0609c05b14115605b7a44f35322bad465ba406a9c214",
+      "sha256": "c4d76f652e7fcde8b2c367e6f204f00f4d7deff1259d12b1353a517a0edd1177"
+    },
+    "response_algebra_method_conformance_v1/sealed-results/case-006.json": {
+      "bytes": 4301,
+      "publication_marker_sha256": "e39357cd9b18144bd81c0609c05b14115605b7a44f35322bad465ba406a9c214",
+      "sha256": "b2f8ff69f7e26d67493d7b98a757aa81354cc703a59fe541d79cf253c83968df"
+    },
+    "response_algebra_method_conformance_v1/sealed-results/case-007.json": {
+      "bytes": 6640,
+      "publication_marker_sha256": "e39357cd9b18144bd81c0609c05b14115605b7a44f35322bad465ba406a9c214",
+      "sha256": "6bd835d4e9bafe296cce43437d1099a5ff12f4da4fe060514a25643a6c6a46ff"
+    },
+    "response_algebra_method_conformance_v1/sealed-results/case-008.json": {
+      "bytes": 8746,
+      "publication_marker_sha256": "e39357cd9b18144bd81c0609c05b14115605b7a44f35322bad465ba406a9c214",
+      "sha256": "b10219f92643e840aab9b0c66eac966b9224b27ef67d6d08b908036ef2802002"
+    },
+    "response_algebra_method_conformance_v1/sealed-results/case-009.json": {
+      "bytes": 6568,
+      "publication_marker_sha256": "e39357cd9b18144bd81c0609c05b14115605b7a44f35322bad465ba406a9c214",
+      "sha256": "62e0361e6b651c5d549198a09bafd3ae021ac95e6a158e5f235666828565b130"
+    },
+    "response_algebra_method_conformance_v1/sealed-results/case-010.json": {
+      "bytes": 4371,
+      "publication_marker_sha256": "e39357cd9b18144bd81c0609c05b14115605b7a44f35322bad465ba406a9c214",
+      "sha256": "2bbe95275bbad6ad0e6e3b1b0f1bfc66f289c89e419859d8a8f6664b263fa0c4"
+    },
+    "run.cramr-ra5-gym-torax-003/outputs/evaluate-ra5/result.json": {
+      "bytes": 62647,
+      "publication_marker_sha256": "3cade14c3f28e1f3b104394963628e4a12127edfbfaf8515c622f9baa9990928",
+      "sha256": "001ca25f0a276a4e2ee3cc516e0d925e0fdb61e22def2d33c0e4f4382dc59f2b"
+    },
+    "run.cramr-ra8-pybamm-current-001/outputs/pybamm-reveal/revealed-result.json": {
+      "bytes": 24425,
+      "publication_marker_sha256": "9da7bb035301df0507be8f2fc7db17adf149c1a8bfbd928b097c1065fb7e2c0d",
+      "sha256": "4e748ca140ec2518f351513cabc00b87c402f65e68d4b80dee6f2833e66f6ff6"
+    },
+    "run.cramr-truth-known-current-001/outputs/ra3-adjudicate/ra3-adjudication.json": {
+      "bytes": 2616,
+      "publication_marker_sha256": "16bd04cd26aae497e9ea5dab4120983969581abb468645dd03e629cc46edfe9f",
+      "sha256": "fd729ea9206641f016e7702082cac134315ba05686695f7bab14fd8de2597c5c"
+    },
+    "run.cramr-truth-known-current-001/outputs/ra3-method-evaluate/ra3-method-evaluation.json": {
+      "bytes": 166880,
+      "publication_marker_sha256": "9feefe70a5968b8d426da4c89341070866c1c9f206616f74303bb36973ab9871",
+      "sha256": "eb85207296850336c181a23dd49dfc5402e1775005bc437e85547c263357c251"
+    }
+  }
+}

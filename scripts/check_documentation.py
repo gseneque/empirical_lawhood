@@ -22,6 +22,18 @@ FROZEN_EDITION_DOCUMENTS = frozenset((
     "editions/v0.60/Empirical_Lawhood_Evidence_and_Provenance_v0.60.md",
     "editions/v0.60/Revision_Summary_v0.60.md",
 ))
+# The evidence guide ships these RC3 records verbatim. Their relative links
+# address the original locations inside the release tree.
+RC3_EVIDENCE_COPIES = {
+    "paper/v1.0.0/support/rc3-rerun-catalogue.md": (
+        "docs/release/rc3-reruns.md", "3245dfed2ec2bea4b2c0529d0cf9abe06b21702b04dbb1b31b28d328475d06d2"),
+    "paper/v1.0.0/support/selected-records/thermal-rc-response.md": (
+        "programmes/foundations/measurement-and-response/records/thermal-rc-response.md",
+        "d03bd20e9a5a8c895caa61f3ba0b3dbffeab9192e6d612669b2a6c7a0b15adc6"),
+    "paper/v1.0.0/support/selected-records/thermal-rc-dissipation.md": (
+        "programmes/foundations/measurement-and-response/records/thermal-rc-dissipation.md",
+        "4f4804d699871655250f0dcbdaccbdb5fce0c125ec8742ba13c7f0bd2a2efe34"),
+}
 # The curated current scientific specification binds its exact recipe bytes.
 # Only this removed bibliography target is exempt; other navigation is checked.
 FINITE_SCIENCE_DOCUMENT = "src/empirical_lawhood/domains/matrix/finite_response_law/specification.md"
@@ -284,10 +296,16 @@ def main() -> None:
                 errors.append(f"{name}: frozen documentary source bytes differ")
             frozen_sources += 1
             continue
+        link_origin = name
+        if name in RC3_EVIDENCE_COPIES:
+            link_origin, expected_sha256 = RC3_EVIDENCE_COPIES[name]
+            if hashlib.sha256(path.read_bytes()).hexdigest() != expected_sha256:
+                errors.append(f"{name}: selected RC3 copy differs from the archived record")
+                continue
         content = path.read_text(encoding="utf-8")
         errors.extend(checkout_command_errors(name, content, inventory))
         errors.extend(current_paper_citation_errors(root, name, content, paper_metadata))
-        errors.extend(local_anchor_errors(root, name, content))
+        errors.extend(local_anchor_errors(root, link_origin, content))
         html = _HTMLTargets()
         html.feed(content)
         for raw in re.findall(r"\]\(([^)]+)\)", content) + html.targets:
@@ -299,7 +317,7 @@ def main() -> None:
                 continue
             if selected in frozen_scientific_links.get(name, ()):
                 continue
-            target_path = path.parent / selected
+            target_path = (root / link_origin).parent / selected
             if not target_path.exists():
                 errors.append(f"{name}: missing local target {selected}")
                 continue

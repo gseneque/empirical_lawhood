@@ -38,9 +38,9 @@ def _empty_scratch(writer, relative):
         raise PermissionError('scratch repair requires the retained empty original attempt directory')
 
 
-def _original_census(*, writer, plan, predecessor, require_absent):
+def _original_census(*, writer, plan, predecessor, require_absent, retained_registry=None):
     from empirical_lawhood.api.recursive_execution import _custody_control_pins
-    from empirical_lawhood.api.recursive_operations import operation_catalog
+    from empirical_lawhood.api.recursive_operations import operation_catalog, require_retained_plan_capabilities
     from empirical_lawhood.storage.sql import create_catalog_engine, upgrade_catalog, SQLiteOperationalRepository
 
     if type(predecessor) is not DevelopmentRunRecoveryIndex:
@@ -60,7 +60,11 @@ def _original_census(*, writer, plan, predecessor, require_absent):
         raise PermissionError('scratch repair requires a settled original BLOCKED terminal')
     receipts = {row.task_id: row for row in closure.recovered_receipts}
     registrations, registry, _ = operation_catalog()
-    if registry.fingerprint() != plan.registry_sha256:
+    if retained_registry is not None:
+        if require_absent:
+            raise PermissionError('new scratch repair requires the original capability registry')
+        require_retained_plan_capabilities(plan, registry, retained_registry, operation='scratch repair')
+    elif registry.fingerprint() != plan.registry_sha256:
         raise PermissionError('scratch repair changes the original capability registry')
     declarations = {(row.selection.capability_key, row.selection.capability_version): row for row in registrations}
     contacts = _contacts(writer, plan)
@@ -133,12 +137,13 @@ def derive_development_scratch_repair(*, writer, plan, predecessor, original_sou
     return proof, DevelopmentScratchRepairRecoveryIndex.derive(plan, predecessor, proof)
 
 
-def select_development_scratch_repair(*, writer, plan, predecessor):
+def select_development_scratch_repair(*, writer, plan, predecessor, retained_registry=None):
     proof = _read_record(writer, repair_relative_path(predecessor.run_id), DevelopmentScratchRepair)
     if proof is None:
         return predecessor
     index = DevelopmentScratchRepairRecoveryIndex.derive(plan, predecessor, proof)
-    census = _original_census(writer=writer, plan=plan, predecessor=predecessor, require_absent=False)
+    census = _original_census(writer=writer, plan=plan, predecessor=predecessor, require_absent=False,
+        retained_registry=retained_registry)
     if any(getattr(proof, key) != value for key, value in census.items()):
         raise PermissionError('scratch repair changes original attempts, scratch or successful receipts')
     require_scientific_source(proof.worker, proof.controller)

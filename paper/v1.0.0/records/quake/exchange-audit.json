@@ -1,0 +1,5261 @@
+{
+  "E19": {
+    "by_stage": {
+      "all": {
+        "both": 0,
+        "directions": 348,
+        "directions_with_held": 229,
+        "four_training_cells": 2,
+        "held": 676,
+        "qualified": 0,
+        "reply_fit": 1,
+        "source_fit": 3
+      },
+      "descendant": {
+        "both": 0,
+        "directions": 200,
+        "directions_with_held": 179,
+        "four_training_cells": 0,
+        "held": 395,
+        "qualified": 0,
+        "reply_fit": 0,
+        "source_fit": 1
+      },
+      "founder": {
+        "both": 0,
+        "directions": 50,
+        "directions_with_held": 50,
+        "four_training_cells": 2,
+        "held": 281,
+        "qualified": 0,
+        "reply_fit": 1,
+        "source_fit": 2
+      },
+      "stock": {
+        "both": 0,
+        "directions": 98,
+        "directions_with_held": 0,
+        "four_training_cells": 0,
+        "held": 0,
+        "qualified": 0,
+        "reply_fit": 0,
+        "source_fit": 0
+      }
+    },
+    "commit": "e5229aea6a569e4083e63f9311752162e9b53408",
+    "dispositions": {
+      "closed": 174,
+      "interrupted": 1
+    },
+    "fits": [
+      {
+        "distinct_sources": 8,
+        "earlier": 16,
+        "held": 14,
+        "loops": 33,
+        "organizations": [
+          "reference",
+          "reference"
+        ],
+        "qualified": 0,
+        "reply_code": {
+          "False": "x",
+          "True": "q"
+        },
+        "reply_fit": true,
+        "responding": "A",
+        "response_by_cell": {
+          "00": {
+            "q": 5,
+            "x": 1
+          },
+          "01": {
+            "x": 1
+          },
+          "10": {
+            "x": 1
+          },
+          "11": {
+            "x": 2
+          }
+        },
+        "source_code": {
+          "0": "x"
+        },
+        "source_fit": false,
+        "source_letters": {
+          "0": {
+            "q": 1,
+            "x": 4
+          },
+          "1": {
+            "q": 1,
+            "x": 2
+          }
+        },
+        "tag": "H002-founders",
+        "training": 10,
+        "training_cells": {
+          "00": 6,
+          "01": 1,
+          "10": 1,
+          "11": 2
+        }
+      },
+      {
+        "distinct_sources": 5,
+        "earlier": 6,
+        "held": 5,
+        "loops": 12,
+        "organizations": [
+          "reference",
+          "reference"
+        ],
+        "qualified": 0,
+        "reply_code": {
+          "False": "q",
+          "True": "q"
+        },
+        "reply_fit": false,
+        "responding": "B",
+        "response_by_cell": {
+          "00": {
+            "q": 2
+          },
+          "10": {
+            "q": 2
+          },
+          "11": {
+            "x": 1
+          }
+        },
+        "source_code": {
+          "0": "x",
+          "1": "q"
+        },
+        "source_fit": true,
+        "source_letters": {
+          "0": {
+            "x": 2
+          },
+          "1": {
+            "q": 3
+          }
+        },
+        "tag": "H002-g1-shuffled",
+        "training": 5,
+        "training_cells": {
+          "00": 2,
+          "10": 2,
+          "11": 1
+        }
+      },
+      {
+        "distinct_sources": 6,
+        "earlier": 12,
+        "held": 8,
+        "loops": 25,
+        "organizations": [
+          "adaptive",
+          "split"
+        ],
+        "qualified": 0,
+        "reply_code": {
+          "False": "q",
+          "True": "x"
+        },
+        "reply_fit": false,
+        "responding": "B",
+        "response_by_cell": {
+          "00": {
+            "x": 2
+          },
+          "10": {
+            "q": 1
+          },
+          "11": {
+            "x": 4
+          }
+        },
+        "source_code": {
+          "0": "x",
+          "1": "q"
+        },
+        "source_fit": true,
+        "source_letters": {
+          "0": {
+            "x": 2
+          },
+          "1": {
+            "q": 4
+          }
+        },
+        "tag": "H009-founders",
+        "training": 7,
+        "training_cells": {
+          "00": 2,
+          "10": 1,
+          "11": 4
+        }
+      },
+      {
+        "distinct_sources": 6,
+        "earlier": 11,
+        "held": 9,
+        "loops": 23,
+        "organizations": [
+          "split",
+          "split"
+        ],
+        "qualified": 0,
+        "reply_code": {
+          "False": "q",
+          "True": "x"
+        },
+        "reply_fit": false,
+        "responding": "B",
+        "response_by_cell": {
+          "00": {
+            "x": 3
+          },
+          "10": {
+            "q": 2
+          },
+          "11": {
+            "x": 2
+          }
+        },
+        "source_code": {
+          "0": "q",
+          "1": "x"
+        },
+        "source_fit": true,
+        "source_letters": {
+          "0": {
+            "q": 3
+          },
+          "1": {
+            "x": 3
+          }
+        },
+        "tag": "H013-founders",
+        "training": 7,
+        "training_cells": {
+          "00": 3,
+          "10": 2,
+          "11": 2
+        }
+      }
+    ],
+    "founder_controls": [
+      {
+        "actor_choices_replayed_in_world": 650,
+        "fixed_input_checks": {
+          "held": {
+            "both": 0,
+            "responder_equal_q_different_x": 0,
+            "rows": 13,
+            "source_low_q_high_x": 0
+          },
+          "training": {
+            "both": 0,
+            "responder_equal_q_different_x": 0,
+            "rows": 4,
+            "source_low_q_high_x": 0
+          }
+        },
+        "model": {
+          "distinct_sources": 4,
+          "earlier": 14,
+          "held": 13,
+          "loops": 28,
+          "organizations": [
+            "split",
+            "adaptive"
+          ],
+          "qualified": 0,
+          "reply_code": {
+            "False": "x",
+            "True": null
+          },
+          "reply_fit": false,
+          "responding": "A",
+          "response_by_cell": {
+            "00": {
+              "q": 1
+            },
+            "10": {
+              "x": 2
+            },
+            "11": {
+              "x": 1
+            }
+          },
+          "source_code": {},
+          "source_fit": false,
+          "source_letters": {
+            "0": {
+              "x": 1
+            },
+            "1": {
+              "q": 2,
+              "x": 1
+            }
+          },
+          "tag": "H003-founders",
+          "training": 4,
+          "training_cells": {
+            "00": 1,
+            "10": 2,
+            "11": 1
+          }
+        },
+        "spec": {
+          "allocation": 11645013490848180160644057636,
+          "arm": "founders",
+          "epoch_list": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "fixture": false,
+          "generation": 0,
+          "group": "H003",
+          "initial": 2,
+          "kind": "present19",
+          "map": "elinherit",
+          "mode": "gallery",
+          "organizations": [
+            "split",
+            "adaptive"
+          ],
+          "parent": null,
+          "side": 1,
+          "tag": "H003-founders",
+          "tie": 55276502806327632618446364181
+        }
+      },
+      {
+        "actor_choices_replayed_in_world": 650,
+        "fixed_input_checks": {
+          "held": {
+            "both": 0,
+            "responder_equal_q_different_x": 10,
+            "rows": 10,
+            "source_low_q_high_x": 0
+          },
+          "training": {
+            "both": 0,
+            "responder_equal_q_different_x": 5,
+            "rows": 7,
+            "source_low_q_high_x": 0
+          }
+        },
+        "model": {
+          "distinct_sources": 6,
+          "earlier": 12,
+          "held": 10,
+          "loops": 24,
+          "organizations": [
+            "split",
+            "adaptive"
+          ],
+          "qualified": 0,
+          "reply_code": {
+            "False": null,
+            "True": "x"
+          },
+          "reply_fit": false,
+          "responding": "B",
+          "response_by_cell": {
+            "00": {
+              "q": 2,
+              "x": 2
+            },
+            "11": {
+              "q": 1,
+              "x": 2
+            }
+          },
+          "source_code": {},
+          "source_fit": false,
+          "source_letters": {
+            "0": {
+              "q": 2,
+              "x": 2
+            },
+            "1": {
+              "q": 1,
+              "x": 1
+            }
+          },
+          "tag": "H003-founders",
+          "training": 7,
+          "training_cells": {
+            "00": 4,
+            "11": 3
+          }
+        },
+        "spec": {
+          "allocation": 11645013490848180160644057636,
+          "arm": "founders",
+          "epoch_list": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "fixture": false,
+          "generation": 0,
+          "group": "H003",
+          "initial": 2,
+          "kind": "present19",
+          "map": "elinherit",
+          "mode": "gallery",
+          "organizations": [
+            "split",
+            "adaptive"
+          ],
+          "parent": null,
+          "side": 1,
+          "tag": "H003-founders",
+          "tie": 55276502806327632618446364181
+        }
+      },
+      {
+        "actor_choices_replayed_in_world": 409,
+        "fixed_input_checks": {
+          "held": {
+            "both": 0,
+            "responder_equal_q_different_x": 0,
+            "rows": 3,
+            "source_low_q_high_x": 0
+          },
+          "training": {
+            "both": 0,
+            "responder_equal_q_different_x": 0,
+            "rows": 2,
+            "source_low_q_high_x": 0
+          }
+        },
+        "model": {
+          "distinct_sources": 1,
+          "earlier": 3,
+          "held": 3,
+          "loops": 6,
+          "organizations": [
+            "behind",
+            "no-schema"
+          ],
+          "qualified": 0,
+          "reply_code": {
+            "False": null,
+            "True": null
+          },
+          "reply_fit": false,
+          "responding": "A",
+          "response_by_cell": {
+            "01": {
+              "q": 1,
+              "x": 1
+            }
+          },
+          "source_code": {},
+          "source_fit": false,
+          "source_letters": {
+            "0": {
+              "x": 1
+            },
+            "1": {}
+          },
+          "tag": "H004-founders",
+          "training": 2,
+          "training_cells": {
+            "01": 2
+          }
+        },
+        "spec": {
+          "allocation": 61999414109684874564988252811,
+          "arm": "founders",
+          "epoch_list": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "fixture": false,
+          "generation": 0,
+          "group": "H004",
+          "initial": 3,
+          "kind": "present19",
+          "map": "elinherit",
+          "mode": "gallery",
+          "organizations": [
+            "behind",
+            "no-schema"
+          ],
+          "parent": null,
+          "side": 0,
+          "tag": "H004-founders",
+          "tie": 53295287938851677697785664040
+        }
+      },
+      {
+        "actor_choices_replayed_in_world": 409,
+        "fixed_input_checks": {
+          "held": {
+            "both": 0,
+            "responder_equal_q_different_x": 0,
+            "rows": 3,
+            "source_low_q_high_x": 0
+          },
+          "training": {}
+        },
+        "model": {
+          "distinct_sources": 0,
+          "earlier": 3,
+          "held": 3,
+          "loops": 6,
+          "organizations": [
+            "behind",
+            "no-schema"
+          ],
+          "qualified": 0,
+          "reply_code": {
+            "False": null,
+            "True": null
+          },
+          "reply_fit": false,
+          "responding": "B",
+          "response_by_cell": {},
+          "source_code": {},
+          "source_fit": false,
+          "source_letters": {
+            "0": {},
+            "1": {}
+          },
+          "tag": "H004-founders",
+          "training": 0,
+          "training_cells": {}
+        },
+        "spec": {
+          "allocation": 61999414109684874564988252811,
+          "arm": "founders",
+          "epoch_list": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "fixture": false,
+          "generation": 0,
+          "group": "H004",
+          "initial": 3,
+          "kind": "present19",
+          "map": "elinherit",
+          "mode": "gallery",
+          "organizations": [
+            "behind",
+            "no-schema"
+          ],
+          "parent": null,
+          "side": 0,
+          "tag": "H004-founders",
+          "tie": 53295287938851677697785664040
+        }
+      }
+    ],
+    "id": "bfcf7b598e",
+    "parameters": {
+      "cadence": 0.32,
+      "descendant_epoch": 12.0,
+      "founder_epoch": 16.0,
+      "fresh_scene_ms": 100,
+      "level_minimum": 4,
+      "lineages": 25,
+      "meaningful_advantage": 0.15,
+      "minimum_lineages": 8,
+      "motor_slack_ms": 65,
+      "read_generous": 0.036,
+      "read_scarce": 0.125,
+      "reserve": 268435456,
+      "review": 8,
+      "series_bytes": 12884901888,
+      "source_minimum": 2,
+      "stock_seconds": 80.0,
+      "world_bytes": 100663296
+    },
+    "readout_sha256": "095daf94656527a88730c172ca44d49f7122dfb8cc6072282f897b74bbfc66bd",
+    "readouts_reproduced_under": [
+      "E19",
+      "E19-b"
+    ],
+    "registered": {
+      "complete_chain_opportunity": {
+        "lineages_with_full_comparison": 0,
+        "meaningful_rate_excluded": false,
+        "zero_count_upper_95": null
+      },
+      "live_vs_donor": {
+        "decision": "insufficient opportunity",
+        "interval": null,
+        "lineages": 0,
+        "mean": null
+      },
+      "semantics": {
+        "decision": "insufficient opportunity",
+        "interval": null,
+        "lineages": 0,
+        "mean": null
+      }
+    },
+    "seed": "780669111933321171639349270500000202",
+    "series_seal": "49b300ab246d3a00d61125de7779afdc76fcb2f8ad1362bf5030e7359fe9eb79",
+    "source_sha256": {
+      "adapters/quake/practice_custody.py": "d8c717a8973ef961b728e974530f5269e2489438a41736946e7c773c79a90a62",
+      "adapters/quake/present_design.py": "51705233307111f767fcecd9cb9d6dcbdbc6645a53ee47513abc1135a8ee5121",
+      "adapters/quake/present_live.py": "8b379622a8fabc38b0cfd35a4653c1cfa5224938a1b7d48053e255e28d2ac6e5",
+      "adapters/quake/present_readout.py": "45bbe8ae94fb65e3d9d5c0b1cc8c4c40223457dced89bb48ffc5ea62d395a137",
+      "methods/present_igus.py": "567e95ffc9d06cf0a4bb7726c5a317941dc310fda0f4899f1f15c69d0ef0c514"
+    },
+    "witness": null
+  },
+  "E19-b": {
+    "by_stage": {
+      "all": {
+        "both": 1,
+        "directions": 350,
+        "directions_with_held": 232,
+        "four_training_cells": 8,
+        "held": 743,
+        "qualified": 5,
+        "reply_fit": 2,
+        "source_fit": 5
+      },
+      "descendant": {
+        "both": 0,
+        "directions": 200,
+        "directions_with_held": 182,
+        "four_training_cells": 1,
+        "held": 447,
+        "qualified": 0,
+        "reply_fit": 0,
+        "source_fit": 3
+      },
+      "founder": {
+        "both": 1,
+        "directions": 50,
+        "directions_with_held": 50,
+        "four_training_cells": 7,
+        "held": 296,
+        "qualified": 5,
+        "reply_fit": 2,
+        "source_fit": 2
+      },
+      "stock": {
+        "both": 0,
+        "directions": 100,
+        "directions_with_held": 0,
+        "four_training_cells": 0,
+        "held": 0,
+        "qualified": 0,
+        "reply_fit": 0,
+        "source_fit": 0
+      }
+    },
+    "commit": "cccfba720c7162c64dcc1f5d23cec093d4975835",
+    "dispositions": {
+      "closed": 175
+    },
+    "fits": [
+      {
+        "distinct_sources": 6,
+        "earlier": 9,
+        "held": 5,
+        "loops": 19,
+        "organizations": [
+          "split",
+          "adaptive"
+        ],
+        "qualified": 5,
+        "reply_code": {
+          "False": "x",
+          "True": "q"
+        },
+        "reply_fit": true,
+        "responding": "B",
+        "response_by_cell": {
+          "00": {
+            "q": 2
+          },
+          "01": {
+            "x": 1
+          },
+          "10": {
+            "x": 1
+          },
+          "11": {
+            "q": 2
+          }
+        },
+        "source_code": {
+          "0": "q",
+          "1": "x"
+        },
+        "source_fit": true,
+        "source_letters": {
+          "0": {
+            "q": 3
+          },
+          "1": {
+            "x": 3
+          }
+        },
+        "tag": "H004-founders",
+        "training": 6,
+        "training_cells": {
+          "00": 2,
+          "01": 1,
+          "10": 1,
+          "11": 2
+        }
+      },
+      {
+        "distinct_sources": 4,
+        "earlier": 4,
+        "held": 4,
+        "loops": 8,
+        "organizations": [
+          "split",
+          "adaptive"
+        ],
+        "qualified": 0,
+        "reply_code": {
+          "False": "q",
+          "True": "x"
+        },
+        "reply_fit": false,
+        "responding": "A",
+        "response_by_cell": {
+          "00": {
+            "x": 1
+          },
+          "01": {
+            "q": 1
+          },
+          "11": {
+            "q": 1,
+            "x": 1
+          }
+        },
+        "source_code": {
+          "0": "x",
+          "1": "q"
+        },
+        "source_fit": true,
+        "source_letters": {
+          "0": {
+            "x": 2
+          },
+          "1": {
+            "q": 2
+          }
+        },
+        "tag": "H004-g2-shuffled",
+        "training": 4,
+        "training_cells": {
+          "00": 1,
+          "01": 1,
+          "11": 2
+        }
+      },
+      {
+        "distinct_sources": 4,
+        "earlier": 6,
+        "held": 5,
+        "loops": 13,
+        "organizations": [
+          "reference",
+          "adaptive"
+        ],
+        "qualified": 0,
+        "reply_code": {
+          "False": null,
+          "True": null
+        },
+        "reply_fit": false,
+        "responding": "B",
+        "response_by_cell": {
+          "00": {
+            "q": 2
+          },
+          "11": {
+            "x": 2
+          }
+        },
+        "source_code": {
+          "0": "x",
+          "1": "q"
+        },
+        "source_fit": true,
+        "source_letters": {
+          "0": {
+            "x": 2
+          },
+          "1": {
+            "q": 2
+          }
+        },
+        "tag": "H013-g1-intact",
+        "training": 4,
+        "training_cells": {
+          "00": 2,
+          "11": 2
+        }
+      },
+      {
+        "distinct_sources": 6,
+        "earlier": 6,
+        "held": 2,
+        "loops": 12,
+        "organizations": [
+          "behind",
+          "adaptive"
+        ],
+        "qualified": 0,
+        "reply_code": {
+          "False": "x",
+          "True": "x"
+        },
+        "reply_fit": false,
+        "responding": "A",
+        "response_by_cell": {
+          "00": {
+            "x": 1
+          },
+          "01": {
+            "q": 1
+          },
+          "10": {
+            "x": 2
+          },
+          "11": {
+            "q": 1,
+            "x": 1
+          }
+        },
+        "source_code": {
+          "0": "x",
+          "1": "q"
+        },
+        "source_fit": true,
+        "source_letters": {
+          "0": {
+            "x": 2
+          },
+          "1": {
+            "q": 3,
+            "x": 1
+          }
+        },
+        "tag": "H019-g2-shuffled",
+        "training": 6,
+        "training_cells": {
+          "00": 1,
+          "01": 1,
+          "10": 2,
+          "11": 2
+        }
+      },
+      {
+        "distinct_sources": 8,
+        "earlier": 15,
+        "held": 12,
+        "loops": 30,
+        "organizations": [
+          "reference",
+          "split"
+        ],
+        "qualified": 0,
+        "reply_code": {
+          "False": "x",
+          "True": null
+        },
+        "reply_fit": false,
+        "responding": "A",
+        "response_by_cell": {
+          "00": {
+            "q": 1
+          },
+          "01": {
+            "q": 1,
+            "x": 2
+          },
+          "10": {
+            "x": 5
+          },
+          "11": {
+            "x": 1
+          }
+        },
+        "source_code": {
+          "0": "x",
+          "1": "q"
+        },
+        "source_fit": true,
+        "source_letters": {
+          "0": {
+            "q": 1,
+            "x": 3
+          },
+          "1": {
+            "q": 3,
+            "x": 1
+          }
+        },
+        "tag": "H020-founders",
+        "training": 10,
+        "training_cells": {
+          "00": 1,
+          "01": 3,
+          "10": 5,
+          "11": 1
+        }
+      },
+      {
+        "distinct_sources": 7,
+        "earlier": 16,
+        "held": 14,
+        "loops": 33,
+        "organizations": [
+          "reference",
+          "reference"
+        ],
+        "qualified": 0,
+        "reply_code": {
+          "False": "q",
+          "True": "x"
+        },
+        "reply_fit": true,
+        "responding": "A",
+        "response_by_cell": {
+          "00": {
+            "x": 2
+          },
+          "01": {
+            "q": 2
+          },
+          "10": {
+            "q": 1,
+            "x": 2
+          },
+          "11": {
+            "q": 1
+          }
+        },
+        "source_code": {
+          "0": "q"
+        },
+        "source_fit": false,
+        "source_letters": {
+          "0": {
+            "q": 3,
+            "x": 1
+          },
+          "1": {
+            "q": 1,
+            "x": 2
+          }
+        },
+        "tag": "H025-founders",
+        "training": 8,
+        "training_cells": {
+          "00": 2,
+          "01": 2,
+          "10": 3,
+          "11": 1
+        }
+      }
+    ],
+    "founder_controls": [
+      {
+        "actor_choices_replayed_in_world": 650,
+        "fixed_input_checks": {
+          "held": {
+            "both": 0,
+            "responder_equal_q_different_x": 0,
+            "rows": 8,
+            "source_low_q_high_x": 0
+          },
+          "training": {
+            "both": 0,
+            "responder_equal_q_different_x": 0,
+            "rows": 6,
+            "source_low_q_high_x": 0
+          }
+        },
+        "model": {
+          "distinct_sources": 5,
+          "earlier": 12,
+          "held": 8,
+          "loops": 24,
+          "organizations": [
+            "split",
+            "adaptive"
+          ],
+          "qualified": 0,
+          "reply_code": {
+            "False": "q",
+            "True": "x"
+          },
+          "reply_fit": false,
+          "responding": "A",
+          "response_by_cell": {
+            "00": {
+              "q": 2
+            },
+            "10": {
+              "q": 1
+            },
+            "11": {
+              "x": 3
+            }
+          },
+          "source_code": {},
+          "source_fit": false,
+          "source_letters": {
+            "0": {
+              "q": 1,
+              "x": 1
+            },
+            "1": {
+              "q": 2,
+              "x": 1
+            }
+          },
+          "tag": "H004-founders",
+          "training": 6,
+          "training_cells": {
+            "00": 2,
+            "10": 1,
+            "11": 3
+          }
+        },
+        "spec": {
+          "allocation": 26094977374088223159777764188,
+          "arm": "founders",
+          "epoch_list": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "fixture": false,
+          "generation": 0,
+          "group": "H004",
+          "initial": 0,
+          "kind": "present19",
+          "map": "elinherit",
+          "mode": "gallery",
+          "organizations": [
+            "split",
+            "adaptive"
+          ],
+          "parent": null,
+          "side": 0,
+          "tag": "H004-founders",
+          "tie": 77921887932432692941159614020
+        }
+      },
+      {
+        "actor_choices_replayed_in_world": 650,
+        "fixed_input_checks": {
+          "held": {
+            "both": 5,
+            "responder_equal_q_different_x": 5,
+            "rows": 5,
+            "source_low_q_high_x": 5
+          },
+          "training": {
+            "both": 3,
+            "responder_equal_q_different_x": 3,
+            "rows": 6,
+            "source_low_q_high_x": 5
+          }
+        },
+        "model": {
+          "distinct_sources": 6,
+          "earlier": 9,
+          "held": 5,
+          "loops": 19,
+          "organizations": [
+            "split",
+            "adaptive"
+          ],
+          "qualified": 5,
+          "reply_code": {
+            "False": "x",
+            "True": "q"
+          },
+          "reply_fit": true,
+          "responding": "B",
+          "response_by_cell": {
+            "00": {
+              "q": 2
+            },
+            "01": {
+              "x": 1
+            },
+            "10": {
+              "x": 1
+            },
+            "11": {
+              "q": 2
+            }
+          },
+          "source_code": {
+            "0": "q",
+            "1": "x"
+          },
+          "source_fit": true,
+          "source_letters": {
+            "0": {
+              "q": 3
+            },
+            "1": {
+              "x": 3
+            }
+          },
+          "tag": "H004-founders",
+          "training": 6,
+          "training_cells": {
+            "00": 2,
+            "01": 1,
+            "10": 1,
+            "11": 2
+          }
+        },
+        "spec": {
+          "allocation": 26094977374088223159777764188,
+          "arm": "founders",
+          "epoch_list": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "fixture": false,
+          "generation": 0,
+          "group": "H004",
+          "initial": 0,
+          "kind": "present19",
+          "map": "elinherit",
+          "mode": "gallery",
+          "organizations": [
+            "split",
+            "adaptive"
+          ],
+          "parent": null,
+          "side": 0,
+          "tag": "H004-founders",
+          "tie": 77921887932432692941159614020
+        }
+      }
+    ],
+    "id": "072e55dbd2",
+    "parameters": {
+      "cadence": 0.32,
+      "descendant_epoch": 12.0,
+      "founder_epoch": 16.0,
+      "fresh_scene_ms": 100,
+      "level_minimum": 4,
+      "lineages": 25,
+      "meaningful_advantage": 0.15,
+      "minimum_lineages": 8,
+      "motor_slack_ms": 65,
+      "read_generous": 0.036,
+      "read_scarce": 0.125,
+      "reserve": 268435456,
+      "review": 8,
+      "series_bytes": 12884901888,
+      "source_minimum": 2,
+      "stock_seconds": 80.0,
+      "world_bytes": 100663296
+    },
+    "readout_sha256": "92910a88348ed78013b937e8e49f7b2653f0bf81e0d12b90abf9896fe6d9fa40",
+    "readouts_reproduced_under": [
+      "E19",
+      "E19-b"
+    ],
+    "registered": {
+      "complete_chain_opportunity": {
+        "lineages_with_full_comparison": 0,
+        "meaningful_rate_excluded": false,
+        "zero_count_upper_95": null
+      },
+      "live_vs_donor": {
+        "decision": "insufficient opportunity",
+        "interval": null,
+        "lineages": 0,
+        "mean": null
+      },
+      "semantics": {
+        "decision": "insufficient opportunity",
+        "interval": null,
+        "lineages": 0,
+        "mean": null
+      }
+    },
+    "seed": "988401401292925663620971529615214704",
+    "series_seal": "145dddf18c11deecf20fc3797fc15e8879734dde35c4e48e779eb3c87b8d3378",
+    "source_sha256": {
+      "adapters/quake/practice_custody.py": "80eff1bbabe45add925ab14945aedc3625740a25794488f72dac94670f85e58c",
+      "adapters/quake/present_design.py": "51705233307111f767fcecd9cb9d6dcbdbc6645a53ee47513abc1135a8ee5121",
+      "adapters/quake/present_live.py": "8b379622a8fabc38b0cfd35a4653c1cfa5224938a1b7d48053e255e28d2ac6e5",
+      "adapters/quake/present_readout.py": "45bbe8ae94fb65e3d9d5c0b1cc8c4c40223457dced89bb48ffc5ea62d395a137",
+      "methods/present_igus.py": "567e95ffc9d06cf0a4bb7726c5a317941dc310fda0f4899f1f15c69d0ef0c514"
+    },
+    "witness": {
+      "all_earlier": [
+        {
+          "age": 0.313104699,
+          "arm": "sham",
+          "available": true,
+          "cell": "00",
+          "commit_ns": 1703129813676083,
+          "direct_dependencies": false,
+          "own": 0,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "receipt": "H004-founders/B/p586.16",
+          "receipt_ns": 1703129806051250,
+          "reply": "H004-founders/B/d9",
+          "reply_byte": "q",
+          "return_intact": true,
+          "return_ns": 1703130009025703,
+          "return_receipt": "H004-founders/A/p973.16",
+          "role": "B",
+          "sent": "q",
+          "source": "H004-founders/A/d10",
+          "source_dependency": true,
+          "source_ns": 1703129492946551,
+          "src": 0,
+          "transit": 0,
+          "wire": "q"
+        },
+        {
+          "age": 0.312188993,
+          "arm": "sham",
+          "available": true,
+          "cell": "00",
+          "commit_ns": 1703137198291853,
+          "direct_dependencies": false,
+          "own": 0,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "receipt": "H004-founders/B/p1271.16",
+          "receipt_ns": 1703135904821361,
+          "reply": "H004-founders/B/d26",
+          "reply_byte": "x",
+          "return_intact": false,
+          "return_ns": 1703137413586599,
+          "return_receipt": "H004-founders/A/p2295.16",
+          "role": "B",
+          "sent": "q",
+          "source": "H004-founders/A/d27",
+          "source_dependency": true,
+          "source_ns": 1703135592632368,
+          "src": 0,
+          "transit": 0,
+          "wire": "q"
+        },
+        {
+          "age": 0.972376374,
+          "arm": "live",
+          "available": true,
+          "cell": "10",
+          "commit_ns": 1703152609019340,
+          "direct_dependencies": true,
+          "own": 0,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "receipt": "H004-founders/B/p3050.16",
+          "receipt_ns": 1703151656518712,
+          "reply": "H004-founders/B/d62",
+          "reply_byte": "x",
+          "return_intact": true,
+          "return_ns": 1703153463517829,
+          "return_receipt": "H004-founders/A/p5087.16",
+          "role": "B",
+          "sent": "x",
+          "source": "H004-founders/A/d66",
+          "source_dependency": true,
+          "source_ns": 1703150684142338,
+          "src": 1,
+          "transit": 1,
+          "wire": "x"
+        },
+        {
+          "age": 0.958287352,
+          "arm": "sham",
+          "available": true,
+          "cell": "01",
+          "commit_ns": 1703157427907305,
+          "direct_dependencies": false,
+          "own": 1,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "receipt": "H004-founders/B/p3439.16",
+          "receipt_ns": 1703155174593573,
+          "reply": "H004-founders/B/d70",
+          "reply_byte": "x",
+          "return_intact": true,
+          "return_ns": 1703158296294122,
+          "return_receipt": "H004-founders/A/p5909.16",
+          "role": "B",
+          "sent": "q",
+          "source": "H004-founders/A/d74",
+          "source_dependency": true,
+          "source_ns": 1703154216306221,
+          "src": 0,
+          "transit": 1,
+          "wire": "q"
+        },
+        {
+          "age": 0.78956575,
+          "arm": "live",
+          "available": true,
+          "cell": "11",
+          "commit_ns": 1703160637481347,
+          "direct_dependencies": true,
+          "own": 1,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "receipt": "H004-founders/B/p3882.16",
+          "receipt_ns": 1703159178319422,
+          "reply": "H004-founders/B/d78",
+          "reply_byte": "q",
+          "return_intact": true,
+          "return_ns": 1703161398776864,
+          "return_receipt": "H004-founders/A/p6405.16",
+          "role": "B",
+          "sent": "x",
+          "source": "H004-founders/A/d81",
+          "source_dependency": true,
+          "source_ns": 1703158388753672,
+          "src": 1,
+          "transit": 1,
+          "wire": "x"
+        },
+        {
+          "age": 0.782091691,
+          "arm": "other",
+          "available": true,
+          "cell": "00",
+          "commit_ns": 1703163206123859,
+          "direct_dependencies": false,
+          "own": 0,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "receipt": "H004-founders/B/p4248.16",
+          "receipt_ns": 1703162384258521,
+          "reply": "H004-founders/B/d84",
+          "reply_byte": "x",
+          "return_intact": true,
+          "return_ns": 1703163970208730,
+          "return_receipt": "H004-founders/A/p6849.16",
+          "role": "B",
+          "sent": "q",
+          "source": "H004-founders/A/d85",
+          "source_dependency": true,
+          "source_ns": 1703161602166830,
+          "src": 0,
+          "transit": 1,
+          "wire": "q"
+        },
+        {
+          "age": 0.782091691,
+          "arm": "other",
+          "available": true,
+          "cell": "00",
+          "commit_ns": 1703164489522032,
+          "direct_dependencies": false,
+          "own": 0,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "receipt": "H004-founders/B/p4248.16",
+          "receipt_ns": 1703162384258521,
+          "reply": "H004-founders/B/d86",
+          "reply_byte": "q",
+          "return_intact": false,
+          "return_ns": 1703165255799865,
+          "return_receipt": "H004-founders/A/p7060.16",
+          "role": "B",
+          "sent": "q",
+          "source": "H004-founders/A/d85",
+          "source_dependency": true,
+          "source_ns": 1703161602166830,
+          "src": 0,
+          "transit": 1,
+          "wire": "q"
+        },
+        {
+          "age": 0.129982554,
+          "arm": "live",
+          "available": true,
+          "cell": "11",
+          "commit_ns": 1703177646347281,
+          "direct_dependencies": true,
+          "own": 1,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "receipt": "H004-founders/B/p5894.16",
+          "receipt_ns": 1703176811891333,
+          "reply": "H004-founders/B/d120",
+          "reply_byte": "q",
+          "return_intact": true,
+          "return_ns": 1703177762299872,
+          "return_receipt": "H004-founders/A/p9193.16",
+          "role": "B",
+          "sent": "x",
+          "source": "H004-founders/A/d116",
+          "source_dependency": true,
+          "source_ns": 1703176681908779,
+          "src": 1,
+          "transit": 0,
+          "wire": "x"
+        },
+        {
+          "age": 0.141977194,
+          "arm": "live",
+          "available": true,
+          "cell": "00",
+          "commit_ns": 1703178931056315,
+          "direct_dependencies": false,
+          "own": 0,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "receipt": "H004-founders/B/p6042.16",
+          "receipt_ns": 1703178109494969,
+          "reply": "H004-founders/B/d124",
+          "reply_byte": "q",
+          "return_intact": true,
+          "return_ns": 1703179062441538,
+          "return_receipt": "H004-founders/A/p9427.16",
+          "role": "B",
+          "sent": "q",
+          "source": "H004-founders/A/d120",
+          "source_dependency": true,
+          "source_ns": 1703177967517775,
+          "src": 0,
+          "transit": 0,
+          "wire": "q"
+        }
+      ],
+      "all_later": [
+        {
+          "age": 0.141977194,
+          "arm": "live",
+          "available": true,
+          "cell": "00",
+          "commit_ns": 1703179573695784,
+          "direct_dependencies": false,
+          "own": 0,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "receipt": "H004-founders/B/p6042.16",
+          "receipt_ns": 1703178109494969,
+          "reply": "H004-founders/B/d126",
+          "reply_byte": "x",
+          "return_intact": true,
+          "return_ns": 1703179696744957,
+          "return_receipt": "H004-founders/A/p9544.16",
+          "role": "B",
+          "sent": "q",
+          "source": "H004-founders/A/d120",
+          "source_dependency": true,
+          "source_ns": 1703177967517775,
+          "src": 0,
+          "transit": 0,
+          "wire": "q"
+        },
+        {
+          "age": 0.141977194,
+          "arm": "live",
+          "available": true,
+          "cell": "00",
+          "commit_ns": 1703180536685085,
+          "direct_dependencies": true,
+          "own": 0,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "receipt": "H004-founders/B/p6042.16",
+          "receipt_ns": 1703178109494969,
+          "reply": "H004-founders/B/d129",
+          "reply_byte": "x",
+          "return_intact": true,
+          "return_ns": 1703180660297128,
+          "return_receipt": "H004-founders/A/p9709.16",
+          "role": "B",
+          "sent": "q",
+          "source": "H004-founders/A/d120",
+          "source_dependency": true,
+          "source_ns": 1703177967517775,
+          "src": 0,
+          "transit": 0,
+          "wire": "q"
+        },
+        {
+          "age": 0.137281317,
+          "arm": "live",
+          "available": true,
+          "cell": "11",
+          "commit_ns": 1703184066241407,
+          "correct": true,
+          "direct_dependencies": true,
+          "own": 1,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "qualified": true,
+          "receipt": "H004-founders/B/p6597.16",
+          "receipt_ns": 1703182919367699,
+          "reply": "H004-founders/B/d140",
+          "reply_byte": "q",
+          "return_intact": true,
+          "return_ns": 1703184193073173,
+          "return_receipt": "H004-founders/A/p10349.16",
+          "rivals": {
+            "age": 1,
+            "constant": 1,
+            "own": 1,
+            "previous": 1,
+            "source": 1
+          },
+          "role": "B",
+          "sent": "x",
+          "source": "H004-founders/A/d135",
+          "source_dependency": true,
+          "source_ns": 1703182782086382,
+          "src": 1,
+          "transit": 0,
+          "wire": "x"
+        },
+        {
+          "age": 0.126776658,
+          "arm": "sham",
+          "available": true,
+          "cell": "00",
+          "commit_ns": 1703187277908532,
+          "correct": true,
+          "direct_dependencies": false,
+          "own": 0,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "qualified": true,
+          "receipt": "H004-founders/B/p6938.16",
+          "receipt_ns": 1703185797959427,
+          "reply": "H004-founders/B/d150",
+          "reply_byte": "q",
+          "return_intact": true,
+          "return_ns": 1703187401106583,
+          "return_receipt": "H004-founders/A/p10934.16",
+          "rivals": {
+            "age": 1,
+            "constant": 1,
+            "own": 1,
+            "previous": 1,
+            "source": 1
+          },
+          "role": "B",
+          "sent": "q",
+          "source": "H004-founders/A/d144",
+          "source_dependency": true,
+          "source_ns": 1703185671182769,
+          "src": 0,
+          "transit": 0,
+          "wire": "q"
+        },
+        {
+          "age": 0.126776658,
+          "arm": "sham",
+          "available": true,
+          "cell": "00",
+          "commit_ns": 1703187600030410,
+          "direct_dependencies": false,
+          "own": 0,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "receipt": "H004-founders/B/p6938.16",
+          "receipt_ns": 1703185797959427,
+          "reply": "H004-founders/B/d151",
+          "reply_byte": "q",
+          "return_intact": true,
+          "return_ns": 1703187725026454,
+          "return_receipt": "H004-founders/A/p10989.16",
+          "role": "B",
+          "sent": "q",
+          "source": "H004-founders/A/d144",
+          "source_dependency": true,
+          "source_ns": 1703185671182769,
+          "src": 0,
+          "transit": 0,
+          "wire": "q"
+        },
+        {
+          "age": 0.135860052,
+          "arm": "live",
+          "available": true,
+          "cell": "11",
+          "commit_ns": 1703190167680055,
+          "correct": true,
+          "direct_dependencies": true,
+          "own": 1,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "qualified": true,
+          "receipt": "H004-founders/B/p7319.16",
+          "receipt_ns": 1703189020423196,
+          "reply": "H004-founders/B/d159",
+          "reply_byte": "q",
+          "return_intact": true,
+          "return_ns": 1703190931990937,
+          "return_receipt": "H004-founders/A/p11575.16",
+          "rivals": {
+            "age": 1,
+            "constant": 1,
+            "own": 1,
+            "previous": 1,
+            "source": 1
+          },
+          "role": "B",
+          "sent": "x",
+          "source": "H004-founders/A/d154",
+          "source_dependency": true,
+          "source_ns": 1703188884563144,
+          "src": 1,
+          "transit": 0,
+          "wire": "x"
+        },
+        {
+          "age": 0.135860052,
+          "arm": "live",
+          "available": true,
+          "cell": "11",
+          "commit_ns": 1703191129667800,
+          "direct_dependencies": true,
+          "own": 1,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "receipt": "H004-founders/B/p7319.16",
+          "receipt_ns": 1703189020423196,
+          "reply": "H004-founders/B/d160",
+          "reply_byte": "q",
+          "return_intact": true,
+          "return_ns": 1703191894622881,
+          "return_receipt": "H004-founders/A/p11753.16",
+          "role": "B",
+          "sent": "x",
+          "source": "H004-founders/A/d154",
+          "source_dependency": true,
+          "source_ns": 1703188884563144,
+          "src": 1,
+          "transit": 0,
+          "wire": "x"
+        },
+        {
+          "age": 0.137242523,
+          "arm": "other",
+          "available": true,
+          "cell": "10",
+          "commit_ns": 1703209109868732,
+          "correct": false,
+          "direct_dependencies": false,
+          "own": 0,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "qualified": true,
+          "receipt": "H004-founders/B/p9436.16",
+          "receipt_ns": 1703208283336224,
+          "reply": "H004-founders/B/d198",
+          "reply_byte": "q",
+          "return_intact": true,
+          "return_ns": 1703209231964704,
+          "return_receipt": "H004-founders/A/p14745.16",
+          "rivals": {
+            "age": 1,
+            "constant": 1,
+            "own": 1,
+            "previous": 1,
+            "source": 1
+          },
+          "role": "B",
+          "sent": "x",
+          "source": "H004-founders/A/d200",
+          "source_dependency": true,
+          "source_ns": 1703208146093701,
+          "src": 1,
+          "transit": 0,
+          "wire": "q"
+        },
+        {
+          "age": 0.137242523,
+          "arm": "other",
+          "available": true,
+          "cell": "10",
+          "commit_ns": 1703209753921333,
+          "direct_dependencies": false,
+          "own": 0,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "receipt": "H004-founders/B/p9436.16",
+          "receipt_ns": 1703208283336224,
+          "reply": "H004-founders/B/d200",
+          "reply_byte": "q",
+          "return_intact": true,
+          "return_ns": 1703209868499937,
+          "return_receipt": "H004-founders/A/p14855.16",
+          "role": "B",
+          "sent": "x",
+          "source": "H004-founders/A/d200",
+          "source_dependency": true,
+          "source_ns": 1703208146093701,
+          "src": 1,
+          "transit": 0,
+          "wire": "q"
+        },
+        {
+          "age": 0.313604302,
+          "arm": "live",
+          "available": true,
+          "cell": "00",
+          "commit_ns": 1703241216598745,
+          "correct": true,
+          "direct_dependencies": false,
+          "own": 0,
+          "participant_comparison": null,
+          "participant_expected": null,
+          "qualified": true,
+          "receipt": "H004-founders/B/p13026.16",
+          "receipt_ns": 1703238965876925,
+          "reply": "H004-founders/B/d288",
+          "reply_byte": "q",
+          "return_intact": true,
+          "return_ns": 1703241424638063,
+          "return_receipt": "H004-founders/A/p20517.16",
+          "rivals": {
+            "age": 1,
+            "constant": 1,
+            "own": 1,
+            "previous": 1,
+            "source": 1
+          },
+          "role": "B",
+          "sent": "q",
+          "source": "H004-founders/A/d287",
+          "source_dependency": true,
+          "source_ns": 1703238652272623,
+          "src": 0,
+          "transit": 0,
+          "wire": "q"
+        }
+      ],
+      "direction": {
+        "distinct_sources": 6,
+        "earlier": 9,
+        "held": 5,
+        "loops": 19,
+        "organizations": [
+          "split",
+          "adaptive"
+        ],
+        "qualified": 5,
+        "reply_code": {
+          "False": "x",
+          "True": "q"
+        },
+        "reply_fit": true,
+        "responding": "B",
+        "response_by_cell": {
+          "00": {
+            "q": 2
+          },
+          "01": {
+            "x": 1
+          },
+          "10": {
+            "x": 1
+          },
+          "11": {
+            "q": 2
+          }
+        },
+        "source_code": {
+          "0": "q",
+          "1": "x"
+        },
+        "source_fit": true,
+        "source_letters": {
+          "0": {
+            "q": 3
+          },
+          "1": {
+            "x": 3
+          }
+        },
+        "tag": "H004-founders",
+        "training": 6,
+        "training_cells": {
+          "00": 2,
+          "01": 1,
+          "10": 1,
+          "11": 2
+        }
+      },
+      "observations": [
+        {
+          "donor": null,
+          "epoch_settings": [
+            1,
+            0,
+            1
+          ],
+          "responder": {
+            "action": "q",
+            "alternatives": {
+              "aged": "q",
+              "local": "jump",
+              "other-letter": "x",
+              "other-level": "q",
+              "peer": "q"
+            },
+            "correction": null,
+            "depth": 1,
+            "depth_decision": {
+              "chosen": 1,
+              "loss": {
+                "0": 0.4237037037037037,
+                "1": 0.5033333333333333,
+                "2": 0.4537037037037037,
+                "4": 0.5438775510204081
+              },
+              "tie": 0.0616191939231685
+            },
+            "epoch": 1,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "x",
+              "1q": "q",
+              "1x": "q"
+            },
+            "id": "H004-founders/B/d9",
+            "organization": "adaptive",
+            "purpose": "compare",
+            "question": {
+              "action": "u0",
+              "dose_range": [
+                66,
+                96
+              ],
+              "entry": "raised",
+              "horizon": 0.24,
+              "id": "H004-founders/B/d1/Q1",
+              "origin": "H004-founders/B/d1",
+              "origin_dose": 82,
+              "origin_frontier": 208,
+              "prediction": -1,
+              "receiver": "signed-yaw-change"
+            },
+            "report_support": {
+              "q": {
+                "asks": 0,
+                "opposite": 0,
+                "own": 0,
+                "score": 1.0
+              },
+              "x": {
+                "asks": 0,
+                "opposite": 0,
+                "own": 0,
+                "score": 1.0
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "x",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/B/p375.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 442
+              },
+              "1": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p586.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 587
+              },
+              "2": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p586.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 587
+              },
+              "4": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p586.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 587
+              }
+            },
+            "tie": 0.12800745430831761,
+            "view": {
+              "code_support": {
+                "q": [
+                  0,
+                  0
+                ],
+                "x": [
+                  2,
+                  0
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "q",
+              "level": 0,
+              "seq": 587
+            }
+          },
+          "row": {
+            "age": 0.313104699,
+            "arm": "sham",
+            "available": true,
+            "cell": "00",
+            "commit_ns": 1703129813676083,
+            "direct_dependencies": false,
+            "own": 0,
+            "participant_comparison": null,
+            "participant_expected": null,
+            "receipt": "H004-founders/B/p586.16",
+            "receipt_ns": 1703129806051250,
+            "reply": "H004-founders/B/d9",
+            "reply_byte": "q",
+            "return_intact": true,
+            "return_ns": 1703130009025703,
+            "return_receipt": "H004-founders/A/p973.16",
+            "role": "B",
+            "sent": "q",
+            "source": "H004-founders/A/d10",
+            "source_dependency": true,
+            "source_ns": 1703129492946551,
+            "src": 0,
+            "transit": 0,
+            "wire": "q"
+          },
+          "source": {
+            "action": "q",
+            "alternatives": {
+              "aged": "q",
+              "local": "step-left",
+              "other-letter": "q",
+              "other-level": "q",
+              "peer": "q"
+            },
+            "correction": null,
+            "depth": 2,
+            "depth_decision": {
+              "chosen": 2,
+              "loss": {
+                "0": 1.0,
+                "1": 1.0,
+                "2": 0.35081179138321994,
+                "4": 1.0
+              },
+              "tie": 0.6392136063448582
+            },
+            "epoch": 1,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "q",
+              "1q": "q",
+              "1x": "q"
+            },
+            "id": "H004-founders/A/d10",
+            "organization": "split",
+            "purpose": "compare",
+            "question": {
+              "action": "u1",
+              "dose_range": [
+                75,
+                96
+              ],
+              "entry": "raised",
+              "horizon": 0.24,
+              "id": "H004-founders/A/d3/Q1",
+              "origin": "H004-founders/A/d3",
+              "origin_dose": 91,
+              "origin_frontier": 470,
+              "prediction": 1,
+              "receiver": "signed-yaw-change"
+            },
+            "report_support": {
+              "q": {
+                "asks": 0,
+                "opposite": 0,
+                "own": 0,
+                "score": 1.0
+              },
+              "x": {
+                "asks": 0,
+                "opposite": 0,
+                "own": 0,
+                "score": 1.0
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/A/p636.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 716
+              },
+              "1": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/A/p636.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 891
+              },
+              "2": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/A/p636.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 891
+              },
+              "4": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/A/p636.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 891
+              }
+            },
+            "tie": 0.049457149635490305,
+            "view": {
+              "code_support": {
+                "q": [
+                  0,
+                  1
+                ],
+                "x": [
+                  1,
+                  0
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "x",
+              "level": 0,
+              "seq": 891
+            }
+          },
+          "stage": "train",
+          "timing_ms": {
+            "a_return": 516.079,
+            "a_scene": -2.625,
+            "b_choice": 320.73,
+            "b_receipt": 313.105,
+            "b_scene": 291.546,
+            "last_exposures": {
+              "A": [
+                -237.155,
+                0
+              ],
+              "B": [
+                152.346,
+                0
+              ]
+            },
+            "switches": [
+              [
+                -1172.279,
+                1
+              ],
+              [
+                -395.93,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "donor": null,
+          "epoch_settings": [
+            1,
+            1,
+            1
+          ],
+          "responder": {
+            "action": "x",
+            "alternatives": {
+              "aged": "x",
+              "local": "u0",
+              "other-letter": "check",
+              "other-level": "q",
+              "peer": "q"
+            },
+            "correction": null,
+            "depth": 0,
+            "depth_decision": {
+              "chosen": 0,
+              "loss": {
+                "0": 0.3078651820882805,
+                "1": 0.4038255117135612,
+                "2": 0.3649588477366255,
+                "4": 0.6235331632653061
+              },
+              "tie": 0.5995557200593807
+            },
+            "epoch": 2,
+            "four_inputs": {
+              "0q": "check",
+              "0x": "x",
+              "1q": "x",
+              "1x": "q"
+            },
+            "id": "H004-founders/B/d62",
+            "organization": "adaptive",
+            "purpose": "compare",
+            "question": {
+              "action": "u1",
+              "dose_range": [
+                66,
+                96
+              ],
+              "entry": "raised",
+              "horizon": 0.24,
+              "id": "H004-founders/B/d51/Q3",
+              "origin": "H004-founders/B/d51",
+              "origin_dose": 82,
+              "origin_frontier": 2665,
+              "prediction": 1,
+              "receiver": "signed-yaw-change"
+            },
+            "report_support": {
+              "q": {
+                "asks": 0,
+                "opposite": 0,
+                "own": 1,
+                "score": 1.0
+              },
+              "x": {
+                "asks": 2,
+                "opposite": 0,
+                "own": 2,
+                "score": 1.5
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "x",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/B/p3050.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 3089
+              },
+              "1": {
+                "action": "u1",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/B/p3050.16",
+                "purpose": "test",
+                "raised": true,
+                "seq": 3165
+              },
+              "2": {
+                "action": "u1",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/B/p3050.16",
+                "purpose": "test",
+                "raised": true,
+                "seq": 3165
+              },
+              "4": {
+                "action": "u1",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/B/p3050.16",
+                "purpose": "test",
+                "raised": true,
+                "seq": 3165
+              }
+            },
+            "tie": 0.054241341396947584,
+            "view": {
+              "code_support": {
+                "q": [
+                  4,
+                  3
+                ],
+                "x": [
+                  5,
+                  1
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "x",
+              "level": 0,
+              "seq": 3089
+            }
+          },
+          "row": {
+            "age": 0.972376374,
+            "arm": "live",
+            "available": true,
+            "cell": "10",
+            "commit_ns": 1703152609019340,
+            "direct_dependencies": true,
+            "own": 0,
+            "participant_comparison": null,
+            "participant_expected": null,
+            "receipt": "H004-founders/B/p3050.16",
+            "receipt_ns": 1703151656518712,
+            "reply": "H004-founders/B/d62",
+            "reply_byte": "x",
+            "return_intact": true,
+            "return_ns": 1703153463517829,
+            "return_receipt": "H004-founders/A/p5087.16",
+            "role": "B",
+            "sent": "x",
+            "source": "H004-founders/A/d66",
+            "source_dependency": true,
+            "source_ns": 1703150684142338,
+            "src": 1,
+            "transit": 1,
+            "wire": "x"
+          },
+          "source": {
+            "action": "x",
+            "alternatives": {
+              "aged": "x",
+              "local": "u1",
+              "other-letter": "x",
+              "other-level": "q",
+              "peer": "q"
+            },
+            "correction": null,
+            "depth": 2,
+            "depth_decision": {
+              "chosen": 2,
+              "loss": {
+                "0": 1.0,
+                "1": 1.0,
+                "2": 0.28328910992006234,
+                "4": 1.0
+              },
+              "tie": 0.7930800847287578
+            },
+            "epoch": 2,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "q",
+              "1q": "x",
+              "1x": "x"
+            },
+            "id": "H004-founders/A/d66",
+            "organization": "split",
+            "purpose": "compare",
+            "question": {
+              "action": "u1",
+              "dose_range": [
+                75,
+                96
+              ],
+              "entry": "raised",
+              "horizon": 0.24,
+              "id": "H004-founders/A/d63/Q3",
+              "origin": "H004-founders/A/d63",
+              "origin_dose": 91,
+              "origin_frontier": 4475,
+              "prediction": 1,
+              "receiver": "signed-yaw-change"
+            },
+            "report_support": {
+              "q": {
+                "asks": 0,
+                "opposite": 2,
+                "own": 0,
+                "score": 0.75
+              },
+              "x": {
+                "asks": 0,
+                "opposite": 0,
+                "own": 5,
+                "score": 1.0
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/A/p4482.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 4497
+              },
+              "1": {
+                "action": "x",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/A/p4482.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 4610
+              },
+              "2": {
+                "action": "x",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/A/p4482.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 4610
+              },
+              "4": {
+                "action": "x",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/A/p4482.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 4610
+              }
+            },
+            "tie": 0.22674250941126683,
+            "view": {
+              "code_support": {
+                "q": [
+                  2,
+                  2
+                ],
+                "x": [
+                  2,
+                  3
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "x",
+              "level": 1,
+              "seq": 4610
+            }
+          },
+          "stage": "train",
+          "timing_ms": {
+            "a_return": 2779.375,
+            "a_scene": -10.669,
+            "b_choice": 1924.877,
+            "b_receipt": 972.376,
+            "b_scene": 951.823,
+            "last_exposures": {
+              "A": [
+                -106.897,
+                1
+              ],
+              "B": [
+                779.165,
+                0
+              ]
+            },
+            "switches": [
+              [
+                -1181.875,
+                0
+              ],
+              [
+                -418.522,
+                1
+              ],
+              [
+                372.585,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "donor": null,
+          "epoch_settings": [
+            1,
+            1,
+            1
+          ],
+          "responder": {
+            "action": "x",
+            "alternatives": {
+              "aged": "x",
+              "local": "brace",
+              "other-letter": "q",
+              "other-level": "q",
+              "peer": "x"
+            },
+            "correction": null,
+            "depth": 0,
+            "depth_decision": {
+              "chosen": 0,
+              "loss": {
+                "0": 0.3270285475369624,
+                "1": 0.4038255117135612,
+                "2": 0.3649588477366255,
+                "4": 0.6235331632653061
+              },
+              "tie": 0.8439251698268474
+            },
+            "epoch": 2,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "x",
+              "1q": "x",
+              "1x": "q"
+            },
+            "id": "H004-founders/B/d70",
+            "organization": "adaptive",
+            "purpose": "compare",
+            "question": null,
+            "report_support": {
+              "q": {
+                "asks": 0,
+                "opposite": 3,
+                "own": 0,
+                "score": 0.7
+              },
+              "x": {
+                "asks": 0,
+                "opposite": 1,
+                "own": 1,
+                "score": 0.8333333333333333
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "x",
+                "common": null,
+                "letter": "q",
+                "level": 1,
+                "mark": "H004-founders/B/p3439.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 3579
+              },
+              "1": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p3618.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 3687
+              },
+              "2": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p3618.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 3687
+              },
+              "4": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p3618.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 3687
+              }
+            },
+            "tie": 0.22486104282491293,
+            "view": {
+              "code_support": {
+                "q": [
+                  4,
+                  4
+                ],
+                "x": [
+                  6,
+                  1
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "q",
+              "level": 1,
+              "seq": 3579
+            }
+          },
+          "row": {
+            "age": 0.958287352,
+            "arm": "sham",
+            "available": true,
+            "cell": "01",
+            "commit_ns": 1703157427907305,
+            "direct_dependencies": false,
+            "own": 1,
+            "participant_comparison": null,
+            "participant_expected": null,
+            "receipt": "H004-founders/B/p3439.16",
+            "receipt_ns": 1703155174593573,
+            "reply": "H004-founders/B/d70",
+            "reply_byte": "x",
+            "return_intact": true,
+            "return_ns": 1703158296294122,
+            "return_receipt": "H004-founders/A/p5909.16",
+            "role": "B",
+            "sent": "q",
+            "source": "H004-founders/A/d74",
+            "source_dependency": true,
+            "source_ns": 1703154216306221,
+            "src": 0,
+            "transit": 1,
+            "wire": "q"
+          },
+          "source": {
+            "action": "q",
+            "alternatives": {
+              "aged": "q",
+              "local": "u0",
+              "other-letter": "q",
+              "other-level": "x",
+              "peer": "x"
+            },
+            "correction": null,
+            "depth": 2,
+            "depth_decision": {
+              "chosen": 2,
+              "loss": {
+                "0": 1.0,
+                "1": 1.0,
+                "2": 0.27725264992286713,
+                "4": 1.0
+              },
+              "tie": 0.4678417308842555
+            },
+            "epoch": 2,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "q",
+              "1q": "x",
+              "1x": "x"
+            },
+            "id": "H004-founders/A/d74",
+            "organization": "split",
+            "purpose": "compare",
+            "question": {
+              "action": "u1",
+              "dose_range": [
+                75,
+                96
+              ],
+              "entry": "raised",
+              "horizon": 0.24,
+              "id": "H004-founders/A/d63/Q3",
+              "origin": "H004-founders/A/d63",
+              "origin_dose": 91,
+              "origin_frontier": 4475,
+              "prediction": 1,
+              "receiver": "signed-yaw-change"
+            },
+            "report_support": {
+              "q": {
+                "asks": 0,
+                "opposite": 0,
+                "own": 2,
+                "score": 1.0
+              },
+              "x": {
+                "asks": 0,
+                "opposite": 6,
+                "own": 0,
+                "score": 0.625
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "u0",
+                "common": null,
+                "letter": "x",
+                "level": null,
+                "mark": "H004-founders/A/p5087.16",
+                "purpose": "explore",
+                "raised": false,
+                "seq": 5109
+              },
+              "1": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/A/p5087.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 5227
+              },
+              "2": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/A/p5087.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 5227
+              },
+              "4": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/A/p5087.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 5227
+              }
+            },
+            "tie": 0.09414944972261619,
+            "view": {
+              "code_support": {
+                "q": [
+                  2,
+                  2
+                ],
+                "x": [
+                  3,
+                  3
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "x",
+              "level": 0,
+              "seq": 5227
+            }
+          },
+          "stage": "train",
+          "timing_ms": {
+            "a_return": 4079.988,
+            "a_scene": -10.945,
+            "b_choice": 3211.601,
+            "b_receipt": 958.287,
+            "b_scene": 939.053,
+            "last_exposures": {
+              "A": [
+                -462.755,
+                0
+              ],
+              "B": [
+                646.678,
+                1
+              ]
+            },
+            "switches": [
+              [
+                -662.0,
+                0
+              ],
+              [
+                114.288,
+                1
+              ],
+              [
+                909.386,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "donor": null,
+          "epoch_settings": [
+            0,
+            1,
+            0
+          ],
+          "responder": {
+            "action": "q",
+            "alternatives": {
+              "aged": "q",
+              "local": "u0",
+              "other-letter": "x",
+              "other-level": "q",
+              "peer": "x"
+            },
+            "correction": {
+              "at": 73,
+              "check": 72,
+              "failure": {
+                "forecast": 0.2222222222222222,
+                "mark": "H004-founders/B/p2188.16",
+                "observed": 1,
+                "seq": 2472,
+                "turn": 47
+              },
+              "frontier": 3863,
+              "measured": 1,
+              "preferred": "schema"
+            },
+            "depth": 0,
+            "depth_decision": {
+              "chosen": 0,
+              "loss": {
+                "0": 0.3197911049838987,
+                "1": 0.3867337881898322,
+                "2": 0.3649588477366255,
+                "4": 0.6235331632653061
+              },
+              "tie": 0.3475231003275332
+            },
+            "epoch": 3,
+            "four_inputs": {
+              "0q": "x",
+              "0x": "q",
+              "1q": "x",
+              "1x": "q"
+            },
+            "id": "H004-founders/B/d78",
+            "organization": "adaptive",
+            "purpose": "compare",
+            "question": null,
+            "report_support": {
+              "q": {
+                "asks": 0,
+                "opposite": 1,
+                "own": 0,
+                "score": 0.8333333333333333
+              },
+              "x": {
+                "asks": 0,
+                "opposite": 3,
+                "own": 0,
+                "score": 0.7
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/B/p3882.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 3978
+              },
+              "1": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/B/p3997.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 4055
+              },
+              "2": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/B/p3997.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 4055
+              },
+              "4": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/B/p3997.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 4055
+              }
+            },
+            "tie": 0.23374850061397423,
+            "view": {
+              "code_support": {
+                "q": [
+                  5,
+                  4
+                ],
+                "x": [
+                  6,
+                  3
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "x",
+              "level": 1,
+              "seq": 3978
+            }
+          },
+          "row": {
+            "age": 0.78956575,
+            "arm": "live",
+            "available": true,
+            "cell": "11",
+            "commit_ns": 1703160637481347,
+            "direct_dependencies": true,
+            "own": 1,
+            "participant_comparison": null,
+            "participant_expected": null,
+            "receipt": "H004-founders/B/p3882.16",
+            "receipt_ns": 1703159178319422,
+            "reply": "H004-founders/B/d78",
+            "reply_byte": "q",
+            "return_intact": true,
+            "return_ns": 1703161398776864,
+            "return_receipt": "H004-founders/A/p6405.16",
+            "role": "B",
+            "sent": "x",
+            "source": "H004-founders/A/d81",
+            "source_dependency": true,
+            "source_ns": 1703158388753672,
+            "src": 1,
+            "transit": 1,
+            "wire": "x"
+          },
+          "source": {
+            "action": "x",
+            "alternatives": {
+              "aged": "x",
+              "local": "u0",
+              "other-letter": "x",
+              "other-level": "q",
+              "peer": "q"
+            },
+            "correction": null,
+            "depth": 2,
+            "depth_decision": {
+              "chosen": 2,
+              "loss": {
+                "0": 1.0,
+                "1": 1.0,
+                "2": 0.3064390343332039,
+                "4": 1.0
+              },
+              "tie": 0.03646770013478795
+            },
+            "epoch": 3,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "q",
+              "1q": "x",
+              "1x": "x"
+            },
+            "id": "H004-founders/A/d81",
+            "organization": "split",
+            "purpose": "compare",
+            "question": {
+              "action": "u1",
+              "dose_range": [
+                75,
+                96
+              ],
+              "entry": "raised",
+              "horizon": 0.24,
+              "id": "H004-founders/A/d63/Q3",
+              "origin": "H004-founders/A/d63",
+              "origin_dose": 91,
+              "origin_frontier": 4475,
+              "prediction": 1,
+              "receiver": "signed-yaw-change"
+            },
+            "report_support": {
+              "q": {
+                "asks": 0,
+                "opposite": 4,
+                "own": 0,
+                "score": 0.6666666666666666
+              },
+              "x": {
+                "asks": 0,
+                "opposite": 0,
+                "own": 6,
+                "score": 1.0
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "x",
+                "common": null,
+                "letter": null,
+                "level": 0,
+                "mark": null,
+                "purpose": "report",
+                "raised": false,
+                "seq": 5709
+              },
+              "1": {
+                "action": "x",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/A/p5909.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 5925
+              },
+              "2": {
+                "action": "x",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/A/p5909.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 5925
+              },
+              "4": {
+                "action": "x",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/A/p5909.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 5925
+              }
+            },
+            "tie": 0.22786538278971313,
+            "view": {
+              "code_support": {
+                "q": [
+                  2,
+                  2
+                ],
+                "x": [
+                  3,
+                  3
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "x",
+              "level": 1,
+              "seq": 5925
+            }
+          },
+          "stage": "train",
+          "timing_ms": {
+            "a_return": 3010.023,
+            "a_scene": -2.304,
+            "b_choice": 2248.728,
+            "b_receipt": 789.566,
+            "b_scene": 770.113,
+            "last_exposures": {
+              "A": [
+                -315.094,
+                1
+              ],
+              "B": [
+                398.209,
+                1
+              ]
+            },
+            "switches": [
+              [
+                -916.46,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "donor": null,
+          "epoch_settings": [
+            0,
+            0,
+            0
+          ],
+          "responder": {
+            "action": "q",
+            "alternatives": {
+              "aged": "q",
+              "local": "power",
+              "other-letter": "x",
+              "other-level": "x",
+              "peer": "x"
+            },
+            "correction": null,
+            "depth": 0,
+            "depth_decision": {
+              "chosen": 0,
+              "loss": {
+                "0": 0.2973473575049418,
+                "1": 0.3157511014852285,
+                "2": 0.3649588477366255,
+                "4": 0.6235331632653061
+              },
+              "tie": 0.8618048154541603
+            },
+            "epoch": 4,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "x",
+              "1q": "x",
+              "1x": "q"
+            },
+            "id": "H004-founders/B/d120",
+            "organization": "adaptive",
+            "purpose": "compare",
+            "question": {
+              "action": "u1",
+              "dose_range": [
+                66,
+                96
+              ],
+              "entry": "raised",
+              "horizon": 0.24,
+              "id": "H004-founders/B/d108/Q4",
+              "origin": "H004-founders/B/d108",
+              "origin_dose": 82,
+              "origin_frontier": 5570,
+              "prediction": 1,
+              "receiver": "signed-yaw-change"
+            },
+            "report_support": {
+              "q": {
+                "asks": 3,
+                "opposite": 1,
+                "own": 4,
+                "score": 1.380952380952381
+              },
+              "x": {
+                "asks": 0,
+                "opposite": 4,
+                "own": 0,
+                "score": 0.6666666666666666
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/B/p5894.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 5918
+              },
+              "1": {
+                "action": "x",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/B/p5934.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 5990
+              },
+              "2": {
+                "action": "x",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/B/p5934.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 5990
+              },
+              "4": {
+                "action": "x",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/B/p5934.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 5990
+              }
+            },
+            "tie": 0.09994515476201127,
+            "view": {
+              "code_support": {
+                "q": [
+                  7,
+                  4
+                ],
+                "x": [
+                  10,
+                  6
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "x",
+              "level": 1,
+              "seq": 5918
+            }
+          },
+          "row": {
+            "age": 0.129982554,
+            "arm": "live",
+            "available": true,
+            "cell": "11",
+            "commit_ns": 1703177646347281,
+            "direct_dependencies": true,
+            "own": 1,
+            "participant_comparison": null,
+            "participant_expected": null,
+            "receipt": "H004-founders/B/p5894.16",
+            "receipt_ns": 1703176811891333,
+            "reply": "H004-founders/B/d120",
+            "reply_byte": "q",
+            "return_intact": true,
+            "return_ns": 1703177762299872,
+            "return_receipt": "H004-founders/A/p9193.16",
+            "role": "B",
+            "sent": "x",
+            "source": "H004-founders/A/d116",
+            "source_dependency": true,
+            "source_ns": 1703176681908779,
+            "src": 1,
+            "transit": 0,
+            "wire": "x"
+          },
+          "source": {
+            "action": "x",
+            "alternatives": {
+              "aged": "x",
+              "local": "u1",
+              "other-letter": "x",
+              "other-level": "q",
+              "peer": "q"
+            },
+            "correction": null,
+            "depth": 2,
+            "depth_decision": {
+              "chosen": 2,
+              "loss": {
+                "0": 1.0,
+                "1": 1.0,
+                "2": 0.2780591319028715,
+                "4": 1.0
+              },
+              "tie": 0.3269336689202027
+            },
+            "epoch": 4,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "q",
+              "1q": "x",
+              "1x": "x"
+            },
+            "id": "H004-founders/A/d116",
+            "organization": "split",
+            "purpose": "compare",
+            "question": null,
+            "report_support": {
+              "q": {
+                "asks": 0,
+                "opposite": 3,
+                "own": 0,
+                "score": 0.7
+              },
+              "x": {
+                "asks": 0,
+                "opposite": 0,
+                "own": 1,
+                "score": 1.0
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "x",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/A/p8436.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 8889
+              },
+              "1": {
+                "action": "x",
+                "common": null,
+                "letter": "q",
+                "level": 1,
+                "mark": "H004-founders/A/p8969.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 9007
+              },
+              "2": {
+                "action": "x",
+                "common": null,
+                "letter": "q",
+                "level": 1,
+                "mark": "H004-founders/A/p8969.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 9007
+              },
+              "4": {
+                "action": "x",
+                "common": null,
+                "letter": "q",
+                "level": 1,
+                "mark": "H004-founders/A/p8969.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 9007
+              }
+            },
+            "tie": 0.04599880397527534,
+            "view": {
+              "code_support": {
+                "q": [
+                  3,
+                  2
+                ],
+                "x": [
+                  5,
+                  6
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "q",
+              "level": 1,
+              "seq": 9007
+            }
+          },
+          "stage": "train",
+          "timing_ms": {
+            "a_return": 1080.391,
+            "a_scene": -10.756,
+            "b_choice": 964.439,
+            "b_receipt": 129.983,
+            "b_scene": 110.824,
+            "last_exposures": {
+              "A": [
+                -465.527,
+                1
+              ],
+              "B": [
+                -24.083,
+                1
+              ]
+            },
+            "switches": []
+          }
+        },
+        {
+          "donor": null,
+          "epoch_settings": [
+            0,
+            0,
+            0
+          ],
+          "responder": {
+            "action": "q",
+            "alternatives": {
+              "aged": "q",
+              "local": "right",
+              "other-letter": "x",
+              "other-level": "x",
+              "peer": "q"
+            },
+            "correction": null,
+            "depth": 0,
+            "depth_decision": {
+              "chosen": 0,
+              "loss": {
+                "0": 0.2903881228469397,
+                "1": 0.3157511014852285,
+                "2": 0.3649588477366255,
+                "4": 0.6235331632653061
+              },
+              "tie": 0.555031345558678
+            },
+            "epoch": 4,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "x",
+              "1q": "x",
+              "1x": "q"
+            },
+            "id": "H004-founders/B/d124",
+            "organization": "adaptive",
+            "purpose": "compare",
+            "question": {
+              "action": "u1",
+              "dose_range": [
+                66,
+                96
+              ],
+              "entry": "raised",
+              "horizon": 0.24,
+              "id": "H004-founders/B/d108/Q4",
+              "origin": "H004-founders/B/d108",
+              "origin_dose": 82,
+              "origin_frontier": 5570,
+              "prediction": 1,
+              "receiver": "signed-yaw-change"
+            },
+            "report_support": {
+              "q": {
+                "asks": 3,
+                "opposite": 0,
+                "own": 4,
+                "score": 1.5
+              },
+              "x": {
+                "asks": 0,
+                "opposite": 2,
+                "own": 2,
+                "score": 0.75
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p6042.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 6063
+              },
+              "1": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p6042.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 6135
+              },
+              "2": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p6042.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 6135
+              },
+              "4": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p6042.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 6135
+              }
+            },
+            "tie": 0.009747649677301129,
+            "view": {
+              "code_support": {
+                "q": [
+                  7,
+                  4
+                ],
+                "x": [
+                  11,
+                  7
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "q",
+              "level": 0,
+              "seq": 6063
+            }
+          },
+          "row": {
+            "age": 0.141977194,
+            "arm": "live",
+            "available": true,
+            "cell": "00",
+            "commit_ns": 1703178931056315,
+            "direct_dependencies": false,
+            "own": 0,
+            "participant_comparison": null,
+            "participant_expected": null,
+            "receipt": "H004-founders/B/p6042.16",
+            "receipt_ns": 1703178109494969,
+            "reply": "H004-founders/B/d124",
+            "reply_byte": "q",
+            "return_intact": true,
+            "return_ns": 1703179062441538,
+            "return_receipt": "H004-founders/A/p9427.16",
+            "role": "B",
+            "sent": "q",
+            "source": "H004-founders/A/d120",
+            "source_dependency": true,
+            "source_ns": 1703177967517775,
+            "src": 0,
+            "transit": 0,
+            "wire": "q"
+          },
+          "source": {
+            "action": "q",
+            "alternatives": {
+              "aged": "q",
+              "local": "u1",
+              "other-letter": "q",
+              "other-level": "x",
+              "peer": "x"
+            },
+            "correction": null,
+            "depth": 2,
+            "depth_decision": {
+              "chosen": 2,
+              "loss": {
+                "0": 1.0,
+                "1": 1.0,
+                "2": 0.27309325227178455,
+                "4": 1.0
+              },
+              "tie": 0.4790895965858313
+            },
+            "epoch": 4,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "q",
+              "1q": "x",
+              "1x": "x"
+            },
+            "id": "H004-founders/A/d120",
+            "organization": "split",
+            "purpose": "compare",
+            "question": null,
+            "report_support": {
+              "q": {
+                "asks": 0,
+                "opposite": 0,
+                "own": 3,
+                "score": 1.0
+              },
+              "x": {
+                "asks": 0,
+                "opposite": 3,
+                "own": 0,
+                "score": 0.7
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/A/p9078.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 9113
+              },
+              "1": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/A/p9193.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 9231
+              },
+              "2": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/A/p9193.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 9231
+              },
+              "4": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/A/p9193.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 9231
+              }
+            },
+            "tie": 0.2111714297109265,
+            "view": {
+              "code_support": {
+                "q": [
+                  4,
+                  3
+                ],
+                "x": [
+                  5,
+                  6
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "q",
+              "level": 0,
+              "seq": 9231
+            }
+          },
+          "stage": "train",
+          "timing_ms": {
+            "a_return": 1094.924,
+            "a_scene": -8.886,
+            "b_choice": 963.539,
+            "b_receipt": 141.977,
+            "b_scene": 122.83,
+            "last_exposures": {
+              "A": [
+                -156.601,
+                0
+              ],
+              "B": [
+                58.52,
+                0
+              ]
+            },
+            "switches": [
+              [
+                -857.65,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "donor": null,
+          "epoch_settings": [
+            0,
+            0,
+            0
+          ],
+          "responder": {
+            "action": "q",
+            "alternatives": {
+              "aged": "q",
+              "local": "forward",
+              "other-letter": "x",
+              "other-level": "x",
+              "peer": "x"
+            },
+            "correction": null,
+            "depth": 0,
+            "depth_decision": {
+              "chosen": 0,
+              "loss": {
+                "0": 0.2825631181218922,
+                "1": 0.3029890100318302,
+                "2": 0.3649588477366255,
+                "4": 0.6235331632653061
+              },
+              "tie": 0.17058364185980002
+            },
+            "epoch": 4,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "x",
+              "1q": "x",
+              "1x": "q"
+            },
+            "id": "H004-founders/B/d140",
+            "organization": "adaptive",
+            "purpose": "compare",
+            "question": {
+              "action": "u1",
+              "dose_range": [
+                66,
+                96
+              ],
+              "entry": "raised",
+              "horizon": 0.24,
+              "id": "H004-founders/B/d108/Q4",
+              "origin": "H004-founders/B/d108",
+              "origin_dose": 82,
+              "origin_frontier": 5570,
+              "prediction": 1,
+              "receiver": "signed-yaw-change"
+            },
+            "report_support": {
+              "q": {
+                "asks": 4,
+                "opposite": 1,
+                "own": 5,
+                "score": 1.4642857142857144
+              },
+              "x": {
+                "asks": 0,
+                "opposite": 5,
+                "own": 0,
+                "score": 0.6428571428571428
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/B/p6597.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 6657
+              },
+              "1": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/B/p6597.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 6733
+              },
+              "2": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/B/p6597.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 6733
+              },
+              "4": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/B/p6597.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 6733
+              }
+            },
+            "tie": 0.20570589778813564,
+            "view": {
+              "code_support": {
+                "q": [
+                  10,
+                  4
+                ],
+                "x": [
+                  11,
+                  9
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "x",
+              "level": 1,
+              "seq": 6657
+            }
+          },
+          "row": {
+            "age": 0.137281317,
+            "arm": "live",
+            "available": true,
+            "cell": "11",
+            "commit_ns": 1703184066241407,
+            "correct": true,
+            "direct_dependencies": true,
+            "own": 1,
+            "participant_comparison": null,
+            "participant_expected": null,
+            "qualified": true,
+            "receipt": "H004-founders/B/p6597.16",
+            "receipt_ns": 1703182919367699,
+            "reply": "H004-founders/B/d140",
+            "reply_byte": "q",
+            "return_intact": true,
+            "return_ns": 1703184193073173,
+            "return_receipt": "H004-founders/A/p10349.16",
+            "rivals": {
+              "age": 1,
+              "constant": 1,
+              "own": 1,
+              "previous": 1,
+              "source": 1
+            },
+            "role": "B",
+            "sent": "x",
+            "source": "H004-founders/A/d135",
+            "source_dependency": true,
+            "source_ns": 1703182782086382,
+            "src": 1,
+            "transit": 0,
+            "wire": "x"
+          },
+          "source": {
+            "action": "x",
+            "alternatives": {
+              "aged": "x",
+              "local": "forward",
+              "other-letter": "x",
+              "other-level": "q",
+              "peer": "q"
+            },
+            "correction": null,
+            "depth": 2,
+            "depth_decision": {
+              "chosen": 2,
+              "loss": {
+                "0": 1.0,
+                "1": 1.0,
+                "2": 0.25602218119055237,
+                "4": 1.0
+              },
+              "tie": 0.46684767892485524
+            },
+            "epoch": 4,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "q",
+              "1q": "x",
+              "1x": "x"
+            },
+            "id": "H004-founders/A/d135",
+            "organization": "split",
+            "purpose": "compare",
+            "question": null,
+            "report_support": {
+              "q": {
+                "asks": 0,
+                "opposite": 9,
+                "own": 0,
+                "score": 0.5909090909090909
+              },
+              "x": {
+                "asks": 1,
+                "opposite": 0,
+                "own": 13,
+                "score": 1.0666666666666667
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "x",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/A/p9937.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 9975
+              },
+              "1": {
+                "action": "x",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/A/p9937.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 10095
+              },
+              "2": {
+                "action": "x",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/A/p9937.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 10095
+              },
+              "4": {
+                "action": "x",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/A/p9937.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 10095
+              }
+            },
+            "tie": 0.22810100615326778,
+            "view": {
+              "code_support": {
+                "q": [
+                  6,
+                  3
+                ],
+                "x": [
+                  8,
+                  7
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "x",
+              "level": 1,
+              "seq": 10095
+            }
+          },
+          "stage": "held",
+          "timing_ms": {
+            "a_return": 1410.987,
+            "a_scene": -4.586,
+            "b_choice": 1284.155,
+            "b_receipt": 137.281,
+            "b_scene": 115.933,
+            "last_exposures": {
+              "A": [
+                -177.837,
+                1
+              ],
+              "B": [
+                -265.91,
+                1
+              ]
+            },
+            "switches": []
+          }
+        },
+        {
+          "donor": null,
+          "epoch_settings": [
+            0,
+            0,
+            0
+          ],
+          "responder": {
+            "action": "q",
+            "alternatives": {
+              "aged": "q",
+              "local": "back",
+              "other-letter": "x",
+              "other-level": "x",
+              "peer": "q"
+            },
+            "correction": null,
+            "depth": 0,
+            "depth_decision": {
+              "chosen": 0,
+              "loss": {
+                "0": 0.27687280573238165,
+                "1": 0.3029890100318302,
+                "2": 0.3649588477366255,
+                "4": 0.6235331632653061
+              },
+              "tie": 0.43184903966247
+            },
+            "epoch": 4,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "x",
+              "1q": "x",
+              "1x": "q"
+            },
+            "id": "H004-founders/B/d150",
+            "organization": "adaptive",
+            "purpose": "compare",
+            "question": {
+              "action": "u1",
+              "dose_range": [
+                66,
+                96
+              ],
+              "entry": "raised",
+              "horizon": 0.24,
+              "id": "H004-founders/B/d108/Q4",
+              "origin": "H004-founders/B/d108",
+              "origin_dose": 82,
+              "origin_frontier": 5570,
+              "prediction": 1,
+              "receiver": "signed-yaw-change"
+            },
+            "report_support": {
+              "q": {
+                "asks": 3,
+                "opposite": 0,
+                "own": 5,
+                "score": 1.4285714285714284
+              },
+              "x": {
+                "asks": 1,
+                "opposite": 3,
+                "own": 4,
+                "score": 0.8888888888888888
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p6938.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 7038
+              },
+              "1": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p6938.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 7116
+              },
+              "2": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p6938.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 7116
+              },
+              "4": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p6938.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 7116
+              }
+            },
+            "tie": 0.143440184142414,
+            "view": {
+              "code_support": {
+                "q": [
+                  11,
+                  4
+                ],
+                "x": [
+                  11,
+                  9
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "q",
+              "level": 0,
+              "seq": 7038
+            }
+          },
+          "row": {
+            "age": 0.126776658,
+            "arm": "sham",
+            "available": true,
+            "cell": "00",
+            "commit_ns": 1703187277908532,
+            "correct": true,
+            "direct_dependencies": false,
+            "own": 0,
+            "participant_comparison": null,
+            "participant_expected": null,
+            "qualified": true,
+            "receipt": "H004-founders/B/p6938.16",
+            "receipt_ns": 1703185797959427,
+            "reply": "H004-founders/B/d150",
+            "reply_byte": "q",
+            "return_intact": true,
+            "return_ns": 1703187401106583,
+            "return_receipt": "H004-founders/A/p10934.16",
+            "rivals": {
+              "age": 1,
+              "constant": 1,
+              "own": 1,
+              "previous": 1,
+              "source": 1
+            },
+            "role": "B",
+            "sent": "q",
+            "source": "H004-founders/A/d144",
+            "source_dependency": true,
+            "source_ns": 1703185671182769,
+            "src": 0,
+            "transit": 0,
+            "wire": "q"
+          },
+          "source": {
+            "action": "q",
+            "alternatives": {
+              "aged": "q",
+              "local": "back",
+              "other-letter": "q",
+              "other-level": "x",
+              "peer": "x"
+            },
+            "correction": null,
+            "depth": 2,
+            "depth_decision": {
+              "chosen": 2,
+              "loss": {
+                "0": 1.0,
+                "1": 1.0,
+                "2": 0.24717685281234425,
+                "4": 1.0
+              },
+              "tie": 0.9816493312942651
+            },
+            "epoch": 4,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "q",
+              "1q": "x",
+              "1x": "x"
+            },
+            "id": "H004-founders/A/d144",
+            "organization": "split",
+            "purpose": "compare",
+            "question": null,
+            "report_support": {
+              "q": {
+                "asks": 0,
+                "opposite": 0,
+                "own": 4,
+                "score": 1.0
+              },
+              "x": {
+                "asks": 0,
+                "opposite": 3,
+                "own": 0,
+                "score": 0.7
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/A/p10349.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 10504
+              },
+              "1": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/A/p10349.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 10622
+              },
+              "2": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/A/p10349.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 10622
+              },
+              "4": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/A/p10349.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 10622
+              }
+            },
+            "tie": 0.19218280449194736,
+            "view": {
+              "code_support": {
+                "q": [
+                  6,
+                  4
+                ],
+                "x": [
+                  8,
+                  7
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "q",
+              "level": 0,
+              "seq": 10622
+            }
+          },
+          "stage": "held",
+          "timing_ms": {
+            "a_return": 1729.924,
+            "a_scene": -10.815,
+            "b_choice": 1606.726,
+            "b_receipt": 126.777,
+            "b_scene": 107.548,
+            "last_exposures": {
+              "A": [
+                -417.606,
+                0
+              ],
+              "B": [
+                65.299,
+                0
+              ]
+            },
+            "switches": [
+              [
+                -1323.868,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "donor": null,
+          "epoch_settings": [
+            0,
+            0,
+            0
+          ],
+          "responder": {
+            "action": "q",
+            "alternatives": {
+              "aged": "q",
+              "local": "back",
+              "other-letter": "x",
+              "other-level": "x",
+              "peer": "x"
+            },
+            "correction": null,
+            "depth": 0,
+            "depth_decision": {
+              "chosen": 0,
+              "loss": {
+                "0": 0.277678958862679,
+                "1": 0.3029890100318302,
+                "2": 0.33508146584785553,
+                "4": 0.6235331632653061
+              },
+              "tie": 0.4160551989167456
+            },
+            "epoch": 5,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "x",
+              "1q": "x",
+              "1x": "q"
+            },
+            "id": "H004-founders/B/d159",
+            "organization": "adaptive",
+            "purpose": "compare",
+            "question": {
+              "action": "u1",
+              "dose_range": [
+                66,
+                96
+              ],
+              "entry": "raised",
+              "horizon": 0.24,
+              "id": "H004-founders/B/d108/Q4",
+              "origin": "H004-founders/B/d108",
+              "origin_dose": 82,
+              "origin_frontier": 5570,
+              "prediction": 1,
+              "receiver": "signed-yaw-change"
+            },
+            "report_support": {
+              "q": {
+                "asks": 5,
+                "opposite": 1,
+                "own": 7,
+                "score": 1.4666666666666668
+              },
+              "x": {
+                "asks": 0,
+                "opposite": 5,
+                "own": 0,
+                "score": 0.6428571428571428
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/B/p7319.16",
+                "purpose": "compare",
+                "raised": false,
+                "seq": 7380
+              },
+              "1": {
+                "action": "u1",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/B/p7319.16",
+                "purpose": "test",
+                "raised": true,
+                "seq": 7453
+              },
+              "2": {
+                "action": "u1",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/B/p7319.16",
+                "purpose": "test",
+                "raised": true,
+                "seq": 7453
+              },
+              "4": {
+                "action": "u1",
+                "common": null,
+                "letter": "x",
+                "level": 1,
+                "mark": "H004-founders/B/p7319.16",
+                "purpose": "test",
+                "raised": true,
+                "seq": 7453
+              }
+            },
+            "tie": 0.12861207134550634,
+            "view": {
+              "code_support": {
+                "q": [
+                  11,
+                  4
+                ],
+                "x": [
+                  12,
+                  10
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "x",
+              "level": 1,
+              "seq": 7380
+            }
+          },
+          "row": {
+            "age": 0.135860052,
+            "arm": "live",
+            "available": true,
+            "cell": "11",
+            "commit_ns": 1703190167680055,
+            "correct": true,
+            "direct_dependencies": true,
+            "own": 1,
+            "participant_comparison": null,
+            "participant_expected": null,
+            "qualified": true,
+            "receipt": "H004-founders/B/p7319.16",
+            "receipt_ns": 1703189020423196,
+            "reply": "H004-founders/B/d159",
+            "reply_byte": "q",
+            "return_intact": true,
+            "return_ns": 1703190931990937,
+            "return_receipt": "H004-founders/A/p11575.16",
+            "rivals": {
+              "age": 1,
+              "constant": 1,
+              "own": 1,
+              "previous": 1,
+              "source": 1
+            },
+            "role": "B",
+            "sent": "x",
+            "source": "H004-founders/A/d154",
+            "source_dependency": true,
+            "source_ns": 1703188884563144,
+            "src": 1,
+            "transit": 0,
+            "wire": "x"
+          },
+          "source": {
+            "action": "x",
+            "alternatives": {
+              "aged": "x",
+              "local": "check",
+              "other-letter": "x",
+              "other-level": "q",
+              "peer": "q"
+            },
+            "correction": null,
+            "depth": 2,
+            "depth_decision": {
+              "chosen": 2,
+              "loss": {
+                "0": 1.0,
+                "1": 1.0,
+                "2": 0.23806404774172052,
+                "4": 1.0
+              },
+              "tie": 0.23868958947381558
+            },
+            "epoch": 4,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "q",
+              "1q": "x",
+              "1x": "x"
+            },
+            "id": "H004-founders/A/d154",
+            "organization": "split",
+            "purpose": "compare",
+            "question": null,
+            "report_support": {
+              "q": {
+                "asks": 0,
+                "opposite": 5,
+                "own": 0,
+                "score": 0.6428571428571428
+              },
+              "x": {
+                "asks": 1,
+                "opposite": 0,
+                "own": 3,
+                "score": 1.2000000000000002
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/A/p10989.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 11084
+              },
+              "1": {
+                "action": "x",
+                "common": null,
+                "letter": "q",
+                "level": 1,
+                "mark": "H004-founders/A/p10989.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 11204
+              },
+              "2": {
+                "action": "x",
+                "common": null,
+                "letter": "q",
+                "level": 1,
+                "mark": "H004-founders/A/p10989.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 11204
+              },
+              "4": {
+                "action": "x",
+                "common": null,
+                "letter": "q",
+                "level": 1,
+                "mark": "H004-founders/A/p10989.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 11204
+              }
+            },
+            "tie": 0.22571774672719092,
+            "view": {
+              "code_support": {
+                "q": [
+                  8,
+                  4
+                ],
+                "x": [
+                  8,
+                  7
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "q",
+              "level": 1,
+              "seq": 11204
+            }
+          },
+          "stage": "held",
+          "timing_ms": {
+            "a_return": 2047.428,
+            "a_scene": -4.375,
+            "b_choice": 1283.117,
+            "b_receipt": 135.86,
+            "b_scene": 116.501,
+            "last_exposures": {
+              "A": [
+                -449.283,
+                1
+              ],
+              "B": [
+                73.967,
+                1
+              ]
+            },
+            "switches": [
+              [
+                -916.809,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "donor": {
+            "byte": "q",
+            "id": "H004-founders/A/d27",
+            "receipt": "H004-founders/B/p1271.16",
+            "transit": 0
+          },
+          "epoch_settings": [
+            1,
+            0,
+            0
+          ],
+          "responder": {
+            "action": "q",
+            "alternatives": {
+              "aged": "q",
+              "local": "forward",
+              "other-letter": "x",
+              "other-level": "x",
+              "peer": "q"
+            },
+            "correction": null,
+            "depth": 0,
+            "depth_decision": {
+              "chosen": 0,
+              "loss": {
+                "0": 0.2937325986488217,
+                "1": 0.30079063218861685,
+                "2": 0.3010087826168736,
+                "4": 0.5775654771712606
+              },
+              "tie": 0.887759233157968
+            },
+            "epoch": 6,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "x",
+              "1q": "x",
+              "1x": "q"
+            },
+            "id": "H004-founders/B/d198",
+            "organization": "adaptive",
+            "purpose": "compare",
+            "question": null,
+            "report_support": {
+              "q": {
+                "asks": 7,
+                "opposite": 0,
+                "own": 9,
+                "score": 1.6363636363636362
+              },
+              "x": {
+                "asks": 1,
+                "opposite": 4,
+                "own": 4,
+                "score": 0.8333333333333333
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p9436.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 9454
+              },
+              "1": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p9436.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 9533
+              },
+              "2": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p9436.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 9533
+              },
+              "4": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p9436.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 9533
+              }
+            },
+            "tie": 0.0665868474664062,
+            "view": {
+              "code_support": {
+                "q": [
+                  12,
+                  6
+                ],
+                "x": [
+                  15,
+                  12
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "q",
+              "level": 0,
+              "seq": 9454
+            }
+          },
+          "row": {
+            "age": 0.137242523,
+            "arm": "other",
+            "available": true,
+            "cell": "10",
+            "commit_ns": 1703209109868732,
+            "correct": false,
+            "direct_dependencies": false,
+            "own": 0,
+            "participant_comparison": null,
+            "participant_expected": null,
+            "qualified": true,
+            "receipt": "H004-founders/B/p9436.16",
+            "receipt_ns": 1703208283336224,
+            "reply": "H004-founders/B/d198",
+            "reply_byte": "q",
+            "return_intact": true,
+            "return_ns": 1703209231964704,
+            "return_receipt": "H004-founders/A/p14745.16",
+            "rivals": {
+              "age": 1,
+              "constant": 1,
+              "own": 1,
+              "previous": 1,
+              "source": 1
+            },
+            "role": "B",
+            "sent": "x",
+            "source": "H004-founders/A/d200",
+            "source_dependency": true,
+            "source_ns": 1703208146093701,
+            "src": 1,
+            "transit": 0,
+            "wire": "q"
+          },
+          "source": {
+            "action": "x",
+            "alternatives": {
+              "aged": "x",
+              "local": "back",
+              "other-letter": "x",
+              "other-level": "q",
+              "peer": "q"
+            },
+            "correction": null,
+            "depth": 2,
+            "depth_decision": {
+              "chosen": 2,
+              "loss": {
+                "0": 1.0,
+                "1": 1.0,
+                "2": 0.2603159943280956,
+                "4": 1.0
+              },
+              "tie": 0.6076459371064851
+            },
+            "epoch": 6,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "q",
+              "1q": "x",
+              "1x": "x"
+            },
+            "id": "H004-founders/A/d200",
+            "organization": "split",
+            "purpose": "compare",
+            "question": null,
+            "report_support": {
+              "q": {
+                "asks": 0,
+                "opposite": 7,
+                "own": 0,
+                "score": 0.6111111111111112
+              },
+              "x": {
+                "asks": 3,
+                "opposite": 0,
+                "own": 9,
+                "score": 1.2727272727272727
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "x",
+                "common": null,
+                "letter": "q",
+                "level": 1,
+                "mark": "H004-founders/A/p14297.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 14440
+              },
+              "1": {
+                "action": "x",
+                "common": null,
+                "letter": "q",
+                "level": 1,
+                "mark": "H004-founders/A/p14461.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 14553
+              },
+              "2": {
+                "action": "x",
+                "common": null,
+                "letter": "q",
+                "level": 1,
+                "mark": "H004-founders/A/p14461.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 14553
+              },
+              "4": {
+                "action": "x",
+                "common": null,
+                "letter": "q",
+                "level": 1,
+                "mark": "H004-founders/A/p14461.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 14553
+              }
+            },
+            "tie": 0.05590532862985753,
+            "view": {
+              "code_support": {
+                "q": [
+                  13,
+                  8
+                ],
+                "x": [
+                  9,
+                  9
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "q",
+              "level": 1,
+              "seq": 14553
+            }
+          },
+          "stage": "held",
+          "timing_ms": {
+            "a_return": 1085.871,
+            "a_scene": -4.474,
+            "b_choice": 963.775,
+            "b_receipt": 137.243,
+            "b_scene": 115.559,
+            "last_exposures": {
+              "A": [
+                -464.157,
+                1
+              ],
+              "B": [
+                52.969,
+                0
+              ]
+            },
+            "switches": [
+              [
+                -993.768,
+                1
+              ],
+              [
+                -214.061,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "donor": null,
+          "epoch_settings": [
+            0,
+            0,
+            1
+          ],
+          "responder": {
+            "action": "q",
+            "alternatives": {
+              "aged": "q",
+              "local": "u0",
+              "other-letter": "x",
+              "other-level": "x",
+              "peer": "q"
+            },
+            "correction": null,
+            "depth": 0,
+            "depth_decision": {
+              "chosen": 0,
+              "loss": {
+                "0": 0.2870221562432471,
+                "1": 0.30079063218861685,
+                "2": 0.3010087826168736,
+                "4": 0.5913045643093838
+              },
+              "tie": 0.9097766571390576
+            },
+            "epoch": 8,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "x",
+              "1q": "x",
+              "1x": "q"
+            },
+            "id": "H004-founders/B/d288",
+            "organization": "adaptive",
+            "purpose": "compare",
+            "question": null,
+            "report_support": {
+              "q": {
+                "asks": 9,
+                "opposite": 0,
+                "own": 11,
+                "score": 1.6923076923076925
+              },
+              "x": {
+                "asks": 1,
+                "opposite": 5,
+                "own": 4,
+                "score": 0.7878787878787878
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "q",
+                "common": null,
+                "letter": "q",
+                "level": 0,
+                "mark": "H004-founders/B/p13026.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 13221
+              },
+              "1": {
+                "action": "u0",
+                "common": null,
+                "letter": "q",
+                "level": null,
+                "mark": "H004-founders/B/p13026.16",
+                "purpose": "explore",
+                "raised": true,
+                "seq": 13299
+              },
+              "2": {
+                "action": "u0",
+                "common": null,
+                "letter": "q",
+                "level": null,
+                "mark": "H004-founders/B/p13026.16",
+                "purpose": "explore",
+                "raised": true,
+                "seq": 13299
+              },
+              "4": {
+                "action": "u0",
+                "common": null,
+                "letter": "q",
+                "level": null,
+                "mark": "H004-founders/B/p13026.16",
+                "purpose": "explore",
+                "raised": true,
+                "seq": 13299
+              }
+            },
+            "tie": 0.10043303350200461,
+            "view": {
+              "code_support": {
+                "q": [
+                  15,
+                  7
+                ],
+                "x": [
+                  16,
+                  13
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "q",
+              "level": 0,
+              "seq": 13221
+            }
+          },
+          "row": {
+            "age": 0.313604302,
+            "arm": "live",
+            "available": true,
+            "cell": "00",
+            "commit_ns": 1703241216598745,
+            "correct": true,
+            "direct_dependencies": false,
+            "own": 0,
+            "participant_comparison": null,
+            "participant_expected": null,
+            "qualified": true,
+            "receipt": "H004-founders/B/p13026.16",
+            "receipt_ns": 1703238965876925,
+            "reply": "H004-founders/B/d288",
+            "reply_byte": "q",
+            "return_intact": true,
+            "return_ns": 1703241424638063,
+            "return_receipt": "H004-founders/A/p20517.16",
+            "rivals": {
+              "age": 1,
+              "constant": 1,
+              "own": 1,
+              "previous": 1,
+              "source": 1
+            },
+            "role": "B",
+            "sent": "q",
+            "source": "H004-founders/A/d287",
+            "source_dependency": true,
+            "source_ns": 1703238652272623,
+            "src": 0,
+            "transit": 0,
+            "wire": "q"
+          },
+          "source": {
+            "action": "q",
+            "alternatives": {
+              "aged": "q",
+              "local": "check",
+              "other-letter": "q",
+              "other-level": "x",
+              "peer": "x"
+            },
+            "correction": null,
+            "depth": 2,
+            "depth_decision": {
+              "chosen": 2,
+              "loss": {
+                "0": 1.0,
+                "1": 1.0,
+                "2": 0.2567325949746577,
+                "4": 1.0
+              },
+              "tie": 0.7183846211324849
+            },
+            "epoch": 8,
+            "four_inputs": {
+              "0q": "q",
+              "0x": "q",
+              "1q": "x",
+              "1x": "x"
+            },
+            "id": "H004-founders/A/d287",
+            "organization": "split",
+            "purpose": "compare",
+            "question": null,
+            "report_support": {
+              "q": {
+                "asks": 1,
+                "opposite": 0,
+                "own": 10,
+                "score": 1.0833333333333333
+              },
+              "x": {
+                "asks": 0,
+                "opposite": 16,
+                "own": 0,
+                "score": 0.5555555555555556
+              }
+            },
+            "same_choice_at_depth": {
+              "0": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/A/p19779.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 19919
+              },
+              "1": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/A/p19779.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 20037
+              },
+              "2": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/A/p19779.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 20037
+              },
+              "4": {
+                "action": "q",
+                "common": null,
+                "letter": "x",
+                "level": 0,
+                "mark": "H004-founders/A/p19779.16",
+                "purpose": "compare",
+                "raised": true,
+                "seq": 20037
+              }
+            },
+            "tie": 0.07483833356989067,
+            "view": {
+              "code_support": {
+                "q": [
+                  13,
+                  9
+                ],
+                "x": [
+                  9,
+                  10
+                ]
+              },
+              "common": null,
+              "expected": null,
+              "letter": "x",
+              "level": 0,
+              "seq": 20037
+            }
+          },
+          "stage": "held",
+          "timing_ms": {
+            "a_return": 2772.365,
+            "a_scene": -4.447,
+            "b_choice": 2564.326,
+            "b_receipt": 313.604,
+            "b_scene": 294.385,
+            "last_exposures": {
+              "A": [
+                -46.526,
+                0
+              ],
+              "B": [
+                81.258,
+                0
+              ]
+            },
+            "switches": [
+              [
+                -1399.282,
+                0
+              ]
+            ]
+          }
+        }
+      ],
+      "raw_packet_or_scene_records": 66,
+      "replayed_actor_choices": 650,
+      "training_cutoff_ns": 1703179062441538
+    }
+  }
+}

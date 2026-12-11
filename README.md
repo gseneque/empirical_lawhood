@@ -8,9 +8,9 @@ Empirical Lawhood represents that work as a recursive investigation.
 A question declares its required conditions, selected suppliers and assessments.
 The framework prepares and executes the work, retains its evidence and makes assessed contributions available to subsequent investigations.
 
-[Read the preprint (edition 0.60, PDF)](paper/editions/v0.60-deposit/Empirical_Lawhood_Manuscript_v0.60.pdf) · [Verify the RC3 evidence](paper/reviewer/README.md) · [Explore the study results by programme](programmes/README.md)
+[Read the 1.0.0 paper (PDF)](paper/v1.0.0/manuscript.pdf) · [Reproduce the 16 paper studies](paper/v1.0.0/reproduce.md) · [Explore the study results by programme](programmes/README.md)
 
-**Version 1.0 release candidate 3 is under review.**
+**Empirical Lawhood 1.0.0**
 [Release notes](docs/release/1.0.0.md) · [Migration guide](docs/v1.0/migration.md) · [Earlier RC1 tag](https://github.com/gseneque/empirical_lawhood/tree/1.0.0-RC1)
 
 [Joint descriptions (R01–R22)](programmes/shared-records/joint-description-results.md) · [Preparation and reuse (R23–R27)](programmes/foundations/emergent-structure/records/preparation-and-reuse-results.md) · [Foundations synthesis (Studies 1–5)](programmes/foundations/README.md#foundations-synthesis-studies)
@@ -46,7 +46,7 @@ The investigation guide also shows what happens when one observation disagrees o
 
 ## Citation and licensing
 
-Cite the software revision and the paper edition you used. Use the RC3 tag for the software and the October Zenodo DOI for the deposited preprint.
+Cite the software revision and the paper you used. The October Zenodo DOI identifies *Empirical Lawhood* (edition 0.60). The paper *The conditional structure of empirical lawhood* has its own record. [Paper DOI](https://doi.org/10.5281/zenodo.25075522) · [Paper citations](CITATION.md)
 Code is licensed under MPL-2.0 and project documentation under CC-BY-4.0.
 Evidence and third-party materials carry their own terms. [Citation guide](CITATION.md) · [Reproducibility](REPRODUCIBILITY.md) · [Licensing](docs/reference/licensing.md) · [AI usage](docs/reference/ai-usage.md) · [Project website](https://empiricallawhood.org/)
 

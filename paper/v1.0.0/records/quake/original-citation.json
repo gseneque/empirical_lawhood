@@ -1,0 +1,15 @@
+{
+  "schema": "empirical-lawhood/experiment-run-citation",
+  "version": "1.0.0",
+  "experiment_id": "quake-common-present",
+  "title": "Can two participants establish a common present for a later experiment?",
+  "programme": "interactive/quake",
+  "protocol_revision": "sha256:851089aaff258dc7d37d49974cd93124612dc6e935028b3a421474f2b1224cd6",
+  "run_id": "bfcf7b598e",
+  "producing_commit": "e5229aea6a569e4083e63f9311752162e9b53408",
+  "activity": "acquisition",
+  "evidence": {
+    "sha256": "49b300ab246d3a00d61125de7779afdc76fcb2f8ad1362bf5030e7359fe9eb79",
+    "bytes": 15189
+  }
+}

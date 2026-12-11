@@ -1,0 +1,79 @@
+{
+  "experiment": "reference-world-state-sufficiency-and-generator-span",
+  "revision": 1,
+  "source": "ef165bb1e735d393ecde6ed892c7304bbc414714",
+  "exposure": "Disclosed calibration worlds and previous RC3 results. Local synthetic mechanism study. The prospective efficacy register is separate.",
+  "inputs": {
+    "cases": [
+      "case-005",
+      "case-006",
+      "case-008",
+      "case-009"
+    ],
+    "audit_receipt_sha256": "894d2724f4efb2eb40c9cd5c4034f2ce17b6aa32b09b20cc0c3b00516b852ed2",
+    "control_script_sha256": "1da86abffb7e9c4719bb4e253c311e53a45e32777c0760ceec3002a53089bd3a",
+    "archive": "Read the sealed inputs under the original icf-yolo production profile. Verify the historical bytes and publication marker before adapting schema names. Use the previous audit's published-tag method input fingerprints."
+  },
+  "matching": {
+    "state_difference_max_abs": 1e-10,
+    "scope": "Require both distinct histories at the same cut, clock, denominator and next action. A missing match gives UNEVALUABLE for that contrast. Preserve all assigned roots.",
+    "original": "Count all A-prefix/B-prefix endpoint matches at dose 1 within each split from same-preparation companion single branches. For the kernel, pair A and B for each destination in each consecutive block of three word roots. Cross-check companion endpoints with the tagged live transition and validate the live continuation against the archived AA, AB, BA or BB."
+  },
+  "supplemental": {
+    "root_pairs_per_split_per_world": 48,
+    "seed_by_world_and_split": {
+      "case-005": {
+        "CALIBRATION": 512060701,
+        "HELD_OUT": 512060702
+      },
+      "case-006": {
+        "CALIBRATION": 612060701,
+        "HELD_OUT": 612060702
+      }
+    },
+    "base_distribution": "Independent default_rng PCG64 uniform coordinates in [-0.45,0.45]. One root per paired allocation. Carry full state through every action. All branches within a root are nested.",
+    "unit_dose": 1,
+    "suffixes": [
+      "a",
+      "b"
+    ],
+    "balanced_prefixes": [
+      "abba",
+      "baab"
+    ],
+    "balanced_design": "From a shared root compare the two four-action prefixes and both subsequent actions for the Heisenberg full receiver and the augmented hidden reservoir. The two prefixes differ in order and last action. Score the next clock slot only.",
+    "hidden_collision_design": "Draw a target x and center r from the root. Set starting reservoirs to center minus/plus 0.20. Fit the A arrival map x'=b0+br*r+bx*x to calibration-only archived augmented early-A measurements and solve for the two pre-action x values that reach the same target under A. Carry each resulting native full state through next A or B. Compare x alone, x with its previous measured x, and (r,x) for prediction. No value is overwritten at the matched cut.",
+    "reservoir_half_offset": 0.2
+  },
+  "prediction": {
+    "affine_ridge": 1e-12,
+    "error_allowance": 0.02,
+    "seed": 202612073,
+    "bootstrap_replicates": 4000,
+    "features": "Separate affine maps by suffix. Use the current receiver alone, then add its previous measured value and the last action indicator. No hidden coordinate, per-unit identity, outcome, future or branch label enters a primary receiver model. For the discrete world use the calibration kernels and an empirical calibration table conditional on previous state, prefix, present state and suffix.",
+    "state_decision": "All assigned pairs must match. Supported for the tested continuation if worst state-only absolute coordinate error and maximum matched-pair endpoint gap are at most 0.02 and upper paired bootstrap 95% RMSE gain is no greater than 0.02. History matters if lower gain exceeds 0.02, the history model worst error is within 0.02, and at least one matched pair has gap greater than 0.04. Otherwise UNEVALUABLE. Use the exact finite table and exact agreement for the three-state census. Additional predictive-only fit on the primary-matched hidden panel uses the augmented receiver without counting it as an augmented-state match.",
+    "archive_passive": "Fit t1 to t2 and (t0,t1) to t2 on the original 18 calibration preparations. Score the 18 held-out preparations in the declared primary and augmented receiver where available. Report prediction separately from common-state matching. Explicitly report no affine panel when absent."
+  },
+  "span": {
+    "small_doses": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "complete_word_dose": 1,
+    "absolute_tolerance": 1e-8,
+    "relative_tolerance": 1e-8,
+    "source_floor": 0.001,
+    "source_materiality": 0.08,
+    "geometry": "Full dimensionless affine chart. For each signed dose and split, fit positive/negative maps only on the appropriate 18 generator roots. Take the centered derivative, set C=B A-A B, and remove the bookkeeping row when measuring Frobenius norm. Require rank 2 and a material nonzero bracket relative to the diagnostic tolerance.",
+    "freeze": "First freeze one alpha,beta at the smallest calibration dose and evaluate all three held-out doses with those exact coefficients. Separately freeze a coefficient pair on calibration at each supported dose to distinguish span membership at that resolution from transport of one numerical coefficient across doses. No coefficient is fitted on held-out roots. Report both absolute and relative residuals.",
+    "word_check": "Use the 12 held-out word roots. Use the full early/late timing correction at unit dose. At small dose the archive has AB and BA only. Obtain the four single-action endpoints separately on the archived initial preparations using the tagged Heisenberg word operator or the prior in-span control. Cross-check AB and BA and full-dose single endpoints. Show raw units, raw versus corrected effects, normalized vector (AB-BA-timing)/h^2, and dose-specific receiver floor. Check full/primary visibility in case 009. No small-dose generator classification for the finite reservoir or permutation kernels without signed probes."
+  },
+  "primary_outputs": [
+    "raw supplemental action paths and timing controls",
+    "input and source fingerprints",
+    "calibration coefficients and per-root predictions/errors",
+    "held-out collision and residual tables",
+    "all missing or unevaluable cells"
+  ]
+}

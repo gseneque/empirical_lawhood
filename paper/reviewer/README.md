@@ -43,6 +43,8 @@ Keep the protocol, producing commit and native run ID with each acquisition.
 
 ## Evidence availability
 
-The offline checks use the included evidence. The [rerun register](../../docs/release/rc3-reruns.md) describes the full software workflows and their prerequisites.
+After the seven checks, open the full 1.0.0 checkout and follow the paper guide. [Run the 16 paper experiments on your own storage](../v1.0.0/reproduce.md)
+
+The [RC3 rerun register](../../docs/release/rc3-reruns.md) covers additional release workflows.
 For a new acquisition, use the full source checkout and the declared storage and native environment.
 The final 1.0.0 paper will report the public reruns. [October paper deposit](https://doi.org/10.5281/zenodo.23083988) · [Matrix report deposit](https://doi.org/10.5281/zenodo.23914232)

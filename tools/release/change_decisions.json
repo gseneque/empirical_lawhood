@@ -3886,6 +3886,18 @@
       "reason": "Bounded release module with declared pure reference/refusal or custody controls; every portable case executes in CI.",
       "sha256": "cfdd6af45ef9ee5e97815fd3e82bfffdb24c2a0e4745227585109aef6710534e"
     },
+    "tests/test_val1_pilot.py": {
+      "exclusions": {
+        "native": {
+          "reason": "The eight-state numerical control evaluates actual restricted and unrestricted PySCF densities.",
+          "required_acceptance": "Run the native Val1 control in the rubisco-electronic environment."
+        }
+      },
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "The small pinned-worker, conditional recovery and paired field controls run without a GPU or retained study files.",
+      "sha256": "9c9b9df6df113431b4804b70abf34a4b843b063b6f169893e6e6f3a588e4c9dd"
+    },
     "tests/test_verification_dependencies.py": {
       "exclusions": {},
       "policy": "profile",

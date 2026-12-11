@@ -102,7 +102,8 @@ def _original_census(*, writer, plan, predecessor, require_absent):
 def select_development_output_repair(*, writer, plan, predecessor, retained_registry=None):
     """Read the additive repair without changing any original publication."""
     from empirical_lawhood.api.development_scratch_repair import select_development_scratch_repair
-    scratch = select_development_scratch_repair(writer=writer, plan=plan, predecessor=predecessor)
+    scratch = select_development_scratch_repair(writer=writer, plan=plan, predecessor=predecessor,
+        retained_registry=retained_registry)
     if scratch is not predecessor:
         from empirical_lawhood.api.development_controller_repair import repair_relative_path as controller_path
         from empirical_lawhood.api.native_continuation_execution import continuation_relative_path

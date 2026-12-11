@@ -32,6 +32,10 @@ STUDIES = {
         "Operate a receipt-ordered battery inquiry.",
         "empirical_lawhood.api.applied_programmes.battery_refined:main",
     ),
+    "response.historical": (
+        "Recreate the selected historical response conditions or reduce their retained observations.",
+        "empirical_lawhood.cli.study_commands.historical_response:main",
+    ),
     "joint-description.families": (
         "Author and operate an R-series family from its editable recipe.",
         "empirical_lawhood.cli.study_commands.joint_description:main",
@@ -73,7 +77,7 @@ STUDIES = {
         "empirical_lawhood.cli.study_commands.rubisco_geometry:crystal_sites",
     ),
     "rubisco.forecast": (
-        "Prepare a material or inspect a forecast from its original native outputs.",
+        "Prepare Rubisco material, acquire the Val1 pilot or inspect a selected native forecast.",
         "empirical_lawhood.cli.study_commands.rubisco_forecast:prepare",
     ),
     "rubisco.forecast-returns": (

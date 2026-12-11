@@ -21,7 +21,7 @@ import zipfile
 
 
 ROOT = Path(__file__).resolve().parents[2]
-RUBISCO_CONSTRUCTION_AND_PREDICTION_TESTS = (
+RUBISCO_NATIVE_TESTS = (
     "tests/test_rubisco_amber_terminal_fragments.py",
     "tests/test_rubisco_interface_transfer.py",
     "tests/test_rubisco_kcx_backbone.py",
@@ -30,6 +30,7 @@ RUBISCO_CONSTRUCTION_AND_PREDICTION_TESTS = (
     "tests/test_rubisco_prediction.py",
     "tests/test_rubisco_prediction_recursive.py",
     "tests/test_rubisco_repair_progress.py",
+    "tests/test_val1_pilot.py",
 )
 PROFILES = {
     **{name: ((), ["tests", "-m", "not native and not held", "-p", "tools.release.profiles",
@@ -37,9 +38,9 @@ PROFILES = {
     "portable": ((), ["tests", "-m", "not native and not held"]),
     "native-open": (("open-simulators", "reaction-response-simulators"),
                     ["tests", "-m", "native", "--ignore=tests/test_brian2_native_science.py",
-                     *(f"--ignore={path}" for path in RUBISCO_CONSTRUCTION_AND_PREDICTION_TESTS)]),
-    "native-rubisco": (("rubisco-construction", "rubisco-prediction"),
-                       [*RUBISCO_CONSTRUCTION_AND_PREDICTION_TESTS, "-m", "native"]),
+                     *(f"--ignore={path}" for path in RUBISCO_NATIVE_TESTS)]),
+    "native-rubisco": (("rubisco-construction", "rubisco-prediction", "rubisco-electronic"),
+                       [*RUBISCO_NATIVE_TESTS, "-m", "native"]),
     "native-brian2": ((), ["tests/test_brian2_native_science.py", "-m", "native"]),
     "held-reactor": ((), ["tests/test_reactor_batch_input.py", "tests/test_reactor_prepared_input.py",
                           "tests/test_reactor_held_native_science.py", "tests/test_reactor_upstream_binding.py", "-m", "held"]),

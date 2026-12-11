@@ -27,6 +27,92 @@ class LocalAnchorTests(unittest.TestCase):
         self.assertTrue({"chosen", "legacy"}.issubset(result))
 
 
+class PreprintFormattingTests(unittest.TestCase):
+    def test_companion_study_links_keep_the_destination_name(self):
+        import build_pdfs
+        import pypandoc
+
+        source = ("[Study](supplement.pdf#nameddest=study-02){.online-copy}\n\n"
+                  "## Pulse {#study-02}\n\n"
+                  "[Supplementary Note 3](supplementary-derivations.pdf#nameddest=note-03)\n\n"
+                  "## Gaussian conditioning {#note-03}\n")
+        args = [pypandoc.get_pandoc_path(), "--from=markdown", "--lua-filter=review-pdf.lua"]
+        options = {"cwd": PAPER / "v1.0.0", "input": source}
+        latex = build_pdfs.run([*args, "--to=latex"], **options).stdout
+        self.assertIn(r"\href{supplement.pdf\#study-02}{Study}", latex)
+        self.assertIn(r"\hypertarget{study-02}{}", latex)
+        self.assertIn(r"\href{supplementary-derivations.pdf\#note-03}{Supplementary Note 3}", latex)
+        self.assertIn(r"\hypertarget{note-03}{}", latex)
+        html = build_pdfs.run([*args, "--to=html5", "-Mversion-doi:10.5281/zenodo.12345"],
+                              **options).stdout
+        self.assertIn('href="supplement.pdf#nameddest=study-02"', html)
+        self.assertIn('href="https://zenodo.org/records/12345/files/supplement.pdf#nameddest=study-02"', html)
+        self.assertIn('href="https://zenodo.org/records/12345/files/supplementary-derivations.pdf#nameddest=note-03"', html)
+
+    def test_publication_fields_and_sibling_or_deposited_companion_links(self):
+        import build_pdfs
+        import pypandoc
+
+        source = ("---\ntitle: Example\nauthor: Author\npublication-title-block: true\n---\n\n"
+                  "[Evidence](supplement.pdf#page=2){.online-copy}\n")
+        cmd = [pypandoc.get_pandoc_path(), "--from=markdown", "--to=html5", "--standalone",
+               "-Medition-version:1.0.0", "-Mauthor-orcid:0000-0000-0000-0000",
+               "-Mcorrespondence-email:author@example.org", "--lua-filter=review-pdf.lua"]
+        options = {"cwd": PAPER / "v1.0.0", "input": source}
+        draft = build_pdfs.run(cmd, **options).stdout
+        self.assertIn('href="supplement.pdf#page=2"', draft)
+        self.assertIn('href="https://orcid.org/', draft)
+        self.assertIn('href="mailto:', draft)
+        assigned = build_pdfs.run([*cmd, "-Mrelease-date:2030-02-15",
+                                   "-Mversion-doi:10.5281/zenodo.12345"], **options).stdout
+        self.assertIn("2030-02-15", assigned)
+        self.assertIn('href="supplement.pdf#page=2"', assigned)
+        self.assertIn('href="https://doi.org/10.5281/zenodo.12345"', assigned)
+        self.assertIn('href="https://zenodo.org/records/12345/files/supplement.pdf#page=2"', assigned)
+
+    def test_native_display_links_and_generated_caption_list(self):
+        import build_pdfs
+        import pypandoc
+
+        source = """See [Figure](#fig:second), [Table](#tbl:counts) and [equation](#eq:identity).
+
+![**First legend.**](first.svg){id="fig:first" alt="First diagram"}
+
+![**Second legend.**](second.svg){id="fig:second" alt="Second diagram"}
+
+| Count |
+|------:|
+|     3 |
+
+: **Observed counts.** {id="tbl:counts"}
+
+::: {.table-note}
+Three independent units.
+:::
+
+::: {id="eq:identity"}
+$$
+x=x
+$$
+:::
+"""
+        command = [pypandoc.get_pandoc_path(), "--from=markdown", "--lua-filter=review-pdf.lua"]
+        options = {"cwd": PAPER / "v1.0.0", "input": source}
+        latex = build_pdfs.run([*command, "--to=latex"], **options).stdout
+        self.assertIn(r"\hyperref[fig:second]{Figure~\ref*{fig:second}}", latex)
+        self.assertIn(r"\begin{equation}\label{eq:identity}" + "\nx=x\n", latex)
+        self.assertEqual(latex.count("Three independent units."), 1)
+        self.assertLess(latex.index("Three independent units."), latex.index(r"\endlastfoot"))
+        html = build_pdfs.run([*command, "--to=html5"], **options).stdout
+        self.assertIn('href="#fig:second">Figure 2</a>', html)
+        self.assertIn('href="#eq:identity">equation (1)</a>', html)
+        captions = build_pdfs.run([*command, "--to=markdown", "-Mfigure-captions-only:true"],
+                                  **options).stdout
+        self.assertIn("**Figure 2.** **Second legend.**", captions)
+        self.assertNotIn("Second diagram", captions)
+        self.assertNotIn("Observed counts", captions)
+
+
 class OriginalPublicationPreservationTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory(prefix="paper-preservation-")
@@ -46,6 +132,19 @@ class OriginalPublicationPreservationTests(unittest.TestCase):
         path.write_bytes(path.read_bytes() + b"changed\n")
         with self.assertRaisesRegex(ValueError, "Canonical member differs"):
             validator.check_canonical_inputs()
+
+    def test_historical_archive_must_match_the_preserved_bytes(self):
+        path = self.base / "v1.0.0/evidence-archive-supplement.pdf"
+        path.write_bytes(path.read_bytes() + b"changed")
+        with self.assertRaisesRegex(ValueError, "Historical archive copy differs"):
+            validator.check_current_edition_only()
+
+    def test_register_rejects_a_source_id_used_as_a_claim(self):
+        register = validator.read_json("v1.0.0/evidence-register.json")
+        record = register["historical_inventory"]["monthly_indexes"][0]["entries"][0]
+        record["claim_ids"] = [record["source"]]
+        with self.assertRaisesRegex(ValueError, "Invalid chronology entry"):
+            validator.check_register(register)
 
     def test_changed_curated_zip_refuses(self):
         path = self.base / validator.SELECTED_ARCHIVE
@@ -104,9 +203,11 @@ class OriginalPublicationPreservationTests(unittest.TestCase):
         import build_pdfs
 
         self.enterContext(patch.object(build_pdfs, "BASE", self.base))
-        for target in ("preprint", "zenodo"):
-            with self.assertRaisesRegex(ValueError, "scheduled for the final release"):
-                build_pdfs.revised_source(target)
+        for target in ("preprint", "zenodo", "review"):
+            source, outputs = build_pdfs.revised_source(target)
+            self.assertEqual(source, self.base / "v1.0.0")
+            self.assertEqual(outputs, ["manuscript.pdf", "supplement.pdf", "supplementary-derivations.pdf",
+                                       "evidence-archive-supplement.pdf"])
         with self.assertRaisesRegex(ValueError, "independent journal edition"):
             build_pdfs.revised_source("journal")
         with self.assertRaisesRegex(ValueError, "external journal workspace"):
@@ -119,6 +220,47 @@ class OriginalPublicationPreservationTests(unittest.TestCase):
         self.assertEqual(build_pdfs.revised_source("journal", journal)[0], journal)
         with self.assertRaisesRegex(ValueError, "only to the private journal"):
             build_pdfs.revised_source("preprint", journal)
+
+    def test_new_paper_has_its_own_zenodo_record(self):
+        import build_pdfs
+
+        edition = self.base / "v1.0.0"
+        selection = json.loads((edition / "submission.json").read_bytes())
+        with self.assertRaisesRegex(ValueError, "new Zenodo record"):
+            build_pdfs.check_zenodo_record(edition, {**selection, "zenodo_deposit": "new_version"})
+        old = json.loads((self.base / "editions/v0.60-deposit/zenodo-record.json").read_bytes())
+        metadata = edition / "publication.yaml"
+        for doi in (old["doi"], old["conceptdoi"]):
+            with self.subTest(doi=doi), self.assertRaisesRegex(ValueError, "October paper DOI"):
+                metadata.write_text(f'version-doi: "{doi}"\n')
+                build_pdfs.check_zenodo_record(edition, selection)
+        metadata.write_text('version-doi: "10.5281/zenodo.12345"\n')
+        build_pdfs.check_zenodo_record(edition, selection)
+
+    def test_review_renders_only_referenced_svg_sources(self):
+        import build_pdfs
+        import pypandoc
+
+        root = Path(self.temp.name)
+        figures = root / "figures"
+        figures.mkdir()
+        svg = figures / "study.svg"
+        svg.write_text('<svg xmlns="http://www.w3.org/2000/svg" width="100" height="50">'
+                       '<path d="M0 30h80" stroke="black"/><text x="5" y="20">Test</text></svg>')
+        (figures / "OLD-study.svg").write_bytes(svg.read_bytes())
+        (figures / "study.pdf").write_bytes(b"obsolete export")
+        article = root / "manuscript.md"
+        article.write_text("![Study][plot]\n\n[plot]: figures/study.svg\n")
+        selected = build_pdfs.review_figures(pypandoc.get_pandoc_path(), root, [article])
+        self.assertEqual(selected, [svg])
+        pdf = root / "rebuilt.pdf"
+        build_pdfs.render_review_figure(svg, pdf)
+        with build_pdfs.pymupdf.open(pdf) as document:
+            self.assertEqual(document[0].get_text().strip(), "Test")
+            self.assertFalse(document[0].get_images())
+            self.assertFalse(document.metadata["creationDate"])
+        preview = build_pdfs.pymupdf.Pixmap(pdf.with_suffix(".png"))
+        self.assertEqual((preview.xres, preview.yres), (300, 300))
 
     def test_unselected_pdf_with_generic_name_refuses(self):
         (self.base / "source/legacy.pdf").write_bytes(b"excluded predecessor payload")

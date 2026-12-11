@@ -132,22 +132,12 @@ def _original_controls(*, writer, directory, read_access=None, historical=False)
 
 def _require_current_structural_registry(plan, registry, *, retained_registry=None):
     """Reading a recorded repair permits unrelated additions, never selected changes."""
-    from empirical_lawhood.execution.capabilities import CapabilityRegistry
+    from empirical_lawhood.api.recursive_operations import require_retained_plan_capabilities
     if retained_registry is None:
         if plan.registry_sha256 != registry.fingerprint():
             raise PermissionError('structural repair changes the original capability registry')
         return
-    if type(retained_registry) is not CapabilityRegistry or retained_registry.fingerprint() != plan.registry_sha256:
-        raise PermissionError('structural repair read changes its retained registry')
-    for task in plan.tasks:
-        key = task.capability.capability_key, task.capability.capability_version
-        try:
-            original = retained_registry.resolve(*key)
-            current = registry.resolve(*key)
-        except (KeyError, ValueError) as error:
-            raise PermissionError('structural repair read loses an original capability') from error
-        if current != original or original.implementation_sha256 != task.capability_implementation_sha256:
-            raise PermissionError('structural repair read changes an original capability')
+    require_retained_plan_capabilities(plan, registry, retained_registry, operation='structural repair')
 
 
 def _selection(writer, directory, original, *, instruction_sha256, replacement):

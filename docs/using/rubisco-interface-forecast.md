@@ -1,5 +1,7 @@
 # Reconstruct a paired SSU forecast
 
+For fresh Val1 acquisition or an independent CPU evaluation of the eight dry GPU densities, use the [Val1 pilot procedure](rubisco-val1-pilot.md).
+
 For a selected Val1 electronic return, `read-crossed-fields` takes the same
 `--native-root` and independently retained `--manifest-sha256` as
 `read-crossing-orbitals`. Select four numerical threads for the original

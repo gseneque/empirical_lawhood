@@ -1,0 +1,77 @@
+{
+  "adjudications_requested": 8,
+  "assigned_accessions": 242,
+  "audit_draws": 2,
+  "common_nominations": 2,
+  "design_weighted_experimental_gain": null,
+  "equivalent_lab_work": "unmeasured",
+  "experimentally_verified_prospective_coverage": 0,
+  "historical_assessments": 37,
+  "issued_roster_sha256": "cc476ec6b8d7b2b6a4c8a4c0d1fd3fed563676fa56cfa47af188da7d9a20aa62",
+  "policies": {
+    "alternative_nomination": {
+      "confirmed_controls_outside_nominations": 2,
+      "historical_control_nominees": 0,
+      "nominated": 4,
+      "prospective_correct_fraction_bounds": [
+        0,
+        1
+      ],
+      "retrospective_correct_fraction_bounds": [
+        0.0,
+        0.9917355371900827
+      ]
+    },
+    "field_nomination": {
+      "confirmed_controls_outside_nominations": 2,
+      "historical_control_nominees": 0,
+      "nominated": 4,
+      "prospective_correct_fraction_bounds": [
+        0,
+        1
+      ],
+      "retrospective_correct_fraction_bounds": [
+        0.0,
+        0.9917355371900827
+      ]
+    }
+  },
+  "prospective_specimens": 0,
+  "published_positive_controls": {
+    "ICSD:617229": {
+      "accession": "ICSD:617229",
+      "anchors": [
+        "6.2 K",
+        "191",
+        "2 K"
+      ],
+      "input": "yang",
+      "measurement_floor_K": 2,
+      "pressure": "reported ambient",
+      "pressure_note": "ordinary zero-field measurement without applied pressure; barometric pressure unspecified",
+      "probe": "resistivity, magnetic susceptibility and heat capacity",
+      "sample": "Yang et al., polycrystalline TlBi2 batch, Figures 1\u20134",
+      "source": "https://arxiv.org/abs/2204.04863",
+      "space_group": 191,
+      "temperature_K": 6.2
+    },
+    "MPDS:S1921345": {
+      "accession": "MPDS:S1921345",
+      "anchors": [
+        "5.82 K",
+        "P4/mmm",
+        "0.4"
+      ],
+      "input": "babi",
+      "measurement_floor_K": 0.4,
+      "pressure": "reported ambient",
+      "pressure_note": "zero-field heat-capacity run without applied pressure; barometric pressure unspecified",
+      "probe": "heat-capacity anomaly; diffraction on crushed crystals",
+      "sample": "Haldolaarachchige et al., BaBi3 single crystals, Figures 1\u20134",
+      "source": "https://arxiv.org/abs/1406.2956",
+      "space_group": 123,
+      "temperature_K": 5.82
+    }
+  },
+  "source_table_sha256": "9bafc675035e837a0a8fe74417c0d8623beaf7a3b23e229473f2fc659aa80e46"
+}

@@ -54,7 +54,7 @@ def selection(root=ROOT):
     for name in spec["repository_files"]:
         key = PurePosixPath(name)
         if (not key.parts or key.parts[0] not in {"LICENSE", "LICENSES", "configs", "docs", "paper", "programmes", "src"}
-                or key.parts[0] == "paper" and name != OCTOBER_ARTICLE
+                or key.parts[0] == "paper" and name not in {OCTOBER_ARTICLE, "paper/v1.0.0/reproduce.md"}
                 or key.parts[:2] in {("docs", "plans"), ("docs", "blog")}):
             raise ValueError(f"Unselected repository file {name}")
         paths.append(name)

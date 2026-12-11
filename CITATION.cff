@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite the exact software tag or commit you used. RC3 includes the offline reviewer evidence. The DOI below identifies the October 0.60 preprint."
+message: "Cite the software tag or commit you used. The references identify the accompanying 1.0.0 paper and the earlier October paper."
 title: "Empirical Lawhood"
 type: software
 version: "1.0.0"
@@ -21,6 +21,14 @@ repository-code: "https://github.com/gseneque/empirical_lawhood"
 url: "https://github.com/gseneque/empirical_lawhood"
 license: "MPL-2.0"
 references:
+  - type: article
+    title: "The conditional structure of empirical lawhood"
+    authors:
+      - family-names: "Seneque"
+        given-names: "Gareth"
+        orcid: "https://orcid.org/0009-0003-3046-6899"
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25075522"
   - type: article
     title: "Empirical Lawhood"
     authors:

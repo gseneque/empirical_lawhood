@@ -1,0 +1,239 @@
+{
+  "run_id": "fusion.9e15b2b20e0d40ee9376ea9f3a31c090",
+  "original_source": "6674fa7e5a138ec43fa7b9988b746137e9930d0c",
+  "replay_source": "ef165bb1e735d393ecde6ed892c7304bbc414714",
+  "report_sha256": "71dfc0b5c7e2e633f708f2940d7ff6451eea103b45686fe80357028c60d902f1",
+  "native_episodes_acquired": 0,
+  "independent_preparations": 14,
+  "numerical_views_per_preparation": 2,
+  "original": {
+    "stage": "efficacy",
+    "target": "0.0017",
+    "deposition_disclosed": false,
+    "policy": "compiled",
+    "assigned_roots": 14,
+    "paired_evaluable": 0,
+    "successful_roots": 0,
+    "refused_roots": 0,
+    "unsafe_roots": 0,
+    "paired_successes_with_compiled": 0,
+    "mean_energy_saved_by_compiled_j": null,
+    "paired_mean_gain_over_hold": null,
+    "one_sided_gain_lower_95": null,
+    "status": "UNEVALUABLE"
+  },
+  "corrected_reanalysis": {
+    "stage": "efficacy",
+    "target": "0.0017",
+    "deposition_disclosed": false,
+    "policy": "compiled",
+    "assigned_roots": 14,
+    "paired_evaluable": 14,
+    "successful_roots": 14,
+    "refused_roots": 0,
+    "unsafe_roots": 0,
+    "paired_successes_with_compiled": 0,
+    "mean_energy_saved_by_compiled_j": null,
+    "paired_mean_gain_over_hold": "0.002967634259238914285714285714",
+    "one_sided_gain_lower_95": "0.002967627596383642259260693422",
+    "status": "MATERIAL"
+  },
+  "receipts_by_preparation": {
+    "plasma-current.efficacy.00": {
+      "primary": {
+        "original_tick_sha256": "e320e42f53e999b48f4a3079d7f159e777843b5033c3ee4061c5f27c275d5e3a",
+        "replayed_tick_sha256": "fbcaf74350ba4ccf523ca4961b588504764f1a94337942c7085605e898e86611",
+        "response": "3.534427900140887",
+        "safety_margin": "0.05"
+      },
+      "refined": {
+        "original_tick_sha256": "ee2748f7064564ec96d8ec7d2f509ded1fc88bd6b287d62885d9915e5ec333b8",
+        "replayed_tick_sha256": "e6488662eeb5c90b6af92b118ba92a1087f1d84855e34e8e1273d15d44e49b13",
+        "response": "4.3360049676431895",
+        "safety_margin": "0.05"
+      }
+    },
+    "plasma-current.efficacy.01": {
+      "primary": {
+        "original_tick_sha256": "6e17f495358a99edf567a9a7693ed67ae081391a346af21b28124f0d89a89875",
+        "replayed_tick_sha256": "83abe9fc78bfeab1bf59190c4d765551e64c4d29a1e2e832d533ad597eccc29d",
+        "response": "3.5344281850710235",
+        "safety_margin": "0.05"
+      },
+      "refined": {
+        "original_tick_sha256": "52e2268a85f78a522f0ab5748ac4b51a5eca6a4efc742cacc7e2e657cfdf6036",
+        "replayed_tick_sha256": "6cfac25123cb2d9aa421d9e55592e36608921bef769096e8d9b0c9c6f0e51ecf",
+        "response": "4.336005006690676",
+        "safety_margin": "0.05"
+      }
+    },
+    "plasma-current.efficacy.02": {
+      "primary": {
+        "original_tick_sha256": "dc336b127f8331708256fbe694a474c8b830b281784d40ad38c86468c26457a1",
+        "replayed_tick_sha256": "173384611ffb2e4957f288e0e45cf16604066ebd9372964a5f3974819d45cdb9",
+        "response": "3.5344283701945796",
+        "safety_margin": "0.05"
+      },
+      "refined": {
+        "original_tick_sha256": "01079a9bd965afc77243569fb9df10251882427a2114b81b259fabd1f38f7a5e",
+        "replayed_tick_sha256": "8539031546c2983142d2139908008f7106ccd3c4fad6c4748931c259f612638a",
+        "response": "4.336005014719956",
+        "safety_margin": "0.05"
+      }
+    },
+    "plasma-current.efficacy.03": {
+      "primary": {
+        "original_tick_sha256": "f384c77e7fa70082e5a079151baabe6252499360a978dc54a396a9d0c63f266c",
+        "replayed_tick_sha256": "61660b0035404421103acf6a8cf8e296f68a03a0189d473e8a5737efb912d117",
+        "response": "3.534428925742423",
+        "safety_margin": "0.05"
+      },
+      "refined": {
+        "original_tick_sha256": "76aa8c98dc9bbeca66553d9c0c1579f1eb3cb4ec391114b7efabaae32bbcf3fa",
+        "replayed_tick_sha256": "aa5332147236f169371f82994a76b733602ec24da50c53dd6a1911b22147f522",
+        "response": "4.336005038737355",
+        "safety_margin": "0.05"
+      }
+    },
+    "plasma-current.efficacy.04": {
+      "primary": {
+        "original_tick_sha256": "95fa0618a4f75c9c0f7da5744fcba2b26a43014f7eb6ea79fe88e48ed2ddcee6",
+        "replayed_tick_sha256": "f7b700bf4d255b2351bbe094acbc4bd88ec2ce846646ebae2fb3e89b5f1f31b9",
+        "response": "3.5344290592695184",
+        "safety_margin": "0.05"
+      },
+      "refined": {
+        "original_tick_sha256": "20a7e15a081fd34e60c8fcfb1aeb3464ed4f5b2b92c55a5923446437b8ad472b",
+        "replayed_tick_sha256": "2bbc4e88697ad81b49c32682f6783299bc1cf27a401590805e686c0889e20c96",
+        "response": "4.336005044908581",
+        "safety_margin": "0.05"
+      }
+    },
+    "plasma-current.efficacy.05": {
+      "primary": {
+        "original_tick_sha256": "bd90b602a7cf3e1713e33e63f6456962bd490c8faafdfbea63c6ea8644026c1e",
+        "replayed_tick_sha256": "33ced60b00d086f1ffd5552c025a3a0417dcb288d68a353cc105e2d146a2f7ae",
+        "response": "3.5344293539068055",
+        "safety_margin": "0.05"
+      },
+      "refined": {
+        "original_tick_sha256": "e9f5e6e713c39acbe3af93a7ad5a3c99489a13c5c06f0aa1b8ca3c7923cc1616",
+        "replayed_tick_sha256": "989a22f8f21d8a052dcb968384c827a3827a4387d28b086acb43a1db07d572de",
+        "response": "4.336005057741729",
+        "safety_margin": "0.05"
+      }
+    },
+    "plasma-current.efficacy.06": {
+      "primary": {
+        "original_tick_sha256": "abbc3a41557180dda47e342a976a10f833caa98743ef56995342b1c931180fe3",
+        "replayed_tick_sha256": "939d4e5653af46d309931f0f1e4d9335cae4f10fc26dd0377a6ade3c327f5c74",
+        "response": "3.5344298385877715",
+        "safety_margin": "0.05"
+      },
+      "refined": {
+        "original_tick_sha256": "fa84d5ac9ac2c34d4e4c3d0a471d5f960fd66dbd4bc82abdf6503dcba1b4466e",
+        "replayed_tick_sha256": "e6259626c53dace782a342957d672275bb5cb3b670ee28e45ca7857031b642d9",
+        "response": "4.33600507837198",
+        "safety_margin": "0.05"
+      }
+    },
+    "plasma-current.efficacy.07": {
+      "primary": {
+        "original_tick_sha256": "1f3f10def65b6665344531f4341637209a7c61322b1dcbad2ae0d58fcdda3e68",
+        "replayed_tick_sha256": "1fa7ce59afd3ebe13d3401a327969322051295ba6f791a3d8d128695af57c758",
+        "response": "3.5344302980144477",
+        "safety_margin": "0.05"
+      },
+      "refined": {
+        "original_tick_sha256": "1869879d89e89b5198e5ee1e617c3910a889cc589c81290ba80b4fc02ecc657a",
+        "replayed_tick_sha256": "d297745a4d0b9af0d8487697aa1d2c9b7cd911749d8907ef7e5f5bdd26978649",
+        "response": "4.336005106660072",
+        "safety_margin": "0.05"
+      }
+    },
+    "plasma-current.efficacy.08": {
+      "primary": {
+        "original_tick_sha256": "a9e3ace14e14966ea7538a3dc52b39fe12d0e41f720ebb00a34e6778553d5e47",
+        "replayed_tick_sha256": "eea3df54f58cb9574bdbca7ed657b6427113c7da069d08c8d2297b507feeb2da",
+        "response": "3.5344306594471004",
+        "safety_margin": "0.05"
+      },
+      "refined": {
+        "original_tick_sha256": "63598c446ee0cda1cab3422c5d5bf4a46a53bdad3bacd6d59c46b068236f5e84",
+        "replayed_tick_sha256": "0d449a5097601fc270e2a18d6b529e10bac5de676f7883bcdf5261da3c27c0c7",
+        "response": "4.33600512267871",
+        "safety_margin": "0.05"
+      }
+    },
+    "plasma-current.efficacy.09": {
+      "primary": {
+        "original_tick_sha256": "87328df3e4ca93b5edf5be0a646b46aba4d48762496d4e2ed944d83130314cc7",
+        "replayed_tick_sha256": "374c5b210fc1d111e83e441596e04c822527755d3f5973c17f552bac67f6b9b8",
+        "response": "3.534430835973764",
+        "safety_margin": "0.05"
+      },
+      "refined": {
+        "original_tick_sha256": "5e48cbc94ed5d3339e5fae5c889fc5197388f6b78e7964f6e248c18005f41b88",
+        "replayed_tick_sha256": "0bc819d0d244a6a9170d372f6e0cc5779f45aa6e62bae38135a2cdf6f008d756",
+        "response": "4.3360051300578855",
+        "safety_margin": "0.05"
+      }
+    },
+    "plasma-current.efficacy.10": {
+      "primary": {
+        "original_tick_sha256": "a0918ac873cc6b12eb86a93fac8fead721f7cd9a123592e7a10996e439e2d549",
+        "replayed_tick_sha256": "626bdf99a9b4b846ee49356bd0854932bdae71e7d29c281652140d61147a37b9",
+        "response": "3.5344312477420288",
+        "safety_margin": "0.05"
+      },
+      "refined": {
+        "original_tick_sha256": "8edf277842d3020bc96ed266f76d083f5a0d12d0201133219a23a57f681c89eb",
+        "replayed_tick_sha256": "ce7614050a5117aaadc0145532e95f8336cd88470763278969794d1b3b7358ea",
+        "response": "4.336005155589676",
+        "safety_margin": "0.05"
+      }
+    },
+    "plasma-current.efficacy.11": {
+      "primary": {
+        "original_tick_sha256": "acf1db6c5e058b53b8b077136e55eb6cf12ec3f00a514c36cacf00b406c7f8a6",
+        "replayed_tick_sha256": "d0d71989c250a36878b16479c60bceebce21b6484947e870b1d3b6f2919eaa28",
+        "response": "3.534431601669295",
+        "safety_margin": "0.05"
+      },
+      "refined": {
+        "original_tick_sha256": "75638804a03a5d76ab2d7fd72b6b53f6fee41020b1211375e7c254b9f1b9a53f",
+        "replayed_tick_sha256": "c51ee0465b40fe30cc7f7e160d4563e13ee168209eea4c1bc528b843e2f1524f",
+        "response": "4.336005205128624",
+        "safety_margin": "0.05"
+      }
+    },
+    "plasma-current.efficacy.12": {
+      "primary": {
+        "original_tick_sha256": "1a62c04a02caa20b9b819e32456c06ab3a58f9de14c0a0a858c57296a77f42c8",
+        "replayed_tick_sha256": "15f1de27cae2a289c66ee55cbc4a3fcd77da44f27b3153be1bde4cd22b913222",
+        "response": "3.534431994829209",
+        "safety_margin": "0.05"
+      },
+      "refined": {
+        "original_tick_sha256": "c0683fc9446f49f6043f0239cdf08e47e16c7abae7d8ca0f9f11b4b458993bb9",
+        "replayed_tick_sha256": "2cbe0523b8d49b6553dc75abd5471d9bfcecf567487f14af79a2915715fabaab",
+        "response": "4.336005221539944",
+        "safety_margin": "0.05"
+      }
+    },
+    "plasma-current.efficacy.13": {
+      "primary": {
+        "original_tick_sha256": "703c6f135deda205e207e60dcc5fe8669078bec78ad130ef405d69cf62d9172a",
+        "replayed_tick_sha256": "fb236cce37ed3b89914ad4cc464e404e13e2fb0c3b25f1f9e593f6db80cd0706",
+        "response": "3.5344324218097305",
+        "safety_margin": "0.05"
+      },
+      "refined": {
+        "original_tick_sha256": "037a0866870e9fbf4a15c8979015e12c170f1e6a96b4b40a77909c74f591d9f6",
+        "replayed_tick_sha256": "1eac257d677b45042abce4e3a598026a0a925e5345bc753ede3bc7661f5ac531",
+        "response": "4.336005239234564",
+        "safety_margin": "0.05"
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
 # Reproducibility and evidence limits
 
 
-Reviewers can authenticate the December selections and run seven offline checks from one extraction. The rerun register lists the production inputs, cost and evidence boundaries. [Reviewer packet](paper/reviewer/README.md) · [Rerun register](docs/release/rc3-reruns.md)
+Reviewers can authenticate the December selections and run seven offline checks from one extraction. The rerun register lists the production inputs, cost and evidence boundaries. [Reviewer packet](paper/reviewer/README.md) · [Run the 16 paper experiments on your own storage](paper/v1.0.0/reproduce.md) · [RC3 rerun register](docs/release/rc3-reruns.md)
 The [preprint migration census](docs/release/preprint-recursive-migration.md) identifies the 22 reauthored families and their public recipes. The [scientific record](programmes/shared-records/joint-description-results.md) identifies the producing sources, original assessments and unmeasured families. The [release procedure](docs/release/release-artifacts.md) describes how to verify the software from a selected commit.
 
 SPDX-License-Identifier: CC-BY-4.0

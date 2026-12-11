@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="84.7059mm" viewBox="0 62 510 240" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Two routes to prospective use of a response law</title>
+  <desc id="figure-description">In two separate six-matrix studies the fitted predictor F was held fixed within each comparison. The upstream forecast predicted the future 24-coordinate handoff from the observed prefix and assigned preparation. The physical-preparation study changed the system, measured the handoff and tested the law on the resulting population. The displayed values were reproduced on the original published cohorts.</desc>
+  <rect x="0" y="0" width="510" height="347" fill="#FFFFFF" stroke="none" stroke-width="0.7" />
+  <text x="4" y="77" font-family="Liberation Sans" font-size="10.2" fill="#1B303B" font-weight="bold">a</text>
+  <text x="17" y="77" font-family="Liberation Sans" font-size="12.6" fill="#1B303B" text-anchor="start" font-weight="bold">Composition</text>
+  <text x="129" y="77" font-family="Liberation Sans" font-size="9.8" fill="#415762" text-anchor="start">Forecasting the inputs to a fixed predictor</text>
+  <polyline points="78.00,106.00 139.80,106.00" fill="none" stroke="#415762" stroke-width="0.96" stroke-linejoin="round" stroke-linecap="butt" />
+  <polygon points="144.00,106.00 139.40,108.44 139.40,103.56" fill="#415762" />
+  <polyline points="203.00,106.00 284.80,106.00" fill="none" stroke="#415762" stroke-width="0.96" stroke-linejoin="round" stroke-linecap="butt" />
+  <polygon points="289.00,106.00 284.40,108.44 284.40,103.56" fill="#415762" />
+  <polyline points="335.00,106.00 402.80,106.00" fill="none" stroke="#415762" stroke-width="0.96" stroke-linejoin="round" stroke-linecap="butt" />
+  <polygon points="407.00,106.00 402.40,108.44 402.40,103.56" fill="#415762" />
+  <rect x="292" y="94" width="40" height="24" fill="#EFF6F4" stroke="#00675F" stroke-width="1.0" />
+  <text x="52" y="111.1" font-family="Liberation Serif" font-size="16.5" fill="#1B303B" text-anchor="middle" font-style="italic">h</text>
+  <text x="52" y="130.0" font-family="Liberation Sans" font-size="9.0" fill="#415762" text-anchor="middle">Observed prefix</text>
+  <text x="52" y="141.4" font-family="Liberation Sans" font-size="9.0" fill="#415762" text-anchor="middle">(schedule known)</text>
+  <text x="174" y="111.1" font-family="Liberation Serif" font-size="16.5" fill="#1B303B" text-anchor="middle" font-style="italic">U(h)</text>
+  <text x="174" y="130.0" font-family="Liberation Sans" font-size="9.0" fill="#415762" text-anchor="middle">Forecast handoff</text>
+  <text x="174" y="141.4" font-family="Liberation Sans" font-size="9.0" fill="#415762" text-anchor="middle">measurements</text>
+  <text x="312" y="111.1" font-family="Liberation Serif" font-size="16.5" fill="#00675F" text-anchor="middle" font-style="italic">F</text>
+  <text x="312" y="130.0" font-family="Liberation Sans" font-size="9.0" fill="#415762" text-anchor="middle">Fixed predictor</text>
+  <text x="441" y="111.1" font-family="Liberation Serif" font-size="15.9" fill="#1B303B" text-anchor="middle" font-style="italic">F(U(h))</text>
+  <text x="441" y="130.0" font-family="Liberation Sans" font-size="9.0" fill="#415762" text-anchor="middle">Prediction before</text>
+  <text x="441" y="141.4" font-family="Liberation Sans" font-size="9.0" fill="#415762" text-anchor="middle">preparation</text>
+  <text x="17" y="158" font-family="Liberation Sans" font-size="9.25" fill="#1B303B" text-anchor="start">Response loss fell <tspan font-weight="bold" fill="#00675F">33.79% and 32.60%</tspan> versus cached inputs in the two published 64-root evaluations.</text>
+  <text x="17" y="170.4" font-family="Liberation Sans" font-size="9.25" fill="#1B303B" text-anchor="start">The sealed choices reproduced both reductions. Added two-request service remained unresolved.</text>
+  <polyline points="17.00,181.00 493.00,181.00" fill="none" stroke="#CBD5D6" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="butt" />
+  <text x="4" y="202" font-family="Liberation Sans" font-size="10.2" fill="#1B303B" font-weight="bold">b</text>
+  <text x="17" y="202" font-family="Liberation Sans" font-size="12.6" fill="#1B303B" text-anchor="start" font-weight="bold">Construction</text>
+  <text x="129" y="202" font-family="Liberation Sans" font-size="9.8" fill="#415762" text-anchor="start">Physically preparing a state within the predictor’s supported domain</text>
+  <polyline points="78.00,231.00 139.80,231.00" fill="none" stroke="#415762" stroke-width="0.96" stroke-linejoin="round" stroke-linecap="butt" />
+  <polygon points="144.00,231.00 139.40,233.44 139.40,228.56" fill="#415762" />
+  <polyline points="203.00,231.00 284.80,231.00" fill="none" stroke="#415762" stroke-width="0.96" stroke-linejoin="round" stroke-linecap="butt" />
+  <polygon points="289.00,231.00 284.40,233.44 284.40,228.56" fill="#415762" />
+  <polyline points="335.00,231.00 402.80,231.00" fill="none" stroke="#415762" stroke-width="0.96" stroke-linejoin="round" stroke-linecap="butt" />
+  <polygon points="407.00,231.00 402.40,233.44 402.40,228.56" fill="#415762" />
+  <text x="247" y="225.5" font-family="Liberation Sans" font-size="8.8" fill="#00675F" text-anchor="middle" font-style="italic">measure x</text>
+  <rect x="292" y="219" width="40" height="24" fill="#EFF6F4" stroke="#00675F" stroke-width="1.0" />
+  <text x="52" y="236.1" font-family="Liberation Serif" font-size="16.5" fill="#1B303B" text-anchor="middle" font-style="italic">p</text>
+  <text x="52" y="255.0" font-family="Liberation Sans" font-size="9.0" fill="#415762" text-anchor="middle">Incoming state</text>
+  <text x="174" y="236.1" font-family="Liberation Serif" font-size="16.5" fill="#1B303B" text-anchor="middle" font-style="italic">C(p)</text>
+  <text x="174" y="255.0" font-family="Liberation Sans" font-size="9.0" fill="#415762" text-anchor="middle">System after</text>
+  <text x="174" y="266.4" font-family="Liberation Sans" font-size="9.0" fill="#415762" text-anchor="middle">intervention</text>
+  <text x="312" y="236.1" font-family="Liberation Serif" font-size="16.5" fill="#00675F" text-anchor="middle" font-style="italic">F</text>
+  <text x="312" y="255.0" font-family="Liberation Sans" font-size="9.0" fill="#415762" text-anchor="middle">Fixed predictor</text>
+  <text x="441" y="236.1" font-family="Liberation Serif" font-size="15.9" fill="#1B303B" text-anchor="middle" font-style="italic">F(x)</text>
+  <text x="441" y="255.0" font-family="Liberation Sans" font-size="9.0" fill="#415762" text-anchor="middle">Prediction at</text>
+  <text x="441" y="266.4" font-family="Liberation Sans" font-size="9.0" fill="#415762" text-anchor="middle">the handoff</text>
+  <text x="17" y="283" font-family="Liberation Sans" font-size="9.25" fill="#1B303B" text-anchor="start">All seven checks: negative excursion <tspan font-weight="bold" fill="#00675F">32/32</tspan>; continued evolution 0/32; positive excursion 0/32.</text>
+  <text x="17" y="295.4" font-family="Liberation Sans" font-size="9.25" fill="#1B303B" text-anchor="start">Native reacquisition recovered these panels. After reveal, every request pair was feasible in all three arms.</text>
+</svg>

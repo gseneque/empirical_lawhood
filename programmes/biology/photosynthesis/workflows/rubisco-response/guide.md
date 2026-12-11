@@ -8,6 +8,8 @@ assesses the joint decision.
 Its conditional result leaves biological prediction and computational benefit
 as separate unresolved requirements.
 
+For the finite-cluster Galdieria experiment, use the [Val1 acquisition and CPU density procedure](../../../../../docs/using/rubisco-val1-pilot.md).
+
 For the retained initial Gp WT/I95M model, use the narrower
 [initial joint-root workflow](initial-root-v1.md). It accepts missing relative
 operands, retains their scientific prerequisites and performs no molecular

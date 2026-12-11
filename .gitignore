@@ -77,3 +77,14 @@ env/
 /paper-drafts/
 /paper/private/
 /docs/blog/
+/el-submission-packet/
+/POST1.0.md
+
+# Local editorial files for the 1.0.0 paper.
+/paper/v1.0.0/AGENTS.md
+/paper/v1.0.0/manuscript-0912.*
+/paper/v1.0.0/figures/OLD-b-experimental-tests.svg
+/paper/v1.0.0/figures/build_figures.py
+/paper/v1.0.0/revision-notes.md
+/paper/v1.0.0/support/package-checksums.sha256
+/paper/v1.0.0/support/review-validation.json

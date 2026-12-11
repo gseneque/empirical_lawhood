@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-09",
+  "scope": "Selected released source pointers; retrieval is not rerunning their experiments or verifying every retained numerical array.",
+  "sources": [
+    {
+      "id": "S0038",
+      "path": "programmes/foundations/emergent-structure/records/preparation-and-reuse-results.md",
+      "repository_full_name": "gseneque/empirical_lawhood",
+      "revision": "ef165bb1e735d393ecde6ed892c7304bbc414714",
+      "fetch_succeeded": true,
+      "git_blob_sha": "57aed86b49966992b0e84da7f9d13da0181f1ff8",
+      "display_url": "https://github.com/gseneque/empirical_lawhood/blob/ef165bb1e735d393ecde6ed892c7304bbc414714/programmes/foundations/emergent-structure/records/preparation-and-reuse-results.md"
+    },
+    {
+      "id": "S0039",
+      "path": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r23.json",
+      "repository_full_name": "gseneque/empirical_lawhood",
+      "revision": "ef165bb1e735d393ecde6ed892c7304bbc414714",
+      "fetch_succeeded": true,
+      "git_blob_sha": "7c86b7595275277ac1f74b334406b1dd1922900c",
+      "display_url": "https://github.com/gseneque/empirical_lawhood/blob/ef165bb1e735d393ecde6ed892c7304bbc414714/programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r23.json"
+    },
+    {
+      "id": "S0040",
+      "path": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r24.json",
+      "repository_full_name": "gseneque/empirical_lawhood",
+      "revision": "ef165bb1e735d393ecde6ed892c7304bbc414714",
+      "fetch_succeeded": true,
+      "git_blob_sha": "50cfba0b9f7640bf76fc864a663a63c52b43b9bb",
+      "display_url": "https://github.com/gseneque/empirical_lawhood/blob/ef165bb1e735d393ecde6ed892c7304bbc414714/programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r24.json"
+    },
+    {
+      "id": "S0041",
+      "path": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r25.json",
+      "repository_full_name": "gseneque/empirical_lawhood",
+      "revision": "ef165bb1e735d393ecde6ed892c7304bbc414714",
+      "fetch_succeeded": true,
+      "git_blob_sha": "44425fd4b9445d9c57c7f1e308a020bc59f50181",
+      "display_url": "https://github.com/gseneque/empirical_lawhood/blob/ef165bb1e735d393ecde6ed892c7304bbc414714/programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r25.json"
+    },
+    {
+      "id": "S0042",
+      "path": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r26.json",
+      "repository_full_name": "gseneque/empirical_lawhood",
+      "revision": "ef165bb1e735d393ecde6ed892c7304bbc414714",
+      "fetch_succeeded": true,
+      "git_blob_sha": "52dd6d3cdd1601ebbd961b2481e820b7f81cd2b6",
+      "display_url": "https://github.com/gseneque/empirical_lawhood/blob/ef165bb1e735d393ecde6ed892c7304bbc414714/programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r26.json"
+    },
+    {
+      "id": "S0043",
+      "path": "programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r27.json",
+      "repository_full_name": "gseneque/empirical_lawhood",
+      "revision": "ef165bb1e735d393ecde6ed892c7304bbc414714",
+      "fetch_succeeded": true,
+      "git_blob_sha": "fb96086fcfbfcd4fdd6dffe17f707bece820e0b1",
+      "display_url": "https://github.com/gseneque/empirical_lawhood/blob/ef165bb1e735d393ecde6ed892c7304bbc414714/programmes/foundations/emergent-structure/workflows/preparation-and-reuse/operands/r27.json"
+    },
+    {
+      "id": "S0044",
+      "path": "programmes/foundations/emergent-structure/records/matrix-sci01-retained-refresh-v1.md",
+      "repository_full_name": "gseneque/empirical_lawhood",
+      "revision": "ef165bb1e735d393ecde6ed892c7304bbc414714",
+      "fetch_succeeded": true,
+      "git_blob_sha": "d4db672d8c3b8e633c2d452da2b6db57bc5bcdb3",
+      "display_url": "https://github.com/gseneque/empirical_lawhood/blob/ef165bb1e735d393ecde6ed892c7304bbc414714/programmes/foundations/emergent-structure/records/matrix-sci01-retained-refresh-v1.md"
+    },
+    {
+      "id": "S0045",
+      "path": "programmes/foundations/emergent-structure/records/matrix-sci01-matched-accounting-v1.md",
+      "repository_full_name": "gseneque/empirical_lawhood",
+      "revision": "ef165bb1e735d393ecde6ed892c7304bbc414714",
+      "fetch_succeeded": true,
+      "git_blob_sha": "2edc6bc6dfceb2280b5308c49f482ef8bfbfb8cc",
+      "display_url": "https://github.com/gseneque/empirical_lawhood/blob/ef165bb1e735d393ecde6ed892c7304bbc414714/programmes/foundations/emergent-structure/records/matrix-sci01-matched-accounting-v1.md"
+    },
+    {
+      "id": "S0052",
+      "path": "paper/reviewer/evidence/foundations/november-synthesis.json",
+      "repository_full_name": "gseneque/empirical_lawhood",
+      "revision": "ef165bb1e735d393ecde6ed892c7304bbc414714",
+      "fetch_succeeded": true,
+      "git_blob_sha": "3a60716fa064a3493d7f307ea981c82d3387fb6c",
+      "display_url": "https://github.com/gseneque/empirical_lawhood/blob/ef165bb1e735d393ecde6ed892c7304bbc414714/paper/reviewer/evidence/foundations/november-synthesis.json"
+    },
+    {
+      "id": "S0053",
+      "path": "paper/reviewer/evidence/foundations/classical-successor-assessment.txt",
+      "repository_full_name": "gseneque/empirical_lawhood",
+      "revision": "ef165bb1e735d393ecde6ed892c7304bbc414714",
+      "fetch_succeeded": true,
+      "git_blob_sha": "7e6daa14a321a5dc27372b1b6efb298bc17c6170",
+      "display_url": "https://github.com/gseneque/empirical_lawhood/blob/ef165bb1e735d393ecde6ed892c7304bbc414714/paper/reviewer/evidence/foundations/classical-successor-assessment.txt"
+    },
+    {
+      "id": "S0071",
+      "path": "paper/reviewer/evidence/quake-e15/series-seal.json",
+      "repository_full_name": "gseneque/empirical_lawhood",
+      "revision": "ef165bb1e735d393ecde6ed892c7304bbc414714",
+      "fetch_succeeded": true,
+      "git_blob_sha": "9d0efb87986374bb7171de063cf96dcef0a86a0a",
+      "display_url": "https://github.com/gseneque/empirical_lawhood/blob/ef165bb1e735d393ecde6ed892c7304bbc414714/paper/reviewer/evidence/quake-e15/series-seal.json"
+    },
+    {
+      "id": "S0072",
+      "path": "paper/reviewer/evidence/quake-e15/replay.py",
+      "repository_full_name": "gseneque/empirical_lawhood",
+      "revision": "ef165bb1e735d393ecde6ed892c7304bbc414714",
+      "fetch_succeeded": true,
+      "git_blob_sha": "d7b4958047ba382896243a76ea28b8f712235603",
+      "display_url": "https://github.com/gseneque/empirical_lawhood/blob/ef165bb1e735d393ecde6ed892c7304bbc414714/paper/reviewer/evidence/quake-e15/replay.py"
+    },
+    {
+      "id": "S0750",
+      "path": "paper/reviewer/evidence/quake-e15/release-binding.json",
+      "repository_full_name": "gseneque/empirical_lawhood",
+      "revision": "ef165bb1e735d393ecde6ed892c7304bbc414714",
+      "fetch_succeeded": true,
+      "git_blob_sha": "a7f54c6ba82990bd6985e85300bda6742523049d",
+      "display_url": "https://github.com/gseneque/empirical_lawhood/blob/ef165bb1e735d393ecde6ed892c7304bbc414714/paper/reviewer/evidence/quake-e15/release-binding.json"
+    }
+  ]
+}

@@ -72,23 +72,10 @@ def _census(*, writer, plan, predecessor, proposal, require_absent, continuation
         if registry.fingerprint() != plan.registry_sha256:
             raise PermissionError('native continuation changes the frozen capability registry')
     else:
-        # A historical read uses the registry already authenticated with its
-        # authored graph. Unrelated new operations cannot invalidate old custody.
-        # Every selected manifest, including its implementation, must stay exact.
-        from empirical_lawhood.execution.capabilities import CapabilityRegistry
-        if (require_absent or type(retained_registry) is not CapabilityRegistry
-                or retained_registry.fingerprint() != plan.registry_sha256):
+        from empirical_lawhood.api.recursive_operations import require_retained_plan_capabilities
+        if require_absent:
             raise PermissionError('native continuation read changes its retained registry')
-        for task in plan.tasks:
-            key = task.capability.capability_key, task.capability.capability_version
-            try:
-                original_manifest = retained_registry.resolve(*key)
-                current_manifest = registry.resolve(*key)
-            except (KeyError, ValueError) as error:
-                raise PermissionError('native continuation read loses an original capability') from error
-            if (current_manifest != original_manifest
-                    or original_manifest.implementation_sha256 != task.capability_implementation_sha256):
-                raise PermissionError('native continuation read changes an original capability')
+        require_retained_plan_capabilities(plan, registry, retained_registry, operation='native continuation')
     by_key = {(row.selection.capability_key, row.selection.capability_version): row for row in declarations}
     def registration(task):
         try:

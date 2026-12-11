@@ -924,6 +924,26 @@ class _TemporalResult:
     denominator_stable: bool
 
 
+def temporal_development_operators(method_input, config, view_id):
+    """Fit the three homogeneous operators on development transitions only."""
+    transitions = [row for row in method_input.affine_transitions
+                   if row.split is DataSplit.CALIBRATION and row.state_view_id == view_id
+                   and row.numerical_view_id == config.primary_numerical_view_id]
+    edges = (("t0", "t1"), ("t1", "t2"), ("t0", "t2"))
+    operators: dict[tuple[str, str], npt.NDArray[np.float64]] = {}
+    for start, end in edges:
+        development = sorted(
+            (row for row in transitions if (row.start_anchor_id, row.end_anchor_id) == (start, end)),
+            key=lambda value: value.transition_id,
+        )
+        operators[(start, end)] = _homogeneous_fit(
+            np.asarray([_vector(value.start_state) for value in development]),
+            np.asarray([_vector(value.end_state) for value in development]),
+            float(config.affine_ridge),
+        )
+    return operators
+
+
 def _temporal_assessment(
     method_input: ResponseAlgebraMethodInput,
     config: ResponseAlgebraMethodConfig,
@@ -946,17 +966,7 @@ def _temporal_assessment(
     if any((start, end, split) not in by_edge_split for start, end in edges for split in DataSplit):
         return _TemporalResult(TemporalComposition.UNEVALUABLE, np.nan, np.nan, np.nan, True)
 
-    operators: dict[tuple[str, str], npt.NDArray[np.float64]] = {}
-    for start, end in edges:
-        development = sorted(
-            by_edge_split[(start, end, DataSplit.CALIBRATION)],
-            key=lambda value: value.transition_id,
-        )
-        operators[(start, end)] = _homogeneous_fit(
-            np.asarray([_vector(value.start_state) for value in development]),
-            np.asarray([_vector(value.end_state) for value in development]),
-            float(config.affine_ridge),
-        )
+    operators = temporal_development_operators(method_input, config, view_id)
     evaluation = sorted(
         by_edge_split[("t0", "t2", DataSplit.HELD_OUT)],
         key=lambda value: value.transition_id,

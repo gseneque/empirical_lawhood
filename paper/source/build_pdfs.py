@@ -21,10 +21,13 @@ import tempfile
 
 sys.dont_write_bytecode = True
 import pymupdf
+import yaml
 from storage import add_storage_arguments, external_directory
 
 BASE = Path(__file__).resolve().parents[1]
 STEMS = ('manuscript', 'revision-and-evidence-notes')
+ARCHIVE_PDF = 'evidence-archive-supplement.pdf'
+PUBLIC_PDFS = ('manuscript.pdf', 'supplement.pdf', 'supplementary-derivations.pdf', ARCHIVE_PDF)
 
 
 def digest(path: Path) -> str:
@@ -44,6 +47,16 @@ def run(command: list[str], **kwargs) -> subprocess.CompletedProcess[str]:
     return result
 
 
+def check_zenodo_record(source: Path, manifest: dict) -> None:
+    """Keep the first deposit of this paper distinct from the October paper."""
+    if manifest.get('zenodo_deposit') != 'new_record':
+        raise ValueError('The 1.0.0 paper requires a new Zenodo record.')
+    publication = yaml.safe_load((source / 'publication.yaml').read_bytes())
+    october = json.loads((source.parent / 'editions/v0.60-deposit/zenodo-record.json').read_bytes())
+    if publication.get('version-doi') in (october['doi'], october['conceptdoi']):
+        raise ValueError('The October paper DOI cannot identify the new 1.0.0 paper.')
+
+
 def revised_source(target, journal_source=None):
     public = BASE / 'v1.0.0'
     if target == 'journal':
@@ -61,34 +74,110 @@ def revised_source(target, journal_source=None):
         if not (source / 'submission.json').is_file():
             raise ValueError('RC3 supplies the October preprint. The 1.0.0 preprint is scheduled for the final release.')
     manifest = json.loads((source / 'submission.json').read_bytes())
-    outputs = ['manuscript.pdf', 'supplement.pdf']
+    outputs = ['manuscript.pdf', 'supplement.pdf'] if kind == 'journal' else list(PUBLIC_PDFS)
     if (manifest.get('edition') != '1.0.0' or manifest.get('kind') != kind
             or manifest.get('destinations') != {destination: outputs}):
         raise ValueError(f'The selected source does not declare an independent {kind} edition.')
+    if kind == 'preprint':
+        check_zenodo_record(source, manifest)
     return source, outputs
+
+
+def review_figures(pandoc, source, documents):
+    """Collect the local SVGs Pandoc actually reads, including reference-style images."""
+    figures = set()
+
+    def collect(node):
+        if node.get('t') == 'Image':
+            path = Path(node['c'][2][0])
+            if path.parent == Path('figures') and path.suffix == '.svg':
+                figures.add(source / path)
+        return node
+
+    for document in documents:
+        ast = run([pandoc, '--from=markdown', '--to=json', document.name], cwd=source)
+        json.loads(ast.stdout, object_hook=collect)
+    return sorted(figures)
+
+
+def render_review_figure(svg, pdf):
+    import cairosvg
+
+    with pymupdf.open(stream=cairosvg.svg2pdf(url=str(svg)), filetype='pdf') as document:
+        # Cairo's creation date uses wall-clock time even with SOURCE_DATE_EPOCH.
+        document.set_metadata({'creationDate': ''})
+        document.save(pdf, no_new_id=True)
+        document[0].get_pixmap(dpi=300).save(pdf.with_suffix('.png'))
 
 
 def build_revised(args, scratch, output, source, selection):
     scratch.mkdir(parents=True, exist_ok=True)
     output.mkdir(parents=True, exist_ok=True)
     env = dict(os.environ, SOURCE_DATE_EPOCH='1796342400', FORCE_SOURCE_DATE='1', TZ='UTC')
-    inputs = [source / name for name in ('submission.json', 'manuscript.md', 'supplement.md', 'pdf.yaml', 'review-pdf.lua')]
-    inputs += [BASE / 'source' / name for name in ('pdf_filter.lua', 'pdf-compatibility.tex')]
-    inputs += sorted((source / 'figures').glob('*.pdf'))
+    public = args.target != 'journal'
+    review = args.target == 'review'
+    documents = [(source / name).with_suffix('.md') for name in selection if name != ARCHIVE_PDF]
+    inputs = [source / 'submission.json', *documents, source / 'pdf.yaml']
+    inputs.extend(sorted(source.glob('*.bib')))
+    inputs.extend(sorted(source.glob('*.csl')))
+    if (source / 'preprint.latex').is_file():
+        inputs.append(source / 'preprint.latex')
+    if (source / 'review-pdf.lua').is_file():
+        inputs.append(source / 'review-pdf.lua')
+    figure_outputs = []
+    if public:
+        archive = source / 'support' / ARCHIVE_PDF
+        expected_archive = json.loads((source / 'submission.json').read_bytes())['historical_archive_sha256']
+        if digest(archive) != expected_archive:
+            raise ValueError('The historical archive differs from the selected original.')
+        inputs.extend([source / 'publication.yaml', archive])
+        figures = review_figures(args.pandoc, source, documents)
+        inputs += [BASE / 'source/pdf-compatibility.tex', Path(__file__).resolve(), *figures]
+    else:
+        if (source / 'publication.yaml').is_file():
+            inputs.append(source / 'publication.yaml')
+        inputs += [BASE / 'source' / name for name in ('pdf_filter.lua', 'pdf-compatibility.tex')]
+        inputs += sorted((source / 'figures').glob('*.pdf'))
+        inputs += sorted((source / 'figures').glob('*.svg'))
+    original_hashes = [digest(path) for path in inputs]
     with tempfile.TemporaryDirectory(dir=scratch) as directory:
         # Preserve the edition's relative links and shared filter paths.
         work = Path(directory) / 'paper/v1.0.0'
         work.mkdir(parents=True)
-        for name in ('pdf.yaml', 'review-pdf.lua', 'manuscript.md', 'supplement.md'):
-            shutil.copy2(source / name, work / name)
-        shutil.copytree(source / 'figures', work / 'figures')
+        for path in inputs:
+            if path.parent == source:
+                shutil.copy2(path, work / path.name)
+        if public:
+            for svg in figures:
+                relative = svg.relative_to(source)
+                local = work / relative
+                local.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(svg, local)
+                render_review_figure(local, local.with_suffix('.pdf'))
+                if review:
+                    figure_outputs.extend((relative.with_suffix('.pdf'), relative.with_suffix('.png')))
+        elif (source / 'figures').is_dir():
+            shutil.copytree(source / 'figures', work / 'figures')
         shutil.copytree(BASE / 'source', work.parent / 'source',
                         ignore=shutil.ignore_patterns('__pycache__', 'tests', 'tex'))
-        for name in selection:
+        if review and figures:
+            captions = Path('figures/figure-captions.md')
+            run([args.pandoc, '--from=markdown', '--to=markdown', '--wrap=none',
+                 '--lua-filter=review-pdf.lua', '--metadata=figure-captions-only:true',
+                 'manuscript.md', '-o', str(work / captions)], cwd=work)
+            figure_outputs.append(captions)
+        for doc in documents:
             run([args.pandoc, '--defaults', 'pdf.yaml', '--pdf-engine', args.engine,
-                 Path(name).with_suffix('.md').as_posix(), '-o', str(work / name)],
+                 doc.name, '-o', str(work / doc.with_suffix('.pdf').name)],
                 cwd=work, env=env)
+        if public:
+            shutil.copyfile(archive, work / ARCHIVE_PDF)
+        if [digest(path) for path in inputs] != original_hashes:
+            raise ValueError('A publication input changed while the preprint was building.')
         for name in selection:
+            if name == ARCHIVE_PDF:
+                shutil.copyfile(work / name, output / name)
+                continue
             # Pandoc can rewrite the PDF identifier when resolving media extracted in a
             # randomly named temporary directory. Bind it to the selected build inputs.
             with pymupdf.open(work / name) as original:
@@ -96,16 +185,20 @@ def build_revised(args, scratch, output, source, selection):
                 # TeX's xref stream first so the updated ID survives serialization.
                 normalized = original.tobytes(no_new_id=True)
             with pymupdf.open(stream=normalized, filetype="pdf") as document:
-                digests = [digest(path) for path in inputs]
-                file_id = hashlib.sha256((name + "".join(digests)).encode()).hexdigest()[:32]
+                file_id = hashlib.sha256((name + "".join(original_hashes)).encode()).hexdigest()[:32]
                 document.xref_set_key(-1, "ID", f"[<{file_id}><{file_id}>]")
                 document.save(output / name, no_new_id=True)
+        for asset in figure_outputs:
+            (output / asset).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(work / asset, output / asset)
     report = dict(edition=args.edition, target=args.target,
                   pandoc=run([args.pandoc, '--version']).stdout.splitlines()[0],
                   engine=run([args.engine, '--version']).stdout.splitlines()[0],
                   date_epoch=env['SOURCE_DATE_EPOCH'],
                   inputs=[identity(path, BASE if path.is_relative_to(BASE) else source) for path in inputs],
-                  outputs=[identity(output / name, output) for name in selection])
+                  outputs=[identity(output / name, output) for name in [*selection, *figure_outputs]])
+    if public:
+        report['figure_renderer'] = 'CairoSVG ' + importlib.metadata.version('CairoSVG')
     (output / 'build-manifest.json').write_text(json.dumps(report, indent=2) + chr(10))
 
 
@@ -115,8 +208,9 @@ def main() -> None:
     parser.add_argument('--scratch-dir', type=Path, required=True)
     parser.add_argument('--pandoc', default=shutil.which('pandoc'))
     parser.add_argument('--edition', choices=('0.60', '1.0.0'), default='0.60')
-    parser.add_argument('--target', choices=('preprint', 'zenodo', 'journal'), default='preprint',
-                        help='The public preprint is the Zenodo selection.')
+    parser.add_argument('--target', choices=('preprint', 'zenodo', 'journal', 'review'), default='preprint',
+                        help='The 1.0.0 Zenodo and review targets produce the same four public PDFs. '
+                             'Review also exports the figures and captions.')
     parser.add_argument('--journal-source', type=Path, help='Separate private journal source directory.')
     parser.add_argument('--engine')
     add_storage_arguments(parser)
@@ -126,8 +220,8 @@ def main() -> None:
             source, selection = revised_source(args.target, args.journal_source)
         except (OSError, ValueError) as error:
             parser.error(str(error))
-    elif args.journal_source is not None or args.target == 'journal':
-        parser.error('The journal source must use the revised edition builder.')
+    elif args.journal_source is not None or args.target in ('journal', 'review'):
+        parser.error('The journal and review targets require the revised edition builder.')
     if not args.pandoc:
         import pypandoc
         args.pandoc = pypandoc.get_pandoc_path()

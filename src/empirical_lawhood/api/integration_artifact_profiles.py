@@ -10,10 +10,12 @@ from empirical_lawhood.api.recursive_operations import operation_storage_codecs
 
 def _integration_validators() -> ArtifactProfileValidatorRegistry:
     return ArtifactProfileValidatorRegistry(binary_codecs=operation_storage_codecs(),
-        numpy_contracts=(NumpyArrayContract(ARRAY_PAYLOAD_SCHEMA, "float64", (None,)),))
+        numpy_contracts=(NumpyArrayContract(ARRAY_PAYLOAD_SCHEMA, "float64", (None,)),
+                         NumpyArrayContract("empirical-lawhood/studies/rf7-actions", "float64", (5, 80, 2)),
+                         NumpyArrayContract("empirical-lawhood/studies/rf7-corpus", "float64", (4, 8, 5, 81, 8))))
 
 
-# Preserve every default production profile and the one exact RC array shape.
+# Preserve the source-bound RC and RF7 array contracts.
 # No generic NumPy, Arrow, Parquet or HDF5 admission is introduced.
 INTEGRATION_ARTIFACT_PROFILE_VALIDATORS = _integration_validators()
 

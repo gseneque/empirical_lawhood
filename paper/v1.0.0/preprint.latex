@@ -1,0 +1,5 @@
+% The default template declares citation commands before its header includes.
+$if(csl-refs)$
+\ifdefined\NewDocumentCommand\else\RequirePackage{xparse}\fi
+$endif$
+$default.latex()$

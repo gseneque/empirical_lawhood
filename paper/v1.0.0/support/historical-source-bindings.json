@@ -1,0 +1,56 @@
+{
+  "status": "Bindings transcribed from the supplied register; original historical files not retrieved in this review",
+  "sources": [
+    {
+      "id": "S0370",
+      "repository": "icf-yolo",
+      "path": "docs/results/gym-torax-mesoscopic-response-v1.md",
+      "revision": "19cbeebe3b2bf7e31aa9ba11dd7034f3ca350e59",
+      "sha256": "535e5a0383ce12aac832a3f93ddf3b34dce34e6cf05e1a753ac72dd547313d68"
+    },
+    {
+      "id": "S0430",
+      "repository": "icf-yolo",
+      "path": "docs/results/cross-substrate-supplementary-posthoc-v1.md",
+      "revision": "19cbeebe3b2bf7e31aa9ba11dd7034f3ca350e59",
+      "sha256": "5811552307961d1430b724fe1cc84c57c5d78bb371b1dc58ee83c333df32fca1"
+    },
+    {
+      "id": "S0364",
+      "repository": "icf-yolo",
+      "path": "docs/results/response-formalization-and-topological-substrate-tranche-v1.md",
+      "revision": "19cbeebe3b2bf7e31aa9ba11dd7034f3ca350e59",
+      "sha256": "88a13ac06b293eb434b63652f4f9b0ae00f3759845bf2fc1c5b6dfb9365448a2"
+    },
+    {
+      "id": "S0259",
+      "repository": "icf-yolo",
+      "path": "docs/results/gym-torax-response-algebra-v1.md",
+      "revision": "19cbeebe3b2bf7e31aa9ba11dd7034f3ca350e59",
+      "sha256": "52f6fb6ca78428369b60613454f88c02011f2c8fc533f2bd98f17d16370e5fff"
+    },
+    {
+      "id": "S0454",
+      "repository": "icf-yolo",
+      "path": "docs/results/staged-gym-torax-multiaxis-pybamm-boptest-successor-v8-closeout-v1.md",
+      "revision": "70ad6708799f0e8070526ef15c1da4870e080238",
+      "sha256": "dc420fa0fb5badafc60b89847bba86f51c3671144b37205a78777f37eff81ac7"
+    }
+  ],
+  "recovery_review_2026_12_09": {
+    "outcome": "No original historical report was recovered through the accessible GitHub and Library sources during this review. This is a retrieval limitation, not a finding that the records do not exist.",
+    "github_checks": [
+      "Exact icf-yolo repository search",
+      "Complete installed-repository search for icf-yolo",
+      "Repository search under gseneque",
+      "Attempt to resolve archived report revision in gseneque/empirical_lawhood"
+    ],
+    "library_checks": [
+      "Exact historical report filenames",
+      "Historical or mathematical-results bundle titles",
+      "RF7, P3A10, P3A11, and RA5 identifiers",
+      "Distinctive numerical values and archived report revision"
+    ],
+    "interpretive_limit": "The supplied register preserves source identity. It does not independently verify every historical numerical passage in the manuscript; those original report bytes remain to be supplied or reproduced."
+  }
+}

@@ -1,10 +1,24 @@
-# Verify the October paper and use the shared PDF builder
+# Build the 1.0.0 evidence supplement and verify the October paper
 
 SPDX-License-Identifier: CC-BY-4.0
 
 RC3 supplies the October deposit and its source files.
 Use the shared builder below for an October derivative.
 Use the [reviewer guide](../../paper/reviewer/README.md) to check the selected study evidence.
+
+## Build the new 1.0.0 paper
+
+The [selected-study guide](../../paper/v1.0.0/supplement.md) separates the original preparations, producing revisions, bounds and outcomes from each current-code recreation. The [historical archive](../../paper/v1.0.0/evidence-archive-supplement.pdf) gives the wider register and the July–December dated indexes. The [edition index](../../paper/v1.0.0/README.md) describes the title metadata, registers and source files.
+
+With the locked `paper` profile selected, run the following command with separate scratch and empty output directories under your mounted storage root.
+
+```sh
+uv run --no-sync python paper/source/build_pdfs.py --edition 1.0.0 --target preprint \
+  --storage-mount "$EL_STORAGE_MOUNT" --storage-root "$EL_STORAGE_ROOT" \
+  --scratch-dir "$EL_STORAGE_ROOT/paper-scratch" --output-dir "$EL_STORAGE_ROOT/preprint-build"
+```
+
+The public targets `zenodo` and `preprint` write four sibling PDFs and their build manifest. The builder typesets the manuscript, selected-study guide and Supplementary Information (mathematical derivations). The builder verifies and copies the original historical archive byte for byte. The `review` target produces the same four PDFs plus the vector figures, PNG previews and caption list. Select the new PDFs in `paper/v1.0.0/` after review. Use a new Zenodo upload for this paper. Its record DOI supplies the public links between the four files. The [deposit instructions](../../paper/v1.0.0/README.md#deposit-the-new-paper) give the metadata and release sequence. The journal target takes its documents from the separate journal workspace.
 
 ## October edition
 

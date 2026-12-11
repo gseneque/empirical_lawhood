@@ -2,7 +2,11 @@
 
 SPDX-License-Identifier: CC-BY-4.0
 
-## 1.0.0 (unreleased)
+## 1.0.0
+
+### Paper and reviewer evidence
+
+- Added *The conditional structure of empirical lawhood*, its three supplements and instructions for reproducing all 16 reported comparisons from the public checkout. [Paper DOI](https://doi.org/10.5281/zenodo.25075522) · [Study evidence dataset](https://doi.org/10.5281/zenodo.25076274) · [Reviewer guide](paper/v1.0.0/reproduce.md)
 
 ### RC3 study operations and reviewer evidence
 

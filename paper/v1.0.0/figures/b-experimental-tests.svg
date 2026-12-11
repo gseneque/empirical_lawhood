@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="93.5294mm" viewBox="0 40 510 265" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Conditions that determine a law’s use</title>
+  <desc id="figure-description">The selective conductance pulse tests which history a conditional response requires. The connecting-edge test measures what must pass between graph modules. In the six-matrix system, a physical intervention prepares a state within a fixed predictor’s supported domain. The printed values come from the original held cohorts. Native reacquisition reproduced the fixed-waveform panels. The preparation comparison concerns prospective warrant. Feasible responses existed in all arms.</desc>
+  <rect x="0" y="0" width="510" height="338" fill="#FFFFFF" stroke="none" stroke-width="0.7" />
+  <polyline points="135,48 135,301" fill="none" stroke="#CBD5D6" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="butt" />
+  <polyline points="17.00,122.00 493.00,122.00" fill="none" stroke="#CBD5D6" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="butt" />
+  <polyline points="17.00,213.00 493.00,213.00" fill="none" stroke="#CBD5D6" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="butt" />
+  <text x="4" y="64" font-family="Liberation Sans" font-size="10.2" fill="#1B303B" font-weight="bold">a</text>
+  <text x="17" y="64" font-family="Liberation Sans" font-size="11.6" fill="#1B303B" text-anchor="start" font-weight="bold">Retain history</text>
+  <text x="17" y="80" font-family="Liberation Sans" font-size="8.8" fill="#1B303B" text-anchor="start">Selective conductance pulse</text>
+  <text x="17" y="94" font-family="Liberation Sans" font-size="8.8" fill="#415762" text-anchor="start">1,024 original histories</text>
+  <text x="4" y="151" font-family="Liberation Sans" font-size="10.2" fill="#1B303B" font-weight="bold">b</text>
+  <text x="17" y="151" font-family="Liberation Sans" font-size="11.6" fill="#1B303B" text-anchor="start" font-weight="bold">Preserve interface</text>
+  <text x="17" y="167" font-family="Liberation Sans" font-size="9.4" fill="#1B303B" text-anchor="start">Connecting-edge test</text>
+  <text x="17" y="181" font-family="Liberation Sans" font-size="8.8" fill="#415762" text-anchor="start">8 original held graphs</text>
+  <text x="4" y="239" font-family="Liberation Sans" font-size="10.2" fill="#1B303B" font-weight="bold">c</text>
+  <text x="17" y="239" font-family="Liberation Sans" font-size="11.6" fill="#1B303B" text-anchor="start" font-weight="bold">Prepare applicability</text>
+  <text x="17" y="255" font-family="Liberation Sans" font-size="9.4" fill="#1B303B" text-anchor="start">Six-matrix preparation</text>
+  <text x="17" y="269" font-family="Liberation Sans" font-size="8.8" fill="#415762" text-anchor="start">32 original matched roots</text>
+  <text x="147" y="56" font-family="Liberation Sans" font-size="9.0" fill="#1B303B" text-anchor="start" font-weight="bold">Summed grounded voltage</text>
+  <polyline points="146.00,82.00 294.00,82.00" fill="none" stroke="#415762" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="butt" />
+  <rect x="216" y="74" width="58" height="8" fill="#EFF6F4" stroke="#00675F" stroke-width="0.8" />
+  <text x="245" y="69" font-family="Liberation Sans" font-size="8.4" fill="#00675F" text-anchor="middle">pulse</text>
+  <polyline points="158.00,82.00 158.00,86.00" fill="none" stroke="#1B303B" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="butt" />
+  <text x="158" y="96" font-family="Liberation Sans" font-size="8.4" fill="#1B303B" text-anchor="middle">−0.25</text>
+  <polyline points="216.00,82.00 216.00,86.00" fill="none" stroke="#1B303B" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="butt" />
+  <text x="216" y="96" font-family="Liberation Sans" font-size="8.4" fill="#1B303B" text-anchor="middle">0</text>
+  <polyline points="274.00,82.00 274.00,86.00" fill="none" stroke="#1B303B" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="butt" />
+  <text x="274" y="96" font-family="Liberation Sans" font-size="8.4" fill="#1B303B" text-anchor="middle">0.25</text>
+  <circle cx="158" cy="82" r="2.7" fill="#1B303B" stroke="none" stroke-width="0.7" />
+  <circle cx="216" cy="82" r="2.7" fill="#1B303B" stroke="none" stroke-width="0.7" />
+  <text x="216" y="111" font-family="Liberation Sans" font-size="8.6" fill="#415762" text-anchor="middle">Time (model units)</text>
+  <text x="315" y="56" font-family="Liberation Sans" font-size="9.2" fill="#1B303B" text-anchor="start" font-weight="bold">Omitting the earlier sample</text>
+  <text x="315" y="78" font-family="Liberation Sans" font-size="13.6" fill="#00675F" text-anchor="start" font-weight="bold">0.0302223</text>
+  <text x="384" y="78" font-family="Liberation Sans" font-size="9.0" fill="#1B303B" text-anchor="start">model-voltage units</text>
+  <text x="315" y="92" font-family="Liberation Sans" font-size="9.15" fill="#1B303B" text-anchor="start">RMS error against the two-sample target</text>
+  <text x="315" y="108" font-family="Liberation Sans" font-size="8.8" fill="#415762" text-anchor="start">97.5% interval 0.0287940–0.0317940</text>
+  <text x="147" y="140" font-family="Liberation Sans" font-size="9.0" fill="#1B303B" text-anchor="start" font-weight="bold">Interface in the joined model</text>
+  <text x="315" y="140" font-family="Liberation Sans" font-size="9.2" fill="#1B303B" text-anchor="start" font-weight="bold">Mean max. rollout error</text>
+  <text x="435" y="140" font-family="Liberation Sans" font-size="9.2" fill="#1B303B" text-anchor="start" font-weight="bold">Bound</text>
+  <text x="147" y="163.2" font-family="Liberation Sans" font-size="9.2" fill="#1B303B" text-anchor="start">Omitted</text>
+  <rect x="199" y="152" width="18" height="16" fill="#FFFFFF" stroke="#415762" stroke-width="0.85" />
+  <text x="208" y="163.35" font-family="Liberation Sans" font-size="9.4" fill="#1B303B" text-anchor="middle" font-weight="bold">A</text>
+  <rect x="267" y="152" width="18" height="16" fill="#FFFFFF" stroke="#415762" stroke-width="0.85" />
+  <text x="276" y="163.35" font-family="Liberation Sans" font-size="9.4" fill="#1B303B" text-anchor="middle" font-weight="bold">B</text>
+  <polyline points="217.00,160.00 229.00,160.00" fill="none" stroke="#A6B5B8" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="butt" />
+  <polyline points="255.00,160.00 267.00,160.00" fill="none" stroke="#A6B5B8" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="butt" />
+  <text x="315" y="163.55" font-family="Liberation Sans" font-size="11.5" fill="#1B303B" text-anchor="start">0.01656</text>
+  <text x="435" y="163.55" font-family="Liberation Sans" font-size="9.8" fill="#415762" text-anchor="start">2.73 × 10</text>
+  <text x="476.6" y="159.3" font-family="Liberation Sans" font-size="8.4" fill="#415762" text-anchor="start">−9</text>
+  <text x="147" y="195.2" font-family="Liberation Sans" font-size="9.2" fill="#1B303B" text-anchor="start">Measured</text>
+  <rect x="199" y="184" width="18" height="16" fill="#FFFFFF" stroke="#415762" stroke-width="0.85" />
+  <text x="208" y="195.35" font-family="Liberation Sans" font-size="9.4" fill="#1B303B" text-anchor="middle" font-weight="bold">A</text>
+  <rect x="267" y="184" width="18" height="16" fill="#FFFFFF" stroke="#415762" stroke-width="0.85" />
+  <text x="276" y="195.35" font-family="Liberation Sans" font-size="9.4" fill="#1B303B" text-anchor="middle" font-weight="bold">B</text>
+  <polyline points="217.00,192.00 267.00,192.00" fill="none" stroke="#00675F" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="butt" />
+  <circle cx="217" cy="192" r="2.1" fill="#00675F" stroke="none" stroke-width="0.7" />
+  <circle cx="267" cy="192" r="2.1" fill="#00675F" stroke="none" stroke-width="0.7" />
+  <text x="315" y="195.55" font-family="Liberation Sans" font-size="11.5" fill="#00675F" text-anchor="start" font-weight="bold">0.000654</text>
+  <text x="435" y="195.55" font-family="Liberation Sans" font-size="9.8" fill="#415762" text-anchor="start">0.02275</text>
+  <text x="147" y="232" font-family="Liberation Sans" font-size="9.0" fill="#1B303B" text-anchor="start" font-weight="bold">Delivered schedule</text>
+  <text x="315" y="232" font-family="Liberation Sans" font-size="9.05" fill="#1B303B" text-anchor="start" font-weight="bold">Roots passing all seven validity checks</text>
+  <text x="147" y="252.1" font-family="Liberation Sans" font-size="9.15" fill="#1B303B" text-anchor="start">Continued evolution</text>
+  <polyline points="316.00,249.00 414.00,249.00" fill="none" stroke="#CBD5D6" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="butt" />
+  <circle cx="316" cy="249" r="2.4" fill="#FFFFFF" stroke="#415762" stroke-width="0.9" />
+  <text x="431" y="252.5" font-family="Liberation Sans" font-size="10.1" fill="#1B303B" text-anchor="start">0/32</text>
+  <text x="147" y="273.1" font-family="Liberation Sans" font-size="9.15" fill="#1B303B" text-anchor="start">Negative excursion</text>
+  <rect x="316" y="267" width="98" height="6" fill="#00675F" stroke="none" stroke-width="0.7" />
+  <text x="431" y="273.5" font-family="Liberation Sans" font-size="10.1" fill="#00675F" text-anchor="start" font-weight="bold">32/32</text>
+  <text x="147" y="294.1" font-family="Liberation Sans" font-size="9.15" fill="#1B303B" text-anchor="start">Positive excursion</text>
+  <polyline points="316.00,291.00 414.00,291.00" fill="none" stroke="#CBD5D6" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="butt" />
+  <circle cx="316" cy="291" r="2.4" fill="#FFFFFF" stroke="#415762" stroke-width="0.9" />
+  <text x="431" y="294.5" font-family="Liberation Sans" font-size="10.1" fill="#1B303B" text-anchor="start">0/32</text>
+</svg>

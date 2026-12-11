@@ -68,7 +68,39 @@ def prepare(argv=None):
     fields = ops.add_parser("read-crossed-fields", help="Reconstruct the signed field bounds and their recorded recovery")
     fields.add_argument("--native-root", type=Path, required=True)
     fields.add_argument("--manifest-sha256", required=True)
+    val1_source = argparse.ArgumentParser(add_help=False)
+    val1_source.add_argument("--native-root", type=Path, required=True)
+    val1_source.add_argument("--manifest-sha256", required=True)
+    ops.add_parser("check-val1-densities", parents=[val1_source],
+                   help="Re-evaluate all eight dry GPU densities with CPU PySCF")
+    val1_panel = argparse.ArgumentParser(add_help=False, parents=[val1_source])
+    val1_panel.add_argument("--panel", choices=("electronic", "full"), required=True)
+    val1_panel.add_argument("--interpreter", type=Path, help="Python from the selected native calculation environment")
+    inspect = ops.add_parser("prepare-val1-acquisition", parents=[val1_panel],
+                             help="Verify the starting panel and optionally export its original inputs")
+    inspect.add_argument("--output", type=Path, help="Fresh directory for a portable input selection")
+    acquire = ops.add_parser("acquire-val1", parents=[val1_panel],
+                             help="Acquire the assigned Val1 states in a fresh local workspace")
+    acquire.add_argument("--output", type=Path, required=True)
+    acquire.add_argument("--timeout-seconds", type=int, required=True)
     args = parse_study_selection(cli, argv)
+    if args.operation == "check-val1-densities":
+        from empirical_lawhood.api.domain_composition.rubisco_response.val1_densities import check_val1_densities
+        result = check_val1_densities(args.native_root, manifest_sha256=args.manifest_sha256)
+        print(json.dumps(result, indent=2, allow_nan=False))
+        return
+    if args.operation in ("prepare-val1-acquisition", "acquire-val1"):
+        from empirical_lawhood.api.domain_composition.rubisco_response.val1_acquisition import (
+            acquire_val1, prepare_val1_acquisition,
+        )
+        selection = dict(manifest_sha256=args.manifest_sha256, panel=args.panel, output=args.output,
+                         interpreter=args.interpreter)
+        if args.operation == "acquire-val1":
+            result = acquire_val1(args.native_root, timeout_seconds=args.timeout_seconds, **selection)
+        else:
+            result = prepare_val1_acquisition(args.native_root, **selection)
+        print(json.dumps(result, indent=2, allow_nan=False))
+        return
     if args.operation == "read-crossed-fields":
         from empirical_lawhood.api.domain_composition.rubisco_response.crossed_fields import read_crossed_fields
         print(json.dumps(read_crossed_fields(args.native_root, manifest_sha256=args.manifest_sha256),

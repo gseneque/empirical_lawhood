@@ -1,0 +1,88 @@
+{
+  "archive_sha256": "5c877d47bbc2ec40fff3cd9c0aaeafb3c25c4576e007a471d495b8a228df3b82",
+  "evidence_role": "Exposed preparations or retained numerical observations. No newly acquired observations.",
+  "files": [
+    {
+      "bytes": 35233,
+      "relative_path": "runs/boptest_relational_receiver_v2/evaluation/receivers.parquet",
+      "sha256": "0b90779cde4cf0e0fdcd472f9e93d8c9e3bd41052e1b9fe21e2ec6f8d7f47f1a",
+      "study": "P3A11"
+    },
+    {
+      "bytes": 24848,
+      "relative_path": "runs/boptest_relational_receiver_v2/evaluation/paired.parquet",
+      "sha256": "50b61b6f92e6d76c5729b0f3955b305ed75b7fd0c6d842c9a82829fa5e284178",
+      "study": "P3A10"
+    },
+    {
+      "bytes": 1254865,
+      "relative_path": "runs/gym_torax_mesoscopic_response_v1r4/evaluation/paired_response_records.parquet",
+      "sha256": "55f30f8d4ebcd4fb9e434317da1a8f182d2b91fad3dd59feead555d1a5f9f2d6",
+      "study": "P3A10"
+    },
+    {
+      "bytes": 894168,
+      "relative_path": "runs/gym_torax_temporal_composition_confirmation_v1/attempt-003/development/authoring/spec.json",
+      "sha256": "3158befbe92e49f7e13c5ba5c2b3ed9934d9dace64cffd4614808a6354adfe8b",
+      "study": "RA5"
+    },
+    {
+      "bytes": 35004,
+      "relative_path": "runs/ose-v8-staged-hybrid-v1/tranche-freeze/v1/control/pybamm-design.json",
+      "sha256": "f49739e778ed806f2782e6f61bfaf03dbd92f5562badd124e8b7195aa84e773a",
+      "study": "PyBaMM"
+    },
+    {
+      "bytes": 4500,
+      "relative_path": "runs/gym_torax_mesoscopic_response_v1r4/development/medium_cells.parquet",
+      "sha256": "9ee569adc99db053a44e022162d969c75487efe2ebc71aa18442e3af18bf258f",
+      "study": "X5"
+    },
+    {
+      "bytes": 4495,
+      "relative_path": "runs/gym_torax_mesoscopic_response_v1r4/freeze/evaluation_cells.parquet",
+      "sha256": "27147d965242e61993722dac256be9370d44536d2c3be3bd83bbefeda7533f02",
+      "study": "X5"
+    },
+    {
+      "bytes": 839,
+      "relative_path": "runs/gym_torax_mesoscopic_response_v1r4/development/selected_interior_medium.json",
+      "sha256": "b9b6b9f8b824f85907f2f85b2e5bbd08ff43f7fc5cd3e8da8d2ae3c78757d464",
+      "study": "X5"
+    },
+    {
+      "bytes": 963288,
+      "relative_path": "sci01/matched-operands.json.gz",
+      "sha256": "480741ec328c12817fd749f304b074abca1395061d8a31555e7d014fe785feb2",
+      "study": "SCI01"
+    }
+  ],
+  "format": "historical response and SCI01 release inputs v1",
+  "sci01_source": {
+    "assigned_groups": 16,
+    "assigned_pairs": 64,
+    "common_receiver": "nominal case within each group, original scales",
+    "encoded_bytes": 963288,
+    "input_sha256": "480741ec328c12817fd749f304b074abca1395061d8a31555e7d014fe785feb2",
+    "retained_cells": 1024,
+    "sign": "model minus native",
+    "signed_components": 24,
+    "source_completion_sha256": "ccefefe7e0ff42d47fc7a5b7c441d46b01a66bb7d2b4c2a34b6bfcf40b823189",
+    "source_members_sha256": {
+      "matched-cells.json": "d80fd4e3baaa2ccd4496f31b3891dc50aab5c8f86a16d924f19a83c140107d5b",
+      "summary.json": "c50128c84954e176563dea4ce4421e7fe1cc7064542d9aa0d20b7c7fee0417c3",
+      "unavailable-pairs.json": "64e726f4212953014c094ded77d9659acc67297558724c31759199582a5c0bf3"
+    }
+  },
+  "scope": "Input to retained accounting on exposed observations for P3A10, P3A11 and SCI01. Only preparation definitions are supplied for X5, RA5 and PyBaMM, whose simulations generate their own observations.",
+  "study_sources": {
+    "P3A10": "icf-yolo 2c9c7faac0a7c0a55276addb7402e79ad08dd727",
+    "P3A11": "icf-yolo 2c9c7faac0a7c0a55276addb7402e79ad08dd727",
+    "PyBaMM": "icf-yolo 0872aa23326c733312a064acc4564d685f4d7072",
+    "RA5": "icf-yolo 0ce19a19d51ec5dabb923fc5daef500d2a630249",
+    "SCI01": "EL a4f155d3a9b3 (E4), ea10c3ce0517 (refresh), c53b841c77cb (matched analysis working tree), authenticated completion and member digests below",
+    "X5": "icf-yolo ae022bfa6bd9be6c93d1ce037c0177bffe925758"
+  },
+  "verification": "The source reader checked original physical bytes, matching publication metadata and the v6 commit marker where present. The SCI01 projector read the separately committed analysis and verified all its members before selecting the four signed vectors, pair identities and original numerical masks. ZIP compression is lossless.",
+  "verified_at_source_revision": "856397da7b0293063112c85500fc3f29e4c4bcad"
+}

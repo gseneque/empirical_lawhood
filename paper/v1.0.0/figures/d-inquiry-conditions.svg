@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="77.2941mm" viewBox="0 59 510 219" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Inquiry produces the conditions of a further test</title>
+  <desc id="figure-description">One participant’s continuing Quake encounter. The failed height prediction at decision 34 was retained. At decision 225 its presence affected selection of a sidestep; both the frozen and current participants selected a turn when that result was withheld in replay. The replay establishes a decision dependency and stops at the changed choice. On the realised trajectory the sidestep supplied height for the decision-226 130-millisecond turn test, whose heading prediction failed. This is one continuing physical history, not evidence that the replayed turn would have produced a different subsequent trajectory.</desc>
+  <rect x="0" y="0" width="510" height="313" fill="#FFFFFF" stroke="none" stroke-width="0.7" />
+  <text x="17" y="74" font-family="Liberation Sans" font-size="9.35" fill="#415762" text-anchor="start" font-weight="bold">Decision 34</text>
+  <text x="184" y="74" font-family="Liberation Sans" font-size="9.35" fill="#415762" text-anchor="start" font-weight="bold">Decision 225</text>
+  <text x="352" y="74" font-family="Liberation Sans" font-size="9.35" fill="#415762" text-anchor="start" font-weight="bold">Realised preparation</text>
+  <polyline points="24.00,86.00 178.80,86.00" fill="none" stroke="#415762" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="butt" />
+  <polygon points="183.00,86.00 178.40,88.44 178.40,83.56" fill="#415762" />
+  <polyline points="191.00,86.00 346.80,86.00" fill="none" stroke="#415762" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="butt" />
+  <polygon points="351.00,86.00 346.40,88.44 346.40,83.56" fill="#415762" />
+  <circle cx="21" cy="86" r="2.8" fill="#1B303B" stroke="none" stroke-width="0.7" />
+  <circle cx="188" cy="86" r="2.8" fill="#1B303B" stroke="none" stroke-width="0.7" />
+  <circle cx="356" cy="86" r="2.8" fill="#00675F" stroke="none" stroke-width="0.7" />
+  <text x="17" y="106" font-family="Liberation Sans" font-size="11.1" fill="#1B303B" text-anchor="start" font-weight="bold">Height prediction tested</text>
+  <text x="17" y="124" font-family="Liberation Sans" font-size="9.7" fill="#1B303B" text-anchor="start">No rise observed</text>
+  <text x="184" y="106" font-family="Liberation Sans" font-size="11.1" fill="#1B303B" text-anchor="start" font-weight="bold">Result retained</text>
+  <text x="184" y="122.0" font-family="Liberation Sans" font-size="9.5" fill="#415762" text-anchor="start">Sidestep selected</text>
+  <text x="184" y="134.5" font-family="Liberation Sans" font-size="9.5" fill="#415762" text-anchor="start">from the recorded history</text>
+  <text x="352" y="106" font-family="Liberation Sans" font-size="11.1" fill="#00675F" text-anchor="start" font-weight="bold">Sidestep delivered</text>
+  <text x="352" y="122" font-family="Liberation Sans" font-size="9.5" fill="#415762" text-anchor="start">Height condition obtained</text>
+  <polyline points="242.00,141.00 242.00,153.00 130.00,153.00 130.00,167.80" fill="none" stroke="#415762" stroke-width="0.96" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="3.4 3.1" />
+  <polygon points="130.00,172.00 127.56,167.40 132.44,167.40" fill="#415762" />
+  <polyline points="416.00,131.00 416.00,167.80" fill="none" stroke="#00675F" stroke-width="0.96" stroke-linejoin="round" stroke-linecap="butt" />
+  <polygon points="416.00,172.00 413.56,167.40 418.44,167.40" fill="#00675F" />
+  <text x="408" y="151" font-family="Liberation Sans" font-size="8.8" fill="#415762" text-anchor="end">height permits</text>
+  <text x="408" y="162" font-family="Liberation Sans" font-size="8.8" fill="#415762" text-anchor="end">the next test</text>
+  <polyline points="304.00,180.00 304.00,278.00" fill="none" stroke="#CBD5D6" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="butt" />
+  <text x="17" y="188" font-family="Liberation Sans" font-size="10.1" fill="#415762" text-anchor="start" font-weight="bold">Frozen and current decision replays</text>
+  <text x="17" y="205.0" font-family="Liberation Sans" font-size="9.5" fill="#415762" text-anchor="start">Same prefix at decision 225; only the result</text>
+  <text x="17" y="217.4" font-family="Liberation Sans" font-size="9.5" fill="#415762" text-anchor="start">of the decision-34 height test is withheld.</text>
+  <text x="17" y="241" font-family="Liberation Sans" font-size="11.9" fill="#1B303B" text-anchor="start" font-weight="bold">Choice changes to a turn</text>
+  <text x="17" y="257.0" font-family="Liberation Sans" font-size="9.35" fill="#415762" text-anchor="start">Both implementations selected the turn.</text>
+  <text x="17" y="269.4" font-family="Liberation Sans" font-size="9.35" fill="#415762" text-anchor="start">The physical continuation was observed on the sidestep path.</text>
+  <text x="322" y="188" font-family="Liberation Sans" font-size="10.1" fill="#415762" text-anchor="start" font-weight="bold">Decision 226</text>
+  <rect x="322" y="196" width="171" height="26" fill="#EFF6F4" stroke="#00675F" stroke-width="0.9" />
+  <text x="407.5" y="213" font-family="Liberation Sans" font-size="11.6" fill="#00675F" text-anchor="middle" font-weight="bold">130 ms turn delivered</text>
+  <text x="322" y="243.0" font-family="Liberation Sans" font-size="10.5" fill="#1B303B" text-anchor="start" font-weight="bold">Predicted heading</text>
+  <text x="322" y="256.3" font-family="Liberation Sans" font-size="10.5" fill="#1B303B" text-anchor="start" font-weight="bold">change fails to recur.</text>
+</svg>

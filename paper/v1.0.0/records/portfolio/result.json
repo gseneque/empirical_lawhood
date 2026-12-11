@@ -1,0 +1,81 @@
+{
+  "extension_scientific_sha256": {
+    "rubisco": {
+      "observations.json": "14d5a6cab98a0287597b98205a5ff5c4e5d9aee7c8fe67ecf4fa3f538843bd34",
+      "request.json": "4f7cdc508a6d2b056ce28febc6a61d99589a406daa77e06f84843cac7c9f5d71",
+      "result.json": "5435d260f23c56dcfabf77f6ff8fbf1cdc748a46dc9ac330e037e0665330427e"
+    },
+    "superconductivity": {
+      "blinded-requests.json": "c762c5855881acef5f4e67bb6cc3010bc32b372f81e43c0fab60ff8a8a44fbbb",
+      "issued-roster.json": "cc476ec6b8d7b2b6a4c8a4c0d1fd3fed563676fa56cfa47af188da7d9a20aa62",
+      "request.json": "f61b98776b37074675f0a02f48398fdaa68a8405df4bb94ad13fdf9ecb1f277e",
+      "result.json": "63d07ad04262b8c0e572eb34bc44c9e5e04bd98eee1d2e53ee149a4d9eaeec4f"
+    }
+  },
+  "git_commit": "b47c6820ef146a06d6f9f53719f999d50f06ddb7",
+  "six_question_scientific_returns": 29,
+  "stage_measurements": {
+    "extension-rubisco-1": {
+      "cpu_seconds": "5.947188",
+      "elapsed_seconds": "5.940901834",
+      "peak_rss_bytes": 229441536
+    },
+    "extension-rubisco-2": {
+      "cpu_seconds": "6.055371",
+      "elapsed_seconds": "6.04538987",
+      "peak_rss_bytes": 229023744
+    },
+    "extension-superconductivity-1": {
+      "cpu_seconds": "2.1563809999999998",
+      "elapsed_seconds": "2.145808906",
+      "peak_rss_bytes": 185651200
+    },
+    "extension-superconductivity-2": {
+      "cpu_seconds": "2.200086",
+      "elapsed_seconds": "2.189933102",
+      "peak_rss_bytes": 185651200
+    },
+    "prepare-rubisco": {
+      "cpu_seconds": "13.101118",
+      "elapsed_seconds": "13.106375072",
+      "peak_rss_bytes": 327626752
+    },
+    "prepare-superconductivity": {
+      "cpu_seconds": "26.9855009999999999",
+      "elapsed_seconds": "26.984458969",
+      "peak_rss_bytes": 430837760
+    },
+    "six-run": {
+      "cpu_seconds": "85.126506",
+      "elapsed_seconds": "87.313220328",
+      "peak_rss_bytes": 385093632
+    },
+    "six-verify": {
+      "cpu_seconds": "3.728774",
+      "elapsed_seconds": "3.729827923",
+      "peak_rss_bytes": 185675776
+    },
+    "v1-execute": {
+      "cpu_seconds": "2946.566398",
+      "elapsed_seconds": "1165.237644238",
+      "peak_rss_bytes": 318947328
+    },
+    "v1-verify": {
+      "cpu_seconds": "653.785407",
+      "elapsed_seconds": "227.273007975",
+      "peak_rss_bytes": 318390272
+    }
+  },
+  "v1": {
+    "rubisco": {
+      "panels": 16,
+      "receipts": 48,
+      "turns": 12
+    },
+    "superconductivity": {
+      "panels": 128,
+      "receipts": 384,
+      "turns": 12
+    }
+  }
+}

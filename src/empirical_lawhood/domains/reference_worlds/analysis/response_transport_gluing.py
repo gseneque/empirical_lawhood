@@ -551,6 +551,7 @@ def analyse_transport_evaluation(
                 "contraction_spectral_norm": float(method["contraction_spectral_norm"]),
                 "frozen_finite_horizon_bound": bound,
                 "evaluation_rollout_maximum": interval,
+                "evaluation_maximum_by_preparation": tuple(per_unit),
                 "bound_holds_all_units": max(per_unit) <= bound,
                 "per_node_rollout_rms": tuple(float(value) for value in localized),
                 "maximum_defect_node_ids": tuple(

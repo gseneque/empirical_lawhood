@@ -1,0 +1,209 @@
+{
+  "event_consequence_tables": [
+    {
+      "cells": [
+        0,
+        1
+      ],
+      "counts": {
+        "0": 501,
+        "1": 492
+      },
+      "fallback": [
+        -0.005504174307873979
+      ],
+      "mean": [
+        [
+          -0.0018801341765760625
+        ],
+        [
+          -0.009194507856207831
+        ]
+      ],
+      "supported": [
+        0,
+        1
+      ]
+    },
+    {
+      "cells": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "counts": {
+        "0": 455,
+        "1": 46,
+        "2": 459,
+        "3": 33
+      },
+      "fallback": [
+        -0.005504174307873977
+      ],
+      "mean": [
+        [
+          -0.0019040665798437364
+        ],
+        [
+          -0.0016434114920805868
+        ],
+        [
+          -0.009298132642808488
+        ],
+        [
+          -0.0077531812789441296
+        ]
+      ],
+      "supported": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "forecast_tables": [
+    {
+      "cells": [
+        0,
+        1,
+        2
+      ],
+      "counts": {
+        "0": 1162,
+        "1": 406,
+        "2": 480
+      },
+      "fallback": [
+        0.0361328125
+      ],
+      "mean": [
+        [
+          0.04388984509466437
+        ],
+        [
+          0.03201970443349754
+        ],
+        [
+          0.020833333333333332
+        ]
+      ],
+      "supported": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "cells": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "counts": {
+        "0": 1162,
+        "1": 373,
+        "2": 33,
+        "3": 448,
+        "4": 32
+      },
+      "fallback": [
+        0.0361328125
+      ],
+      "mean": [
+        [
+          0.04388984509466437
+        ],
+        [
+          0.03485254691689008
+        ],
+        [
+          0.0
+        ],
+        [
+          0.020089285714285716
+        ],
+        [
+          0.03125
+        ]
+      ],
+      "supported": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "preparations": {
+    "test_A": {
+      "assigned_sites": 2048,
+      "early_product_marks": 1029,
+      "forecast_status": "within margin",
+      "initial_population": [
+        0.5350293919244482,
+        0.15418714464681504,
+        0.28669172207767174,
+        0.024091741351064896
+      ],
+      "later_oxygen_count": 91,
+      "later_oxygen_log_rate_derivative": {
+        "bracket": 0.019508893747622096,
+        "finite_difference": 0.01950889373044523,
+        "radius": 1.1999968826706804e-16
+      },
+      "oracle_max_abs_difference": 0.0,
+      "oracle_mean": 0.03847025690976869,
+      "paired_forecast_gain_interval": [
+        5.989571315114608e-06,
+        7.359781730097137e-05
+      ],
+      "pooled_forecast_mse": 0.04253605835209428,
+      "resolved_forecast_mse": 0.042496264657786234,
+      "silent_sites": 1123,
+      "supported_mark_loss_gain_per_assigned_site_interval": [
+        -1.2816978970389697e-07,
+        3.0236396922102924e-08
+      ],
+      "supported_marks": 1029,
+      "supported_sites": 2048
+    },
+    "test_B": {
+      "assigned_sites": 2048,
+      "early_product_marks": 632,
+      "forecast_status": "within margin",
+      "initial_population": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "later_oxygen_count": 83,
+      "later_oxygen_log_rate_derivative": {
+        "bracket": 0.020164943977299253,
+        "finite_difference": 0.020164943956985093,
+        "radius": 1.0621701949167508e-16
+      },
+      "oracle_max_abs_difference": 0.0,
+      "oracle_mean": 0.037821202118657485,
+      "paired_forecast_gain_interval": [
+        -1.4280205734724523e-05,
+        1.0782405297237218e-05
+      ],
+      "pooled_forecast_mse": 0.038760916090518925,
+      "resolved_forecast_mse": 0.038762664990737675,
+      "silent_sites": 1460,
+      "supported_mark_loss_gain_per_assigned_site_interval": [
+        -6.752929943504014e-08,
+        6.53597960805684e-08
+      ],
+      "supported_marks": 632,
+      "supported_sites": 2048
+    }
+  },
+  "scope": "four-state model, simulated independent sites"
+}

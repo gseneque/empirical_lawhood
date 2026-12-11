@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="91.0588mm" viewBox="0 62 510 258" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">The conditional structure of empirical lawhood</title>
+  <desc id="figure-description">Conditions for a warranted use include physical preparation and delivery, retained distinctions, and empirical scope and uncertainty. An established response relationship may supply a required description or physically produce a preparation for another use. Each further use or test has its own conditions and empirical assessment. The investigator and its records can participate in the same relationships; the arrows do not imply universal closure or truth of a further prediction.</desc>
+  <rect x="0" y="0" width="510" height="349" fill="#FFFFFF" stroke="none" stroke-width="0.7" />
+  <text x="17" y="76" font-family="Liberation Sans" font-size="10.2" fill="#1B303B" text-anchor="start" font-weight="bold">Conditions for a specified use</text>
+  <polyline points="169.00,85.00 169.00,122.00" fill="none" stroke="#CBD5D6" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="butt" />
+  <polyline points="333.00,85.00 333.00,122.00" fill="none" stroke="#CBD5D6" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="butt" />
+  <text x="17" y="94" font-family="Liberation Sans" font-size="10.9" fill="#1B303B" text-anchor="start" font-weight="bold">Physical conditions</text>
+  <text x="17" y="108.0" font-family="Liberation Sans" font-size="9.4" fill="#415762" text-anchor="start">Preparation, dynamics,</text>
+  <text x="17" y="120.4" font-family="Liberation Sans" font-size="9.4" fill="#415762" text-anchor="start">delivered intervention</text>
+  <text x="182" y="94" font-family="Liberation Sans" font-size="10.9" fill="#1B303B" text-anchor="start" font-weight="bold">Retained distinctions</text>
+  <text x="182" y="108.0" font-family="Liberation Sans" font-size="9.4" fill="#415762" text-anchor="start">History, physical interfaces,</text>
+  <text x="182" y="120.4" font-family="Liberation Sans" font-size="9.4" fill="#415762" text-anchor="start">joint input and receiver</text>
+  <text x="346" y="94" font-family="Liberation Sans" font-size="10.9" fill="#1B303B" text-anchor="start" font-weight="bold">Empirical warrant</text>
+  <text x="346" y="108.0" font-family="Liberation Sans" font-size="9.4" fill="#415762" text-anchor="start">Tested scope, uncertainty,</text>
+  <text x="346" y="120.4" font-family="Liberation Sans" font-size="9.4" fill="#415762" text-anchor="start">measurement resolution</text>
+  <polyline points="91.00,126.00 91.00,135.00" fill="none" stroke="#415762" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="butt" />
+  <polyline points="255.00,126.00 255.00,135.00" fill="none" stroke="#415762" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="butt" />
+  <polyline points="419.00,126.00 419.00,135.00" fill="none" stroke="#415762" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="butt" />
+  <polyline points="91.00,135.00 419.00,135.00" fill="none" stroke="#415762" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="butt" />
+  <polyline points="255.00,135.00 255.00,142.80" fill="none" stroke="#415762" stroke-width="0.96" stroke-linejoin="round" stroke-linecap="butt" />
+  <polygon points="255.00,147.00 252.56,142.40 257.44,142.40" fill="#415762" />
+  <rect x="99" y="149" width="312" height="38" fill="#EFF6F4" stroke="#00675F" stroke-width="0.95" />
+  <text x="255" y="165" font-family="Liberation Sans" font-size="12.6" fill="#00675F" text-anchor="middle" font-weight="bold">Use of a response relationship</text>
+  <text x="255" y="179" font-family="Liberation Sans" font-size="9.4" fill="#415762" text-anchor="middle">Specified intervention, receiver, horizon and accuracy</text>
+  <polyline points="255.00,187.00 255.00,193.00" fill="none" stroke="#415762" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="butt" />
+  <text x="255" y="205" font-family="Liberation Sans" font-size="9.4" fill="#415762" text-anchor="middle">When the physical interface and error conditions permit</text>
+  <polyline points="255.00,210.00 255.00,215.00" fill="none" stroke="#415762" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="butt" />
+  <polyline points="132.00,215.00 378.00,215.00" fill="none" stroke="#415762" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="butt" />
+  <polyline points="132.00,215.00 132.00,220.80" fill="none" stroke="#415762" stroke-width="0.96" stroke-linejoin="round" stroke-linecap="butt" />
+  <polygon points="132.00,225.00 129.56,220.40 134.44,220.40" fill="#415762" />
+  <text x="132" y="240" font-family="Liberation Sans" font-size="11.3" fill="#1B303B" text-anchor="middle" font-weight="bold">Supply a required description</text>
+  <text x="132" y="255" font-family="Liberation Sans" font-size="9.35" fill="#415762" text-anchor="middle">A measurement, retained result or forecast</text>
+  <polyline points="378.00,215.00 378.00,220.80" fill="none" stroke="#415762" stroke-width="0.96" stroke-linejoin="round" stroke-linecap="butt" />
+  <polygon points="378.00,225.00 375.56,220.40 380.44,220.40" fill="#415762" />
+  <text x="378" y="240" font-family="Liberation Sans" font-size="11.3" fill="#1B303B" text-anchor="middle" font-weight="bold">Produce a required preparation</text>
+  <text x="378" y="255" font-family="Liberation Sans" font-size="9.35" fill="#415762" text-anchor="middle">An intervention changes physical conditions</text>
+  <polyline points="132.00,262.00 132.00,270.00 378.00,270.00 378.00,262.00" fill="none" stroke="#415762" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="butt" />
+  <polyline points="255.00,270.00 255.00,277.80" fill="none" stroke="#415762" stroke-width="0.96" stroke-linejoin="round" stroke-linecap="butt" />
+  <polygon points="255.00,282.00 252.56,277.40 257.44,277.40" fill="#415762" />
+  <text x="255" y="297" font-family="Liberation Sans" font-size="12.5" fill="#00675F" text-anchor="middle" font-weight="bold">Further use or empirical test</text>
+  <text x="255" y="311" font-family="Liberation Sans" font-size="9.4" fill="#415762" text-anchor="middle">Its own conditions and empirical assessment remain necessary.</text>
+</svg>

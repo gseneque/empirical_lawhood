@@ -1,0 +1,93 @@
+{
+  "assigned_shots": 30,
+  "compared_rosters": [
+    {
+      "roster": "Stage zero exposures excluded by the historical development roster",
+      "source": "/media/chevre/SEMIOS/icf-yolo/runs/mast-torax-phase8-development-v1/control/development-roster.json",
+      "sha256": "9c190f050c6bdb5aa2abfdfee7b0f0afa1038287f1da304fe4472f2f554dd7f2",
+      "unique_shots": 24,
+      "minimum": 12303,
+      "maximum": 30176,
+      "intersecting_assigned_shots": []
+    },
+    {
+      "roster": "Phase 8 original development",
+      "source": "/media/chevre/SEMIOS/icf-yolo/runs/mast-torax-phase8-development-v1/control/development-roster.json",
+      "sha256": "9c190f050c6bdb5aa2abfdfee7b0f0afa1038287f1da304fe4472f2f554dd7f2",
+      "unique_shots": 180,
+      "minimum": 20077,
+      "maximum": 30428,
+      "intersecting_assigned_shots": []
+    },
+    {
+      "roster": "Phase 8 additional development",
+      "source": "/media/chevre/SEMIOS/icf-yolo/runs/mast-torax-phase8-development-v1/control/development-roster-expansion-v1.json",
+      "sha256": "6f5595a7df29ad280822c1dd7cf4e174c61c70534ebc2f90683cd04f7cb10472",
+      "unique_shots": 180,
+      "minimum": 20065,
+      "maximum": 30466,
+      "intersecting_assigned_shots": []
+    },
+    {
+      "roster": "Phase 11 original protected reveal",
+      "source": "/media/chevre/SEMIOS/icf-yolo/runs/mast-torax-phase11-owner-custodied-v1/control/protected-roster.json",
+      "sha256": "7462bbbf1520e6fab55b7a3e22475758027d11db24a6ad8ece27afef5b73ba6b",
+      "unique_shots": 240,
+      "minimum": 20082,
+      "maximum": 30457,
+      "intersecting_assigned_shots": [
+        25009
+      ]
+    },
+    {
+      "roster": "R22 initial candidate range",
+      "source": "/tmp/el-v1-rc-20261121/R22-MAST-selection-01.json",
+      "sha256": "2f276c6bd032b5febf0d379cbd0e07b9f73760e84e10d7581ff71f2e4a9193b5",
+      "unique_shots": 97,
+      "minimum": 30375,
+      "maximum": 30471,
+      "intersecting_assigned_shots": []
+    },
+    {
+      "roster": "R22 reserve candidate range",
+      "source": "/tmp/el-v1-rc-20261121/R22-MAST-reserve-selection.json",
+      "sha256": "65ae1269a7bd0b01c87dd57d268ef5a6ff3093b309b131c7ef7e2d4c2d18dd8b",
+      "unique_shots": 200,
+      "minimum": 30472,
+      "maximum": 30671,
+      "intersecting_assigned_shots": []
+    },
+    {
+      "roster": "R22 second plateau candidate range",
+      "source": "/tmp/el-v1-rc-20261121/mast-plateau-02/R22-MAST-selection-01.json",
+      "sha256": "221b02e0fa1896eed28611e2f8b418b021638606bf7777f7f33d841f7a811dbd",
+      "unique_shots": 200,
+      "minimum": 30672,
+      "maximum": 30871,
+      "intersecting_assigned_shots": []
+    },
+    {
+      "roster": "R22 fixed-clock publisher-catalogue screen",
+      "source": "/tmp/el-v1-rc-20261121/mast-plateau-03/R22-MAST-selection-01.json",
+      "sha256": "14627cc10b66f172c2e63820cc414713ac24b7e1b251f57553e7c9eccd03b5f3",
+      "unique_shots": 901,
+      "minimum": 28632,
+      "maximum": 30374,
+      "intersecting_assigned_shots": []
+    }
+  ],
+  "r22_search_result": {
+    "source": "/tmp/el-v1-rc-20261121/R22-M9-screen-control.json",
+    "sha256": "bb3abca55eafbee203acf0368ebd2b00a6dd8eae03e3808f23c0098ebe6d6764",
+    "complete_screen_census_sha256_from_result": "59d89301a7210d38667e578180770898261ecd3cb35e116b1c6c7f6306b7f58e",
+    "unique_examined": 901,
+    "admitted": 0
+  },
+  "previously_revealed_matching_shots": [
+    25009
+  ],
+  "remaining_matched_shots_after_known_reveal": 16,
+  "remaining_assigned_shots_after_known_reveal": 29,
+  "remaining_nested_matched_events": 253,
+  "status_after_this_audit": "All 30 shots are retrospectively inspected for this run-day audit."
+}

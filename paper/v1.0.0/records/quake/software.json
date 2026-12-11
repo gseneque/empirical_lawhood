@@ -1,0 +1,149 @@
+{
+  "binaries": {
+    "game/ktx/qwprogs.so": {
+      "build_strings": [
+        "Dec  2 2026, 21:42:30",
+        "Dec  6 2026, 09:28:49"
+      ],
+      "differing_offsets_within_section": {
+        ".note.gnu.build-id": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        ".rodata": [
+          158,
+          166,
+          167,
+          169,
+          170,
+          172,
+          173
+        ],
+        ".text": [
+          991771,
+          991772
+        ]
+      },
+      "relocated_literal_and_setting": [
+        [
+          "30",
+          "k_freshteams_pack_nails"
+        ],
+        [
+          "30",
+          "k_freshteams_pack_nails"
+        ]
+      ]
+    },
+    "mvdsv": {
+      "build_strings": [
+        "Dec  2 2026, 21:42:34",
+        "Dec  6 2026, 09:28:54"
+      ],
+      "differing_offsets_within_section": {
+        ".note.gnu.build-id": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        ".rodata": [
+          42022,
+          42030,
+          42031,
+          42033,
+          42034,
+          42036
+        ]
+      }
+    }
+  },
+  "changed_gallery_members": [
+    "build.log",
+    "game/ktx/qwprogs.so",
+    "manifest.json",
+    "mvdsv"
+  ],
+  "changed_stock_members": [],
+  "gallery_member_count": 89,
+  "protocols": {
+    "E19": {
+      "path": "release/docs/plans/quake-igus-20261127/encounter-19-common-present.md",
+      "prose_without_links_or_provenance_sha256": "989e09c720165f35dc7446fadfae2dd68716254696a35cae361f9d14afa2bc12",
+      "sha256": "851089aaff258dc7d37d49974cd93124612dc6e935028b3a421474f2b1224cd6"
+    },
+    "E19-b": {
+      "path": "release/programmes/interactive/quake/workflows/encounter/protocols/encounter-19-common-present.md",
+      "prose_without_links_or_provenance_sha256": "989e09c720165f35dc7446fadfae2dd68716254696a35cae361f9d14afa2bc12",
+      "sha256": "d0cc1911ad2c47ed30ff58661dfa08aa286107e279ee4a6111c8e6c26a3cbd96"
+    }
+  },
+  "same_numerical_parameters": true,
+  "schedules_reproduced_by_archived_design": {
+    "E19": [
+      "E19",
+      "E19-b"
+    ],
+    "E19-b": [
+      "E19",
+      "E19-b"
+    ]
+  },
+  "source": {
+    "adapters/quake/practice_custody.py": {
+      "E19": "d8c717a8973ef961b728e974530f5269e2489438a41736946e7c773c79a90a62",
+      "E19-b": "80eff1bbabe45add925ab14945aedc3625740a25794488f72dac94670f85e58c"
+    },
+    "adapters/quake/present_design.py": {
+      "E19": "51705233307111f767fcecd9cb9d6dcbdbc6645a53ee47513abc1135a8ee5121",
+      "E19-b": "51705233307111f767fcecd9cb9d6dcbdbc6645a53ee47513abc1135a8ee5121"
+    },
+    "adapters/quake/present_live.py": {
+      "E19": "8b379622a8fabc38b0cfd35a4653c1cfa5224938a1b7d48053e255e28d2ac6e5",
+      "E19-b": "8b379622a8fabc38b0cfd35a4653c1cfa5224938a1b7d48053e255e28d2ac6e5"
+    },
+    "adapters/quake/present_readout.py": {
+      "E19": "45bbe8ae94fb65e3d9d5c0b1cc8c4c40223457dced89bb48ffc5ea62d395a137",
+      "E19-b": "45bbe8ae94fb65e3d9d5c0b1cc8c4c40223457dced89bb48ffc5ea62d395a137"
+    },
+    "methods/present_igus.py": {
+      "E19": "567e95ffc9d06cf0a4bb7726c5a317941dc310fda0f4899f1f15c69d0ef0c514",
+      "E19-b": "567e95ffc9d06cf0a4bb7726c5a317941dc310fda0f4899f1f15c69d0ef0c514"
+    }
+  },
+  "stock_member_count": 88
+}

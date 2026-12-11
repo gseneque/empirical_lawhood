@@ -1,0 +1,49 @@
+{
+  "edition": "1.0.0",
+  "kind": "preprint",
+  "zenodo_deposit": "new_record",
+  "destinations": {
+    "zenodo": [
+      "manuscript.pdf",
+      "supplement.pdf",
+      "supplementary-derivations.pdf",
+      "evidence-archive-supplement.pdf"
+    ]
+  },
+  "historical_archive_sha256": "df59f4666bf444571f5f02ce18859e9a9b4087ff78823e70131baf927092a665",
+  "records": {
+    "records/fusion/current-prospective-outcomes.tsv": "d0fa610319f442c07e2423fc2e49f05bf9eebfae151cf9cd60c3d06e100d8196",
+    "records/fusion/current-reanalysis.json": "4183c631ecf420c230f2f556418b89e3c088a75b43f96b5357a73ae39d28314c",
+    "records/fusion/execution-source.json": "a6fa5db5d7d8d5ba1d7007d076e5733b23b88d39b699d03aa6e2807442810e42",
+    "records/fusion/fusion-control-evidence-6674fa7e5.zip": "b131ecda6d10198ff9aa9df91d35c47eb9ef560eb54090001bf386af36ab255e",
+    "records/fusion/heating-prospective-outcomes.tsv": "1c6de5038eb1f06e36eae5d2502e2ad6079522bb35e3aa95d78561302ad6b19e",
+    "records/mast/counts.json": "db0410bd26d1df347346db0a3e724394fd90effafc7033fd2d2fbea644afc0bc",
+    "records/mast/per-shot.csv": "d65e9cf06f25683e395433326508d2dff34fad39137f2fb5a14d6558a72698da",
+    "records/mast/prior-exposure.json": "7af7111f9a4c816f2da5c2769ddf592e8a5f093e983feeaac9bc8070d4d41810",
+    "records/mast/source-manifest.json": "92bfe8d80e6b139a08852e43049cf59b10bdf53c03bcb0d5ca9e72e3638bea9e",
+    "records/mast/transitions.csv": "bdf2e143e2c29a0028819dde7ce56d20074f438fefa9790dbf4673991f0148cf",
+    "records/portfolio/result.json": "1f87929305a0a335287937dd787de91b39cd27d49c00d036f368b76d653c971f",
+    "records/portfolio/rubisco/observations.json": "14d5a6cab98a0287597b98205a5ff5c4e5d9aee7c8fe67ecf4fa3f538843bd34",
+    "records/portfolio/rubisco/request.json": "4f7cdc508a6d2b056ce28febc6a61d99589a406daa77e06f84843cac7c9f5d71",
+    "records/portfolio/rubisco/result.json": "5435d260f23c56dcfabf77f6ff8fbf1cdc748a46dc9ac330e037e0665330427e",
+    "records/portfolio/rubisco/two-request-comparison.json": "ada3c7f92a9104c7e8ce3e703f5062310c5dbaa135bfa16337361264e3ce9d88",
+    "records/portfolio/superconductivity/blinded-requests.json": "c762c5855881acef5f4e67bb6cc3010bc32b372f81e43c0fab60ff8a8a44fbbb",
+    "records/portfolio/superconductivity/issued-roster.json": "cc476ec6b8d7b2b6a4c8a4c0d1fd3fed563676fa56cfa47af188da7d9a20aa62",
+    "records/portfolio/superconductivity/request.json": "f61b98776b37074675f0a02f48398fdaa68a8405df4bb94ad13fdf9ecb1f277e",
+    "records/portfolio/superconductivity/result.json": "63d07ad04262b8c0e572eb34bc44c9e5e04bd98eee1d2e53ee149a4d9eaeec4f",
+    "records/portfolio/superconductivity/two-request-comparison.json": "6f65674c4838bbcc2cdf8f11ef5d4a22c8567d3c7691ccbaa8026002267b1b2e",
+    "records/quake/exchange-audit.json": "8739a456180d8b77ed3679d870c74449ad97ed434f84b6dacc2ac5f9a1e8946c",
+    "records/quake/original-citation.json": "a52f6c77bc04e244b05fc176f6cbbe76bddac5759d87103884f49688c96ef737",
+    "records/quake/repeat-citation.json": "19f249201f2980b50d302e8e2af3f814757c1aa7d8b9626e7561af1d12e4ca3a",
+    "records/quake/software.json": "b1cdab2f44a9f7b84b10a59a04adce894c3b0796a0bda528a8f157644c598aa0",
+    "records/response-algebra/archive-results.json": "894d2724f4efb2eb40c9cd5c4034f2ce17b6aa32b09b20cc0c3b00516b852ed2",
+    "records/response-algebra/held-out-derivation/derive.py": "9d61e368873bec7c7157047a92d14b8c6bd96e0637cfab5bddb0e0f5a99f99b0",
+    "records/response-algebra/held-out-derivation/design.json": "2653bf2502ed290f4b67a625e029b914bead25c186838d480bfbd5ad012bb61a",
+    "records/response-algebra/held-out-derivation/evidence/records.jsonl": "f1de253cf0a0e4eaf0168e5fc36ca1546c2c63943f7ebb612be8e1da1007a7bc",
+    "records/response-algebra/held-out-derivation/evidence/results.json": "24fe9b536067dd724389fd2ae9ec5f31cfdfa8283ad43f42ab402f571c614082",
+    "records/response-algebra/held-out-derivation/evidence/same-cut.json": "cc0b6795e670260e444e2a22c63c44d045483a93a81259e1c27c35ca17b9dcb4",
+    "records/response-algebra/held-out-derivation/verify.py": "cf6c41910682f0c9f506f623f96995b72baddfb5b7d45f37dc95ce06687330a4",
+    "records/response-algebra/replay.py": "1da86abffb7e9c4719bb4e253c311e53a45e32777c0760ceec3002a53089bd3a",
+    "records/response-algebra/results.json": "32fc15de43843e5e9457ae61c03ae64f287e811878597fa2eee7f536c7dfda48"
+  }
+}

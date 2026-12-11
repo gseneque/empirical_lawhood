@@ -1,0 +1,33 @@
+{
+  "configuration": {
+    "audit_draws_per_nonempty_reject_stratum": 1,
+    "coverage_denominator": "all assigned unique structure accessions",
+    "eligibility_fields": [
+      "specimen_id",
+      "phase_evidence",
+      "pressure",
+      "probe",
+      "criterion",
+      "floor_K",
+      "ceiling_K",
+      "source"
+    ],
+    "equal_work_requirement": "common per-resource caps or agreed prices including compute, preparation, staff, instrument and audit",
+    "expected_published_control_accessions": [
+      "ICSD:617229",
+      "MPDS:S1921345"
+    ],
+    "primary_strict_gate_K": 5,
+    "probe_and_phase_rule": "source accession and prepared phase match; ambient pressure; bulk-sensitive measurement with a documented criterion and usable span across 5 K",
+    "prospective_minimum": "a new independently adjudicated eligible measurement",
+    "random_seed": 176197,
+    "redirected_slots": 2,
+    "reference": "superconductivity-portfolio/crank/v1-20261201-ready/S5c/decisions.json",
+    "reference_sha256": "5f20778b742d89b11c9b014ddf84820bf859efc608300a53d18fa553b1bec80b",
+    "roster": 242,
+    "slots_per_policy": 4,
+    "unique_request_cap": 8
+  },
+  "domain": "superconductivity",
+  "scope": "el.archive-extension.v1"
+}

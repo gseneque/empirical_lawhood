@@ -6,6 +6,7 @@ No canonical regeneration, navigation correction or native scientific execution.
 """
 from __future__ import annotations
 import argparse
+from datetime import date
 import hashlib
 import json
 import math
@@ -19,6 +20,7 @@ import pymupdf
 from reviewer_packet import reviewer_files
 from storage import add_storage_arguments, external_directory
 from write_manifest import public_files
+from build_pdfs import ARCHIVE_PDF, PUBLIC_PDFS, check_zenodo_record
 BASE = Path(__file__).resolve().parents[1]
 ARCHIVE_SHA256 = "69bf607bb2a0c7f1c3980872c89ca432d6df2a864988b6d336d72777835ef30b"
 SELECTED_ARCHIVE_SHA256 = "9e3ea52ae38cf9113f21dc4f479ac6f51f64e0a0d58a1f70fb977674c15df1b5"
@@ -49,7 +51,7 @@ MAINTAINED_FILES = {
     "source/claim-evidence-inventory.json", "source/evidence-manifest.json",
     "source/pdf-compatibility.tex", "source/pdf-preflight.json", "source/reported-values.json",
     "source/source-preservation.json", "source/storage.py", "source/tests/test_validate_bundle.py",
-    "source/validate_bundle.py", "source/write_manifest.py", "source/reviewer_packet.py",
+    "source/evidence_tables.py", "source/validate_bundle.py", "source/write_manifest.py", "source/reviewer_packet.py",
     "editions/v0.60-deposit/Empirical_Lawhood_Manuscript_v0.60.pdf",
     "editions/v0.60-deposit/zenodo-record.json", SELECTED_ARCHIVE,
 }
@@ -92,7 +94,7 @@ def lower_binomial(successes: int, trials: int, tail: float = .05) -> float:
 
 def check_manifest() -> int:
     manifest = read_json("bundle-manifest.json")
-    require(manifest["editions"] == ["0.60"], "Unexpected selected paper edition.")
+    require(manifest["editions"] == ["0.60", "1.0.0"], "Unexpected selected paper edition.")
     expected = {r["path"]: r for r in manifest["files"]}
     require(len(expected) == len(manifest["files"]), "Duplicate manifest path.")
     require(packaged_files() == set(expected), "Publication inventory differs.")
@@ -103,8 +105,77 @@ def check_manifest() -> int:
     return len(expected)
 
 
+def check_register(data: dict) -> None:
+    claims = {row["id"] for row in data["studies"]}
+    sources = {row["id"] for row in data["sources"]}
+    require(len(claims) == len(data["studies"]) and len(sources) == len(data["sources"])
+            and not (claims & sources), "Duplicate evidence register ID.")
+    for source in data["sources"]:
+        require(bool(source["repository"] and source["path"] and
+                     re.fullmatch(r"[0-9a-f]{64}", source["sha256"])), "Incomplete evidence source.")
+    for row in data["studies"]:
+        require(all(row.get(field) for field in ("section", "experiment", "claim", "D", "H", "A",
+                "R", "T", "result", "uncertainty", "sources")), f"Incomplete claim {row['id']}.")
+        require(row["outcome"] in {"SUPPORTED","UNSUPPORTED","UNEVALUABLE"}
+                and set(row["sources"]) <= sources, f"Invalid claim outcome or source for {row['id']}.")
+        require(not row.get("producing_commit") or re.fullmatch(r"[0-9a-f]{40}", row["producing_commit"]),
+                f"Invalid execution revision for {row['id']}.")
+    history = data["historical_inventory"]
+    indexed = set()
+    first = date.fromisoformat(data["scope"]["historical_start"])
+    last = date.fromisoformat(data["scope"]["historical_end"])
+    expected_months = [f"{year:04}-{month:02}" for year in range(first.year, last.year+1)
+                       for month in range(1, 13) if (first.year, first.month) <= (year, month)
+                       <= (last.year, last.month)]
+    require([entry["month"] for entry in history["monthly_indexes"]] == expected_months,
+            "Chronology must contain each month in the declared historical interval.")
+    for index in history["monthly_indexes"]:
+        month = index["month"]
+        for entry in index["entries"]:
+            require(entry["date"][:7] == month and entry["source"] in sources
+                    and set(entry["claim_ids"]) <= claims, f"Invalid chronology entry in {month}.")
+            indexed.update(entry["claim_ids"])
+    for entry in history["undated_records"]:
+        require(entry["source"] in sources and not entry["date"], "Invalid undated record.")
+        indexed.update(entry["claim_ids"])
+    require(indexed == claims, "Chronological indexes do not account for every claim.")
+    for entry in history["catalogue"]:
+        require(bool(entry["claim_ids"]) and set(entry["claim_ids"]) <= claims,
+                f"Unresolved public experiment {entry['experiment_id']}.")
+
+
 def check_current_edition_only() -> None:
     allowed = MAINTAINED_FILES | set(ALIASES.values()) | {"editions/v0.60/"+name for name in SELECTED_MEMBERS}
+    edition = BASE / "v1.0.0"
+    submission = read_json("v1.0.0/submission.json")
+    check_register(read_json("v1.0.0/evidence-register.json"))
+    require(submission.get("edition") == "1.0.0" and submission.get("kind") == "preprint"
+            and submission.get("destinations") == {"zenodo": list(PUBLIC_PDFS)},
+            "Incorrect selection for the new 1.0.0 paper.")
+    check_zenodo_record(edition, submission)
+    allowed.update("v1.0.0/" + name for name in (
+        "submission.json", "manuscript.md", "supplement.md", "pdf.yaml",
+        "evidence-register.json", "rc3-rerun-scope.md", "reproduce.md", "review-pdf.lua", "preprint.latex",
+        "references.bib", "references.csl", "README.md", "publication.yaml", "supplementary-derivations.md",
+        "evidence-notes.md", "figures/figure-captions.md", *PUBLIC_PDFS))
+    support = ("evidence-register.json", "evidence-register-original.json", ARCHIVE_PDF,
+               "historical-source-bindings.json",
+               "rc3-rerun-catalogue.md", "rc3-rerun-catalogue-source.json", "selected-source-fetch-audit.json",
+               "selected-records/r23-r27-scientific-results.txt", "selected-records/successor-test-record.json",
+               "selected-records/thermal-rc-response.md", "selected-records/thermal-rc-dissipation.md")
+    allowed.update("v1.0.0/support/" + name for name in support)
+    require(digest(edition / ARCHIVE_PDF) == digest(edition / "support" / ARCHIVE_PDF)
+            == submission.get("historical_archive_sha256"), "Historical archive copy differs.")
+    allowed.update(f"v1.0.0/figures/{name}.{extension}"
+                   for name in ("a-logical-relationships", "b-experimental-tests", "c-forecast-and-preparation",
+                                "d-inquiry-conditions")
+                   for extension in ("svg", "pdf", "png"))
+    for name, expected in submission["records"].items():
+        path = Path(name)
+        require(path.parts[:1] == ("records",) and ".." not in path.parts
+                and (edition / path).is_file() and digest(edition / path) == expected,
+                f"Revised preprint evidence record differs: {name}")
+        allowed.add("v1.0.0/" + name)
     selection = read_json("reviewer/selection.json")
     allowed.update("reviewer/" + name for name in reviewer_files(BASE / "reviewer", selection))
     for rel in packaged_files():

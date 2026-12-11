@@ -25,6 +25,23 @@ def operation_catalog():
     return registrations, registry, codecs
 
 
+def require_retained_plan_capabilities(plan, registry, retained_registry, *, operation):
+    """Authenticate a historical plan's registry and every selected implementation."""
+    from empirical_lawhood.execution.capabilities import CapabilityRegistry
+
+    if type(retained_registry) is not CapabilityRegistry or retained_registry.fingerprint() != plan.registry_sha256:
+        raise PermissionError(f'{operation} read changes its retained registry')
+    for task in plan.tasks:
+        key = task.capability.capability_key, task.capability.capability_version
+        try:
+            original = retained_registry.resolve(*key)
+            current = registry.resolve(*key)
+        except (KeyError, ValueError) as error:
+            raise PermissionError(f'{operation} read loses an original capability') from error
+        if current != original or original.implementation_sha256 != task.capability_implementation_sha256:
+            raise PermissionError(f'{operation} read changes an original capability')
+
+
 def operation_storage_codecs():
     """Closed code-owned physical contracts from the installed operations."""
     from empirical_lawhood.storage.contracts.recursive_storage_codecs import storage_codec_census

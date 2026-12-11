@@ -99,6 +99,8 @@ rubisco-brine-carbon-fixation	biology/photosynthesis				Which observed assay con
 rubisco-fixed-budget-variant-search	biology/photosynthesis	Young			Which policy finds active variants at a matched reveal budget?	paper/reviewer/evidence/brine/young-rounds.csv.gz
 rubisco-matched-reference-preparation	biology/photosynthesis	FTR-00			Which matched molecular preparations can supply a reference comparison?	programmes/biology/photosynthesis/records/2026-11-24-computational-testing.md
 rubisco-preparation-force-response	biology/photosynthesis	M50			How does preparation affect the paired wild-type and I95M force response?	programmes/biology/photosynthesis/workflows/rubisco-response/preparation-response-v1.md
+rubisco-val1-dry-density-agreement	biology/photosynthesis				Does CPU evaluation reproduce energy and spin on the saved dry Val1 GPU densities?	docs/using/rubisco-val1-pilot.md
+rubisco-val1-finite-cluster-response	biology/photosynthesis				How do host, hydration and numerical preparation affect the Val1 finite-cluster response?	docs/using/rubisco-val1-pilot.md
 superconductor-budgeted-family-discovery	materials/superconductivity				How many material families can a search discover under a fixed budget?	programmes/materials/superconductivity/workflows/recursive-search/protocol.md
 superconductor-held-family-first-discovery	materials/superconductivity	SDCB-SC-E1			Which policy reaches a new material family first at a fixed budget?	paper/reviewer/evidence/README.md
 superconductor-phase-identity-repair	materials/superconductivity	Cerqueira			Can a phase match make a previous transition calculation usable?	programmes/materials/superconductivity/workflows/recursive-search/phase_repair/protocol.md

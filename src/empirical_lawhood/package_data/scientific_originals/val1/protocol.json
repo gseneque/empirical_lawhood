@@ -1,0 +1,297 @@
+{
+  "protocol": "rubisco.val1.finite-cluster.v1",
+  "source_revision": "bc823df3e1ea3257ea2a326b62598a9396b57d6d",
+  "original_manifest_sha256": "2f9c660eabc75b243169e72c231cc7ab17e4c632c1e7975fb119a5378bc21706",
+  "zero_field_control": {
+    "selection_sha256": "00775b69f07e77828ed0dbbff83d06aeba9899a6b2a6aa32138e0e1452f7c7f9",
+    "fixed_host_shift_kcal_mol": 0.0,
+    "absolute_tolerance_kcal_mol": 0.04028
+  },
+  "runtime_packages": {
+    "pyscf": "2.14.0",
+    "gpu4pyscf-cuda12x": "1.8.1",
+    "cupy-cuda12x": "13.4.1",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "openmm": "8.3.1"
+  },
+  "electronic_members": {
+    "carbon-lattice-01/P-charges.npz": "71a58cbb5259da3da8795026311683f8a6c95a160a09f679dd982b8f347a854f",
+    "carbon-lattice-01/R-charges.npz": "a722f91fb06ba8e7afebe274dbf597606dc78d8874e92a3a902b2e254e8a4c83",
+    "carbon-lattice-01/TS-charges.npz": "a728da1bc60921c21f68f8de0868590741c7031e25453caae23f4dea9899e3ff",
+    "carbon-lattice-01/states.json": "35c1563daf3223680a3a963ba0e8a62c726bf899b784004945c8f2a63b7765c1",
+    "cold-recovery-selection.md": "67cb8df5ef12b460f5e5e662b7c7a7bcba02f554551855a17196f24819d62bd0",
+    "compare_gp_crossing_orbitals.py": "b9314fc8a6ea10e135dd5d58bb2df817a8f108fdfbf53f1f7d5d80752ce5b851",
+    "crossed-fields-01/V1-I95M-dry-crossed.npz": "ae7146c73459f5017b412d1819291901987dc93061c4b63ff498d64010c8edd6",
+    "crossed-fields-01/V1-I95M-wet-crossed.npz": "3d4d6ea42eb090220e23111746038c7e818a48f4ee50d70ff10a5cd571a6e48d",
+    "crossed-fields-01/V1-WT-dry-crossed.npz": "93269d64f17d33b47b3247b6c7e671ffd18e06746901790f30205d790b891620",
+    "crossed-fields-01/V1-WT-wet-crossed.npz": "70699fcd0c7de9fbb4ef80338d2b17c8a3cee092ae28acacdfcb76a03394ecb3",
+    "crossed-fields-01/states.json": "75fa11d5efdf09d6c0deda4d4ba0a77d5f9d24ca0bfe8d94c11768fcae8d8aac",
+    "measure_gp_edit_fields.py": "1ce7c4a41912d64dc4b03d67605e471e80cc571bbe3434338bd7e94c7e6a4cfb",
+    "prepared-02/V1-I95M-dry-environment.npz": "a70f788bcda69671a9b8ca5d03c59893a0d9cc2e58098f8cb42f0caebcb9cee7",
+    "prepared-02/V1-I95M-wet-environment.npz": "ca9558a3bb728d91c076c5b895e2569594181de2823bfa2fb4a045e9578b01f4",
+    "prepared-02/V1-WT-dry-environment.npz": "f7babdea773940bbd5f233a7e9d2867e6d28a93f968cf01367380c3af59063f3",
+    "prepared-02/V1-WT-wet-environment.npz": "e1ca158476fe62f64bf705abc875e6616427ae9d3c27fbaaa163bec5596cad98",
+    "prepared-02/states.json": "49a974d415e8d98ce2bb5543c5e4b9e2a7d65b1cf7a12c35de9d211ab47e7b30",
+    "relax_gp_gas_pilot.py": "64482b107a4df4326775ce66675da99e522715d11d302a8b3732051067356fc1",
+    "run_gp_gas_gpu.py": "c6019b92a3252e8f8e5183f9cb864936b6de961c145eda3c7532a54505a00b13",
+    "stock-worker-02/locate_gp_oxygen_crossing.py": "149c8890895f6defcb9ce5d5b84f90210b00e0675f2d8e8f1d5619350c13ea40",
+    "stock-worker-02/relax_gp_gas_pilot.py": "070c7d776d1a10fca73c55703d6d678c977e01d19f06a1a32d4bb93605ba0558",
+    "stock-worker-02/run_gp_gas_gpu.py": "d319f4ea1245ac3ecf43ced8e5fab7255e3aa91a89d7c6ec14c79f0abc68bbd6",
+    "stock-worker-03/measure_gp_proton_location.py": "f4bf03c262502d49b5764adad86886ffa421ef21ed940b708b7e94a3da3ecfd0",
+    "stock-worker-03/relax_gp_gas_pilot.py": "de1ba3fe0b624708d1db863dcc7410ec5deb601487fd1c0ba85235fe900676ab",
+    "stock-worker-03/run_gp_gas_gpu.py": "d319f4ea1245ac3ecf43ced8e5fab7255e3aa91a89d7c6ec14c79f0abc68bbd6",
+    "stock-worker-05/locate_gp_oxygen_crossing.py": "149c8890895f6defcb9ce5d5b84f90210b00e0675f2d8e8f1d5619350c13ea40",
+    "stock-worker-05/measure_gp_edit_fields.py": "f330b5e1a856af79c5a733a1a111a81fac5d0c084ee8004595fc21615eded5ff",
+    "stock-worker-05/recover_gp_wet_oxygen.py": "14c36e035b567f0cbd4b26e71ffaddcb5b7a511c6a84ad2697c38b73eeeb19b2",
+    "stock-worker-05/relax_gp_gas_pilot.py": "de1ba3fe0b624708d1db863dcc7410ec5deb601487fd1c0ba85235fe900676ab",
+    "stock-worker-05/run_gp_gas_gpu.py": "d319f4ea1245ac3ecf43ced8e5fab7255e3aa91a89d7c6ec14c79f0abc68bbd6",
+    "verify_gp_pilot_densities.py": "2ae758b1bec6e99b93f2106bd28825ebd71a9de878e9c98746a72b442b896f0a"
+  },
+  "additional_water_members": {
+    "run_gp_pilot_water.py": "fa16edf2f7506e50096c6ee47a64e2ccb6292ebb162a507a71180d221a25869e",
+    "stock-worker-04/run_gp_pilot_water.py": "85801da7b1524d6ba225d88a03028767071386bcad95cd6c7c2b7468d42331f5",
+    "water-crossed-inputs-01/V1-I95M.json": "5078c561d115b9ea429c6bbdeab927aeadcf3dedd24732156769b610446869a5",
+    "water-crossed-inputs-01/V1-WT.json": "bb431045c864503288503fd0349a910da4443f008892155b5e3b42d4c4085e1b",
+    "water-inputs-01/V1-I95M.json": "6f58bb62233856d2da0e2fe93c36399c335727d06c64c32b1e33431c4873adc8",
+    "water-inputs-01/V1-I95M/final.npz": "8c46551ebe788c65c1311c77cad6cbcb1e9a5c6eb14f3ed3cd2a71f9079fade7",
+    "water-inputs-01/V1-I95M/model.prmtop": "595cbfa6b35a2a44b59fd9104523057933ffbd85753bb9f312eee2ca101cfdf6",
+    "water-inputs-01/V1-WT.json": "585994a5d8e6806a3084d6da8f46265e95c4ed96eb02a4c19a9fb5c4d3197527",
+    "water-inputs-01/V1-WT/final.npz": "128c7727782806e3fdec46566d9e47cb834b2a01664845dcb262baeaebe02988",
+    "water-inputs-01/V1-WT/model.prmtop": "c6fe71e911bc74178b99d5b22847e014e562c380a08e39b4e8e9435b7713637f"
+  },
+  "stages": [
+    {
+      "name": "primary",
+      "worker": "run_gp_gas_gpu.py",
+      "arguments": [
+        "campaign",
+        "prepared-02",
+        "results-01"
+      ],
+      "assignments": "primary",
+      "native_output": "results-01",
+      "requires": []
+    },
+    {
+      "name": "lattice-P",
+      "worker": "run_gp_gas_gpu.py",
+      "arguments": [
+        "state",
+        "carbon-lattice-01",
+        "lattice-results-01",
+        "lattice-C-P"
+      ],
+      "assignments": "lattice-C-P",
+      "native_output": "lattice-results-01",
+      "requires": []
+    },
+    {
+      "name": "lattice-TS",
+      "worker": "run_gp_gas_gpu.py",
+      "arguments": [
+        "state",
+        "carbon-lattice-01",
+        "lattice-results-01",
+        "lattice-C-TS"
+      ],
+      "assignments": "lattice-C-TS",
+      "native_output": "lattice-results-01",
+      "requires": []
+    },
+    {
+      "name": "lattice-R",
+      "worker": "run_gp_gas_gpu.py",
+      "arguments": [
+        "state",
+        "carbon-lattice-01",
+        "lattice-results-01",
+        "lattice-C-R"
+      ],
+      "assignments": "lattice-C-R",
+      "native_output": "lattice-results-01",
+      "requires": []
+    },
+    {
+      "name": "cpu-density",
+      "worker": "verify_gp_pilot_densities.py",
+      "arguments": [
+        "prepared-02",
+        "results-01",
+        "cpu-readback-01"
+      ],
+      "assignments": "dry",
+      "native_output": "cpu-readback-01",
+      "requires": [
+        "primary"
+      ]
+    },
+    {
+      "name": "field-prediction",
+      "worker": "measure_gp_edit_fields.py",
+      "arguments": [
+        "predict",
+        "crossed-fields-01",
+        "results-01",
+        "crossed-results-01"
+      ],
+      "assignments": "target",
+      "native_output": "crossed-results-01",
+      "requires": [
+        "primary"
+      ]
+    },
+    {
+      "name": "field-audit",
+      "worker": "measure_gp_edit_fields.py",
+      "arguments": [
+        "audit",
+        "crossed-fields-01",
+        "results-01",
+        "crossed-results-01"
+      ],
+      "assignments": "target",
+      "native_output": "crossed-results-01",
+      "requires": [
+        "field-prediction"
+      ]
+    },
+    {
+      "name": "relaxation",
+      "worker": "relax_gp_gas_pilot.py",
+      "arguments": [
+        "campaign",
+        "prepared-02",
+        "results-01",
+        "relax-results-01"
+      ],
+      "assignments": "target",
+      "native_output": "relax-results-01",
+      "requires": [
+        "primary"
+      ]
+    },
+    {
+      "name": "relaxation-recovery",
+      "worker": "stock-worker-03/relax_gp_gas_pilot.py",
+      "arguments": [
+        "recover",
+        "prepared-02",
+        "results-01",
+        "relax-recovery-02",
+        "--original-failures",
+        "relax-results-01",
+        "--cutoff-utc",
+        "{deadline}"
+      ],
+      "assignments": "failed-relaxations",
+      "native_output": "relax-recovery-02",
+      "requires": [
+        "relaxation"
+      ]
+    },
+    {
+      "name": "oxygen-crossing",
+      "worker": "stock-worker-02/locate_gp_oxygen_crossing.py",
+      "arguments": [
+        "prepared-02",
+        "relax-results-01",
+        "crossing-results-01"
+      ],
+      "assignments": "crossings",
+      "native_output": "crossing-results-01",
+      "requires": [
+        "relaxation"
+      ]
+    },
+    {
+      "name": "occupied-orbitals",
+      "worker": "compare_gp_crossing_orbitals.py",
+      "arguments": [
+        "prepared-02",
+        "crossing-results-01",
+        "orbital-readback-01"
+      ],
+      "assignments": "crossings",
+      "native_output": "orbital-readback-01",
+      "requires": [
+        "oxygen-crossing"
+      ]
+    },
+    {
+      "name": "proton-location",
+      "worker": "stock-worker-03/measure_gp_proton_location.py",
+      "arguments": [
+        "prepared-02",
+        "relax-results-01",
+        "stock-worker-03/run_gp_gas_gpu.py",
+        "proton-results-01",
+        "--recoveries",
+        "relax-recovery-02",
+        "--cutoff-utc",
+        "{deadline}"
+      ],
+      "assignments": "protons",
+      "native_output": "proton-results-01",
+      "requires": [
+        "relaxation",
+        "relaxation-recovery"
+      ]
+    },
+    {
+      "name": "cold-direct",
+      "worker": "stock-worker-02/run_gp_gas_gpu.py",
+      "arguments": [
+        "direct",
+        "prepared-02",
+        "direct-results-01"
+      ],
+      "assignments": "target",
+      "native_output": "direct-results-01",
+      "requires": [
+        "field-prediction"
+      ]
+    },
+    {
+      "name": "wet-I95M-recovery",
+      "worker": "stock-worker-05/recover_gp_wet_oxygen.py",
+      "arguments": [
+        ".",
+        "cold-recovery-01"
+      ],
+      "assignments": "wet-recovery",
+      "native_output": "cold-recovery-01",
+      "requires": [
+        "field-audit",
+        "oxygen-crossing",
+        "cold-direct"
+      ]
+    },
+    {
+      "name": "water-persistence",
+      "worker": "run_gp_pilot_water.py",
+      "arguments": [
+        "water-inputs-01",
+        "water-results-01"
+      ],
+      "assignments": "water",
+      "native_output": "water-results-01",
+      "requires": [],
+      "panel": "full"
+    },
+    {
+      "name": "reciprocal-water",
+      "worker": "stock-worker-04/run_gp_pilot_water.py",
+      "arguments": [
+        "water-inputs-01",
+        "water-crossed-results-01",
+        "--pose-inputs",
+        "water-crossed-inputs-01"
+      ],
+      "assignments": "reciprocal-water",
+      "native_output": "water-crossed-results-01",
+      "requires": [],
+      "panel": "full"
+    }
+  ]
+}

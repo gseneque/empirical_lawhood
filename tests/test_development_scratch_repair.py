@@ -219,3 +219,27 @@ def test_public_cli_selects_exactly_one_scratch_repair_with_original_worker(tmp_
             [*command, '--repair-development-output-bytes', '4096']):
         refused = CliRunner().invoke(app, altered)
         assert refused.exit_code != 0 and len(calls) == 1
+
+
+@pytest.mark.parametrize('blocked_case', ('scratch',), indirect=True)
+def test_historical_scratch_repair_authenticates_selected_capabilities(blocked_case, monkeypatch):
+    from empirical_lawhood.api import recursive_operations
+    case = blocked_case
+    proof, index = _derive(case, monkeypatch)
+    owner.publish_development_scratch_repair(writer=case.plane, repair=proof, index=index)
+    registrations, _, codecs = recursive_operations.operation_catalog()
+    extra = replace(case.registry.capabilities[0], capability_key="unrelated.new-operation")
+    current = replace(case.registry, capabilities=tuple(sorted(
+        (*case.registry.capabilities, extra), key=lambda v: v.registry_id)))
+    monkeypatch.setattr(recursive_operations, 'operation_catalog', lambda: (registrations, current, codecs))
+    args = dict(writer=case.plane, plan=case.plan, predecessor=case.index)
+    assert select_development_output_repair(**args, retained_registry=case.registry) == index
+    with pytest.raises(PermissionError, match="original capability registry"):
+        owner.select_development_scratch_repair(**args)
+    with pytest.raises(PermissionError, match="retained registry"):
+        owner.select_development_scratch_repair(**args, retained_registry=current)
+    capability = case.registry.capabilities[0]
+    current = replace(case.registry, capabilities=(replace(capability, implementation_sha256='f' * 64),
+                                                  *case.registry.capabilities[1:]))
+    with pytest.raises(PermissionError, match="original capability"):
+        owner.select_development_scratch_repair(**args, retained_registry=case.registry)

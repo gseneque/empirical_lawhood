@@ -1,0 +1,2419 @@
+{
+  "baseline": {
+    "case-001": {
+      "class_dispositions": {
+        "closed-noncommutative": "OPPOSED",
+        "history-augmented-noncommutative": "OPPOSED",
+        "hybrid-switching-noncommutative": "OPPOSED",
+        "material-affine-commutative": "OPPOSED",
+        "nonlinear-commutative": "OPPOSED",
+        "projected-or-unclosed": "OPPOSED",
+        "response-null": "MATCHED",
+        "stationary-semigroup-composition-null-at-resolution": "MATCHED"
+      },
+      "closed_class_axes": {
+        "matched": [
+          "STATE_SUFFICIENCY"
+        ],
+        "opposed": [
+          "ALGEBRA_CLOSURE",
+          "PORT_MATERIALITY",
+          "SEQUENTIAL_COMPOSITION"
+        ]
+      },
+      "config_fingerprint": "a0097d103881663a3d13f9f2e0781256312a02332a981da791f7609e93314f22",
+      "input_fingerprint": "9cddb9d76c4b47b9ee7f81c3a4669faad9e1dfe3674827bca7e29bebf21ee5cd",
+      "matched_classes": [
+        "response-null",
+        "stationary-semigroup-composition-null-at-resolution"
+      ],
+      "metrics": {
+        "controlled-order.reservoir.lower": "0",
+        "controlled-order.reservoir.mean": "0",
+        "controlled-order.reservoir.upper": "0",
+        "controlled-order.x.lower": "0",
+        "controlled-order.x.mean": "0",
+        "controlled-order.x.upper": "0",
+        "generator.bracket-frobenius": "0",
+        "generator.dose-scaling-relative-error": "0",
+        "port-a.reservoir.lower": "0",
+        "port-a.reservoir.mean": "0",
+        "port-a.reservoir.upper": "0",
+        "port-a.x.lower": "0",
+        "port-a.x.mean": "0",
+        "port-a.x.upper": "0",
+        "port-b.reservoir.lower": "0",
+        "port-b.reservoir.mean": "0",
+        "port-b.reservoir.upper": "0",
+        "port-b.x.lower": "0",
+        "port-b.x.mean": "0",
+        "port-b.x.upper": "0",
+        "raw-order.reservoir.lower": "0",
+        "raw-order.reservoir.mean": "0",
+        "raw-order.reservoir.upper": "0",
+        "raw-order.x.lower": "0",
+        "raw-order.x.mean": "0",
+        "raw-order.x.upper": "0",
+        "simultaneous.reservoir.lower": "0",
+        "simultaneous.reservoir.mean": "0",
+        "simultaneous.reservoir.upper": "0",
+        "simultaneous.x.lower": "0",
+        "simultaneous.x.mean": "0",
+        "simultaneous.x.upper": "0",
+        "temporal.affine-closure-rmse": "2.84326555523766E-13",
+        "temporal.stationarity-frobenius": "5.60566418082552E-13",
+        "temporal.wrong-horizon-rmse": "0.0770610091280654"
+      },
+      "oracle_truth_kind": "disconnected-null",
+      "pair_label": "NO_MATERIAL_RESPONSE",
+      "primary_temporal": {
+        "closure_error": 2.84326555523766e-13,
+        "denominator_stable": true,
+        "stationarity_error": 5.605664180825517e-13,
+        "status": "STATIONARY_SEMIGROUP",
+        "wrong_horizon_error": 0.07706100912806543
+      },
+      "reasons": [],
+      "result_fingerprint": "1717f2ffaacad84f6cd1c41523124483688700628f5f1fa5c2e7639b0623decd",
+      "rows": {
+        "affine_transitions": {
+          "CALIBRATION": 54,
+          "HELD_OUT": 54
+        },
+        "discrete_transitions": {},
+        "generator_transitions": {},
+        "word_responses": {
+          "CALIBRATION": 120,
+          "HELD_OUT": 120
+        }
+      },
+      "signature": {
+        "ACTION_QUOTIENT": "PARTIALLY_COLLAPSED",
+        "ADMISSION_ANNOTATION": "NOT_TESTED",
+        "ALGEBRA_CLOSURE": "NOT_APPLICABLE",
+        "PORT_MATERIALITY": "NULL",
+        "RECEIVER_VISIBILITY": "FAITHFUL_AT_TESTED_RESOLUTION",
+        "REPRESENTATION": "DETERMINISTIC_FINITE",
+        "SEQUENTIAL_COMPOSITION": "BELOW_RESOLUTION",
+        "SIMULTANEOUS_COMPOSITION": "BELOW_RESOLUTION",
+        "STATE_SUFFICIENCY": "MARKOV_SUFFICIENT",
+        "TEMPORAL_COMPOSITION": "STATIONARY_SEMIGROUP"
+      },
+      "smooth_eligible": false,
+      "units": {
+        "affine_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "discrete_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "generator_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "word_responses": {
+          "CALIBRATION": 12,
+          "HELD_OUT": 12
+        }
+      },
+      "word_units": 12
+    },
+    "case-002": {
+      "class_dispositions": {
+        "closed-noncommutative": "OPPOSED",
+        "history-augmented-noncommutative": "OPPOSED",
+        "hybrid-switching-noncommutative": "OPPOSED",
+        "material-affine-commutative": "OPPOSED",
+        "nonlinear-commutative": "OPPOSED",
+        "projected-or-unclosed": "OPPOSED",
+        "response-null": "OPPOSED",
+        "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+      },
+      "closed_class_axes": {
+        "matched": [
+          "PORT_MATERIALITY",
+          "STATE_SUFFICIENCY"
+        ],
+        "opposed": [
+          "ALGEBRA_CLOSURE",
+          "SEQUENTIAL_COMPOSITION"
+        ]
+      },
+      "config_fingerprint": "8f7c80ed09df819e7179eeed45ffd2a788ebf76d0b0d63b5d04dc246345b6c2a",
+      "input_fingerprint": "fcc17d980115af1f107f3de5983dc0f6d3f620d39edc4e822910d9ebc466ab68",
+      "matched_classes": [],
+      "metrics": {
+        "controlled-order.reservoir.lower": "0",
+        "controlled-order.reservoir.mean": "4.62592926927149E-18",
+        "controlled-order.reservoir.upper": "1.15648231731787E-17",
+        "controlled-order.x.lower": "0",
+        "controlled-order.x.mean": "1.61907524424502E-17",
+        "controlled-order.x.upper": "3.70074341541719E-17",
+        "generator.bracket-frobenius": "0",
+        "generator.dose-scaling-relative-error": "0",
+        "port-a.reservoir.lower": "0.23",
+        "port-a.reservoir.mean": "0.23",
+        "port-a.reservoir.upper": "0.23",
+        "port-a.x.lower": "0",
+        "port-a.x.mean": "0",
+        "port-a.x.upper": "0",
+        "port-b.reservoir.lower": "0",
+        "port-b.reservoir.mean": "0",
+        "port-b.reservoir.upper": "0",
+        "port-b.x.lower": "0.31",
+        "port-b.x.mean": "0.31",
+        "port-b.x.upper": "0.31",
+        "raw-order.reservoir.lower": "0.14",
+        "raw-order.reservoir.mean": "0.14",
+        "raw-order.reservoir.upper": "0.14",
+        "raw-order.x.lower": "0.22",
+        "raw-order.x.mean": "0.22",
+        "raw-order.x.upper": "0.22",
+        "simultaneous.reservoir.lower": "0",
+        "simultaneous.reservoir.mean": "0",
+        "simultaneous.reservoir.upper": "0",
+        "simultaneous.x.lower": "0",
+        "simultaneous.x.mean": "4.62592926927149E-18",
+        "simultaneous.x.upper": "9.25185853854297E-18",
+        "temporal.affine-closure-rmse": "3.57581919166859E-13",
+        "temporal.stationarity-frobenius": "6.12646334405313E-13",
+        "temporal.wrong-horizon-rmse": "0.0708070163146904"
+      },
+      "oracle_truth_kind": "lti-timing-counterfeit",
+      "pair_label": "PATH_ORDER_EXPLAINED_BY_LTI_OR_DRIFT",
+      "primary_temporal": {
+        "closure_error": 3.575819191668594e-13,
+        "denominator_stable": true,
+        "stationarity_error": 6.126463344053133e-13,
+        "status": "STATIONARY_SEMIGROUP",
+        "wrong_horizon_error": 0.0708070163146904
+      },
+      "reasons": [],
+      "result_fingerprint": "e21f6d86ff22719b8839cbcebba127bf9997632a61526e7a1d236b88e8a3b296",
+      "rows": {
+        "affine_transitions": {
+          "CALIBRATION": 54,
+          "HELD_OUT": 54
+        },
+        "discrete_transitions": {},
+        "generator_transitions": {},
+        "word_responses": {
+          "CALIBRATION": 120,
+          "HELD_OUT": 120
+        }
+      },
+      "signature": {
+        "ACTION_QUOTIENT": "FAITHFUL_PORTS",
+        "ADMISSION_ANNOTATION": "NOT_TESTED",
+        "ALGEBRA_CLOSURE": "NOT_APPLICABLE",
+        "PORT_MATERIALITY": "MATERIAL",
+        "RECEIVER_VISIBILITY": "FAITHFUL_AT_TESTED_RESOLUTION",
+        "REPRESENTATION": "DETERMINISTIC_FINITE",
+        "SEQUENTIAL_COMPOSITION": "LTI_OR_DRIFT_EXPLAINED",
+        "SIMULTANEOUS_COMPOSITION": "ADDITIVE_EQUIVALENT",
+        "STATE_SUFFICIENCY": "MARKOV_SUFFICIENT",
+        "TEMPORAL_COMPOSITION": "STATIONARY_SEMIGROUP"
+      },
+      "smooth_eligible": false,
+      "units": {
+        "affine_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "discrete_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "generator_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "word_responses": {
+          "CALIBRATION": 12,
+          "HELD_OUT": 12
+        }
+      },
+      "word_units": 12
+    },
+    "case-003": {
+      "class_dispositions": {
+        "closed-noncommutative": "OPPOSED",
+        "history-augmented-noncommutative": "OPPOSED",
+        "hybrid-switching-noncommutative": "OPPOSED",
+        "material-affine-commutative": "MATCHED",
+        "nonlinear-commutative": "OPPOSED",
+        "projected-or-unclosed": "OPPOSED",
+        "response-null": "OPPOSED",
+        "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+      },
+      "closed_class_axes": {
+        "matched": [
+          "PORT_MATERIALITY",
+          "STATE_SUFFICIENCY"
+        ],
+        "opposed": [
+          "ALGEBRA_CLOSURE",
+          "SEQUENTIAL_COMPOSITION"
+        ]
+      },
+      "config_fingerprint": "6d5c0bed3b90b84eeefcfdbe30173dd3a4843fb81663faba52b34291a32cf510",
+      "input_fingerprint": "79aab556002d8328fca5956bdf3300b1777a01617fb184cf28b42a7fd9ba6137",
+      "matched_classes": [
+        "material-affine-commutative"
+      ],
+      "metrics": {
+        "controlled-order.reservoir.lower": "0",
+        "controlled-order.reservoir.mean": "1.15648231731787E-17",
+        "controlled-order.reservoir.upper": "3.23815048849004E-17",
+        "controlled-order.x.lower": "0",
+        "controlled-order.x.mean": "8.0953762212251E-18",
+        "controlled-order.x.upper": "1.85037170770859E-17",
+        "generator.bracket-frobenius": "0",
+        "generator.dose-scaling-relative-error": "0",
+        "port-a.reservoir.lower": "0.25",
+        "port-a.reservoir.mean": "0.25",
+        "port-a.reservoir.upper": "0.25",
+        "port-a.x.lower": "0",
+        "port-a.x.mean": "0",
+        "port-a.x.upper": "0",
+        "port-b.reservoir.lower": "0",
+        "port-b.reservoir.mean": "0",
+        "port-b.reservoir.upper": "0",
+        "port-b.x.lower": "0.3",
+        "port-b.x.mean": "0.3",
+        "port-b.x.upper": "0.3",
+        "raw-order.reservoir.lower": "0",
+        "raw-order.reservoir.mean": "0",
+        "raw-order.reservoir.upper": "0",
+        "raw-order.x.lower": "0",
+        "raw-order.x.mean": "0",
+        "raw-order.x.upper": "0",
+        "simultaneous.reservoir.lower": "0",
+        "simultaneous.reservoir.mean": "0",
+        "simultaneous.reservoir.upper": "0",
+        "simultaneous.x.lower": "0",
+        "simultaneous.x.mean": "4.62592926927149E-18",
+        "simultaneous.x.upper": "9.25185853854297E-18",
+        "temporal.affine-closure-rmse": "2.82415296158361E-13",
+        "temporal.stationarity-frobenius": "4.73799208967833E-13",
+        "temporal.wrong-horizon-rmse": "0.0712254855800341"
+      },
+      "oracle_truth_kind": "affine-commuting",
+      "pair_label": "MATERIAL_AFFINE_COMMUTATIVE",
+      "primary_temporal": {
+        "closure_error": 2.8241529615836097e-13,
+        "denominator_stable": true,
+        "stationarity_error": 4.737992089678332e-13,
+        "status": "STATIONARY_SEMIGROUP",
+        "wrong_horizon_error": 0.07122548558003407
+      },
+      "reasons": [],
+      "result_fingerprint": "b0e1b7fe49bd4ee8bf5581190fa76be6d918953b05f9844a08df36685b7044ac",
+      "rows": {
+        "affine_transitions": {
+          "CALIBRATION": 54,
+          "HELD_OUT": 54
+        },
+        "discrete_transitions": {},
+        "generator_transitions": {},
+        "word_responses": {
+          "CALIBRATION": 120,
+          "HELD_OUT": 120
+        }
+      },
+      "signature": {
+        "ACTION_QUOTIENT": "FAITHFUL_PORTS",
+        "ADMISSION_ANNOTATION": "NOT_TESTED",
+        "ALGEBRA_CLOSURE": "NOT_APPLICABLE",
+        "PORT_MATERIALITY": "MATERIAL",
+        "RECEIVER_VISIBILITY": "FAITHFUL_AT_TESTED_RESOLUTION",
+        "REPRESENTATION": "DETERMINISTIC_FINITE",
+        "SEQUENTIAL_COMPOSITION": "COMMUTATOR_EQUIVALENT",
+        "SIMULTANEOUS_COMPOSITION": "ADDITIVE_EQUIVALENT",
+        "STATE_SUFFICIENCY": "MARKOV_SUFFICIENT",
+        "TEMPORAL_COMPOSITION": "STATIONARY_SEMIGROUP"
+      },
+      "smooth_eligible": false,
+      "units": {
+        "affine_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "discrete_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "generator_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "word_responses": {
+          "CALIBRATION": 12,
+          "HELD_OUT": 12
+        }
+      },
+      "word_units": 12
+    },
+    "case-004": {
+      "class_dispositions": {
+        "closed-noncommutative": "OPPOSED",
+        "history-augmented-noncommutative": "OPPOSED",
+        "hybrid-switching-noncommutative": "OPPOSED",
+        "material-affine-commutative": "OPPOSED",
+        "nonlinear-commutative": "MATCHED",
+        "projected-or-unclosed": "OPPOSED",
+        "response-null": "OPPOSED",
+        "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+      },
+      "closed_class_axes": {
+        "matched": [
+          "PORT_MATERIALITY",
+          "STATE_SUFFICIENCY"
+        ],
+        "opposed": [
+          "ALGEBRA_CLOSURE",
+          "SEQUENTIAL_COMPOSITION"
+        ]
+      },
+      "config_fingerprint": "8254a7abd69624c02a4d0f0c69179489df893234daffc2b0c9480d96ddacaf09",
+      "input_fingerprint": "4ffed27a89681ee33dce0acf4ec34d78f23089b0c59093ee9216f27c98ef6878",
+      "matched_classes": [
+        "nonlinear-commutative"
+      ],
+      "metrics": {
+        "controlled-order.reservoir.lower": "0",
+        "controlled-order.reservoir.mean": "2.31296463463574E-18",
+        "controlled-order.reservoir.upper": "5.78241158658936E-18",
+        "controlled-order.x.lower": "6.07153216591882E-18",
+        "controlled-order.x.mean": "1.99493199737333E-17",
+        "controlled-order.x.upper": "3.38271077815477E-17",
+        "generator.bracket-frobenius": "0",
+        "generator.dose-scaling-relative-error": "0",
+        "port-a.reservoir.lower": "0.25",
+        "port-a.reservoir.mean": "0.25",
+        "port-a.reservoir.upper": "0.25",
+        "port-a.x.lower": "0",
+        "port-a.x.mean": "0",
+        "port-a.x.upper": "0",
+        "port-b.reservoir.lower": "0",
+        "port-b.reservoir.mean": "0",
+        "port-b.reservoir.upper": "0",
+        "port-b.x.lower": "0.3",
+        "port-b.x.mean": "0.3",
+        "port-b.x.upper": "0.3",
+        "raw-order.reservoir.lower": "0",
+        "raw-order.reservoir.mean": "0",
+        "raw-order.reservoir.upper": "0",
+        "raw-order.x.lower": "0",
+        "raw-order.x.mean": "0",
+        "raw-order.x.upper": "0",
+        "simultaneous.reservoir.lower": "0.2",
+        "simultaneous.reservoir.mean": "0.2",
+        "simultaneous.reservoir.upper": "0.2",
+        "simultaneous.x.lower": "0",
+        "simultaneous.x.mean": "6.07153216591882E-18",
+        "simultaneous.x.upper": "1.21575203608041E-17",
+        "temporal.affine-closure-rmse": "3.73651249848833E-13",
+        "temporal.stationarity-frobenius": "6.20090838802997E-13",
+        "temporal.wrong-horizon-rmse": "0.0673803429398228"
+      },
+      "oracle_truth_kind": "nonlinear-commuting",
+      "pair_label": "NONLINEAR_COMMUTATIVE",
+      "primary_temporal": {
+        "closure_error": 3.736512498488327e-13,
+        "denominator_stable": true,
+        "stationarity_error": 6.20090838802997e-13,
+        "status": "STATIONARY_SEMIGROUP",
+        "wrong_horizon_error": 0.06738034293982281
+      },
+      "reasons": [],
+      "result_fingerprint": "138263e5863e4165e3e3a7e706907f7a52d655d9c212db278d73970b7e5b1f3a",
+      "rows": {
+        "affine_transitions": {
+          "CALIBRATION": 54,
+          "HELD_OUT": 54
+        },
+        "discrete_transitions": {},
+        "generator_transitions": {},
+        "word_responses": {
+          "CALIBRATION": 120,
+          "HELD_OUT": 120
+        }
+      },
+      "signature": {
+        "ACTION_QUOTIENT": "FAITHFUL_PORTS",
+        "ADMISSION_ANNOTATION": "NOT_TESTED",
+        "ALGEBRA_CLOSURE": "NOT_APPLICABLE",
+        "PORT_MATERIALITY": "MATERIAL",
+        "RECEIVER_VISIBILITY": "FAITHFUL_AT_TESTED_RESOLUTION",
+        "REPRESENTATION": "DETERMINISTIC_FINITE",
+        "SEQUENTIAL_COMPOSITION": "COMMUTATOR_EQUIVALENT",
+        "SIMULTANEOUS_COMPOSITION": "NONLINEAR_INTERACTION",
+        "STATE_SUFFICIENCY": "MARKOV_SUFFICIENT",
+        "TEMPORAL_COMPOSITION": "STATIONARY_SEMIGROUP"
+      },
+      "smooth_eligible": false,
+      "units": {
+        "affine_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "discrete_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "generator_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "word_responses": {
+          "CALIBRATION": 12,
+          "HELD_OUT": 12
+        }
+      },
+      "word_units": 12
+    },
+    "case-005": {
+      "class_dispositions": {
+        "closed-noncommutative": "MATCHED",
+        "history-augmented-noncommutative": "OPPOSED",
+        "hybrid-switching-noncommutative": "OPPOSED",
+        "material-affine-commutative": "OPPOSED",
+        "nonlinear-commutative": "OPPOSED",
+        "projected-or-unclosed": "OPPOSED",
+        "response-null": "OPPOSED",
+        "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+      },
+      "closed_class_axes": {
+        "matched": [
+          "ALGEBRA_CLOSURE",
+          "PORT_MATERIALITY",
+          "SEQUENTIAL_COMPOSITION",
+          "STATE_SUFFICIENCY"
+        ],
+        "opposed": []
+      },
+      "config_fingerprint": "b5e9ccd9c18b2f1603c9187eac5f7f830cc88531ab7a1b0c6cea12e521650e35",
+      "input_fingerprint": "59205aa9914045e2788e03b927abf984d1a6e29945b41d7b14e8c0d8ed0aa915",
+      "matched_classes": [
+        "closed-noncommutative"
+      ],
+      "metrics": {
+        "controlled-order.x.lower": "0",
+        "controlled-order.x.mean": "0",
+        "controlled-order.x.upper": "0",
+        "controlled-order.y.lower": "1.27213054904966E-17",
+        "controlled-order.y.mean": "2.94902990916057E-17",
+        "controlled-order.y.upper": "4.97287396446685E-17",
+        "controlled-order.z.lower": "1",
+        "controlled-order.z.mean": "1",
+        "controlled-order.z.upper": "1",
+        "generator.bracket-frobenius": "0.999999999999005",
+        "generator.dose-scaling-relative-error": "1.88737914186277E-15",
+        "port-a.x.lower": "0.999999999999999",
+        "port-a.x.mean": "1",
+        "port-a.x.upper": "1",
+        "port-a.y.lower": "0",
+        "port-a.y.mean": "0",
+        "port-a.y.upper": "0",
+        "port-a.z.lower": "0",
+        "port-a.z.mean": "0",
+        "port-a.z.upper": "0",
+        "port-b.x.lower": "0",
+        "port-b.x.mean": "0",
+        "port-b.x.upper": "0",
+        "port-b.y.lower": "0.999999999999999",
+        "port-b.y.mean": "1",
+        "port-b.y.upper": "1",
+        "port-b.z.lower": "0.166590622996645",
+        "port-b.z.mean": "0.254658304657873",
+        "port-b.z.upper": "0.338040388167155",
+        "raw-order.x.lower": "0",
+        "raw-order.x.mean": "0",
+        "raw-order.x.upper": "0",
+        "raw-order.y.lower": "0",
+        "raw-order.y.mean": "0",
+        "raw-order.y.upper": "0",
+        "raw-order.z.lower": "1",
+        "raw-order.z.mean": "1",
+        "raw-order.z.upper": "1",
+        "simultaneous.x.lower": "0",
+        "simultaneous.x.mean": "0",
+        "simultaneous.x.upper": "0",
+        "simultaneous.y.lower": "1.96601993944038E-17",
+        "simultaneous.y.mean": "3.87421576301487E-17",
+        "simultaneous.y.upper": "6.01370805005293E-17",
+        "simultaneous.z.lower": "0.5",
+        "simultaneous.z.mean": "0.500000000000001",
+        "simultaneous.z.upper": "0.500000000000002",
+        "temporal.affine-closure-rmse": "4.80068059531006E-13",
+        "temporal.stationarity-frobenius": "9.44111361248782E-13",
+        "temporal.wrong-horizon-rmse": "0.0677690316120428"
+      },
+      "oracle_truth_kind": "heisenberg-smooth",
+      "pair_label": "SMOOTH_NONCOMMUTATIVE_LIE_LOCAL",
+      "primary_temporal": {
+        "closure_error": 4.800680595310063e-13,
+        "denominator_stable": true,
+        "stationarity_error": 9.441113612487816e-13,
+        "status": "STATIONARY_SEMIGROUP",
+        "wrong_horizon_error": 0.06776903161204277
+      },
+      "reasons": [],
+      "result_fingerprint": "9e65dcbe50d3c95d6edc5ad163415b54aa2ddc400db45b08190a575c80cd3e91",
+      "rows": {
+        "affine_transitions": {
+          "CALIBRATION": 54,
+          "HELD_OUT": 54
+        },
+        "discrete_transitions": {},
+        "generator_transitions": {
+          "CALIBRATION": 216,
+          "HELD_OUT": 216
+        },
+        "word_responses": {
+          "CALIBRATION": 192,
+          "HELD_OUT": 192
+        }
+      },
+      "signature": {
+        "ACTION_QUOTIENT": "FAITHFUL_PORTS",
+        "ADMISSION_ANNOTATION": "NOT_TESTED",
+        "ALGEBRA_CLOSURE": "CLOSED_IN_GENERATOR_SPAN",
+        "PORT_MATERIALITY": "MATERIAL",
+        "RECEIVER_VISIBILITY": "FAITHFUL_AT_TESTED_RESOLUTION",
+        "REPRESENTATION": "DETERMINISTIC_SMOOTH",
+        "SEQUENTIAL_COMPOSITION": "MATERIAL_NONCOMMUTATIVE",
+        "SIMULTANEOUS_COMPOSITION": "NONLINEAR_INTERACTION",
+        "STATE_SUFFICIENCY": "MARKOV_SUFFICIENT",
+        "TEMPORAL_COMPOSITION": "STATIONARY_SEMIGROUP"
+      },
+      "smooth_eligible": true,
+      "units": {
+        "affine_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "discrete_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "generator_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "word_responses": {
+          "CALIBRATION": 12,
+          "HELD_OUT": 12
+        }
+      },
+      "word_units": 12
+    },
+    "case-006": {
+      "class_dispositions": {
+        "closed-noncommutative": "OPPOSED",
+        "history-augmented-noncommutative": "MATCHED",
+        "hybrid-switching-noncommutative": "OPPOSED",
+        "material-affine-commutative": "OPPOSED",
+        "nonlinear-commutative": "OPPOSED",
+        "projected-or-unclosed": "OPPOSED",
+        "response-null": "OPPOSED",
+        "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+      },
+      "closed_class_axes": {
+        "matched": [
+          "ALGEBRA_CLOSURE",
+          "PORT_MATERIALITY",
+          "SEQUENTIAL_COMPOSITION"
+        ],
+        "opposed": [
+          "STATE_SUFFICIENCY"
+        ]
+      },
+      "config_fingerprint": "f87ee6fefc9131c978ce45429471d8f46be3b94321987e1df9af27e3a2934a7b",
+      "input_fingerprint": "93264cecdd71b7db67cd44ba98d5d39d11159c7fda9022f5ee9a373b8b86d191",
+      "matched_classes": [
+        "history-augmented-noncommutative"
+      ],
+      "metrics": {
+        "controlled-order.x.lower": "0.14",
+        "controlled-order.x.mean": "0.14",
+        "controlled-order.x.upper": "0.14",
+        "generator.bracket-frobenius": "0",
+        "generator.dose-scaling-relative-error": "0",
+        "port-a.x.lower": "0.216005586880894",
+        "port-a.x.mean": "0.269181816033749",
+        "port-a.x.upper": "0.324761215957809",
+        "port-b.x.lower": "0.12",
+        "port-b.x.mean": "0.12",
+        "port-b.x.upper": "0.12",
+        "raw-order.x.lower": "0.14",
+        "raw-order.x.mean": "0.14",
+        "raw-order.x.upper": "0.14",
+        "simultaneous.x.lower": "4.85636740601518E-17",
+        "simultaneous.x.mean": "1.83537357765588E-16",
+        "simultaneous.x.upper": "3.58273252645119E-16",
+        "temporal.affine-closure-rmse": "0.208384430405843",
+        "temporal.stationarity-frobenius": "0.227621260141357",
+        "temporal.wrong-horizon-rmse": "0.190748398322728"
+      },
+      "oracle_truth_kind": "hidden-reservoir",
+      "pair_label": "FINITE_NONCOMMUTATIVE_CLOSED",
+      "primary_temporal": {
+        "closure_error": 0.20838443040584317,
+        "denominator_stable": true,
+        "stationarity_error": 0.22762126014135683,
+        "status": "NONCLOSED",
+        "wrong_horizon_error": 0.19074839832272766
+      },
+      "reasons": [],
+      "result_fingerprint": "43a2bf50dfddc1042ed1bdede611cc18fb74fba4256aaffb70304975f4e9c1cd",
+      "rows": {
+        "affine_transitions": {
+          "CALIBRATION": 108,
+          "HELD_OUT": 108
+        },
+        "discrete_transitions": {},
+        "generator_transitions": {},
+        "word_responses": {
+          "CALIBRATION": 240,
+          "HELD_OUT": 240
+        }
+      },
+      "signature": {
+        "ACTION_QUOTIENT": "FAITHFUL_PORTS",
+        "ADMISSION_ANNOTATION": "NOT_TESTED",
+        "ALGEBRA_CLOSURE": "CLOSED_IN_GENERATOR_SPAN",
+        "PORT_MATERIALITY": "MATERIAL",
+        "RECEIVER_VISIBILITY": "GAUGE_DEPENDENT",
+        "REPRESENTATION": "DETERMINISTIC_FINITE",
+        "SEQUENTIAL_COMPOSITION": "MATERIAL_NONCOMMUTATIVE",
+        "SIMULTANEOUS_COMPOSITION": "ADDITIVE_EQUIVALENT",
+        "STATE_SUFFICIENCY": "FINITE_HISTORY_SUFFICIENT",
+        "TEMPORAL_COMPOSITION": "HISTORY_AUGMENTED_CLOSURE"
+      },
+      "smooth_eligible": false,
+      "units": {
+        "affine_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "discrete_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "generator_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "word_responses": {
+          "CALIBRATION": 12,
+          "HELD_OUT": 12
+        }
+      },
+      "word_units": 12
+    },
+    "case-007": {
+      "class_dispositions": {
+        "closed-noncommutative": "OPPOSED",
+        "history-augmented-noncommutative": "OPPOSED",
+        "hybrid-switching-noncommutative": "OPPOSED",
+        "material-affine-commutative": "MATCHED",
+        "nonlinear-commutative": "OPPOSED",
+        "projected-or-unclosed": "OPPOSED",
+        "response-null": "OPPOSED",
+        "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+      },
+      "closed_class_axes": {
+        "matched": [
+          "PORT_MATERIALITY"
+        ],
+        "opposed": [
+          "ALGEBRA_CLOSURE",
+          "SEQUENTIAL_COMPOSITION",
+          "STATE_SUFFICIENCY"
+        ]
+      },
+      "config_fingerprint": "fa6303d9e36a4e1cebc21d31904a1aaff33f35e3e788789d0ac2642de123aaae",
+      "input_fingerprint": "95c6327940626d92dd37c73593f359a0ce9c7e54f9baa76abc00687323b8a5d5",
+      "matched_classes": [
+        "material-affine-commutative"
+      ],
+      "metrics": {
+        "controlled-order.reservoir.lower": "0",
+        "controlled-order.reservoir.mean": "1.04083408558608E-17",
+        "controlled-order.reservoir.upper": "2.94902990916057E-17",
+        "controlled-order.x.lower": "6.94284672432775E-18",
+        "controlled-order.x.mean": "1.85076698975065E-17",
+        "controlled-order.x.upper": "3.1228975388003E-17",
+        "generator.bracket-frobenius": "0",
+        "generator.dose-scaling-relative-error": "0",
+        "port-a.reservoir.lower": "0.25",
+        "port-a.reservoir.mean": "0.25",
+        "port-a.reservoir.upper": "0.25",
+        "port-a.x.lower": "0",
+        "port-a.x.mean": "0",
+        "port-a.x.upper": "0",
+        "port-b.reservoir.lower": "0",
+        "port-b.reservoir.mean": "0",
+        "port-b.reservoir.upper": "0",
+        "port-b.x.lower": "0.3",
+        "port-b.x.mean": "0.3",
+        "port-b.x.upper": "0.3",
+        "raw-order.reservoir.lower": "0",
+        "raw-order.reservoir.mean": "0",
+        "raw-order.reservoir.upper": "0",
+        "raw-order.x.lower": "0",
+        "raw-order.x.mean": "0",
+        "raw-order.x.upper": "0",
+        "simultaneous.reservoir.lower": "0",
+        "simultaneous.reservoir.mean": "0",
+        "simultaneous.reservoir.upper": "0",
+        "simultaneous.x.lower": "1.74658193723837E-18",
+        "simultaneous.x.mean": "6.94284672432775E-18",
+        "simultaneous.x.upper": "1.27213054904966E-17",
+        "temporal.affine-closure-rmse": "6.54809436542295E-13",
+        "temporal.stationarity-frobenius": "0.447213595498732",
+        "temporal.wrong-horizon-rmse": "0.038210648691358"
+      },
+      "oracle_truth_kind": "time-varying-bath",
+      "pair_label": "MATERIAL_AFFINE_COMMUTATIVE",
+      "primary_temporal": {
+        "closure_error": 6.548094365422949e-13,
+        "denominator_stable": false,
+        "stationarity_error": 0.44721359549873246,
+        "status": "NONSTATIONARY_COCYCLE",
+        "wrong_horizon_error": 0.03821064869135803
+      },
+      "reasons": [],
+      "result_fingerprint": "eb5d7acd3ccd0aabf15c041580250cbeb1009bee306fe360a06a72a9300d38c1",
+      "rows": {
+        "affine_transitions": {
+          "CALIBRATION": 54,
+          "HELD_OUT": 54
+        },
+        "discrete_transitions": {},
+        "generator_transitions": {},
+        "word_responses": {
+          "CALIBRATION": 120,
+          "HELD_OUT": 120
+        }
+      },
+      "signature": {
+        "ACTION_QUOTIENT": "FAITHFUL_PORTS",
+        "ADMISSION_ANNOTATION": "NOT_TESTED",
+        "ALGEBRA_CLOSURE": "NOT_APPLICABLE",
+        "PORT_MATERIALITY": "MATERIAL",
+        "RECEIVER_VISIBILITY": "FAITHFUL_AT_TESTED_RESOLUTION",
+        "REPRESENTATION": "DETERMINISTIC_FINITE",
+        "SEQUENTIAL_COMPOSITION": "COMMUTATOR_EQUIVALENT",
+        "SIMULTANEOUS_COMPOSITION": "ADDITIVE_EQUIVALENT",
+        "STATE_SUFFICIENCY": "TIME_VARYING_DENOMINATOR",
+        "TEMPORAL_COMPOSITION": "NONSTATIONARY_COCYCLE"
+      },
+      "smooth_eligible": false,
+      "units": {
+        "affine_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "discrete_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "generator_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "word_responses": {
+          "CALIBRATION": 12,
+          "HELD_OUT": 12
+        }
+      },
+      "word_units": 12
+    },
+    "case-008": {
+      "class_dispositions": {
+        "closed-noncommutative": "MATCHED",
+        "history-augmented-noncommutative": "UNEVALUABLE",
+        "hybrid-switching-noncommutative": "OPPOSED",
+        "material-affine-commutative": "UNEVALUABLE",
+        "nonlinear-commutative": "OPPOSED",
+        "projected-or-unclosed": "OPPOSED",
+        "response-null": "OPPOSED",
+        "stationary-semigroup-composition-null-at-resolution": "UNEVALUABLE"
+      },
+      "closed_class_axes": {
+        "matched": [
+          "ALGEBRA_CLOSURE",
+          "PORT_MATERIALITY",
+          "SEQUENTIAL_COMPOSITION",
+          "STATE_SUFFICIENCY"
+        ],
+        "opposed": []
+      },
+      "config_fingerprint": "00e88ec839fb3dca7151b122aee21426c6e7d9be5e8463f2229e0d96b9dcd758",
+      "input_fingerprint": "1fdc22b310378206caf049073b91ff0669b140e34a12f2eb70c86f166d3cfff7",
+      "matched_classes": [
+        "closed-noncommutative"
+      ],
+      "metrics": {
+        "controlled-order.x.lower": "0.416666666666667",
+        "controlled-order.x.mean": "0.666666666666667",
+        "controlled-order.x.upper": "0.916666666666667",
+        "controlled-order.y.lower": "0.416666666666667",
+        "controlled-order.y.mean": "0.666666666666667",
+        "controlled-order.y.upper": "0.916666666666667",
+        "controlled-order.z.lower": "0.416666666666667",
+        "controlled-order.z.mean": "0.666666666666667",
+        "controlled-order.z.upper": "0.916666666666667",
+        "generator.bracket-frobenius": "0",
+        "generator.dose-scaling-relative-error": "0",
+        "port-a.x.lower": "0",
+        "port-a.x.mean": "0",
+        "port-a.x.upper": "0",
+        "port-a.y.lower": "0.416666666666667",
+        "port-a.y.mean": "0.666666666666667",
+        "port-a.y.upper": "0.916666666666667",
+        "port-a.z.lower": "0.416666666666667",
+        "port-a.z.mean": "0.666666666666667",
+        "port-a.z.upper": "0.916666666666667",
+        "port-b.x.lower": "0.333333333333333",
+        "port-b.x.mean": "0.666666666666667",
+        "port-b.x.upper": "0.916666666666667",
+        "port-b.y.lower": "0.416666666666667",
+        "port-b.y.mean": "0.666666666666667",
+        "port-b.y.upper": "0.916666666666667",
+        "port-b.z.lower": "0.416666666666667",
+        "port-b.z.mean": "0.666666666666667",
+        "port-b.z.upper": "0.916666666666667",
+        "raw-order.x.lower": "0.416666666666667",
+        "raw-order.x.mean": "0.666666666666667",
+        "raw-order.x.upper": "0.916666666666667",
+        "raw-order.y.lower": "0.416666666666667",
+        "raw-order.y.mean": "0.666666666666667",
+        "raw-order.y.upper": "0.916666666666667",
+        "raw-order.z.lower": "0.416666666666667",
+        "raw-order.z.mean": "0.666666666666667",
+        "raw-order.z.upper": "0.916666666666667",
+        "simultaneous.x.lower": "0.208333333333333",
+        "simultaneous.x.mean": "0.333333333333333",
+        "simultaneous.x.upper": "0.458333333333333",
+        "simultaneous.y.lower": "0.541666666666667",
+        "simultaneous.y.mean": "0.666666666666667",
+        "simultaneous.y.upper": "0.791666666666667",
+        "simultaneous.z.lower": "0.416666666666667",
+        "simultaneous.z.mean": "0.666666666666667",
+        "simultaneous.z.upper": "0.916666666666667",
+        "stochastic.commutator-frobenius": "2.44948974278318"
+      },
+      "oracle_truth_kind": "stochastic-kernel",
+      "pair_label": "STOCHASTIC_NONCOMMUTATIVE",
+      "primary_temporal": {
+        "closure_error": null,
+        "denominator_stable": true,
+        "stationarity_error": null,
+        "status": "UNEVALUABLE",
+        "wrong_horizon_error": null
+      },
+      "reasons": [
+        "TEMPORAL_OR_COMPOSITION_UNEVALUABLE"
+      ],
+      "result_fingerprint": "74226d1e8966d28e845e38b65b64cc0364137e0791908d69cbc6e97b804a0329",
+      "rows": {
+        "affine_transitions": {},
+        "discrete_transitions": {
+          "CALIBRATION": 120,
+          "HELD_OUT": 120
+        },
+        "generator_transitions": {},
+        "word_responses": {
+          "CALIBRATION": 120,
+          "HELD_OUT": 120
+        }
+      },
+      "signature": {
+        "ACTION_QUOTIENT": "FAITHFUL_PORTS",
+        "ADMISSION_ANNOTATION": "NOT_TESTED",
+        "ALGEBRA_CLOSURE": "CLOSED_IN_GENERATOR_SPAN",
+        "PORT_MATERIALITY": "MATERIAL",
+        "RECEIVER_VISIBILITY": "FAITHFUL_AT_TESTED_RESOLUTION",
+        "REPRESENTATION": "STOCHASTIC_KERNEL",
+        "SEQUENTIAL_COMPOSITION": "MATERIAL_NONCOMMUTATIVE",
+        "SIMULTANEOUS_COMPOSITION": "NONLINEAR_INTERACTION",
+        "STATE_SUFFICIENCY": "MARKOV_SUFFICIENT",
+        "TEMPORAL_COMPOSITION": "UNEVALUABLE"
+      },
+      "smooth_eligible": false,
+      "units": {
+        "affine_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "discrete_transitions": {
+          "CALIBRATION": 20,
+          "HELD_OUT": 20
+        },
+        "generator_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "word_responses": {
+          "CALIBRATION": 12,
+          "HELD_OUT": 12
+        }
+      },
+      "word_units": 12
+    },
+    "case-009": {
+      "class_dispositions": {
+        "closed-noncommutative": "OPPOSED",
+        "history-augmented-noncommutative": "OPPOSED",
+        "hybrid-switching-noncommutative": "OPPOSED",
+        "material-affine-commutative": "MATCHED",
+        "nonlinear-commutative": "OPPOSED",
+        "projected-or-unclosed": "OPPOSED",
+        "response-null": "OPPOSED",
+        "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+      },
+      "closed_class_axes": {
+        "matched": [
+          "PORT_MATERIALITY",
+          "STATE_SUFFICIENCY"
+        ],
+        "opposed": [
+          "ALGEBRA_CLOSURE",
+          "SEQUENTIAL_COMPOSITION"
+        ]
+      },
+      "config_fingerprint": "e27bdc10b1578d359c31d4dea1a1359c6db5beb28759db975a510a920d6785c4",
+      "input_fingerprint": "baa112b5e09eb824ea6d52f3b268bfd00736c883a8aae288e369d1033094e56e",
+      "matched_classes": [
+        "material-affine-commutative"
+      ],
+      "metrics": {
+        "controlled-order.x.lower": "0",
+        "controlled-order.x.mean": "9.25185853854297E-18",
+        "controlled-order.x.upper": "2.77555756156289E-17",
+        "controlled-order.y.lower": "1.12757025938492E-17",
+        "controlled-order.y.mean": "2.2840525767028E-17",
+        "controlled-order.y.upper": "3.67183135748424E-17",
+        "generator.bracket-frobenius": "0.999999999999345",
+        "generator.dose-scaling-relative-error": "2.22044604925031E-16",
+        "port-a.x.lower": "1",
+        "port-a.x.mean": "1",
+        "port-a.x.upper": "1",
+        "port-a.y.lower": "0",
+        "port-a.y.mean": "0",
+        "port-a.y.upper": "0",
+        "port-b.x.lower": "0",
+        "port-b.x.mean": "0",
+        "port-b.x.upper": "0",
+        "port-b.y.lower": "0.999999999999999",
+        "port-b.y.mean": "1",
+        "port-b.y.upper": "1",
+        "raw-order.x.lower": "0",
+        "raw-order.x.mean": "0",
+        "raw-order.x.upper": "0",
+        "raw-order.y.lower": "0",
+        "raw-order.y.mean": "0",
+        "raw-order.y.upper": "0",
+        "simultaneous.x.lower": "0",
+        "simultaneous.x.mean": "0",
+        "simultaneous.x.upper": "0",
+        "simultaneous.y.lower": "3.18032637262415E-17",
+        "simultaneous.y.mean": "4.13442428441139E-17",
+        "simultaneous.y.upper": "5.08852219619863E-17",
+        "temporal.affine-closure-rmse": "2.62639840952941E-13",
+        "temporal.stationarity-frobenius": "4.66158528520658E-13",
+        "temporal.wrong-horizon-rmse": "0.060934436627375"
+      },
+      "oracle_truth_kind": "receiver-hidden-bracket",
+      "pair_label": "MATERIAL_AFFINE_COMMUTATIVE",
+      "primary_temporal": {
+        "closure_error": 2.6263984095294136e-13,
+        "denominator_stable": true,
+        "stationarity_error": 4.66158528520658e-13,
+        "status": "STATIONARY_SEMIGROUP",
+        "wrong_horizon_error": 0.060934436627375035
+      },
+      "reasons": [],
+      "result_fingerprint": "c51f1428d44855da43997b27b1cd80bcab0afd0efaac8e441aa7998d9cd7a57f",
+      "rows": {
+        "affine_transitions": {
+          "CALIBRATION": 108,
+          "HELD_OUT": 108
+        },
+        "discrete_transitions": {},
+        "generator_transitions": {
+          "CALIBRATION": 216,
+          "HELD_OUT": 216
+        },
+        "word_responses": {
+          "CALIBRATION": 312,
+          "HELD_OUT": 312
+        }
+      },
+      "signature": {
+        "ACTION_QUOTIENT": "FAITHFUL_PORTS",
+        "ADMISSION_ANNOTATION": "NOT_TESTED",
+        "ALGEBRA_CLOSURE": "NOT_APPLICABLE",
+        "PORT_MATERIALITY": "MATERIAL",
+        "RECEIVER_VISIBILITY": "BRACKET_HIDDEN_BY_PROJECTION",
+        "REPRESENTATION": "DETERMINISTIC_SMOOTH",
+        "SEQUENTIAL_COMPOSITION": "COMMUTATOR_EQUIVALENT",
+        "SIMULTANEOUS_COMPOSITION": "ADDITIVE_EQUIVALENT",
+        "STATE_SUFFICIENCY": "MARKOV_SUFFICIENT",
+        "TEMPORAL_COMPOSITION": "STATIONARY_SEMIGROUP"
+      },
+      "smooth_eligible": true,
+      "units": {
+        "affine_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "discrete_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "generator_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "word_responses": {
+          "CALIBRATION": 12,
+          "HELD_OUT": 12
+        }
+      },
+      "word_units": 12
+    },
+    "case-010": {
+      "class_dispositions": {
+        "closed-noncommutative": "UNEVALUABLE",
+        "history-augmented-noncommutative": "UNEVALUABLE",
+        "hybrid-switching-noncommutative": "MATCHED",
+        "material-affine-commutative": "OPPOSED",
+        "nonlinear-commutative": "OPPOSED",
+        "projected-or-unclosed": "MATCHED",
+        "response-null": "OPPOSED",
+        "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+      },
+      "closed_class_axes": {
+        "matched": [
+          "PORT_MATERIALITY",
+          "SEQUENTIAL_COMPOSITION"
+        ],
+        "opposed": [
+          "ALGEBRA_CLOSURE"
+        ]
+      },
+      "config_fingerprint": "6cdf8ed1627abd6541d877a361941b8b447510f6ba2f669b5e038c9713957fc3",
+      "input_fingerprint": "dccb8e9356ad9953bfbdce15632ff26e63cf586c8d479239f281ee80ae971215",
+      "matched_classes": [
+        "hybrid-switching-noncommutative",
+        "projected-or-unclosed"
+      ],
+      "metrics": {
+        "controlled-order.x.lower": "0.469286123178543",
+        "controlled-order.x.mean": "0.747425330200329",
+        "controlled-order.x.upper": "0.974138211938658",
+        "generator.bracket-frobenius": "0",
+        "generator.dose-scaling-relative-error": "0",
+        "port-a.x.lower": "0.699999999999998",
+        "port-a.x.mean": "0.699999999999999",
+        "port-a.x.upper": "0.7",
+        "port-b.x.lower": "0.15",
+        "port-b.x.mean": "0.15",
+        "port-b.x.upper": "0.15",
+        "raw-order.x.lower": "0.471357631504395",
+        "raw-order.x.mean": "0.747425330200329",
+        "raw-order.x.upper": "0.98870281852066",
+        "simultaneous.x.lower": "0.483664754588645",
+        "simultaneous.x.mean": "0.747425330200329",
+        "simultaneous.x.upper": "0.991956316228648",
+        "temporal.affine-closure-rmse": "0.197960525357357",
+        "temporal.stationarity-frobenius": "0.127057846323383",
+        "temporal.wrong-horizon-rmse": "0.218902133095082"
+      },
+      "oracle_truth_kind": "hybrid-threshold",
+      "pair_label": "HYBRID_NONCOMMUTATIVE",
+      "primary_temporal": {
+        "closure_error": 0.1979605253573565,
+        "denominator_stable": true,
+        "stationarity_error": 0.12705784632338346,
+        "status": "NONCLOSED",
+        "wrong_horizon_error": 0.21890213309508239
+      },
+      "reasons": [
+        "TEMPORAL_OR_COMPOSITION_UNEVALUABLE"
+      ],
+      "result_fingerprint": "630e805085f60e7a495a105157bb05b244ecea9ad7af0ac84bb9ce822295e60c",
+      "rows": {
+        "affine_transitions": {
+          "CALIBRATION": 54,
+          "HELD_OUT": 54
+        },
+        "discrete_transitions": {},
+        "generator_transitions": {},
+        "word_responses": {
+          "CALIBRATION": 120,
+          "HELD_OUT": 120
+        }
+      },
+      "signature": {
+        "ACTION_QUOTIENT": "FAITHFUL_PORTS",
+        "ADMISSION_ANNOTATION": "NOT_TESTED",
+        "ALGEBRA_CLOSURE": "PROJECTED_OR_STATE_NONCLOSED",
+        "PORT_MATERIALITY": "MATERIAL",
+        "RECEIVER_VISIBILITY": "FAITHFUL_AT_TESTED_RESOLUTION",
+        "REPRESENTATION": "HYBRID_SWITCHING",
+        "SEQUENTIAL_COMPOSITION": "MATERIAL_NONCOMMUTATIVE",
+        "SIMULTANEOUS_COMPOSITION": "NONLINEAR_INTERACTION",
+        "STATE_SUFFICIENCY": "UNEVALUABLE",
+        "TEMPORAL_COMPOSITION": "NONCLOSED"
+      },
+      "smooth_eligible": false,
+      "units": {
+        "affine_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "discrete_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "generator_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "word_responses": {
+          "CALIBRATION": 12,
+          "HELD_OUT": 12
+        }
+      },
+      "word_units": 12
+    }
+  },
+  "challenges": {
+    "case-005-missing-held-out-edge": {
+      "class_dispositions": {
+        "closed-noncommutative": "MATCHED",
+        "history-augmented-noncommutative": "UNEVALUABLE",
+        "hybrid-switching-noncommutative": "OPPOSED",
+        "material-affine-commutative": "UNEVALUABLE",
+        "nonlinear-commutative": "OPPOSED",
+        "projected-or-unclosed": "OPPOSED",
+        "response-null": "OPPOSED",
+        "stationary-semigroup-composition-null-at-resolution": "UNEVALUABLE"
+      },
+      "closed_class_axes": {
+        "matched": [
+          "ALGEBRA_CLOSURE",
+          "PORT_MATERIALITY",
+          "SEQUENTIAL_COMPOSITION",
+          "STATE_SUFFICIENCY"
+        ],
+        "opposed": []
+      },
+      "config_fingerprint": "b5e9ccd9c18b2f1603c9187eac5f7f830cc88531ab7a1b0c6cea12e521650e35",
+      "input_fingerprint": "2bf6992d8ad4893df3c95214a6b66bf551b7ef31bd4235b424581c9e8551a435",
+      "matched_classes": [
+        "closed-noncommutative"
+      ],
+      "metrics": {
+        "controlled-order.x.lower": "0",
+        "controlled-order.x.mean": "0",
+        "controlled-order.x.upper": "0",
+        "controlled-order.y.lower": "1.27213054904966E-17",
+        "controlled-order.y.mean": "2.94902990916057E-17",
+        "controlled-order.y.upper": "4.97287396446685E-17",
+        "controlled-order.z.lower": "1",
+        "controlled-order.z.mean": "1",
+        "controlled-order.z.upper": "1",
+        "generator.bracket-frobenius": "0.999999999999005",
+        "generator.dose-scaling-relative-error": "1.88737914186277E-15",
+        "port-a.x.lower": "0.999999999999999",
+        "port-a.x.mean": "1",
+        "port-a.x.upper": "1",
+        "port-a.y.lower": "0",
+        "port-a.y.mean": "0",
+        "port-a.y.upper": "0",
+        "port-a.z.lower": "0",
+        "port-a.z.mean": "0",
+        "port-a.z.upper": "0",
+        "port-b.x.lower": "0",
+        "port-b.x.mean": "0",
+        "port-b.x.upper": "0",
+        "port-b.y.lower": "0.999999999999999",
+        "port-b.y.mean": "1",
+        "port-b.y.upper": "1",
+        "port-b.z.lower": "0.166590622996645",
+        "port-b.z.mean": "0.254658304657873",
+        "port-b.z.upper": "0.338040388167155",
+        "raw-order.x.lower": "0",
+        "raw-order.x.mean": "0",
+        "raw-order.x.upper": "0",
+        "raw-order.y.lower": "0",
+        "raw-order.y.mean": "0",
+        "raw-order.y.upper": "0",
+        "raw-order.z.lower": "1",
+        "raw-order.z.mean": "1",
+        "raw-order.z.upper": "1",
+        "simultaneous.x.lower": "0",
+        "simultaneous.x.mean": "0",
+        "simultaneous.x.upper": "0",
+        "simultaneous.y.lower": "1.96601993944038E-17",
+        "simultaneous.y.mean": "3.87421576301487E-17",
+        "simultaneous.y.upper": "6.01370805005293E-17",
+        "simultaneous.z.lower": "0.5",
+        "simultaneous.z.mean": "0.500000000000001",
+        "simultaneous.z.upper": "0.500000000000002"
+      },
+      "pair_label": "SMOOTH_NONCOMMUTATIVE_LIE_LOCAL",
+      "primary_temporal": {
+        "closure_error": null,
+        "denominator_stable": true,
+        "stationarity_error": null,
+        "status": "UNEVALUABLE",
+        "wrong_horizon_error": null
+      },
+      "reasons": [
+        "TEMPORAL_OR_COMPOSITION_UNEVALUABLE"
+      ],
+      "result_fingerprint": "8c6b222ac925903f057980dbf0d35d48ede7c8991cf2f800f205c67e866116e0",
+      "rows": {
+        "affine_transitions": {
+          "CALIBRATION": 54,
+          "HELD_OUT": 36
+        },
+        "discrete_transitions": {},
+        "generator_transitions": {
+          "CALIBRATION": 216,
+          "HELD_OUT": 216
+        },
+        "word_responses": {
+          "CALIBRATION": 192,
+          "HELD_OUT": 192
+        }
+      },
+      "signature": {
+        "ACTION_QUOTIENT": "FAITHFUL_PORTS",
+        "ADMISSION_ANNOTATION": "NOT_TESTED",
+        "ALGEBRA_CLOSURE": "CLOSED_IN_GENERATOR_SPAN",
+        "PORT_MATERIALITY": "MATERIAL",
+        "RECEIVER_VISIBILITY": "FAITHFUL_AT_TESTED_RESOLUTION",
+        "REPRESENTATION": "DETERMINISTIC_SMOOTH",
+        "SEQUENTIAL_COMPOSITION": "MATERIAL_NONCOMMUTATIVE",
+        "SIMULTANEOUS_COMPOSITION": "NONLINEAR_INTERACTION",
+        "STATE_SUFFICIENCY": "MARKOV_SUFFICIENT",
+        "TEMPORAL_COMPOSITION": "UNEVALUABLE"
+      },
+      "smooth_eligible": true,
+      "units": {
+        "affine_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "discrete_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "generator_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "word_responses": {
+          "CALIBRATION": 12,
+          "HELD_OUT": 12
+        }
+      },
+      "word_units": 12
+    },
+    "case-007-missing-held-out-edge": {
+      "class_dispositions": {
+        "closed-noncommutative": "OPPOSED",
+        "history-augmented-noncommutative": "UNEVALUABLE",
+        "hybrid-switching-noncommutative": "OPPOSED",
+        "material-affine-commutative": "UNEVALUABLE",
+        "nonlinear-commutative": "OPPOSED",
+        "projected-or-unclosed": "OPPOSED",
+        "response-null": "OPPOSED",
+        "stationary-semigroup-composition-null-at-resolution": "UNEVALUABLE"
+      },
+      "closed_class_axes": {
+        "matched": [
+          "PORT_MATERIALITY",
+          "STATE_SUFFICIENCY"
+        ],
+        "opposed": [
+          "ALGEBRA_CLOSURE",
+          "SEQUENTIAL_COMPOSITION"
+        ]
+      },
+      "config_fingerprint": "fa6303d9e36a4e1cebc21d31904a1aaff33f35e3e788789d0ac2642de123aaae",
+      "input_fingerprint": "6ef68d39b2c9a75d30aaa5856e9659168e405e08ef755e73330df10054f78a4f",
+      "matched_classes": [],
+      "metrics": {
+        "controlled-order.reservoir.lower": "0",
+        "controlled-order.reservoir.mean": "1.04083408558608E-17",
+        "controlled-order.reservoir.upper": "2.94902990916057E-17",
+        "controlled-order.x.lower": "6.94284672432775E-18",
+        "controlled-order.x.mean": "1.85076698975065E-17",
+        "controlled-order.x.upper": "3.1228975388003E-17",
+        "generator.bracket-frobenius": "0",
+        "generator.dose-scaling-relative-error": "0",
+        "port-a.reservoir.lower": "0.25",
+        "port-a.reservoir.mean": "0.25",
+        "port-a.reservoir.upper": "0.25",
+        "port-a.x.lower": "0",
+        "port-a.x.mean": "0",
+        "port-a.x.upper": "0",
+        "port-b.reservoir.lower": "0",
+        "port-b.reservoir.mean": "0",
+        "port-b.reservoir.upper": "0",
+        "port-b.x.lower": "0.3",
+        "port-b.x.mean": "0.3",
+        "port-b.x.upper": "0.3",
+        "raw-order.reservoir.lower": "0",
+        "raw-order.reservoir.mean": "0",
+        "raw-order.reservoir.upper": "0",
+        "raw-order.x.lower": "0",
+        "raw-order.x.mean": "0",
+        "raw-order.x.upper": "0",
+        "simultaneous.reservoir.lower": "0",
+        "simultaneous.reservoir.mean": "0",
+        "simultaneous.reservoir.upper": "0",
+        "simultaneous.x.lower": "1.74658193723837E-18",
+        "simultaneous.x.mean": "6.94284672432775E-18",
+        "simultaneous.x.upper": "1.27213054904966E-17"
+      },
+      "pair_label": "MATERIAL_AFFINE_COMMUTATIVE",
+      "primary_temporal": {
+        "closure_error": null,
+        "denominator_stable": true,
+        "stationarity_error": null,
+        "status": "UNEVALUABLE",
+        "wrong_horizon_error": null
+      },
+      "reasons": [
+        "TEMPORAL_OR_COMPOSITION_UNEVALUABLE"
+      ],
+      "result_fingerprint": "1c2566ca557bb269b142444469ebbe361e1e53a9a67070fe212fbe9cc9cdc50f",
+      "rows": {
+        "affine_transitions": {
+          "CALIBRATION": 54,
+          "HELD_OUT": 36
+        },
+        "discrete_transitions": {},
+        "generator_transitions": {},
+        "word_responses": {
+          "CALIBRATION": 120,
+          "HELD_OUT": 120
+        }
+      },
+      "signature": {
+        "ACTION_QUOTIENT": "FAITHFUL_PORTS",
+        "ADMISSION_ANNOTATION": "NOT_TESTED",
+        "ALGEBRA_CLOSURE": "NOT_APPLICABLE",
+        "PORT_MATERIALITY": "MATERIAL",
+        "RECEIVER_VISIBILITY": "FAITHFUL_AT_TESTED_RESOLUTION",
+        "REPRESENTATION": "DETERMINISTIC_FINITE",
+        "SEQUENTIAL_COMPOSITION": "COMMUTATOR_EQUIVALENT",
+        "SIMULTANEOUS_COMPOSITION": "ADDITIVE_EQUIVALENT",
+        "STATE_SUFFICIENCY": "MARKOV_SUFFICIENT",
+        "TEMPORAL_COMPOSITION": "UNEVALUABLE"
+      },
+      "smooth_eligible": false,
+      "units": {
+        "affine_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "discrete_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "generator_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "word_responses": {
+          "CALIBRATION": 12,
+          "HELD_OUT": 12
+        }
+      },
+      "word_units": 12
+    },
+    "missing-signed-generator-measurements": {
+      "class_dispositions": {
+        "closed-noncommutative": "MATCHED",
+        "history-augmented-noncommutative": "OPPOSED",
+        "hybrid-switching-noncommutative": "OPPOSED",
+        "material-affine-commutative": "OPPOSED",
+        "nonlinear-commutative": "OPPOSED",
+        "projected-or-unclosed": "OPPOSED",
+        "response-null": "OPPOSED",
+        "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+      },
+      "closed_class_axes": {
+        "matched": [
+          "ALGEBRA_CLOSURE",
+          "PORT_MATERIALITY",
+          "SEQUENTIAL_COMPOSITION",
+          "STATE_SUFFICIENCY"
+        ],
+        "opposed": []
+      },
+      "config_fingerprint": "b5e9ccd9c18b2f1603c9187eac5f7f830cc88531ab7a1b0c6cea12e521650e35",
+      "input_fingerprint": "64b2ef64668a0d67061877608f8b94353ba66be9313da3e2262eb10da19bbb2e",
+      "matched_classes": [
+        "closed-noncommutative"
+      ],
+      "metrics": {
+        "controlled-order.x.lower": "0",
+        "controlled-order.x.mean": "0",
+        "controlled-order.x.upper": "0",
+        "controlled-order.y.lower": "1.27213054904966E-17",
+        "controlled-order.y.mean": "2.94902990916057E-17",
+        "controlled-order.y.upper": "4.97287396446685E-17",
+        "controlled-order.z.lower": "1",
+        "controlled-order.z.mean": "1",
+        "controlled-order.z.upper": "1",
+        "generator.bracket-frobenius": "0",
+        "generator.dose-scaling-relative-error": "0",
+        "port-a.x.lower": "0.999999999999999",
+        "port-a.x.mean": "1",
+        "port-a.x.upper": "1",
+        "port-a.y.lower": "0",
+        "port-a.y.mean": "0",
+        "port-a.y.upper": "0",
+        "port-a.z.lower": "0",
+        "port-a.z.mean": "0",
+        "port-a.z.upper": "0",
+        "port-b.x.lower": "0",
+        "port-b.x.mean": "0",
+        "port-b.x.upper": "0",
+        "port-b.y.lower": "0.999999999999999",
+        "port-b.y.mean": "1",
+        "port-b.y.upper": "1",
+        "port-b.z.lower": "0.166590622996645",
+        "port-b.z.mean": "0.254658304657873",
+        "port-b.z.upper": "0.338040388167155",
+        "raw-order.x.lower": "0",
+        "raw-order.x.mean": "0",
+        "raw-order.x.upper": "0",
+        "raw-order.y.lower": "0",
+        "raw-order.y.mean": "0",
+        "raw-order.y.upper": "0",
+        "raw-order.z.lower": "1",
+        "raw-order.z.mean": "1",
+        "raw-order.z.upper": "1",
+        "simultaneous.x.lower": "0",
+        "simultaneous.x.mean": "0",
+        "simultaneous.x.upper": "0",
+        "simultaneous.y.lower": "1.96601993944038E-17",
+        "simultaneous.y.mean": "3.87421576301487E-17",
+        "simultaneous.y.upper": "6.01370805005293E-17",
+        "simultaneous.z.lower": "0.5",
+        "simultaneous.z.mean": "0.500000000000001",
+        "simultaneous.z.upper": "0.500000000000002",
+        "temporal.affine-closure-rmse": "4.80068059531006E-13",
+        "temporal.stationarity-frobenius": "9.44111361248782E-13",
+        "temporal.wrong-horizon-rmse": "0.0677690316120428"
+      },
+      "pair_label": "FINITE_NONCOMMUTATIVE_CLOSED",
+      "primary_temporal": {
+        "closure_error": 4.800680595310063e-13,
+        "denominator_stable": true,
+        "stationarity_error": 9.441113612487816e-13,
+        "status": "STATIONARY_SEMIGROUP",
+        "wrong_horizon_error": 0.06776903161204277
+      },
+      "reasons": [],
+      "result_fingerprint": "f8464dd49409c100d66ff1acc5d00cdc28cf5abb110448e1bf434caeea4f924a",
+      "rows": {
+        "affine_transitions": {
+          "CALIBRATION": 54,
+          "HELD_OUT": 54
+        },
+        "discrete_transitions": {},
+        "generator_transitions": {},
+        "word_responses": {
+          "CALIBRATION": 192,
+          "HELD_OUT": 192
+        }
+      },
+      "signature": {
+        "ACTION_QUOTIENT": "FAITHFUL_PORTS",
+        "ADMISSION_ANNOTATION": "NOT_TESTED",
+        "ALGEBRA_CLOSURE": "CLOSED_IN_GENERATOR_SPAN",
+        "PORT_MATERIALITY": "MATERIAL",
+        "RECEIVER_VISIBILITY": "FAITHFUL_AT_TESTED_RESOLUTION",
+        "REPRESENTATION": "DETERMINISTIC_FINITE",
+        "SEQUENTIAL_COMPOSITION": "MATERIAL_NONCOMMUTATIVE",
+        "SIMULTANEOUS_COMPOSITION": "NONLINEAR_INTERACTION",
+        "STATE_SUFFICIENCY": "MARKOV_SUFFICIENT",
+        "TEMPORAL_COMPOSITION": "STATIONARY_SEMIGROUP"
+      },
+      "smooth_eligible": false,
+      "units": {
+        "affine_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "discrete_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "generator_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "word_responses": {
+          "CALIBRATION": 12,
+          "HELD_OUT": 12
+        }
+      },
+      "word_units": 12
+    },
+    "nonzero-in-span": {
+      "class_dispositions": {
+        "closed-noncommutative": "MATCHED",
+        "history-augmented-noncommutative": "OPPOSED",
+        "hybrid-switching-noncommutative": "OPPOSED",
+        "material-affine-commutative": "OPPOSED",
+        "nonlinear-commutative": "OPPOSED",
+        "projected-or-unclosed": "OPPOSED",
+        "response-null": "OPPOSED",
+        "stationary-semigroup-composition-null-at-resolution": "OPPOSED"
+      },
+      "closed_class_axes": {
+        "matched": [
+          "ALGEBRA_CLOSURE",
+          "PORT_MATERIALITY",
+          "SEQUENTIAL_COMPOSITION",
+          "STATE_SUFFICIENCY"
+        ],
+        "opposed": []
+      },
+      "config_fingerprint": "b5e9ccd9c18b2f1603c9187eac5f7f830cc88531ab7a1b0c6cea12e521650e35",
+      "input_fingerprint": "6e640302f6c668d6dc3a918a12d8b2b912d7d5333e9a05ee5e06fb0fbd29364c",
+      "matched_classes": [
+        "closed-noncommutative"
+      ],
+      "metrics": {
+        "controlled-order.x.lower": "0.28402541668774",
+        "controlled-order.x.mean": "0.284025416687741",
+        "controlled-order.x.upper": "0.284025416687743",
+        "controlled-order.y.lower": "1.27213054904966E-17",
+        "controlled-order.y.mean": "2.94902990916057E-17",
+        "controlled-order.y.upper": "4.97287396446685E-17",
+        "controlled-order.z.lower": "0",
+        "controlled-order.z.mean": "0",
+        "controlled-order.z.upper": "0",
+        "generator.bracket-frobenius": "0.250006510467279",
+        "generator.dose-scaling-relative-error": "0.0188671808386415",
+        "port-a.x.lower": "0.999999999999999",
+        "port-a.x.mean": "1",
+        "port-a.x.upper": "1",
+        "port-a.y.lower": "0",
+        "port-a.y.mean": "0",
+        "port-a.y.upper": "0",
+        "port-a.z.lower": "0",
+        "port-a.z.mean": "0",
+        "port-a.z.upper": "0",
+        "port-b.x.lower": "0.0459477966753576",
+        "port-b.x.mean": "0.0723294310934463",
+        "port-b.x.upper": "0.0981995733966018",
+        "port-b.y.lower": "0.999999999999999",
+        "port-b.y.mean": "1",
+        "port-b.y.upper": "1",
+        "port-b.z.lower": "0",
+        "port-b.z.mean": "0",
+        "port-b.z.upper": "0",
+        "raw-order.x.lower": "0.28402541668774",
+        "raw-order.x.mean": "0.284025416687741",
+        "raw-order.x.upper": "0.284025416687743",
+        "raw-order.y.lower": "0",
+        "raw-order.y.mean": "0",
+        "raw-order.y.upper": "0",
+        "raw-order.z.lower": "0",
+        "raw-order.z.mean": "0",
+        "raw-order.z.upper": "0",
+        "simultaneous.x.lower": "0.136101666750963",
+        "simultaneous.x.mean": "0.136101666750965",
+        "simultaneous.x.upper": "0.136101666750966",
+        "simultaneous.y.lower": "1.96601993944038E-17",
+        "simultaneous.y.mean": "3.87421576301487E-17",
+        "simultaneous.y.upper": "6.01370805005293E-17",
+        "simultaneous.z.lower": "0",
+        "simultaneous.z.mean": "0",
+        "simultaneous.z.upper": "0",
+        "temporal.affine-closure-rmse": "4.80068059531006E-13",
+        "temporal.stationarity-frobenius": "9.44111361248782E-13",
+        "temporal.wrong-horizon-rmse": "0.0677690316120428"
+      },
+      "pair_label": "SMOOTH_NONCOMMUTATIVE_LIE_LOCAL",
+      "primary_temporal": {
+        "closure_error": 4.800680595310063e-13,
+        "denominator_stable": true,
+        "stationarity_error": 9.441113612487816e-13,
+        "status": "STATIONARY_SEMIGROUP",
+        "wrong_horizon_error": 0.06776903161204277
+      },
+      "reasons": [],
+      "result_fingerprint": "bf44b11a37096a65af6ac3bdaac9cd1b8fac884f8d5dee0ab3d0edea9d4bf97b",
+      "rows": {
+        "affine_transitions": {
+          "CALIBRATION": 54,
+          "HELD_OUT": 54
+        },
+        "discrete_transitions": {},
+        "generator_transitions": {
+          "CALIBRATION": 216,
+          "HELD_OUT": 216
+        },
+        "word_responses": {
+          "CALIBRATION": 192,
+          "HELD_OUT": 192
+        }
+      },
+      "signature": {
+        "ACTION_QUOTIENT": "FAITHFUL_PORTS",
+        "ADMISSION_ANNOTATION": "NOT_TESTED",
+        "ALGEBRA_CLOSURE": "CLOSED_IN_GENERATOR_SPAN",
+        "PORT_MATERIALITY": "MATERIAL",
+        "RECEIVER_VISIBILITY": "FAITHFUL_AT_TESTED_RESOLUTION",
+        "REPRESENTATION": "DETERMINISTIC_SMOOTH",
+        "SEQUENTIAL_COMPOSITION": "MATERIAL_NONCOMMUTATIVE",
+        "SIMULTANEOUS_COMPOSITION": "NONLINEAR_INTERACTION",
+        "STATE_SUFFICIENCY": "MARKOV_SUFFICIENT",
+        "TEMPORAL_COMPOSITION": "STATIONARY_SEMIGROUP"
+      },
+      "signed_projections": {
+        "0.05": {
+          "CALIBRATION": {
+            "bracket_norm": 0.2500065104675274,
+            "coefficients": [
+              0.2500065104675275,
+              -2.9885991665767277e-16
+            ],
+            "rank": 2,
+            "relative_residual": 3.0805822282238945e-16,
+            "residual": 7.70165613086536e-17
+          },
+          "HELD_OUT": {
+            "bracket_norm": 0.2500065104675254,
+            "coefficients": [
+              0.2500065104675253,
+              -1.8621182004064554e-15
+            ],
+            "rank": 2,
+            "relative_residual": 7.750387476963437e-16,
+            "relative_residual_with_calibration_coefficients": 1.0822667093827781e-14,
+            "residual": 1.9376473278868375e-16
+          }
+        },
+        "0.1": {
+          "CALIBRATION": {
+            "bracket_norm": 0.25002604248048116,
+            "coefficients": [
+              0.2500260424804812,
+              7.19282026575282e-16
+            ],
+            "rank": 2,
+            "relative_residual": 1.0070436613863779e-15,
+            "residual": 2.5178714126148983e-16
+          },
+          "HELD_OUT": {
+            "bracket_norm": 0.25002604248048205,
+            "coefficients": [
+              0.250026042480482,
+              -2.8448510148143218e-15
+            ],
+            "rank": 2,
+            "relative_residual": 4.642356783783869e-15,
+            "relative_residual_with_calibration_coefficients": 1.5694899636395687e-14,
+            "residual": 1.1607100944318997e-15
+          }
+        },
+        "0.2": {
+          "CALIBRATION": {
+            "bracket_norm": 0.25010417968827203,
+            "coefficients": [
+              0.2501041796882722,
+              1.6714934322556303e-15
+            ],
+            "rank": 2,
+            "relative_residual": 3.1638254147725446e-15,
+            "residual": 7.912859600385943e-16
+          },
+          "HELD_OUT": {
+            "bracket_norm": 0.2501041796882751,
+            "coefficients": [
+              0.250104179688275,
+              -9.572078344900381e-16
+            ],
+            "rank": 2,
+            "relative_residual": 2.9927734907086125e-15,
+            "relative_residual_with_calibration_coefficients": 1.5804433570428637e-14,
+            "residual": 7.485051588864931e-16
+          }
+        }
+      },
+      "smooth_eligible": true,
+      "units": {
+        "affine_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "discrete_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "generator_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "word_responses": {
+          "CALIBRATION": 12,
+          "HELD_OUT": 12
+        }
+      },
+      "word_units": 12
+    },
+    "wrong-horizon-indistinguishable": {
+      "class_dispositions": {
+        "closed-noncommutative": "MATCHED",
+        "history-augmented-noncommutative": "UNEVALUABLE",
+        "hybrid-switching-noncommutative": "OPPOSED",
+        "material-affine-commutative": "UNEVALUABLE",
+        "nonlinear-commutative": "OPPOSED",
+        "projected-or-unclosed": "OPPOSED",
+        "response-null": "OPPOSED",
+        "stationary-semigroup-composition-null-at-resolution": "UNEVALUABLE"
+      },
+      "closed_class_axes": {
+        "matched": [
+          "ALGEBRA_CLOSURE",
+          "PORT_MATERIALITY",
+          "SEQUENTIAL_COMPOSITION",
+          "STATE_SUFFICIENCY"
+        ],
+        "opposed": []
+      },
+      "config_fingerprint": "b5e9ccd9c18b2f1603c9187eac5f7f830cc88531ab7a1b0c6cea12e521650e35",
+      "input_fingerprint": "ee5abe35b0ea361a63299cd646b8f6176e0b996c8578e77d413f0b4c9747b9b8",
+      "matched_classes": [
+        "closed-noncommutative"
+      ],
+      "metrics": {
+        "controlled-order.x.lower": "0",
+        "controlled-order.x.mean": "0",
+        "controlled-order.x.upper": "0",
+        "controlled-order.y.lower": "1.27213054904966E-17",
+        "controlled-order.y.mean": "2.94902990916057E-17",
+        "controlled-order.y.upper": "4.97287396446685E-17",
+        "controlled-order.z.lower": "1",
+        "controlled-order.z.mean": "1",
+        "controlled-order.z.upper": "1",
+        "generator.bracket-frobenius": "0.999999999999005",
+        "generator.dose-scaling-relative-error": "1.88737914186277E-15",
+        "port-a.x.lower": "0.999999999999999",
+        "port-a.x.mean": "1",
+        "port-a.x.upper": "1",
+        "port-a.y.lower": "0",
+        "port-a.y.mean": "0",
+        "port-a.y.upper": "0",
+        "port-a.z.lower": "0",
+        "port-a.z.mean": "0",
+        "port-a.z.upper": "0",
+        "port-b.x.lower": "0",
+        "port-b.x.mean": "0",
+        "port-b.x.upper": "0",
+        "port-b.y.lower": "0.999999999999999",
+        "port-b.y.mean": "1",
+        "port-b.y.upper": "1",
+        "port-b.z.lower": "0.166590622996645",
+        "port-b.z.mean": "0.254658304657873",
+        "port-b.z.upper": "0.338040388167155",
+        "raw-order.x.lower": "0",
+        "raw-order.x.mean": "0",
+        "raw-order.x.upper": "0",
+        "raw-order.y.lower": "0",
+        "raw-order.y.mean": "0",
+        "raw-order.y.upper": "0",
+        "raw-order.z.lower": "1",
+        "raw-order.z.mean": "1",
+        "raw-order.z.upper": "1",
+        "simultaneous.x.lower": "0",
+        "simultaneous.x.mean": "0",
+        "simultaneous.x.upper": "0",
+        "simultaneous.y.lower": "1.96601993944038E-17",
+        "simultaneous.y.mean": "3.87421576301487E-17",
+        "simultaneous.y.upper": "6.01370805005293E-17",
+        "simultaneous.z.lower": "0.5",
+        "simultaneous.z.mean": "0.500000000000001",
+        "simultaneous.z.upper": "0.500000000000002",
+        "temporal.affine-closure-rmse": "5.96921666336673E-13",
+        "temporal.stationarity-frobenius": "0",
+        "temporal.wrong-horizon-rmse": "2.98462421009234E-13"
+      },
+      "pair_label": "SMOOTH_NONCOMMUTATIVE_LIE_LOCAL",
+      "primary_temporal": {
+        "closure_error": 5.969216663366727e-13,
+        "denominator_stable": true,
+        "stationarity_error": 0.0,
+        "status": "UNEVALUABLE",
+        "wrong_horizon_error": 2.9846242100923377e-13
+      },
+      "reasons": [
+        "TEMPORAL_OR_COMPOSITION_UNEVALUABLE"
+      ],
+      "result_fingerprint": "a7519bd4be43c343846e76145b23a32e70707375b15538c77bc8147d87117abe",
+      "rows": {
+        "affine_transitions": {
+          "CALIBRATION": 54,
+          "HELD_OUT": 54
+        },
+        "discrete_transitions": {},
+        "generator_transitions": {
+          "CALIBRATION": 216,
+          "HELD_OUT": 216
+        },
+        "word_responses": {
+          "CALIBRATION": 192,
+          "HELD_OUT": 192
+        }
+      },
+      "signature": {
+        "ACTION_QUOTIENT": "FAITHFUL_PORTS",
+        "ADMISSION_ANNOTATION": "NOT_TESTED",
+        "ALGEBRA_CLOSURE": "CLOSED_IN_GENERATOR_SPAN",
+        "PORT_MATERIALITY": "MATERIAL",
+        "RECEIVER_VISIBILITY": "FAITHFUL_AT_TESTED_RESOLUTION",
+        "REPRESENTATION": "DETERMINISTIC_SMOOTH",
+        "SEQUENTIAL_COMPOSITION": "MATERIAL_NONCOMMUTATIVE",
+        "SIMULTANEOUS_COMPOSITION": "NONLINEAR_INTERACTION",
+        "STATE_SUFFICIENCY": "MARKOV_SUFFICIENT",
+        "TEMPORAL_COMPOSITION": "UNEVALUABLE"
+      },
+      "smooth_eligible": true,
+      "units": {
+        "affine_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "discrete_transitions": {
+          "CALIBRATION": 0,
+          "HELD_OUT": 0
+        },
+        "generator_transitions": {
+          "CALIBRATION": 18,
+          "HELD_OUT": 18
+        },
+        "word_responses": {
+          "CALIBRATION": 12,
+          "HELD_OUT": 12
+        }
+      },
+      "word_units": 12
+    }
+  },
+  "closure_field_suppression_score_identical": true,
+  "diagnostic_absolute_tolerance": 1e-08,
+  "diagnostic_relative_tolerance": 1e-08,
+  "heisenberg_signed_projections": {
+    "0.05": {
+      "CALIBRATION": {
+        "bracket_norm": 1.0000000000000022,
+        "coefficients": [
+          -3.4694469519535984e-15,
+          -1.6546873203377928e-15
+        ],
+        "rank": 2,
+        "relative_residual": 1.0,
+        "residual": 1.0000000000000022
+      },
+      "HELD_OUT": {
+        "bracket_norm": 0.999999999999993,
+        "coefficients": [
+          4.232725281383412e-15,
+          -7.637383694345752e-16
+        ],
+        "rank": 2,
+        "relative_residual": 1.0,
+        "relative_residual_with_calibration_coefficients": 1.0,
+        "residual": 0.999999999999993
+      }
+    },
+    "0.1": {
+      "CALIBRATION": {
+        "bracket_norm": 0.9999999999999983,
+        "coefficients": [
+          -1.5959455978986625e-15,
+          -1.313658998010745e-15
+        ],
+        "rank": 2,
+        "relative_residual": 1.0,
+        "residual": 0.9999999999999983
+      },
+      "HELD_OUT": {
+        "bracket_norm": 1.0000000000000029,
+        "coefficients": [
+          1.318389841742373e-15,
+          -1.6454795517435283e-15
+        ],
+        "rank": 2,
+        "relative_residual": 1.0,
+        "relative_residual_with_calibration_coefficients": 1.0,
+        "residual": 1.0000000000000029
+      }
+    },
+    "0.2": {
+      "CALIBRATION": {
+        "bracket_norm": 0.9999999999999998,
+        "coefficients": [
+          1.387778780781436e-16,
+          6.899183998718886e-16
+        ],
+        "rank": 2,
+        "relative_residual": 1.0,
+        "residual": 0.9999999999999998
+      },
+      "HELD_OUT": {
+        "bracket_norm": 1.000000000000003,
+        "coefficients": [
+          1.3183898417423732e-15,
+          -1.2416343857307276e-15
+        ],
+        "rank": 2,
+        "relative_residual": 1.0,
+        "relative_residual_with_calibration_coefficients": 1.0,
+        "residual": 1.000000000000003
+      }
+    }
+  },
+  "hidden_augmented_finite_increments": {
+    "CALIBRATION": {
+      "bracket_norm": 0.13999999999999943,
+      "coefficients": [
+        -0.17854865450835256,
+        -0.06561663053182032
+      ],
+      "rank": 2,
+      "relative_residual": 0.7905190008970305,
+      "residual": 0.11067266012558383
+    },
+    "HELD_OUT": {
+      "bracket_norm": 0.14000000000000024,
+      "coefficients": [
+        -0.17854865450835455,
+        -0.06561663053181974
+      ],
+      "rank": 2,
+      "relative_residual": 0.790519000897028,
+      "relative_residual_with_calibration_coefficients": 0.7905190008970279,
+      "residual": 0.1106726601255841
+    }
+  },
+  "method_sha256": "7d01529d935cbf6e949d5d10f5d85569041bc6d12bf886e5f427e81a7186f5b9",
+  "numpy": "2.4.6",
+  "python": "3.11.14",
+  "receiver_hidden_full_view_projections": {
+    "0.05": {
+      "CALIBRATION": {
+        "bracket_norm": 1.000000000000006,
+        "coefficients": [
+          -1.1102230246251583e-15,
+          -3.978213713183265e-15
+        ],
+        "rank": 2,
+        "relative_residual": 1.0,
+        "residual": 1.000000000000006
+      },
+      "HELD_OUT": {
+        "bracket_norm": 0.999999999999995,
+        "coefficients": [
+          2.0122792321330966e-15,
+          -1.1099687833859555e-15
+        ],
+        "rank": 2,
+        "relative_residual": 1.0,
+        "relative_residual_with_calibration_coefficients": 1.0,
+        "residual": 0.999999999999995
+      }
+    },
+    "0.1": {
+      "CALIBRATION": {
+        "bracket_norm": 0.9999999999999989,
+        "coefficients": [
+          -1.2490009027033005e-15,
+          -1.3283993261527543e-15
+        ],
+        "rank": 2,
+        "relative_residual": 1.0,
+        "residual": 0.9999999999999989
+      },
+      "HELD_OUT": {
+        "bracket_norm": 1.0000000000000004,
+        "coefficients": [
+          1.3877787807814465e-15,
+          3.630444340062407e-16
+        ],
+        "rank": 2,
+        "relative_residual": 1.0,
+        "relative_residual_with_calibration_coefficients": 1.0,
+        "residual": 1.0000000000000004
+      }
+    },
+    "0.2": {
+      "CALIBRATION": {
+        "bracket_norm": 1.0000000000000033,
+        "coefficients": [
+          -1.5265566588595908e-15,
+          -2.1504017325700945e-16
+        ],
+        "rank": 2,
+        "relative_residual": 1.0,
+        "residual": 1.0000000000000033
+      },
+      "HELD_OUT": {
+        "bracket_norm": 0.9999999999999984,
+        "coefficients": [
+          1.5959455978986637e-15,
+          5.696293135382768e-16
+        ],
+        "rank": 2,
+        "relative_residual": 1.0,
+        "relative_residual_with_calibration_coefficients": 1.0,
+        "residual": 0.9999999999999984
+      }
+    }
+  },
+  "reference_spec": "0eb190554e149ddf9916dd3b710f703f6fef830ac6de7d335e02a0657c463372",
+  "rotated_held_out_stochastic_result_identical": true,
+  "score": {
+    "case_scores": [
+      {
+        "case_token": "case-001",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-001"
+      },
+      {
+        "case_token": "case-002",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-002"
+      },
+      {
+        "case_token": "case-003",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-003"
+      },
+      {
+        "case_token": "case-004",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-004"
+      },
+      {
+        "case_token": "case-005",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-005"
+      },
+      {
+        "case_token": "case-006",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-006"
+      },
+      {
+        "case_token": "case-007",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-007"
+      },
+      {
+        "case_token": "case-008",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-008"
+      },
+      {
+        "case_token": "case-009",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-009"
+      },
+      {
+        "case_token": "case-010",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-010"
+      }
+    ],
+    "failed_cases": 0,
+    "false_positive_noncommutativity": 0,
+    "gate_passed": true,
+    "maximum_allowed_false_positives": 0,
+    "maximum_allowed_missed_material_cases": 0,
+    "minimum_required_passed_cases": 10,
+    "missed_material_noncommutativity": 0,
+    "passed_cases": 10,
+    "score_id": "response-algebra-conformance-score"
+  },
+  "source": "ef165bb1e735d393ecde6ed892c7304bbc414714",
+  "state_only_rescore": {
+    "case_scores": [
+      {
+        "case_token": "case-001",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-001"
+      },
+      {
+        "case_token": "case-002",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-002"
+      },
+      {
+        "case_token": "case-003",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-003"
+      },
+      {
+        "case_token": "case-004",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-004"
+      },
+      {
+        "case_token": "case-005",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-005"
+      },
+      {
+        "case_token": "case-006",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-006"
+      },
+      {
+        "case_token": "case-007",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-007"
+      },
+      {
+        "case_token": "case-008",
+        "mismatched_field_ids": [
+          "state-sufficiency"
+        ],
+        "passed": false,
+        "score_id": "score.case-008"
+      },
+      {
+        "case_token": "case-009",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-009"
+      },
+      {
+        "case_token": "case-010",
+        "mismatched_field_ids": [],
+        "passed": true,
+        "score_id": "score.case-010"
+      }
+    ],
+    "failed_cases": 1,
+    "false_positive_noncommutativity": 0,
+    "gate_passed": false,
+    "maximum_allowed_false_positives": 0,
+    "maximum_allowed_missed_material_cases": 0,
+    "minimum_required_passed_cases": 10,
+    "missed_material_noncommutativity": 0,
+    "passed_cases": 9,
+    "score_id": "response-algebra-conformance-score"
+  },
+  "stochastic_finite_operators": {
+    "CALIBRATION": {
+      "increments": {
+        "bracket_norm": 2.449489742783178,
+        "coefficients": [
+          0.0,
+          0.0
+        ],
+        "rank": 2,
+        "relative_residual": 1.0,
+        "residual": 2.449489742783178
+      },
+      "kernels": [
+        [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "raw_maps": {
+        "bracket_norm": 2.449489742783178,
+        "coefficients": [
+          0.0,
+          0.0
+        ],
+        "rank": 2,
+        "relative_residual": 1.0,
+        "residual": 2.449489742783178
+      }
+    },
+    "HELD_OUT": {
+      "increments": {
+        "bracket_norm": 2.449489742783178,
+        "coefficients": [
+          0.0,
+          0.0
+        ],
+        "rank": 2,
+        "relative_residual": 1.0,
+        "residual": 2.449489742783178
+      },
+      "kernels": [
+        [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ]
+        ]
+      ],
+      "raw_maps": {
+        "bracket_norm": 2.449489742783178,
+        "coefficients": [
+          0.0,
+          0.0
+        ],
+        "rank": 2,
+        "relative_residual": 1.0,
+        "residual": 2.449489742783178
+      }
+    }
+  },
+  "stochastic_held_out_predictions": {
+    "assigned_words": {
+      "a-early": 12,
+      "a-late": 12,
+      "a-repeat": 12,
+      "a-then-b": 12,
+      "b-early": 12,
+      "b-late": 12,
+      "b-repeat": 12,
+      "b-then-a": 12,
+      "identity": 12
+    },
+    "exact_with_reversed_order": 0,
+    "exact_words": {
+      "a-early": 12,
+      "a-late": 12,
+      "a-repeat": 12,
+      "a-then-b": 12,
+      "b-early": 12,
+      "b-late": 12,
+      "b-repeat": 12,
+      "b-then-a": 12,
+      "identity": 12
+    },
+    "one_step_assigned": 120,
+    "one_step_exact": 120
+  },
+  "stochastic_rotated_held_out_predictions": {
+    "assigned_words": {
+      "a-early": 12,
+      "a-late": 12,
+      "a-repeat": 12,
+      "a-then-b": 12,
+      "b-early": 12,
+      "b-late": 12,
+      "b-repeat": 12,
+      "b-then-a": 12,
+      "identity": 12
+    },
+    "exact_with_reversed_order": 0,
+    "exact_words": {
+      "a-early": 12,
+      "a-late": 12,
+      "a-repeat": 12,
+      "a-then-b": 12,
+      "b-early": 12,
+      "b-late": 12,
+      "b-repeat": 12,
+      "b-then-a": 12,
+      "identity": 12
+    },
+    "one_step_assigned": 120,
+    "one_step_exact": 0
+  }
+}

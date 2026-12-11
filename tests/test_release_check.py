@@ -31,9 +31,9 @@ def release_runner(monkeypatch):
     return module
 
 
-def test_native_rubisco_profile_owns_construction_and_prediction_cases(release_runner):
+def test_native_rubisco_profile_owns_construction_prediction_and_electronic_cases(release_runner):
     groups, selection = release_runner.PROFILES["native-rubisco"]
-    assert set(groups) == {"rubisco-construction", "rubisco-prediction"}
+    assert set(groups) == {"rubisco-construction", "rubisco-prediction", "rubisco-electronic"}
     assert selection[-2:] == ["-m", "native"]
     root = Path(__file__).resolve().parents[1]
     for name in selection[:-2]:
@@ -41,7 +41,7 @@ def test_native_rubisco_profile_owns_construction_and_prediction_cases(release_r
         assert f"--ignore={name}" in release_runner.PROFILES["native-open"][1]
     assert {"tests/test_rubisco_amber_terminal_fragments.py", "tests/test_rubisco_molprobity.py",
             "tests/test_rubisco_kcx_backbone.py", "tests/test_rubisco_interface_transfer.py",
-            "tests/test_rubisco_repair_progress.py"} <= set(selection)
+            "tests/test_rubisco_repair_progress.py", "tests/test_val1_pilot.py"} <= set(selection)
 
 
 def invoke(runner, monkeypatch, packet, child):

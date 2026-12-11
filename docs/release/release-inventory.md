@@ -8,17 +8,18 @@ Use it to locate a file owner and the limit on its advertised operation.
 
 ## Selected identities
 
-Package metadata selects software version 1.0.0 for the release candidate.
+RC3 and the final software release both declare version 1.0.0. Each tag identifies its own source revision.
 The first public schema baseline is 1.0.0.
 The October preprint was deposited as edition 0.60. RC3 also supplies an independent reviewer packet.
 These identities have separate meanings.
 The [external selection contract](release-status.md) owns exact source, artifact, review and qualification bindings.
 A version string or historical tag alone selects none of those records.
 
-The verified preprint DOI is [10.5281/zenodo.23083988](https://doi.org/10.5281/zenodo.23083988).
+The verified October preprint DOI is [10.5281/zenodo.23083988](https://doi.org/10.5281/zenodo.23083988).
 It identifies the published manuscript, not a deposit of this software release.
 The supplied source bundle retains its earlier project/software DOI label as historical provenance.
 Final review, any separately selected fresh qualification and software publication retain separate requirements.
+The 1.0.0 paper, *The conditional structure of empirical lawhood*, has its own Zenodo record. [Paper DOI](https://doi.org/10.5281/zenodo.25075522) · [Deposit files](../../paper/v1.0.0/README.md#deposit-the-new-paper)
 
 ## Shipped surfaces
 

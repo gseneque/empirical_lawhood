@@ -178,7 +178,7 @@ After required census closure, disposable passed fixtures follow their declared 
 | `portable` | Base + `dev`, `build`, `reactor-example` | Portable scientific tests, source, authority, issue, execution/recovery contracts, generators/static errors, wheel-through-sdist and installed-wheel checks |
 | `native-open` | Also `open-simulators`, `reaction-response-simulators` | Selected installed-source/native checks for Gym–TORAX, TORAX, PyBaMM, Cantera and FiPy |
 | `native-brian2` | Separate checked-in Brian2 native environment | The pinned LIF check against its independent analytic spike clock |
-| `native-rubisco` | `rubisco-construction`, `rubisco-prediction`, selected Amber and CCTBX installations | Amber terminal and packing controls, OpenMM force and minimisation comparisons, CCTBX reference geometry, RapidFuzz alignment and prediction |
+| `native-rubisco` | `rubisco-construction`, `rubisco-prediction`, `rubisco-electronic`, selected Amber and CCTBX installations | Amber terminal and packing controls, OpenMM force and minimisation comparisons, CCTBX reference geometry, RapidFuzz alignment and prediction, and the independent PySCF density control |
 | `held-reactor` | `REACTOR_HELD_SOURCE_ROOT`, `REACTOR_LOCAL_DISCOVERY` | Explicitly selected authentic reactor preflight, ports and native development checks |
 | `held-response` | Held source, matching plans, design packets, exposure files and route model banks listed below | Selected prepared-response, information-response, causal-response and finite-input contracts, no implicit qualification |
 
