@@ -213,3 +213,65 @@ def test_frozen_receipts():
             ),
             options,
         )
+
+
+def test_menu_and_discordance():
+    from empirical_lawhood.domains.matrix.cc1_response.analysis import (
+        feasibility,
+        paired_binary,
+        intervals,
+    )
+
+    cases = [
+        [0, 0, 0, 0, 0, 1],
+        [0, 0, 1, 0, 0, 0],
+        [0] * 6,
+        [0] * 5 + [-1],
+        [-2] * 6,
+        [1, -1, -2, 0, 0, 0],
+    ]
+    assert feasibility(cases).tolist() == [1, 1, 0, -1, -1, 1]
+    assert paired_binary(np.array([1] * 8))["p"] == 0.0078125
+    assert paired_binary(np.array([1] * 7))["p"] == 0.015625
+    group = [np.arange(2)]
+    x = np.array([[1, -1, 0], [3, -3, 0.0]])
+    ci = intervals(x, group)
+    assert ci["lower"] == [1, -3, 0] and ci["upper"] == [3, -1, 0]
+    assert not intervals(x, [group[0], np.empty(0, dtype=int)])["supported"]
+
+
+def test_split_and_poison():
+    options = dict(d.CLOCK, first_root=6100000, held=4, splits=d.SPLITS[0])
+    roots = np.arange(6100000, 6100012)
+    rows = dict(
+        assigned=roots,
+        evaluable_root=roots,
+        split=np.repeat([0, 1, 3], [2, 8, 2]),
+        identified=np.ones(12, bool),
+        moving_ok=np.zeros((12, 2, 4, 3), bool),
+        b=np.ones((12, 2, 4, 3, 2)) * 1e-7,
+    )
+    for name in ft.NAMES:
+        rows[name] = np.arange(12.0)[:, None]
+    fit = ex.fit(rows, options)["model"]
+    rows["b"][-2:] *= 100
+    assert fit == ex.fit(rows, options)["model"]
+    rows["split"][-1] = 1
+    with pytest.raises(ValueError):
+        ex.fit(rows, options)
+
+
+def test_bad_coefficients_and_bridges():
+    s = dy.manufactured(1)
+    noise = np.zeros((1, 2, 3, 4, 4), complex)
+    r = fixture.check()["rows"][2]
+    for overrides in (
+        dict(couplings=dy.COUPLINGS[::-1]),
+        dict(amplitude=-0.01),
+        dict(amplitude=0.005),
+    ):
+        f = dy.response(dy.run(s, noise, **overrides)[0])[0][0, 1]
+        assert abs(f - r["zero"][1]) > r["allowance"]
+    for altered in (r["zero"][0], r["mean"][0] * 2, 2 * r["mean"][0] - r["zero"][0]):
+        with pytest.raises(ArithmeticError):
+            fixture.compare(fixture.arb(altered), fixture.arb(r["mean"][0]))
