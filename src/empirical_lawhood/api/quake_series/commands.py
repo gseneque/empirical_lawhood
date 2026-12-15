@@ -13,7 +13,7 @@ from empirical_lawhood.adapters.quake.build_inputs import (
 from empirical_lawhood.api.experiment_names import name_for_selection
 
 
-ENCOUNTERS = {"practice": 15, "succession": 16, "timing": 17, "stock": 18, "present": 19, "continued": 20, "exchange": 21, "relay": 22}
+ENCOUNTERS = {"practice": 15, "succession": 16, "timing": 17, "stock": 18, "present": 19, "continued": 20, "exchange": 21, "relay": 22, "expiry": 23}
 
 
 def paths(parser, *names, options=False):
@@ -80,7 +80,7 @@ def add_commands(sub):
         command.set_defaults(study=name)
         ops = command.add_subparsers(dest="action", required=True)
         build = ops.add_parser("build", help="Build this encounter's native apparatus")
-        if name in ("continued","exchange","relay"):
+        if name in ("continued","exchange","relay","expiry"):
             paths(build,"parent","ktx","destination",options=True)
             prepare=ops.add_parser("prepare")
             prepare.add_argument("mode",choices=("freeze","calibration","rehearsal","admit"))
@@ -296,7 +296,7 @@ def observer_operation(a):
 
 
 def run_series(a):
-    if a.study in ("continued","exchange","relay"):
+    if a.study in ("continued","exchange","relay","expiry"):
         from .followon import operate
         return operate(a)
     if a.action == "build":

@@ -12,7 +12,7 @@ PROJECT = Path(__file__).resolve().parents[4]
 
 
 def seal(study, release, native):
-    number = {"continued": 20, "exchange": 21, "relay": 22}[study]
+    number = {"continued": 20, "exchange": 21, "relay": 22, "expiry": 23}[study]
     native = native.resolve()
     if subprocess.check_output(["git", "status", "--porcelain"], cwd=PROJECT):
         raise ValueError("freeze requires a clean checkout")
@@ -24,7 +24,11 @@ def seal(study, release, native):
         release,
         f"configs/quake/native/el_{study}.c",
         "configs/quake/native/el16_print.inc",
-        *(["configs/quake/native/el_exchange.c"] if study == "relay" else []),
+        *(
+            ["configs/quake/native/el_exchange.c"]
+            if study in ("relay", "expiry")
+            else []
+        ),
         f"programmes/interactive/quake/workflows/encounter/protocols/encounter-{number}-{study}.md",
     )
     atomic(
@@ -191,7 +195,9 @@ def operate(a):
     elif a.action in ("verify", "export"):
         if info["next_tag"]:
             raise ValueError("partial, use status or recover")
-        if a.study == "relay":
+        if a.study == "expiry":
+            from empirical_lawhood.adapters.quake.expiry_readout import summary
+        elif a.study == "relay":
             from .relay import summary
         elif a.study == "continued":
             from empirical_lawhood.adapters.quake.continued_readout import summary

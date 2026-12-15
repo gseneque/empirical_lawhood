@@ -71,7 +71,11 @@ def launch(
             ["git", "-C", str(project), "rev-parse", "HEAD"], text=True
         ).strip(),
     )
-    if study == "relay":
+    if study == "expiry":
+        from empirical_lawhood.adapters.quake.expiry_design import design
+
+        jobs = design(seed, mode == "calibration")
+    elif study == "relay":
         from empirical_lawhood.adapters.quake.relay_design import design
 
         if not assignment:
@@ -160,7 +164,9 @@ def role(root, name):
         return {"server": server, "clients": clients}[name](cfg, root, native, jobs)
     if name != "recorder":
         raise ValueError("unknown role")
-    if cfg["study"] == "relay":
+    if cfg["study"] == "expiry":
+        from empirical_lawhood.adapters.quake.expiry_live import record
+    elif cfg["study"] == "relay":
         from empirical_lawhood.adapters.quake.relay_live import record
     elif cfg["study"] == "continued":
         from empirical_lawhood.adapters.quake.continued_live import record
