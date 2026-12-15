@@ -38,10 +38,10 @@ def test_mechanical_alternatives_and_retention():
 
 def test_physical_stop():
     rows = [dict(ns=i * 10**7, bground="1", bz=32) for i in range(13)]
-    assert settled(rows, 12 * 10**7)
-    assert not settled(rows[8:], 12 * 10**7)
+    assert settled(rows, 12 * 10**7, 24)
+    assert not settled(rows[8:], 12 * 10**7, 24)
     for patch in (dict(bz=35), dict(bz=32.6), dict(bground="0")):
-        assert not settled([*rows[:-1], rows[-1] | patch], 12 * 10**7)
+        assert not settled([*rows[:-1], rows[-1] | patch], 12 * 10**7, 24)
     with pytest.raises(ValueError):
         one([1, 1])
 
@@ -69,3 +69,14 @@ def test_randomized_sets(monkeypatch):
             )
             == 8
         )
+
+
+def test_foreign_rider():
+    from empirical_lawhood.adapters.quake.relay_readout import same_rider
+
+    start = {"event": "lift", "bbody": "2", "ns": "20"}
+    contact = {"event": "drive", "bbody": "2", "ns": "100"}
+    assert same_rider(contact, [start, contact])
+    assert not same_rider(
+        contact, [start, dict(event="tick", ns="42", bbody="4"), contact]
+    )

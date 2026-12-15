@@ -18,12 +18,14 @@ def one(rows):
     return rows[0]
 
 
-def settled(ticks, ns):
+def settled(ticks, ns, plateau):
     stop = [x for x in ticks if ns - 130_000_000 <= int(x["ns"]) <= ns]
     return (
         len(stop) >= 2
         and int(stop[-1]["ns"]) - int(stop[0]["ns"]) >= 90_000_000
-        and all(x["bground"] == "1" and 31 <= float(x["bz"]) <= 33.1 for x in stop)
+        and all(
+            x["bground"] == "1" and 7 <= float(x["bz"]) - plateau <= 9 for x in stop
+        )
         and max(float(x["bz"]) for x in stop) - min(float(x["bz"]) for x in stop) < 0.1
     )
 
@@ -81,7 +83,7 @@ def pulse(key, part, level, trace, mech, client, logs, uid, q):
     delivered = sum(int(x["value"]) for x in effort) * 1e-6
     end = [x for x in mech if x["event"] == "drive_end" and int(x["link"]) == part]
     ns = int(cmd["ns"])
-    if int(cmd["value"]) != level or ns < issue["commit"] or int(cmd["bbody"]) != body:
+    if int(cmd["value"]) != level or ns < issue["commit"] or not same_rider(cmd, mech):
         raise ValueError("unbound physical dose")
     detail.update(
         delivered=True,
@@ -148,7 +150,7 @@ def world(root, job, model, frozen):
         if dock:
             at = int(one(dock)["ns"])
             if not settled(
-                [x for x in mech if x["event"] == "tick"], at
+                [x for x in mech if x["event"] == "tick"], at, drive["start"]
             ) or at >= load.get("at", at + 1):
                 raise ValueError("unsettled or late dock")
         r.update(
@@ -244,3 +246,18 @@ def summary(root):
     )
     atomic(root / "summary.json", result)
     return result
+
+
+def same_rider(contact, events):
+    # Game entity generation and protocol client generation are separate counters.
+    # Their physical linkage uses the original impulse, user and integration clock.
+    start = one([x for x in events if x["event"] == "lift"])
+    return (
+        int(start["bbody"]) > 0
+        and int(start["ns"]) < int(contact["ns"])
+        and all(
+            x["bbody"] == start["bbody"]
+            for x in events
+            if int(start["ns"]) <= int(x["ns"]) <= int(contact["ns"])
+        )
+    )
