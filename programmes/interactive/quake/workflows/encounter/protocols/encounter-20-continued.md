@@ -98,6 +98,14 @@ uv run --no-sync python scripts/price_inquiry.py "$STUDY" --pilot "$PILOT"
 uv run --no-sync python scripts/price_inquiry.py "$STUDY" --estimate "$MASKED" --cap "$CAP"
 ```
 
+For the [crossed relay](encounter-22-relay.md) add `--crossed` to all four
+commands. Include the assigned `prefix_block` in every private pilot row.
+Require two distinct founders per gallery side and block combination.
+The masked report carries a design identifier without assignments or
+directions. Commit a cap in whole batches of eight. Recompute retention
+assurance at the rounded total. Unmarked relay summaries describe the
+earlier two-side schedule and cannot authorize this design.
+
 Save the third command's output privately as `MASKED`. The pilot JSON array
 contains one `id`, `stratum` (0 or 1) and map of `bounds` per whole unit.
 Each contrast maps to a two-element array of lower and upper possible
