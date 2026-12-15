@@ -114,3 +114,9 @@ Report the 20,000 paired percentile draws, the wider envelope including
 stratified t intervals, and adverse missing-outcome bounds. A collapsed
 interval requires an explicit guard. Check any matched disagreement within
 each independent unit even when positive and negative changes cancel.
+
+For an exposed E20 block, use
+`uv run --no-sync python scripts/operate_el_inquiry_series.py audit-routes "$STAGE"`
+to reconstruct the four-tick register and every held route. Preserve the
+distinction between a partial acknowledgement linked to motion and an
+ordinary terminal receipt. The command reads original packets only.

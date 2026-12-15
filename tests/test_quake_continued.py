@@ -258,3 +258,54 @@ def test_qualified_allocation_and_isolation():
         assert mask("value", v, "sham", True) == v
         assert select(pairs, v, "pooled", 0) == 0
         assert select(pairs, v, "reassigned", 0) == 1 - v
+
+
+def test_guarded_register_never_reintroduces_the_hidden_mark():
+    from empirical_lawhood.adapters.quake.continued_audit import registers
+    import json
+
+    def trial(arm, hidden, lag):
+        messages = {}
+        trace = []
+
+        def add(tick, name=None, code=0):
+            marks = []
+            if name is not None:
+                ids = [(tick, o) for o in range(4)]
+                for o, i in enumerate(ids):
+                    messages[i] = dict(letter="q" if code & (8 >> o) else "x")
+                bit = mask(name, code % 2, arm, True)
+                trace.append(
+                    dict(event="mark", packets=ids, kind=name, visible=bit, ct=tick)
+                )
+                marks = [[name, bit, tick, tick]]
+            trace.append(dict(event="register", tick=tick, marks=marks, older=[]))
+            return marks
+
+        offer = add(0, "offer", 1)
+        old = add(1, "advance", 2 + hidden)
+        add(2)
+        add(3)
+        trace[-1]["older"] = offer
+        add(4, "cue", 4)
+        trace[-1]["older"] = old
+        trace.append(dict(event="issue", kind="read", slot=13, detail=dict(older=lag)))
+        return trace, messages
+
+    def result(arm, hidden, lag):
+        trace, messages = trial(arm, hidden, lag)
+        return json.dumps(registers(trace, messages, arm), sort_keys=True).encode()
+
+    assert result("withheld", 0, None) == result("withheld", 1, None)
+    assert result("optimised", 0, None) == result("optimised", 1, None)
+    assert result("retained", 1, 1) == result("sham", 1, 1)
+    trace, marks = trial("withheld", 1, None)
+    with pytest.raises(ValueError):
+        registers(trace + [trace[-1]], marks, "withheld")
+    with pytest.raises(ValueError):
+        registers(trace + [trace[0]], marks, "withheld")
+    with pytest.raises(ValueError):
+        registers(*trial("withheld", 1, 1), "withheld")
+    trace[-2]["tick"] = 5
+    with pytest.raises(ValueError):
+        registers(trace, marks, "withheld")
