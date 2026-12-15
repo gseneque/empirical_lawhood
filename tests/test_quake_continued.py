@@ -68,3 +68,169 @@ def test_covered_negative_and_zero_return():
     assert completion(dict(dose=91), None, **fields) is None
     assert completion(dict(dose=91), dict(dose=74), **fields) == 0
     assert [signed(v) for v in (-15, 0, 2, 15, 355)] == [-1, 0, 0, 1, -1]
+
+
+def test_conditional_feasibility():
+    from empirical_lawhood.api.quake_series.feasibility import (
+        minimum,
+        upper,
+        schedule,
+        retention,
+    )
+
+    assert upper(1) == 0.975
+    assert minimum() == 36
+    assert upper(35) > 0.1 > upper(36)
+    assert minimum(1) > minimum()
+    for p in (1, 0.95, 0.9, 0.8, 0.7, 0.5):
+        n = schedule(p, 36)
+        assert n % 2 == 0
+        assert retention(n, p, 36) >= 0.9 > retention(n - 2, p, 36)
+
+
+def test_physical_proof_and_missing_receipt():
+    from empirical_lawhood.adapters.quake.inquiry_readout import join_question
+
+    body = ["abc", 1, 2]
+    q = dict(origin=10, scope=body, operation="u1", dose=90, rest=24, prediction=1)
+    events = [dict(event="opened", role="A", question=q)]
+    client = ({}, {}, {})
+    logs = {}
+    for n in (1, 2):
+        seq = n * 10
+        ns = n * 1_000_000_000
+        events.extend(
+            [
+                dict(
+                    event="issue",
+                    role="A",
+                    kind="explore" if n == 1 else "release",
+                    origin=seq,
+                    body=body,
+                    seq=n,
+                    operation="u1",
+                    request=dict(request_sequence=n, duration_ms=96),
+                    commit=ns + 30,
+                    question=q,
+                ),
+                dict(
+                    event="return",
+                    role="A",
+                    kind="explore" if n == 1 else "release",
+                    sample=seq + 1,
+                    body=body,
+                    seq=n,
+                ),
+            ]
+        )
+        logs["abc", 17, 2, n] = [(ns + 100_000_000, 90)]
+        for offset in (0, 1):
+            client[0][seq + offset] = dict(
+                world="abc",
+                body=2,
+                ns=ns + offset * 250_000_000,
+                ct=n + 0.25 * offset,
+                yaw=90 * offset * (1 if n == 1 else -1),
+                z=24 if n == 1 else 40,
+            )
+        client[1][n] = dict(
+            world_instance="abc",
+            body_generation=2,
+            connection_generation=1,
+            server_applied_ms=90,
+        )
+
+    def measure(**kw):
+        return join_question(
+            events,
+            17,
+            client,
+            logs,
+            **(dict(role="A", powered=True, rider=True, lift_ns=1_700_000_000) | kw),
+        )
+
+    assert measure()["y"] == 1 and measure()["replay"]["answer"] == -1
+    client[0][21]["yaw"] = 0
+    assert measure()["y"] == 1 and measure()["replay"]["answer"] == 0
+    for fail in (
+        dict(powered=False),
+        dict(rider=False),
+        dict(lift_ns=2_400_000_000),
+        dict(lift_ns=500_000_000),
+    ):
+        assert measure(**fail)["y"] == 0
+    events[-2]["question"] = dict(q, origin=31)
+    assert measure()["y"] == 0
+    events[-2]["question"] = q
+    events[-2]["body"] = ["abc", 1, 3]
+    assert measure()["y"] == 0
+    events[-2]["body"] = body
+    events[-1]["sample"] = 999
+    assert measure()["y"] is None
+    events[-1]["sample"] = 21
+    logs["abc", 17, 2, 2] = [(2_251_000_000, 90)]
+    assert measure()["y"] is None
+    del client[1][2]
+    assert measure()["y"] is None and measure(rider=False)["y"] == 0
+
+
+def test_seal_change_and_guard(tmp_path):
+    from empirical_lawhood.adapters.quake.inquiry_readout import verify
+    from empirical_lawhood.adapters.quake.practice_custody import digest, atomic
+    from empirical_lawhood.api.quake_series.followon import validate_stage
+
+    d = tmp_path / "originals" / "s"
+    d.mkdir(parents=True)
+    hot = tmp_path / "worlds" / "s"
+    hot.mkdir(parents=True)
+    original = d / "evidence"
+    original.write_text("source")
+    atomic(d / "manifest.json", {"evidence": digest(original)})
+    atomic(hot / "sealed.json", dict(sha=digest(d / "manifest.json")))
+    assert verify(tmp_path, "s") == d
+    original.write_text("altered")
+    with pytest.raises(ValueError):
+        verify(tmp_path, "s")
+    original.unlink()
+    with pytest.raises(ValueError):
+        verify(tmp_path, "s")
+    root = tmp_path
+    atomic(root / "allocation.json", {"floor": 2**62})
+    atomic(root / "binding.json", {})
+    binding = dict(
+        release=str(root),
+        binding=digest(root / "binding.json"),
+        allocation=digest(root / "allocation.json"),
+    )
+    for dev in (-1, root.stat().st_dev):
+        atomic(root / "stage.json", dict(binding, device=dev))
+        with pytest.raises(OSError):
+            validate_stage(root)
+    (root / "binding.json").write_text("{} changed")
+    with pytest.raises(ValueError):
+        validate_stage(root)
+
+
+def test_balanced_single_window_and_twin_inputs():
+    data = [
+        (a, b, 540 if a == b else 1040) for a, b in itertools.product((0, 1), repeat=2)
+    ] * 3
+    scores = []
+    for arm in ("withheld", "optimised"):
+        yes = 0
+        for a, b, value in itertools.product(range(2), repeat=3):
+            wait = timing(data, mask("advance", a, arm, True), b, 0, arm, [30], 0)
+            delay = 540 if a == b else 1040
+            captured = delay - 100 < wait + 30 < delay + 90
+            yes += int(captured or value == 0)
+        scores.append(yes / 8)
+    assert scores == [0.5, 0.75]
+    for arm, kind in (
+        ("withheld", "advance"),
+        ("optimised", "advance"),
+        ("blinded", "value"),
+    ):
+        pairs = [
+            tuple((j, mask(kind, bit, arm, True)) for j in range(9)) for bit in range(2)
+        ]
+        assert pairs[0] == pairs[1]

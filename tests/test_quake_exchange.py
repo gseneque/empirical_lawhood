@@ -167,3 +167,62 @@ def test_exploration():
             update_code(p, sign, byte)
         pairs.append(mapping(p["dictionary"]))
     assert all(pairs[0][k] != pairs[1][k] for k in "qx")
+
+
+def test_validity_and_rival_limits():
+    from empirical_lawhood.api.quake_series.rehearsal import valid_episode, qualify
+
+    r = dict(
+        source_level=0,
+        local_level=0,
+        b=0,
+        z=1,
+        print_ns=500_000_000,
+        refresh_ns=1_800_000_000,
+    )
+    assert valid_episode(r, None) is None
+    assert valid_episode(r, r["print_ns"] - 1) is None
+    assert valid_episode(r, r["print_ns"] + 640_000_000)
+    assert valid_episode(r, r["refresh_ns"] - 1)
+    assert not valid_episode(r, r["refresh_ns"])
+    assert valid_episode(dict(r, z=0), r["refresh_ns"])
+    assert not valid_episode(dict(r, source_level=1), r["print_ns"])
+    assert valid_episode(dict(r, local_level=None), r["print_ns"]) is None
+    fits = [dict(sources=["q", "x"], qualified=True)]
+    case = dict(i=0, eligible=True, channel="intact", report="q", delivered="q", a=0)
+    assert qualify(case, fits)
+    assert not qualify(dict(case, eligible=False), fits)
+    assert not qualify(dict(case, a=1), fits)
+    assert not qualify(dict(case, channel="donor", donor=None), fits)
+
+
+def test_counterbalanced_participants_and_frozen_comparison():
+    from empirical_lawhood.methods.exchange_igus import power, depth, update_depth
+
+    code = personal(3461, "B")
+    for _ in range(5):
+        update_code(code, 0, "q")
+        update_code(code, 1, "x")
+    bank = [dict(letter="q", level=0)] * 2 + [dict(letter=None, level=1)]
+    for _ in range(56):
+        update_depth(code, bank)
+    fixed = json.loads(json.dumps(code))
+    assert depth(fixed) == depth(code)
+    for tie in range(2):
+        issued = decode(fixed, 1, "q", tie)
+        suppressed = decode(fixed, 1, "q", tie, suppress=True)
+        deleted = decode(fixed, 1, None, tie)
+        assert suppressed["common"] == issued["common"] == 1
+        assert suppressed["consulted"] is None and issued["consulted"] == 1
+        assert deleted["common"] is None and deleted["expected"] is None
+        assert issued == decode(code, 1, "q", tie)
+        assert power(fixed, None, tie) == tie
+    assert seal(fixed) == seal(code)
+    # Four-input lookup has identical observable responses without a stored comparison.
+    lookup = {
+        (letter, b): decode(code, b, letter, 0)["reply"]
+        for letter, b in itertools.product("qx", range(2))
+    }
+    assert len(lookup) == 4 and set(lookup.values()) == {"q", "x"}
+    assert {lookup["q", 0], lookup["q", 1]} == {"q", "x"}
+    assert len({"q" for _ in lookup}) == 1

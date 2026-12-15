@@ -10,7 +10,7 @@ from .inquiry_readout import (
     integration,
     join_question,
 )
-from .practice_custody import atomic, read, digest
+from .practice_custody import atomic, read
 from empirical_lawhood.methods import exchange_igus as policy
 
 

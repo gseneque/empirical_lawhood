@@ -1,7 +1,6 @@
 # SPDX-License-Identifier: MPL-2.0
 """Supervise the three independent native roles, stop on error and seal all originals."""
 
-import json
 import os
 from pathlib import Path
 import shutil

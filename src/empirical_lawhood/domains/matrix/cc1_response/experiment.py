@@ -10,7 +10,7 @@ from empirical_lawhood.methods.statistics.conditional_response import (
 from . import features as ft
 from .design import assignment, fingerprint
 from .dynamics import prepare, restore, tapes, grids, run, response
-from .policy import GAIN, LIMIT, menu, matrices, delta, choose, outcomes
+from .policy import GAIN, menu, matrices, delta, choose, outcomes
 
 SEPARATE_SHOOT = True
 EXCLUDE_REDUCTION = (

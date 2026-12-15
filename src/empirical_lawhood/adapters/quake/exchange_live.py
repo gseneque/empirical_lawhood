@@ -234,7 +234,7 @@ class Slot:
                 if self.training:
                     method.update_depth(bm, list(self.bank["B"]))
                 self.charge("B", 0.030)
-                reply = sender(s, "B", decision["reply"], "intact", None, decision)
+                sender(s, "B", decision["reply"], "intact", None, decision)
             elif n == 8:
                 letter = self.view("A")["letter"]
                 chosen = method.power(am, letter, self.tie, self.phase == "consequence")

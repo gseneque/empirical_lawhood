@@ -28,3 +28,21 @@ train the participant. For physical adjudication require independently joined
 native stroke, bridge request, body and integration, with the first integration
 within 5 ms of the stroke. Report loss of terminal receipt separately. Keep
 rehearsal diagnostics distinct from a population test. Production remains closed.
+
+## Offline evidence
+
+After verifying the sealed stage, run the following in the locked environment.
+Use an empty, private destination for each independent reconstruction.
+
+```sh
+uv run --no-sync python -m empirical_lawhood.api.quake_series.rehearsal "$STAGE" "$TABLES"
+```
+
+The observations contain the participant's projections and received events.
+The privileged native events and derived validity rows belong only to the
+assessor. Match by world, offer and request. Time stamps ending in ns use the
+host monotonic clock. Native time is server time in seconds. The participant
+also observes client time in seconds. Never subtract values across those
+clocks. A terminal route receipt is needed for an exposure update. The
+independent server link and motion evidence can establish held contact even
+where the client receipt is absent. Retain both flags.

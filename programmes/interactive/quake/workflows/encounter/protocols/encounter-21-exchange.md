@@ -54,3 +54,26 @@ divergence. A recorded comparison alone gives no evidence that changing it
 changes a choice. Apply the same covered-turn definition as E17c. The
 lineage is the unit for any future population contrast. One rehearsal has
 no interval for variation between lineages. Production remains closed.
+
+## Offline evidence
+
+Use the [private offline reader](encounter-20-continued.md#offline-evidence)
+after verification. Its physical record includes both locally acquired signs,
+the comparison, the refresh, the route sign and the covered response. Retain
+both the eligible transport count and the stricter count with verified
+source encoding. The strict corrective count additionally requires the
+matched reply, real check, a changed choice on check reversal, valid power
+and contact with the corrected sign. A missing action cannot generate a
+counterfactual physical outcome.
+
+For acquisition planning on a local pair of completed rehearsal directories,
+keep the elapsed process records under the same private run root. Run the
+following command with that root.
+
+```sh
+uv run --no-sync python -m empirical_lawhood.api.quake_series.feasibility "$EL_RUNS"
+```
+
+The widths are scenario calculations. The input standard deviations and
+probabilities of retaining complete units are assumptions. Never infer
+between-lineage precision by resampling slots from one lineage.
