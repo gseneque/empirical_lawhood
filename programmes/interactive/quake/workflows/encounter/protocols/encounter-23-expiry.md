@@ -13,7 +13,7 @@ announces the reliance window to both participants through an ordinary print.
 The two reliance times are 2.08 and 2.80 seconds after opening the indicators.
 Before a possible redraw, B estimates the probability of reaching the lift
 with each procedure. The estimates use Laplace smoothing on its own observed
-lifts by delay, age above 650 ms and procedure. Ties favour direct reliance.
+lifts by delay, age above 900 ms and procedure. Ties favour direct reliance.
 An independently scheduled power cutoff can make a fresh check too slow.
 
 Cross two delays, two ages and four balanced initial and redraw pairs with

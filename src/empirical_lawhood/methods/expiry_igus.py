@@ -14,7 +14,7 @@ def fit(experience):
                     for t, age, c, v in experience
                     if t == delay
                     and c == action
-                    and (old is None or age is not None and int(age > 0.65) == old)
+                    and (old is None or age is not None and int(age > 0.90) == old)
                     and v is not None
                 ]
                 rates.append([sum(data), len(data)])
@@ -23,7 +23,7 @@ def fit(experience):
 
 
 def choose(model, delay, age, local, letter):
-    key = None if age is None else int(age > 0.65)
+    key = None if age is None else int(age > 0.90)
     if delay is None:
         return dict(check=0, forecast=None, initial=local)
     rates = model[f"{delay}/{key}"]
