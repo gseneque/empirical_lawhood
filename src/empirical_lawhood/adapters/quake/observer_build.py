@@ -375,3 +375,78 @@ def build_present():
             ),
         )
         dest.rename(native_root)
+
+
+def build_followon(study, parent, ktx, destination):
+    """Compile a new gallery module against the licensed local client installation."""
+    from .gallery_install import patch_source
+
+    if study not in ("continued", "exchange") or destination.exists():
+        raise ValueError("select a new follow-on installation")
+    project = source_checkout()
+    patch = project / "configs/quake/native" / ("el_" + study + ".c")
+    dest = destination
+    dest.mkdir(parents=True, mode=0o700)
+    original = read(parent / "manifest.json")
+    for name, sha in original["files"].items():
+        p = parent / name
+        if not p.resolve().is_relative_to(parent.resolve()) or digest(p) != sha:
+            raise ValueError("changed local native parent")
+        if name not in ("game/ktx/qwprogs.so", "build.log"):
+            (dest / name).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(p, dest / name)
+    with tempfile.TemporaryDirectory(prefix="module-", dir=dest.parent) as tmp:
+        work = Path(tmp)
+        src = work / "ktx"
+        patch_source(ktx, src)
+        shutil.copyfile(patch, src / "src/el_gallery.c")
+        point = "void PlayerPreThink(void)\n{"
+        client = src / "src/client.c"
+        replace(
+            client,
+            point,
+            point
+            + "\n\textern void EL_InquiryContact(gedict_t *);\n\tEL_InquiryContact(self);",
+        )
+        source = {
+            str(p.relative_to(src)): digest(p)
+            for p in sorted(src.rglob("*"))
+            if p.is_file() and ".git" not in p.parts
+        }
+        with (dest / "build.log").open("xb") as log:
+            for cmd in (
+                [
+                    "cmake",
+                    "-S",
+                    src,
+                    "-B",
+                    work / "build",
+                    "-DCMAKE_BUILD_TYPE=Release",
+                ],
+                [
+                    "cmake",
+                    "--build",
+                    work / "build",
+                    "--target",
+                    "qwprogs",
+                    "--parallel",
+                    "5",
+                ],
+            ):
+                subprocess.run(cmd, check=True, stdout=log, stderr=subprocess.STDOUT)
+        shutil.copy2(work / "build/qwprogs.so", dest / "game/ktx/qwprogs.so")
+    atomic(
+        dest / "manifest.json",
+        dict(
+            study=study,
+            parent=digest(parent / "manifest.json"),
+            instrument=digest(patch),
+            builder=digest(Path(__file__)),
+            sources=source,
+            files={
+                str(p.relative_to(dest)): digest(p)
+                for p in dest.rglob("*")
+                if p.is_file()
+            },
+        ),
+    )

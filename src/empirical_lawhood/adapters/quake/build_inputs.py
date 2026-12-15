@@ -34,7 +34,7 @@ def series_directory(project, encounter):
 
 def native_directory(project, encounter):
     name = {15: "native-release", 16: "native-16", 17: "native-17",
-            18: "native-18-stock", 19: "native-19-release"}[encounter]
+            18: "native-18-stock", 19: "native-19-release", 20: "native-20", 21: "native-21"}[encounter]
     return series_directory(project, encounter) / name
 
 

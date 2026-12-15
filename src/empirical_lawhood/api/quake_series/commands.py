@@ -13,7 +13,7 @@ from empirical_lawhood.adapters.quake.build_inputs import (
 from empirical_lawhood.api.experiment_names import name_for_selection
 
 
-ENCOUNTERS = {"practice": 15, "succession": 16, "timing": 17, "stock": 18, "present": 19}
+ENCOUNTERS = {"practice": 15, "succession": 16, "timing": 17, "stock": 18, "present": 19, "continued": 20}
 
 
 def paths(parser, *names, options=False):
@@ -71,7 +71,7 @@ def add_commands(sub):
     rolling.add_argument("--port", type=int, required=True)
     rolling.add_argument("role", choices=("server", "client", "recorder", "recover", "commission", "finalize", "archive-status"))
 
-    series = sub.add_parser("series", help="Build, prepare and verify E15 through E19")
+    series = sub.add_parser("series", help="Build, prepare and verify ordinary encounter studies")
     series.set_defaults(operator=run_series)
     studies = series.add_subparsers(dest="study", required=True)
     for name, number in ENCOUNTERS.items():
@@ -80,6 +80,20 @@ def add_commands(sub):
         command.set_defaults(study=name)
         ops = command.add_subparsers(dest="action", required=True)
         build = ops.add_parser("build", help="Build this encounter's native apparatus")
+        if name in ("continued","exchange"):
+            paths(build,"parent","ktx","destination",options=True)
+            prepare=ops.add_parser("prepare")
+            prepare.add_argument("mode",choices=("freeze","calibration","rehearsal","admit"))
+            paths(prepare,"directory")
+            prepare.add_argument("--port",type=int,default=29420 if name=="continued" else 29421)
+            for option in ("native","release","cal","auto"):
+                prepare.add_argument("--"+option,type=Path)
+            for action in ("run","status","recover","verify","export"):
+                cmd=ops.add_parser(action)
+                paths(cmd,"directory")
+                if action=="export":
+                    cmd.add_argument("--output-directory",type=Path,required=True)
+            continue
         if name == "practice":
             paths(build, "directory")
         elif name == "stock":
@@ -282,6 +296,9 @@ def observer_operation(a):
 
 
 def run_series(a):
+    if a.study in ("continued","exchange"):
+        from .followon import operate
+        return operate(a)
     if a.action == "build":
         build_series(a)
     elif a.study == "practice":
