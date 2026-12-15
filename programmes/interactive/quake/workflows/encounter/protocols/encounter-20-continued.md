@@ -46,3 +46,71 @@ also observes client time in seconds. Never subtract values across those
 clocks. A terminal route receipt is needed for an exposure update. The
 independent server link and motion evidence can establish held contact even
 where the client receipt is absent. Retain both flags.
+
+## Balanced station checks
+
+With the [gallery prerequisites](../native-setup.md) active, pass
+`--assignment FILE` to rehearsal for a matched 14-world block. Supply the
+integer fields `cell` (0 through 31) and `side` (0 or 1). In ascending bit
+order the cell encodes the preceding mark, current cue, delay, payload and
+route key. The additional pair with a pooled table tests access to the
+learned association. Keep those two outcomes separate from the 12 original
+worlds. Count a successful blind guess in every completion contrast.
+
+## Operating E20 through E23
+
+Use private absolute paths in the same environment as the native build.
+The release includes the reader and its exact source revision. Each
+`prepare` needs an unused stage directory. One run may contact it once.
+
+```sh
+uv run --no-sync python scripts/operate_el_inquiry_series.py status "$STAGE"
+uv run --no-sync python scripts/operate_el_inquiry_series.py recover "$STAGE"
+```
+
+Status reports the first unsealed world, live owners and available storage.
+Recovery requires stopped roles. It inventories partial files, untouched
+assignments and dependent losses in `recovery.json` after interruption.
+It never restarts play. Repeating recovery checks the same inventory.
+Use the series `verify` and `export` commands on complete runs. An invalid
+seal, unavailable predecessor, partial run or missing permission gives a
+nonzero exit. Preserve the first error with the allocation and role logs.
+
+For the independent admission path, a trusted operator and custodian sign
+the binding from `api.quake_series.production.bind`. Supply the resulting
+permit through `--auto` to `prepare admit` and set `EL_INQUIRY_TRUST` to
+the independent public-key file. The binding includes the two qualified
+predecessors, roster, checks, source and two distinct archival devices.
+The recorder checks both mounts and retains each world separately. Check
+each archive receipt against the source after restoration. Rehearsal and
+calibration never acquire production standing.
+
+## Precision and stopping
+
+Read the design for `continued`, `exchange`, `relay`, `expiry` or the
+paired matrix assay `matched`. The evaluator keeps the pilot roster
+private. The allocator receives only stratum counts and pooled dispersion.
+
+```sh
+uv run --no-sync python scripts/price_inquiry.py "$STUDY"
+uv run --no-sync python scripts/price_inquiry.py "$STUDY" --scenario 0.35 --retention 0.95
+uv run --no-sync python scripts/price_inquiry.py "$STUDY" --pilot "$PILOT"
+uv run --no-sync python scripts/price_inquiry.py "$STUDY" --estimate "$MASKED" --cap "$CAP"
+```
+
+Save the third command's output privately as `MASKED`. The pilot JSON array
+contains one `id`, `stratum` (0 or 1) and map of `bounds` per whole unit.
+Each contrast maps to a two-element array of lower and upper possible
+values. Use the same value twice for known results. Compute the fields with
+`api.quake_series.contrasts`. Use timing strata for E20, gallery sides for
+E21–E23 and amplitude for the paired assay. Include every pilot unit.
+Declare the ceiling in advance. Reassess once and keep all pilot data
+outside the confirmatory roster. An unsupported pilot or exceeded cap
+cannot allocate a smaller underpowered series. The calculation grants no
+permission to begin.
+
+Resample intact units within strata with the same indices for all contrasts.
+Report the 20,000 paired percentile draws, the wider envelope including
+stratified t intervals, and adverse missing-outcome bounds. A collapsed
+interval requires an explicit guard. Check any matched disagreement within
+each independent unit even when positive and negative changes cancel.

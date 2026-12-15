@@ -77,3 +77,22 @@ uv run --no-sync python -m empirical_lawhood.api.quake_series.feasibility "$EL_R
 The widths are scenario calculations. The input standard deviations and
 probabilities of retaining complete units are assumptions. Never infer
 between-lineage precision by resampling slots from one lineage.
+
+## Inherited tests and controls
+
+Use `{"purpose":"relay-acquisition"}` as the assignment for six E21 worlds
+without the original 128 held slots. This yields 176 learning and verification
+opportunities. Check both fitted histories and their sealed manifests.
+For the controls, supply the parent directory, six manifest hashes in
+`seals` and its gallery `side`. The four orientations, frozen dictionary
+interventions, supply interruption and return, and five rivals cost 120
+live exchanges. Restore a fresh copy of each personal state on every slot.
+
+A missing sign association can break coordination between the reply and
+procedure. Supply the same assignment with `coordinated` set to true for
+32 separate checks. Compare sham, pooled absence and two constant
+comparison conventions in every cell and redraw. Each convention selects
+both the reply and procedure from the learned tables with the same
+constant input. Neither retrieves the sign from the delivered letter.
+Retain all losses and report the sham difference against each convention.
+Both control runs belong to the original founder.

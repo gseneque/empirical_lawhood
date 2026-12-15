@@ -32,3 +32,22 @@ probabilities before disclosure. A dock alone leaves the second question open.
 Use the same absolute directory for run and verify. Preserve client, clock,
 apparatus and event streams and the sealed training parent. All opportunities
 of this rehearsal are dependent, exposed observations.
+
+## Scheduled instrument calibration
+
+Set the assignment field `practice_access` to `scheduled` on the new
+calibration and rehearsal. A separate E21 verification can show correct
+correspondence while the chosen power and route windows still disagree.
+During the 16 calibration encounters only, prescribe the fast exchange
+with equal stable signs. Both response bands and both drive levels must
+be measured. A failure to fit leaves all dependent tests unavailable.
+Retain that lineage and its assignment file.
+
+All 104 test encounters use the frozen personal states, their learned
+power and procedure choices and the assigned interventions. No test can
+borrow the calibration schedule. Reconstruct the first recorded answer,
+its assigned handling and the second decision before scoring the drive.
+A physical gain, a covered observation, a correct identification and a
+gain in Brier score are different outcomes. Report each on the original
+denominator. A learning prefix used by several encounters contributes
+one independent unit. Use [the shared operating rules](encounter-20-continued.md).
