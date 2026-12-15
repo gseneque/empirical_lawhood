@@ -18,7 +18,16 @@ from .feasibility import schedule, retention
 # Freeze one family per independently released scientific question.
 FAMILIES = {
     "continued": ("J", "D", "K", "sham_joint", "sham_current"),
-    "exchange": ("history", "dictionary", "provision", "reply", "sham", "restore"),
+    "exchange": (
+        "history",
+        "dictionary",
+        "provision",
+        "reply",
+        "default0",
+        "default1",
+        "sham",
+        "restore",
+    ),
     "relay": (
         "Y1_S_X",
         "Y1_S_N",
@@ -65,9 +74,20 @@ class Goal:
     equivalence: bool = False
 
 
-def goal(k):
+def goal(k, study=None):
     if k in EQUIVALENT:
         return Goal(0.10, 0.075, -1, 1, True)
+    if study == "expiry" and k in (
+        "long",
+        "interaction",
+        "recovered",
+        "rate",
+        "swapped",
+    ):
+        # Only half the long opportunities carry the higher risk. A useful
+        # check can still miss one power window per four such opportunities.
+        radius = 2 if k == "interaction" else 1
+        return Goal(0.10, 0.075, -radius, radius)
     if k == "first_gain":
         return Goal(0.05, 0.0375, -0.75, 0.25)
     if k == "second_gain":
@@ -83,7 +103,7 @@ def protocol(study):
     return dict(
         version=VERSION,
         study=study,
-        goals={k: asdict(goal(k)) for k in keys},
+        goals={k: asdict(goal(k, study)) for k in keys},
         alpha=0.05,
         draws=DRAWS,
         power=0.80,
@@ -115,8 +135,8 @@ def arrays(study, units):
             x = row[k]
             if (
                 not isinstance(x, Bounds)
-                or x.low < goal(k).lower
-                or x.high > goal(k).upper
+                or x.low < goal(k, study).lower
+                or x.high > goal(k, study).upper
             ):
                 raise ValueError("invalid founder endpoint")
             values[i, j] = x.low, x.high
@@ -173,7 +193,7 @@ def size(study, sd, p=0.95, *, inflation=1.25):
     guard = ceil(log(tail) / log(0.9)) if any(k in EQUIVALENT for k in keys) else 0
     by = {}
     for k in keys:
-        g = goal(k)
+        g = goal(k, study)
         scale = max(0.5 * g.difference, inflation * sd[k])
         need = ceil(
             max((z * scale / g.width) ** 2, ((z + zpower) * scale / g.difference) ** 2)
@@ -272,7 +292,7 @@ def resample(study, units):
     diagnostic = np.concatenate(complete)
     out = {}
     for j, k in enumerate(keys):
-        g = goal(k)
+        g = goal(k, study)
         limits = v[:, j].mean(0)
         lo, hi = [
             float(np.quantile(all_draws[:, j, i], q, method="linear"))

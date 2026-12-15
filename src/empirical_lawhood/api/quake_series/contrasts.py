@@ -77,7 +77,7 @@ def continued(rows):
     )
 
 
-def exchange(rows):
+def exchange(rows, defaults=None):
     arms = (
         "00",
         "01",
@@ -106,7 +106,7 @@ def exchange(rows):
     def score(a):
         return average(read(grid[a, k], "y") for k in cells)
 
-    return dict(
+    result = dict(
         history=((score("00") - score("01")) + (score("11") - score("10"))).scale(0.5),
         dictionary=score("sham") - score("cross"),
         provision=score("B1") - score("B0"),
@@ -114,6 +114,30 @@ def exchange(rows):
         sham=score("00") - score("sham"),
         restore=score("00") - score("restore"),
     )
+
+    if defaults is not None:
+        comparisons = ("sham", "absent", "default0", "default1")
+        extra = roster(
+            defaults,
+            product(comparisons, cells),
+            lambda r: (r["arm"], (r["cell"], r["repeat"])),
+        )
+        for k in cells:
+            reference = grid["sham", k]
+            if extra["sham", k]["prior"] != reference["prior"]:
+                raise ValueError("unmatched personal history")
+            for arm in comparisons:
+                row = extra[arm, k]
+                if (
+                    any(row[c] != reference[c] for c in ("a", "b", "z", "repeat"))
+                    or row["decision"]["tie"] != reference["decision"]["tie"]
+                ):
+                    raise ValueError("unmatched sign, tie or redraw")
+        for arm in comparisons[2:]:
+            result[arm] = average(
+                read(extra["sham", k], "y") - read(extra[arm, k], "y") for k in cells
+            )
+    return result
 
 
 def expiry(rows):

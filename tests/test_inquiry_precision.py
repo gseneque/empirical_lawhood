@@ -129,3 +129,58 @@ def test_discordance_including_cancellation_and_missingness():
         p.family_decision("exchange", result, {})
     flags["restore"] = [True] * 100
     assert not p.family_decision("exchange", result, flags)["passes"]
+
+
+def test_target_for_checking_fits_the_assigned_cost():
+    d = p.protocol("expiry")["goals"]
+    assert d["long"]["difference"] == d["interaction"]["difference"] == 0.10
+    assert d["long"]["difference"] < 0.5 * (0.75 - 0.5)
+    assert p.protocol("relay")["goals"]["interaction"]["difference"] == 0.20
+
+
+def test_missing_dictionary_benchmarks_share_a_single_history():
+    arms = (
+        "00",
+        "01",
+        "10",
+        "11",
+        "sham",
+        "cross",
+        "absent",
+        "restore",
+        "B0",
+        "B1",
+        "masked",
+        "late",
+        "fast",
+        "reversed",
+        "donor",
+    )
+
+    def row(a, b, t, arm):
+        return dict(
+            a=a,
+            b=b,
+            cell=f"{a}{b}",
+            z=b ^ t,
+            repeat=t,
+            arm=arm,
+            decision=dict(tie=t),
+            prior="original",
+            y=int(arm == "sham"),
+        )
+
+    base = [row(*r) for r in product((0, 1), (0, 1), (0, 1), arms)]
+    extra = [
+        row(*r)
+        for r in product(
+            (0, 1), (0, 1), (0, 1), ("sham", "absent", "default0", "default1")
+        )
+    ]
+    result = c.exchange(base, extra)
+    assert set(result) == set(p.FAMILIES["exchange"]) and result[
+        "default0"
+    ] == c.Bounds(1, 1)
+    extra[0]["prior"] = "other"
+    with pytest.raises(ValueError):
+        c.exchange(base, extra)
