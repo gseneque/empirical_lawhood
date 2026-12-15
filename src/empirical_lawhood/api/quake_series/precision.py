@@ -9,6 +9,7 @@ from dataclasses import asdict, dataclass
 from hashlib import sha256
 from math import ceil, log, isfinite
 from statistics import NormalDist
+from scipy.stats import t
 import numpy as np
 
 from .contrasts import Bounds
@@ -151,7 +152,7 @@ def masked(study, units):
 
 
 def size(study, sd, p=0.95, *, inflation=1.25):
-    """Normal planning widths with Bonferroni endpoints, rounded before allocation.
+    """Small-sample planning widths with Bonferroni endpoints, rounded before allocation.
 
     These are conditional costs. Pilot dispersion uncertainty, loss assumptions
     and coverage must be checked separately. Never top up on outcomes.
@@ -177,7 +178,18 @@ def size(study, sd, p=0.95, *, inflation=1.25):
         need = ceil(
             max((z * scale / g.width) ** 2, ((z + zpower) * scale / g.difference) ** 2)
         )
-        by[k] = dict(observed_or_assumed=sd[k], scale=scale, required=need)
+        need = max(16, need)
+        while True:
+            critical = float(t.isf(tail, need // 2 - 1))
+            if (
+                critical * scale <= g.width * need**0.5
+                and (critical + zpower) * scale <= g.difference * need**0.5
+            ):
+                break
+            need += 1
+        by[k] = dict(
+            observed_or_assumed=sd[k], scale=scale, required=need, critical=critical
+        )
     needed = max(16, guard, max(x["required"] for x in by.values()))
     n = schedule(p, needed, assurance=0.90, step=plan["step"])
     return dict(
@@ -274,6 +286,16 @@ def resample(study, units):
             if len(eligible) == DRAWS and min(counts) >= 8
             else None
         )
+        percentile = [lo, hi]
+        # Same fixed strata, separate adverse and favourable completions.
+        # Use the wider envelope when a percentile tail runs too close to the mean.
+        se = (
+            np.sqrt(sum(np.var(v[i, j, :], axis=0, ddof=1) / len(i) for i in groups))
+            / 2
+        )
+        critical = float(t.isf(tail, min(map(len, groups)) - 1))
+        lo = max(g.lower, min(lo, float(limits[0] - critical * se[0])))
+        hi = min(g.upper, max(hi, float(limits[1] + critical * se[1])))
         bar = 1 - tail ** (1 / n)
         # Do not treat a collapsed bootstrap as proof of equivalence or gain.
         collapsed = bool(np.all(v[:, j, :] == v[0, j, 0]))
@@ -283,12 +305,13 @@ def resample(study, units):
             hi = (1 - bar) * a + bar * g.upper
         out[k] = dict(
             logical=limits.tolist(),
+            percentile=percentile,
             envelope=[lo, hi],
             complete_only=diag,
             complete=counts,
             unsupported_fraction=1 - len(eligible) / DRAWS,
             collapsed=collapsed,
-            zero_discordance_upper=bar if collapsed and v[0, j, 0] == 0 else None,
+            unseen_mass_upper=bar if collapsed else None,
             clears=(lo > -g.difference and hi < g.difference)
             if g.equivalence
             else lo > 0,

@@ -94,3 +94,79 @@ def test_practice_access_only(monkeypatch):
     assert all(row["channel"] == "intact" for j in new[1:] for row in j["slots"])
     with pytest.raises(ValueError):
         relay_design.design(12, "", {}, 1, practice_access="forced")
+
+
+def test_reader_binds_issued_drive_to_original_response():
+    from empirical_lawhood.adapters.quake.relay_readout import pulse
+    from copy import deepcopy
+
+    q = dict(ids=["one", "two"], body=["w", 1, 4])
+    a = dict(world="w", body=4, ns=100, ct=1.0, z=44.0)
+    b = dict(a, ns=330_000_100, ct=1.32, z=46.0)
+    obs = dict(
+        q, event="observation", index="probe", sequence=12, ns=b["ns"] + 100, value=2.0
+    )
+    command = dict(
+        event="issue",
+        kind="probe",
+        seq=8,
+        body=q["body"],
+        commit=150,
+        origin=10,
+        detail=dict(ids=q["ids"]),
+        request=dict(impulse=185),
+    )
+    start = dict(event="lift", bbody="2", ns="100")
+    drive = dict(event="drive", bbody="2", ns="200", bground="1", link=1, value=1)
+    effort = dict(drive, event="effort_micro", ns="300", value=1_000_000)
+    stop = dict(drive, event="drive_end", ns="160000000")
+    evidence = [start, drive, effort, stop]
+
+    def audit(trace=None, mech=None, sample=None, ns=220):
+        return pulse(
+            "probe",
+            1,
+            1,
+            trace or [command, obs],
+            mech or evidence,
+            [{10: a, 12: sample or b}],
+            {("w", 24, 4, 8): [(ns, 80)]},
+            24,
+            q,
+        )
+
+    assert audit()["covered"] is True
+    assert audit(ns=6_000_000)["covered"] is None
+    assert not audit(mech=evidence[:-1])["covered"]
+    assert not audit(mech=[start, drive, dict(effort, value=995_000), stop])["covered"]
+    assert audit(mech=[start, drive, dict(effort, value=999_500), stop])["covered"]
+    assert not audit(mech=[start, dict(drive, bground="0"), effort, stop])["covered"]
+    for bad in (dict(obs, ids=["a", "b"]), dict(obs, value=4), dict(obs, ns=99)):
+        with pytest.raises(ValueError):
+            audit(trace=[command, bad])
+    for bad in (dict(b, body=6), dict(b, world="foreign"), dict(b, ct=3.0)):
+        with pytest.raises(ValueError):
+            audit(sample=bad)
+    with pytest.raises(ValueError):
+        audit(mech=[start, dict(drive, value=4), effort, stop])
+    forged = deepcopy(command)
+    forged["request"]["impulse"] = 186
+    with pytest.raises(ValueError):
+        audit(trace=[forged, obs])
+    with pytest.raises(ValueError):
+        audit(trace=[obs])
+    assert not audit(trace=[dict(obs, value=None)], mech=[start])["covered"]
+
+
+def test_masked_decision_has_no_hidden_argument():
+    from empirical_lawhood.methods.relay_igus import retention
+
+    model = dict(first=[2, 4], second=[2, 4], drive=[[4, 8], [8, 16]])
+    for tie in (0, 1, 123456):
+        a, b = [consult(retention(x, model, "M")[-1], model, tie) for x in (2.0, 4.0)]
+        assert a == b and a["record"] is None
+        for x in (None, 2.0, 4.0):
+            steps = retention(x, model, "R")
+            assert steps == [x, None, x]
+            assert consult(steps[-1], model, tie) == consult(x, model, tie)
+            assert retention(None, model, "F")[-1] is None
