@@ -93,6 +93,7 @@ STAGES = {
     "prefix": ScientificStage.ACQUIRE,
     "observe": ScientificStage.TRANSFORM,
     "predict": ScientificStage.FREEZE,
+    "shoot": ScientificStage.ACQUIRE,
     "develop": ScientificStage.ACQUIRE,
     "evaluate": ScientificStage.ACQUIRE,
     "freeze": ScientificStage.DEVELOP,

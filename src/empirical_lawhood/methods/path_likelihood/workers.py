@@ -256,8 +256,10 @@ def operation_declarations(spec_type, acquire, evaluate):
     phases = ("assess", "develop", "evaluate", "freeze")
     if spec_type.ISSUED_FORECAST:
         phases += ("observe", "predict", "prefix")
+    if spec_type.SEPARATE_SHOOT:
+        phases += ("shoot",)
     for phase in phases:
-        native = phase in ("develop", "evaluate", "observe", "predict", "prefix")
+        native = phase in ("develop", "evaluate", "observe", "predict", "prefix", "shoot")
         ports = []
         if phase != "develop":
             ports.append(
@@ -266,7 +268,7 @@ def operation_declarations(spec_type, acquire, evaluate):
                 )
             )
         if not native or (
-            spec_type.ISSUED_FORECAST and phase in ("observe", "predict", "evaluate")
+            spec_type.ISSUED_FORECAST and phase in ("observe", "predict", "shoot", "evaluate")
         ):
             ports.append(
                 RecursivePortContract(
@@ -297,7 +299,7 @@ def operation_declarations(spec_type, acquire, evaluate):
             capability_version="1.0.0",
             implementation_id=ns + "." + phase + ".v1",
             kind=CapabilityKind.SIMULATOR
-            if phase in ("develop", "prefix", "evaluate")
+            if phase in ("develop", "prefix", "shoot", "evaluate")
             else CapabilityKind.ANALYSIS,
             config_record_type=PathOperation,
             stage=protocol.STAGES[phase],
