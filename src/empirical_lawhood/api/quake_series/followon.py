@@ -137,6 +137,20 @@ def prepare(a, root):
         ):
             raise ValueError("verified calibration required")
     assignment = read(a.assignment) if getattr(a, "assignment", None) else None
+    if (
+        a.mode == "rehearsal"
+        and a.study == "relay"
+        and assignment
+        and assignment.get("practice_access") == "scheduled"
+    ):
+        check = validate_stage(a.cal)
+        if (
+            check["mode"] != "calibration"
+            or check.get("qualification", {}).get("practice_access") != "scheduled"
+            or read(a.cal / "stage.json")["binding"] != digest(release / "binding.json")
+            or not read(a.cal / "summary.json").get("model")
+        ):
+            raise ValueError("unverified scheduled practice")
     if a.mode == "admit":
         from .production import preflight
 
@@ -154,6 +168,7 @@ def prepare(a, root):
         prepare_only=True,
         assignment=assignment,
         admission=signed,
+        release=release,
     )
     if signed:
         atomic(root / "admission.json", document)

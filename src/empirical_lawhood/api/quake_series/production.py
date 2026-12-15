@@ -58,6 +58,8 @@ def bind(
             state["interrupted"]
             or state["next_tag"]
             or prior["mode"] != mode
+            or read(path / "stage.json")["binding"] != digest(release / "binding.json")
+            or prior["head"] != read(release / "binding.json")["head"]
             or prior["study"] != study
             or prior["seed"] == seed
             or prior["native_sha"] != read(release / "binding.json")["manifest"]
@@ -69,9 +71,35 @@ def bind(
             summary=digest(path / "summary.json"),
             stage=digest(path / "stage.json"),
         )
+    if study == "relay":
+        if (
+            not assignment
+            or assignment.get("practice_access") != "scheduled"
+            or not read(cal / "summary.json").get("model")
+        ):
+            raise ValueError("missing scheduled instrument calibration")
+        for path in (cal, rehearsal):
+            if (
+                read(path / "allocation.json")
+                .get("qualification", {})
+                .get("practice_access")
+                != "scheduled"
+            ):
+                raise ValueError("different calibration design")
     if study in ("relay", "exchange") and assignment and "parent" in assignment:
         trained = Path(assignment["parent"])
-        if validate_stage(trained)["mode"] != "admit" or status(trained)["next_tag"]:
+        state = status(trained)
+        parent = validate_stage(trained)
+        if (
+            parent["mode"] != "admit"
+            or parent["study"] != "exchange"
+            or state["next_tag"]
+            or state["interrupted"]
+            or any(o["active"] for o in state["owners"].values())
+            or read(trained / "summary.json").get("scope") != "ADMITTED_LIVE_UNIT"
+            or state["archived"] != state["closed"]
+            or assignment["side"] != parent["jobs"][0]["side"]
+        ):
             raise ValueError("exposed history cannot train a production participant")
     if study == "continued" and not assignment:
         raise ValueError("explicit balanced E17c cell required")
@@ -150,7 +178,7 @@ def reader_scope(root, result):
     cfg = read(root / "allocation.json")
     if cfg["mode"] != "admit":
         return result
-    from .retention import snapshot
+    from .retention import check_archive
     from empirical_lawhood.adapters.quake.practice_custody import atomic
     from .followon import validate_stage
 
@@ -160,12 +188,7 @@ def reader_scope(root, result):
     for job in cfg["jobs"]:
         tag = job["tag"]
         record = read(root / "worlds" / tag / "archived.json")
-        if [t["uuid"] for t in record["copies"]] != [t["uuid"] for t in b["targets"]]:
-            raise ValueError("missing paired archive")
-        for target in record["copies"]:
-            folder = Path(target["path"])
-            if identity(snapshot(folder, [tag])) != record["manifest"]:
-                raise ValueError("missing archive component")
+        check_archive(root, tag, record, b["targets"])
     result = dict(
         result, scope="ADMITTED_LIVE_UNIT", production=True, admission=identity(b)
     )

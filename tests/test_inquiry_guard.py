@@ -86,3 +86,65 @@ def test_deterministic_held_redraw():
     jobs = jobs_for("exchange", "admit", 32, None)
     held = [s for job in jobs for s in job["slots"] if s["phase"] == "held"]
     assert len(held) == 128 and sum(s["b"] != s["z"] for s in held) == 64
+
+
+def test_world_archive_transactions_are_isolated(monkeypatch, tmp_path):
+    source = tmp_path / "source"
+    source.mkdir()
+    for k in ("one", "two", "allocation.json", "launch"):
+        (source / k).write_text(k)
+    persist(source / "stage.json", {"head": "test"})
+    monkeypatch.setattr(store, "original_files", lambda root, tag: [root / tag])
+    monkeypatch.setattr(store, "confirm", lambda targets, size: None)
+    targets = [dict(path=str(tmp_path / f"volume{i}"), uuid=str(i)) for i in range(2)]
+    first = store.retain(source, targets, ["one"])
+    persist(source / "donors.json", ["late"])
+    later = store.retain(source, targets, ["two"])
+    store.check_archive(source, "one", first, targets)
+    store.check_archive(source, "two", later, targets)
+    with pytest.raises(ValueError):
+        store.check_archive(source, "one", later, targets)
+    with pytest.raises(ValueError):
+        store.check_archive(source, "one", first, targets[::-1])
+    (Path(first["copies"][1]["path"]) / "one").write_text("changed")
+    with pytest.raises(ValueError):
+        store.check_archive(source, "one", first, targets)
+    (source / "two").write_text("changed")
+    with pytest.raises(ValueError):
+        store.check_archive(source, "two", later, targets)
+
+
+def test_source_revision_and_frozen_bytes(monkeypatch, tmp_path):
+    from empirical_lawhood.api.quake_series.continued import launch
+    from empirical_lawhood.adapters.quake.practice_custody import read
+
+    p = tmp_path / "release"
+    native = tmp_path / "native"
+    p.mkdir()
+    native.mkdir()
+    source = Path("configs/quake/native/el_continued.c")
+    persist(
+        native / "manifest.json",
+        dict(study="continued", instrument=store.digest(source), files={}),
+    )
+    files = {"src/empirical_lawhood/foo.py": "abc"}
+    persist(
+        p / "binding.json",
+        dict(
+            study="continued",
+            head="base",
+            manifest=store.digest(native / "manifest.json"),
+            files=files,
+        ),
+    )
+    launch(
+        "continued",
+        "calibration",
+        tmp_path / "run",
+        native,
+        25888,
+        prepare_only=True,
+        release=p,
+    )
+    cfg = read(tmp_path / "run" / "allocation.json")
+    assert cfg["head"] == "base" and cfg["source"] == files

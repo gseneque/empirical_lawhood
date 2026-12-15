@@ -79,6 +79,7 @@ def launch(
     prepare_only=False,
     assignment=None,
     admission=None,
+    release=None,
 ):
     root, native = Path(root).resolve(), Path(native).resolve()
     parent = read(native / "manifest.json")
@@ -98,6 +99,26 @@ def launch(
     from empirical_lawhood.api.inquiry_guard import identity
 
     seed = admission["seed"] if admission else secrets.randbits(60)
+    # A subsequent checkout edit must never relabel a released operator.
+    if release is not None:
+        binding = read(Path(release) / "binding.json")
+        selected = {
+            k: v
+            for k, v in binding["files"].items()
+            if k.startswith("src/empirical_lawhood/") and k.endswith(".py")
+        }
+        if (
+            not selected
+            or binding["study"] != study
+            or binding["manifest"] != digest(native / "manifest.json")
+        ):
+            raise ValueError("incompatible frozen operator")
+        head = binding["head"]
+    else:
+        selected = sources()
+        head = subprocess.check_output(
+            ["git", "-C", str(project), "rev-parse", "HEAD"], text=True
+        ).strip()
     config = dict(
         study=study,
         id=identity(admission)[:16] if admission else secrets.token_hex(4),
@@ -108,10 +129,8 @@ def launch(
         native_sha=digest(native / "manifest.json"),
         floor=4 * 1024**3,
         seed=seed,
-        source=sources(),
-        head=subprocess.check_output(
-            ["git", "-C", str(project), "rev-parse", "HEAD"], text=True
-        ).strip(),
+        source=selected,
+        head=head,
     )
     config["jobs"] = jobs_for(study, mode, seed, assignment)
     if assignment is not None:

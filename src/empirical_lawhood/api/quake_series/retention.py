@@ -82,6 +82,8 @@ def streams(d, both):
         "spec.json",
         "armed.json",
     }
+    if both:
+        need.add("prints.tsv")
     for key in ["events", "raw-A1"] + (["raw-B1"] if both else []):
         files = sorted(
             k for k in names if k.startswith(key + ".") and k.endswith(".gz")
@@ -122,7 +124,10 @@ def copy_snapshot(root, dest, manifest):
     for name, sha in manifest.items():
         p = dest / name
         if (
-            not p.is_relative_to(dest)
+            not name
+            or Path(name).is_absolute()
+            or ".." in Path(name).parts
+            or not p.is_relative_to(dest)
             or p != p.resolve()
             or (root / name).resolve() != root / name
         ):
@@ -130,6 +135,8 @@ def copy_snapshot(root, dest, manifest):
         if copy_verified(root / name, p) != sha:
             raise ValueError("snapshot changed during copy")
     marker = dest / ("receipt-" + identity(manifest) + ".json")
+    if marker.is_symlink():
+        raise ValueError("redirected receipt")
     if marker.exists():
         if read(marker) != manifest:
             raise ValueError("conflicting receipt")
@@ -142,10 +149,12 @@ def retain(root, targets, tags):
     manifest = snapshot(root, tags)
     size = sum((root / n).stat().st_size for n in manifest)
     confirm(targets, size)
+    # Donors become available after training. Keep each archive transaction
+    # separate so a later donor file cannot alter an earlier world snapshot.
     token = identity(read(root / "stage.json"))
     receipts = []
     for target in targets:
-        dest = Path(target["path"]) / token
+        dest = Path(target["path"]) / token / identity(list(tags))
         receipt = copy_snapshot(root, dest, manifest)
         receipts.append(
             dict(path=str(dest), bytes=size, receipt=receipt, uuid=target["uuid"])
@@ -188,9 +197,37 @@ def interrupted(root, info):
     )
     if incomplete or info["interrupted"]:
         marker = root / "recovery.json"
+        if marker.is_symlink():
+            raise ValueError("redirected receipt")
         if marker.exists():
             if read(marker) != report:
                 raise ValueError("recovery evidence changed")
         else:
             persist(marker, report)
     return report
+
+
+def check_archive(root, tag, record, targets):
+    """Read the original transaction on the signed volume and check the local bytes."""
+    if len(record["copies"]) != len(targets) or len(targets) != 2:
+        raise ValueError("missing archive")
+    token = identity(read(root / "stage.json"))
+    for receipt, target in zip(record["copies"], targets, strict=True):
+        folder = Path(target["path"]) / token / identity([tag])
+        if (
+            folder != folder.resolve()
+            or str(folder) != receipt["path"]
+            or target["uuid"] != receipt["uuid"]
+        ):
+            raise ValueError("foreign archive")
+        actual = snapshot(folder, [tag])
+        marker = folder / ("receipt-" + identity(actual) + ".json")
+        if (
+            marker.is_symlink()
+            or identity(actual) != record["manifest"]
+            or read(marker) != actual
+            or digest(marker) != receipt["receipt"]
+            or len(actual) != record["files"]
+            or any(digest(root / name) != sha for name, sha in actual.items())
+        ):
+            raise ValueError("changed archive or assignment")
