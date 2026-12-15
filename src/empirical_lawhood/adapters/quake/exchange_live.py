@@ -299,6 +299,9 @@ class Slot:
                 feedback = fresh(bank_view(a))
                 s.event("delayed", scene=bank_view(a), feedback=feedback)
 
+            if hasattr(self,"instrument"):
+                self.instrument.tick(self,n,resting)
+
         def confirmed(p, row):
             if not row:
                 return False

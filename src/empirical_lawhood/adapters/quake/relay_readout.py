@@ -1,0 +1,246 @@
+# SPDX-License-Identifier: MPL-2.0
+"""Read E22 questions from sealed packets, native contacts and ordinary position samples."""
+
+from pathlib import Path
+from .exchange_live import seal, history
+from .exchange_controls import restore
+from .exchange_readout import read_world, label_replays
+from .inquiry_readout import verify, events, native, integration, ordinary
+from .practice_custody import read, atomic
+from .relay_design import design
+from .relay_live import PULSES
+from empirical_lawhood.methods import relay_igus as method
+
+
+def one(rows):
+    if len(rows) != 1:
+        raise ValueError("expected exactly one event")
+    return rows[0]
+
+
+def settled(ticks, ns):
+    stop = [x for x in ticks if ns - 130_000_000 <= int(x["ns"]) <= ns]
+    return (
+        len(stop) >= 2
+        and int(stop[-1]["ns"]) - int(stop[0]["ns"]) >= 90_000_000
+        and all(x["bground"] == "1" and 31 <= float(x["bz"]) <= 33.1 for x in stop)
+        and max(float(x["bz"]) for x in stop) - min(float(x["bz"]) for x in stop) < 0.1
+    )
+
+
+def pulse(key, part, level, trace, mech, client, logs, uid, q):
+    obs = one([x for x in trace if x["event"] == "observation" and x["index"] == key])
+    issued = [x for x in trace if x["event"] == "issue" and x["kind"] == key]
+    physical = [x for x in mech if x["event"] == "drive" and int(x["link"]) == part]
+    if obs["ids"] != q["ids"] or obs["body"] != q["body"]:
+        raise ValueError("substituted observation")
+    detail = dict(covered=False, value=None, sequence=obs["sequence"], delivered=False)
+    if not issued:
+        if physical or obs["value"] is not None:
+            raise ValueError("unissued reading")
+        return detail
+    issue = one(issued)
+    op, _, horizon = PULSES[key]
+    op += int(key == "drive" and level == 4)
+    if (
+        issue["detail"]["ids"] != q["ids"]
+        or issue["body"] != q["body"]
+        or issue["request"]["impulse"] != op
+    ):
+        raise ValueError("pulse issue changed")
+    world, _, body = q["body"]
+    a = client[0][issue["origin"]]
+    b = client[0][obs["sequence"]]
+    dt = b["ct"] - a["ct"]
+    if not (
+        a["ns"] <= issue["commit"] < b["ns"] <= obs["ns"]
+        and a["body"] == b["body"] == body
+        and a["world"] == b["world"] == world
+    ):
+        raise ValueError("foreign pulse sample")
+    value = b["z"] - a["z"] if abs(dt - horizon) < 0.065 else None
+    if value != obs["value"]:
+        raise ValueError("fabricated displacement")
+    detail.update(
+        value=value,
+        seq=issue["seq"],
+        origin=issue["origin"],
+        age=dt,
+        commit=issue["commit"],
+        sample_ns=b["ns"],
+        start=a["z"],
+        end=b["z"],
+    )
+    if not physical:
+        return detail
+    cmd = one(physical)
+    links = logs.get((world, uid, body, issue["seq"]), [])
+    effort = [
+        x for x in mech if x["event"] == "effort_micro" and int(x["link"]) == part
+    ]
+    delivered = sum(int(x["value"]) for x in effort) * 1e-6
+    end = [x for x in mech if x["event"] == "drive_end" and int(x["link"]) == part]
+    ns = int(cmd["ns"])
+    if int(cmd["value"]) != level or ns < issue["commit"] or int(cmd["bbody"]) != body:
+        raise ValueError("unbound physical dose")
+    detail.update(
+        delivered=True,
+        amount=delivered,
+        at=ns,
+        linked=bool(links and abs(links[0][0] - ns) <= 5_000_000),
+    )
+    if not detail["linked"]:
+        detail["covered"] = None
+    elif end:
+        last = int(one(end)["ns"])
+        detail["covered"] = bool(
+            value is not None
+            and ns < last <= b["ns"]
+            and abs(delivered - level) < 0.001
+            and cmd["bground"] == "1"
+        )
+    return detail
+
+
+def world(root, job, model, frozen):
+    d = verify(root, job["tag"])
+    trace = events(d)
+    times = native(d)
+    uid = one([x for x in trace if x["event"] == "initial" and x["role"] == "B"])[
+        "userid"
+    ]
+    client = ordinary(d, "B")
+    logs = integration(d)
+    rows = read_world(root, job)
+    for r in rows:
+        label_replays(r, restore(frozen, r))
+        slot = r["slot"]
+        t = [x for x in trace if x["slot"] == slot]
+        mech = [x for x in times if int(x["epoch"]) == slot]
+        q = one([x for x in t if x["event"] == "questions"])
+        decision = one([x for x in t if x["event"] == "consult"])
+        if not (
+            len(set(q["ids"])) == 2
+            and q["role"] == "B"
+            and q["ns"] < r["report_ns"]
+            and q["model"] == decision["model"] == seal(model)
+            and decision["ids"] == q["ids"]
+            and q["body"] == decision["body"]
+            and q["priors"] == [0.5, 0.5]
+        ):
+            raise ValueError("question not open before exchange")
+        probe = pulse("probe", 1, 1, t, mech, client, logs, uid, q)
+        arm = r["arm"]
+        old = probe["value"]
+        choice = decision["decision"]
+        if model:
+            reading = method.intervention(old, model, arm)
+            chosen = method.consult(reading, model, r["decision"]["tie"])
+            if arm in ("L", "H"):
+                chosen = {"drive": 2 if arm == "L" else 4}
+            if chosen != choice:
+                raise ValueError("nonreproducible second decision")
+        elif choice != {"drive": r["calibration_drive"]}:
+            raise ValueError("wrong calibration effort")
+        drive = pulse("drive", 2, choice["drive"], t, mech, client, logs, uid, q)
+        load = pulse("load", 3, 1, t, mech, client, logs, uid, q)
+        dock = [x for x in mech if x["event"] == "dock"]
+        if dock:
+            at = int(one(dock)["ns"])
+            if not settled(
+                [x for x in mech if x["event"] == "tick"], at
+            ) or at >= load.get("at", at + 1):
+                raise ValueError("unsettled or late dock")
+        r.update(
+            ids=q["ids"],
+            probe=probe,
+            drive=drive,
+            load=load,
+            choice=choice,
+            docked=bool(dock),
+            observations=dict(
+                first=old,
+                height=drive["value"],
+                drive=choice["drive"],
+                second=load["value"],
+            ),
+        )
+        if drive.get("commit", decision["ns"] + 1) < decision["ns"]:
+            raise ValueError("drive before consultation")
+        for k, key, item in ((1, "first", probe), (2, "second", load)):
+            inference = one(
+                [x for x in t if x["event"] == "inference" and x["index"] == key]
+            )
+            belief = method.posterior(item["value"], model.get(key))
+            if (
+                belief != inference["belief"]
+                or inference["ids"] != q["ids"]
+                or (k == 1 and inference["ns"] >= decision["ns"])
+            ):
+                raise ValueError("unsealed inference")
+            required = (
+                r["powered"]
+                and r["rider"]
+                and (k == 1 or (bool(dock) and drive["covered"]))
+            )
+            y = item["covered"] if required else False
+            r[f"Y{k}"] = None if y is None else int(y)
+            r[f"D{k}"] = (
+                None if y is None or not model else int(y and belief["mode"] == r[key])
+            )
+            r[f"gain{k}"] = (
+                None
+                if y is None or not model
+                else (0.25 - (belief["probability"] - r[key]) ** 2 if y else 0)
+            )
+        r["joined"] = bool(
+            r["D1"]
+            and choice.get("record") is not None
+            and choice["record"] == old
+            and r["Y2"]
+        )
+    if [r["observations"] for r in rows] != read(d / "recorded.json")["observations"]:
+        raise ValueError("instrument memory mismatch")
+    return rows
+
+
+def summary(root):
+    cfg = read(root / "allocation.json")
+    q = cfg["qualification"]
+    if (
+        design(cfg["seed"], **q, calibration=cfg["mode"] == "calibration")
+        != cfg["jobs"]
+    ):
+        raise ValueError("changed E22 schedule")
+    frozen = [history(Path(q["parent"]), f"h{h}con")["people"] for h in (0, 1)]
+    model = {}
+    rows = []
+    for job in cfg["jobs"]:
+        batch = world(root, job, model, frozen)
+        rows.extend(batch)
+        if job["tag"] == "practice":
+            model = method.fit([r["observations"] for r in batch])
+
+    def counts(seq):
+        return dict(
+            n=len(seq),
+            **{
+                k: sum(x[k] == 1 for x in seq)
+                for k in ("Y1", "D1", "docked", "Y2", "D2", "joined")
+            },
+            unknown=sum(x["Y1"] is None or x["Y2"] is None for x in seq),
+        )
+
+    result = dict(
+        scope="EXPOSED",
+        production=False,
+        founders=1,
+        model=model,
+        rows=rows,
+        by_arm={
+            arm: counts([r for r in rows if r["arm"] == arm])
+            for arm in sorted({r["arm"] for r in rows})
+        },
+    )
+    atomic(root / "summary.json", result)
+    return result

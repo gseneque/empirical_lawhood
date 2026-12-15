@@ -31,7 +31,17 @@ def sources():
     }
 
 
-def launch(study, mode, root, native, port, calibration=None, *, prepare_only=False, assignment=None):
+def launch(
+    study,
+    mode,
+    root,
+    native,
+    port,
+    calibration=None,
+    *,
+    prepare_only=False,
+    assignment=None,
+):
     root, native = Path(root).resolve(), Path(native).resolve()
     parent = read(native / "manifest.json")
     project = Path(__file__).resolve().parents[4]
@@ -61,7 +71,14 @@ def launch(study, mode, root, native, port, calibration=None, *, prepare_only=Fa
             ["git", "-C", str(project), "rev-parse", "HEAD"], text=True
         ).strip(),
     )
-    if study == "continued":
+    if study == "relay":
+        from empirical_lawhood.adapters.quake.relay_design import design
+
+        if not assignment:
+            raise ValueError("verified histories required")
+        jobs = design(seed, **assignment, calibration=mode == "calibration")
+        config["qualification"] = assignment
+    elif study == "continued":
         jobs = block(seed, mode == "calibration")
         config["latency"] = (
             [30]
@@ -72,10 +89,11 @@ def launch(study, mode, root, native, port, calibration=None, *, prepare_only=Fa
         from empirical_lawhood.adapters.quake.exchange_design import lineage
 
         jobs = lineage(seed, mode == "calibration")
-    if assignment is not None:
+    if assignment is not None and study != "relay":
         if mode != "rehearsal":
             raise ValueError("qualification requires rehearsal")
         from .qualification import assigned
+
         jobs = assigned(study, seed, assignment)
         config["qualification"] = assignment
     config["jobs"] = jobs
@@ -142,7 +160,9 @@ def role(root, name):
         return {"server": server, "clients": clients}[name](cfg, root, native, jobs)
     if name != "recorder":
         raise ValueError("unknown role")
-    if cfg["study"] == "continued":
+    if cfg["study"] == "relay":
+        from empirical_lawhood.adapters.quake.relay_live import record
+    elif cfg["study"] == "continued":
         from empirical_lawhood.adapters.quake.continued_live import record
     else:
         from empirical_lawhood.adapters.quake.exchange_live import record

@@ -381,7 +381,7 @@ def build_followon(study, parent, ktx, destination):
     """Compile a new gallery module against the licensed local client installation."""
     from .gallery_install import patch_source
 
-    if study not in ("continued", "exchange") or destination.exists():
+    if study not in ("continued", "exchange", "relay") or destination.exists():
         raise ValueError("select a new follow-on installation")
     project = source_checkout()
     patch = project / "configs/quake/native" / ("el_" + study + ".c")
@@ -400,6 +400,8 @@ def build_followon(study, parent, ktx, destination):
         src = work / "ktx"
         patch_source(ktx, src)
         shutil.copyfile(patch, src / "src/el_gallery.c")
+        if study == "relay":
+            shutil.copyfile(patch.with_name("el_exchange.c"),src / "src/el_exchange.c")
         point = "void PlayerPreThink(void)\n{"
         client = src / "src/client.c"
         replace(

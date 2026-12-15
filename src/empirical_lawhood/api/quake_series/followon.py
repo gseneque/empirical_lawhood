@@ -12,7 +12,7 @@ PROJECT = Path(__file__).resolve().parents[4]
 
 
 def seal(study, release, native):
-    number = 20 if study == "continued" else 21
+    number = {"continued": 20, "exchange": 21, "relay": 22}[study]
     native = native.resolve()
     if subprocess.check_output(["git", "status", "--porcelain"], cwd=PROJECT):
         raise ValueError("freeze requires a clean checkout")
@@ -24,6 +24,7 @@ def seal(study, release, native):
         release,
         f"configs/quake/native/el_{study}.c",
         "configs/quake/native/el16_print.inc",
+        *(["configs/quake/native/el_exchange.c"] if study == "relay" else []),
         f"programmes/interactive/quake/workflows/encounter/protocols/encounter-{number}-{study}.md",
     )
     atomic(
@@ -121,7 +122,16 @@ def prepare(a, root):
             or read(a.cal / "allocation.json")["study"] != a.study
         ):
             raise ValueError("verified calibration required")
-    launch(a.study, a.mode, root, native, a.port, a.cal, prepare_only=True, assignment=read(a.assignment) if getattr(a,"assignment",None) else None)
+    launch(
+        a.study,
+        a.mode,
+        root,
+        native,
+        a.port,
+        a.cal,
+        prepare_only=True,
+        assignment=read(a.assignment) if getattr(a, "assignment", None) else None,
+    )
     q = shlex.quote
     atomic(
         root / "stage.json",
@@ -181,7 +191,9 @@ def operate(a):
     elif a.action in ("verify", "export"):
         if info["next_tag"]:
             raise ValueError("partial, use status or recover")
-        if a.study == "continued":
+        if a.study == "relay":
+            from .relay import summary
+        elif a.study == "continued":
             from empirical_lawhood.adapters.quake.continued_readout import summary
         else:
             from .exchange import verify_lineage as summary
