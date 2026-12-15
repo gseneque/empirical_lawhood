@@ -58,6 +58,8 @@ def table(rows, swap=False):
 
 
 def select(rows, bit, arm, tie):
+    if arm == "pooled":
+        bit = None
     pairs = table(rows, arm == "reassigned")[str(bit)]
     rates = [(a + 1) / (b + 2) for a, b in pairs]
     return int(tie % 2 if rates[0] == rates[1] else rates[1] > rates[0])

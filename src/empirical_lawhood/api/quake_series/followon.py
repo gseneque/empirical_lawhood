@@ -121,7 +121,7 @@ def prepare(a, root):
             or read(a.cal / "allocation.json")["study"] != a.study
         ):
             raise ValueError("verified calibration required")
-    launch(a.study, a.mode, root, native, a.port, a.cal, prepare_only=True)
+    launch(a.study, a.mode, root, native, a.port, a.cal, prepare_only=True, assignment=read(a.assignment) if getattr(a,"assignment",None) else None)
     q = shlex.quote
     atomic(
         root / "stage.json",

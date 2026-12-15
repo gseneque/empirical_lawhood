@@ -31,7 +31,7 @@ def sources():
     }
 
 
-def launch(study, mode, root, native, port, calibration=None, *, prepare_only=False):
+def launch(study, mode, root, native, port, calibration=None, *, prepare_only=False, assignment=None):
     root, native = Path(root).resolve(), Path(native).resolve()
     parent = read(native / "manifest.json")
     project = Path(__file__).resolve().parents[4]
@@ -72,6 +72,12 @@ def launch(study, mode, root, native, port, calibration=None, *, prepare_only=Fa
         from empirical_lawhood.adapters.quake.exchange_design import lineage
 
         jobs = lineage(seed, mode == "calibration")
+    if assignment is not None:
+        if mode != "rehearsal":
+            raise ValueError("qualification requires rehearsal")
+        from .qualification import assigned
+        jobs = assigned(study, seed, assignment)
+        config["qualification"] = assignment
     config["jobs"] = jobs
     atomic(root / "allocation.json", config)
     if prepare_only:

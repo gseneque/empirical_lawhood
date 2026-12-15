@@ -234,3 +234,27 @@ def test_balanced_single_window_and_twin_inputs():
             tuple((j, mask(kind, bit, arm, True)) for j in range(9)) for bit in range(2)
         ]
         assert pairs[0] == pairs[1]
+
+
+def test_qualified_allocation_and_isolation():
+    from empirical_lawhood.adapters.quake.continued_design import qualification
+    from empirical_lawhood.methods.continued_igus import mask, select
+
+    for cell in range(32):
+        jobs = qualification(112, cell, cell % 2)
+        assert len(jobs) == len({(j["arm"], j["rule"]) for j in jobs}) == 14
+        assert len({(j["tie"], j["side"], str(j["schedule"])) for j in jobs}) == 1
+        for job in jobs:
+            a, c, v = job["schedule"][-1][4:7]
+            assert (
+                job["polarity"] ^ (c if job["rule"] == "current" else int(a == c))
+                == (cell >> 2) & 1
+            )
+            assert v == (cell >> 3) & 1 and job["route_key"] == cell >> 4
+    pairs = [(0, 0, 1), (1, 1, 1), (0, 1, 0), (1, 0, 0)]
+    for v in (0, 1):
+        assert mask("advance", v, "withheld", True) is None
+        assert mask("value", v, "blinded", True) is None
+        assert mask("value", v, "sham", True) == v
+        assert select(pairs, v, "pooled", 0) == 0
+        assert select(pairs, v, "reassigned", 0) == 1 - v

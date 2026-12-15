@@ -86,7 +86,7 @@ def add_commands(sub):
             prepare.add_argument("mode",choices=("freeze","calibration","rehearsal","admit"))
             paths(prepare,"directory")
             prepare.add_argument("--port",type=int,default=29420 if name=="continued" else 29421)
-            for option in ("native","release","cal","auto"):
+            for option in ("native","release","cal","auto","assignment"):
                 prepare.add_argument("--"+option,type=Path)
             for action in ("run","status","recover","verify","export"):
                 cmd=ops.add_parser(action)

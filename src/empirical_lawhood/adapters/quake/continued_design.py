@@ -44,3 +44,35 @@ def block(seed, calibration=False):
             )
         )
     return output
+
+
+def qualification(seed, cell, side):
+    """All six original conditions plus absence of the learned mapping."""
+    if side not in (0, 1) or cell not in range(32):
+        raise ValueError("unknown station or timing cell")
+    a, c, late, v, route = ((cell >> i) & 1 for i in range(5))
+    rows = block(f"exposure/{seed}")[0]["schedule"][:-1]
+    rows.append((4500, 200, 150, 0, a, c, v, 1))
+    phases = [(rule, arm) for rule in ("current", "joint") for arm in (*ARMS, "pooled")]
+    random.Random(f"order/{seed}").shuffle(phases)
+    tie = random.Random(f"choice/{seed}").getrandbits(60)
+    jobs = []
+    for j, (rule, arm) in enumerate(phases):
+        pol = late ^ (c if rule == "current" else int(a == c))
+        instrument = program(rows, dict(PARAMS, follow=0), rule, pol).splitlines()
+        instrument.insert(1, str(route))
+        jobs.append(
+            dict(
+                tag=f"w{j:02}",
+                arm=arm,
+                rule=rule,
+                side=side,
+                tie=tie,
+                kind="continued20",
+                schedule=rows,
+                polarity=pol,
+                route_key=route,
+                instrument="\n".join(instrument) + "\n",
+            )
+        )
+    return jobs
