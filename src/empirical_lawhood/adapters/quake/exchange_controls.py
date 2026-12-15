@@ -22,30 +22,36 @@ def inherited(path):
     }
 
 
-def control_jobs(seed, parent, seals, side):
+def control_jobs(seed, parent, seals, side, *, coordinated=False):
     if inherited(parent) != seals or side not in (0, 1):
         raise ValueError("foreign inheritance or gallery side")
     rows = []
     for (a, b), repeat in product(CELLS, range(2)):
         for arm in (
-            "00",
-            "01",
-            "10",
-            "11",
-            "sham",
-            "cross",
-            "absent",
-            "restore",
-            "B0",
-            "B1",
-            "masked",
-            "late",
-            "fast",
-            "reversed",
-            "donor",
+            ("sham", "absent", "default0", "default1")
+            if coordinated
+            else (
+                "00",
+                "01",
+                "10",
+                "11",
+                "sham",
+                "cross",
+                "absent",
+                "restore",
+                "B0",
+                "B1",
+                "masked",
+                "late",
+                "fast",
+                "reversed",
+                "donor",
+            )
         ):
             i, j = map(int, arm if arm in ("00", "01", "10", "11") else "00")
             touch = arm if arm in ("sham", "cross", "absent", "restore") else "original"
+            if arm in ("default0", "default1"):
+                touch = arm
             channel = (
                 arm
                 if arm in ("masked", "late", "fast", "reversed", "donor")
@@ -67,15 +73,16 @@ def control_jobs(seed, parent, seals, side):
                 )
             )
     random.Random(f"controls/{seed}").shuffle(rows)
+    width = 16 if coordinated else 30
     return [
         dict(
-            tag=f"held{k // 30}",
+            tag=f"held{k // width}",
             kind="exchange21",
             side=side,
             tie=seed,
-            slots=rows[k : k + 30],
+            slots=rows[k : k + width],
         )
-        for k in range(0, len(rows), 30)
+        for k in range(0, len(rows), width)
     ]
 
 
@@ -91,7 +98,9 @@ def restore(frozen, cfg):
     own = deepcopy(b["dictionary"])
     if key in ("cross", "restore"):
         b["dictionary"] = deepcopy(frozen[1 - cfg["j"]]["B"]["dictionary"])
-    elif key == "absent":
+    elif key in ("absent", "default0", "default1"):
+        if key != "absent":
+            b["default_comparison"] = int(key[-1])
         # Preserve the exposure counts and remove the sign association.
         b["dictionary"] = {
             letter: [sum(v) // 2, sum(v) - sum(v) // 2] for letter, v in own.items()

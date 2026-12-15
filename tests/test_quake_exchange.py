@@ -226,3 +226,34 @@ def test_counterbalanced_participants_and_frozen_comparison():
     assert len(lookup) == 4 and set(lookup.values()) == {"q", "x"}
     assert {lookup["q", 0], lookup["q", 1]} == {"q", "x"}
     assert len({"q" for _ in lookup}) == 1
+
+
+def test_coordinated_missing_uses_no_letter(monkeypatch):
+    from empirical_lawhood.adapters.quake import exchange_controls as controls
+    from empirical_lawhood.methods.exchange_igus import personal, decode
+    from copy import deepcopy
+
+    monkeypatch.setattr(controls, "inherited", lambda p: {})
+    jobs = controls.control_jobs(85, "", {}, 0, coordinated=True)
+    assert all(len(job["slots"]) == 16 for job in jobs)
+    frozen = [dict(A=personal(2, "A"), B=personal(2, "B")) for _ in range(2)]
+    b = frozen[0]["B"]
+    b.update(
+        dictionary={"q": [8, 0], "x": [0, 8]},
+        procedure=[[0, 0, 1], [1, 1, 1]],
+        reply={"q": [8, 0], "x": [0, 8]},
+    )
+    before = deepcopy(frozen)
+    outputs = {0: set(), 1: set()}
+    for j in jobs:
+        for row in j["slots"]:
+            person = controls.restore(frozen, row)["B"]
+            if not row["arm"].startswith("default"):
+                continue
+            for letter in (None, "q", "x"):
+                result = decode(person, row["b"], letter, row["repeat"])
+                assert result["consulted"] is None and result["common"] is None
+                outputs[person["default_comparison"]].add(
+                    (result["reply"], result["procedure"])
+                )
+    assert frozen == before and outputs == {0: {("q", 0)}, 1: {("x", 1)}}

@@ -119,25 +119,32 @@ def update_depth(person, bank):
 def decode(person, level, letter, tie, *, suppress=False, explore=False):
     expected, common, status = classify(person["dictionary"], letter, level)
     consulted = None if suppress else common
+    # A constant public convention can coordinate reply and procedure without
+    # retrieving a missing association. Keep consulted=None for this control.
+    selected = consulted
+    if "default_comparison" in person:
+        if status == "computed" or person["default_comparison"] not in (0, 1):
+            raise ValueError("fixed fallback requires a withheld dictionary")
+        selected = person["default_comparison"]
     reply = (
-        LETTERS[person["anchor"] ^ consulted]
-        if consulted is not None
+        LETTERS[person["anchor"] ^ selected]
+        if selected is not None
         else LETTERS[tie % 2]
     )
     # The shared anchor governs exploration. Only confirmed echoes enter the
     # association. Use the learned contrast after a comparison is represented.
     counts = person["reply"]
-    if consulted is not None and any(v[consulted] for v in counts.values()):
+    if selected is not None and any(v[selected] for v in counts.values()):
         scores = [
-            (counts[k][consulted] - counts[k][1 - consulted]) / (sum(counts[k]) + 2)
+            (counts[k][selected] - counts[k][1 - selected]) / (sum(counts[k]) + 2)
             for k in LETTERS
         ]
         if scores[0] != scores[1]:
             reply = LETTERS[int(scores[1] > scores[0])]
     procedure = (
-        balanced(person, "procedure", consulted)
+        balanced(person, "procedure", selected)
         if explore
-        else prefer(person["procedure"], consulted, tie)
+        else prefer(person["procedure"], selected, tie)
     )
     return dict(
         expected=expected,
