@@ -92,7 +92,7 @@ class IndependentApproval:
     authorization: object
     experiment: object
 
-    def replay(self):
+    def replay(self, plan):
         if not isinstance(self.service, CompleteApprovalService):
             raise PermissionError("independent EL approval service required")
         experiment = self.service.replay(
@@ -100,7 +100,12 @@ class IndependentApproval:
             frozen_proposal=self.frozen_proposal,
             authorization=self.authorization,
         )
-        if experiment.fingerprint() != self.experiment.object_fingerprint:
+        if (
+            experiment.fingerprint() != self.experiment.object_fingerprint
+            or experiment.experiment_id != f"cc1-{plan}"
+            or self.experiment.object_id != experiment.experiment_id
+            or experiment.authorization_record_id != self.authorization.object_id
+        ):
             raise PermissionError("substituted experiment")
         return self.authorization.object_fingerprint
 
@@ -158,6 +163,18 @@ class Provider:
             )
         if not qualification and self.spec.design.evaluation_roots not in (64, 128):
             raise PermissionError("commissioning definitions cannot be promoted")
+        if not qualification:
+            import subprocess
+
+            project = Path(__file__).resolve().parents[3]
+
+            def git(*args):
+                return subprocess.check_output(
+                    ["git", "-C", str(project), *args], text=True
+                ).strip()
+
+            if git("rev-parse", "HEAD") != revision or git("status", "--porcelain"):
+                raise PermissionError("clean approved source required")
         self.plan = identity(self.payload)
         self.scope = (
             "EXPOSED_COMMISSIONING" if qualification else "PROTECTED_REPETITION"
@@ -169,10 +186,12 @@ class Provider:
             candidate=self.plan,
             scope=self.scope,
             root=str(self.root),
-            authorization=None if self.qualification else self.approval.replay(),
+            authorization=None
+            if self.qualification
+            else self.approval.replay(self.plan),
         )
 
-    def check(self, action, *, parent=None):
+    def check(self, action, *, parent=None, at=None):
         roles = ROLES[:2] if action != "reveal" else ROLES
         if len({bytes.fromhex(self.keys[k]) for k in ROLES}) != len(ROLES):
             raise PermissionError(
@@ -180,7 +199,7 @@ class Provider:
             )
         permit = self.grants(action)
         if not permit or require_signatures(
-            permit, self.keys, roles, SCOPE + action
+            permit, self.keys, roles, SCOPE + action, now=at
         ) != dict(self.binding(), parent=parent):
             raise PermissionError("missing or foreign independent grant")
         return identity(permit)
@@ -200,6 +219,8 @@ class Provider:
 
     def validate_issue(self):
         x, pin = verified(self.issue, self.keys["custodian"])
+        if x["grant"] != self.check("issue", at=x["created"] / 1e9):
+            raise PermissionError("unverified issue grant")
         if identity(x["plan"]) != self.plan or any(
             x[k] != v for k, v in self.binding().items()
         ):
@@ -311,13 +332,22 @@ class Provider:
         pin = self.validate_issue()
         grant = self.check("reveal", parent=pin)
         census = {op: self.receipt(op) for op in self.ops}
+        issue, _ = verified(self.issue, self.keys["custodian"])
         for op, (rec, _) in census.items():
             expected = {p.node_id: census[p][1] for p in required_parents(op, self.ops)}
             claim, sha = verified(
                 self.root / op.node_id / "contact.json", self.keys["custodian"]
             )
             if (
-                claim["parents"] != expected
+                claim["at"] < issue["created"]
+                or rec["phase"] != op.phase
+                or rec["grants"]
+                != self.check(
+                    "reveal" if op.phase == "assess" else "execute",
+                    parent=pin,
+                    at=claim["at"] / 1e9,
+                )
+                or claim["parents"] != expected
                 or rec["parents"] != expected
                 or rec["claim"] != sha
                 or any(rec[k] != claim[k] for k in claim if k != "at")
@@ -343,3 +373,43 @@ class Provider:
             census=len(census),
             assessment=assess["result"],
         )
+
+    def independent_readout(self):
+        """Rebuild the paired intervals and menu checks from each signed evaluation."""
+        from empirical_lawhood.methods.path_likelihood.forecast import joined
+        from empirical_lawhood.domains.matrix.cc1_response.analysis import (
+            common,
+            symmetry as paired,
+        )
+
+        report = self.adjudicate()
+        grant = self.check("reveal", parent=report["issue"])
+        rows = []
+        for op in self.ops:
+            if op.phase == "freeze":
+                model = self.receipt(op)[0]["result"]
+            elif op.phase == "evaluate":
+                item = self.receipt(op)[0]
+                rows.append((item["result"], self.read_array(op, item)))
+        data = joined(rows)
+        assessment = report["assessment"]
+        if not data or assessment["evaluable"] != assessment["assigned"]:
+            result = dict(
+                supported=False,
+                reason="incomplete independent units",
+                assigned=assessment["assigned"],
+                evaluable=assessment["evaluable"],
+            )
+        else:
+            data["root"] = data["evaluable_root"]
+            reduction = common if self.spec.ISSUED_FORECAST else paired
+            result = reduction(
+                data,
+                dict(
+                    development=dict(measurement=model),
+                    evaluation=dict(measurement=assessment),
+                ),
+            )
+        if grant != self.check("reveal", parent=report["issue"]):
+            raise PermissionError("changed access during reduction")
+        return dict(report, independent=result)
