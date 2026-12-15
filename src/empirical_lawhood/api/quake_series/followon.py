@@ -184,7 +184,7 @@ def operate(a):
         if a.study == "continued":
             from empirical_lawhood.adapters.quake.continued_readout import summary
         else:
-            from empirical_lawhood.adapters.quake.exchange_readout import summary
+            from .exchange import verify_lineage as summary
         result = summary(root)
         if a.action == "export":
             dest = a.output_directory

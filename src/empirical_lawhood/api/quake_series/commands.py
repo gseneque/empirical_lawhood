@@ -13,7 +13,7 @@ from empirical_lawhood.adapters.quake.build_inputs import (
 from empirical_lawhood.api.experiment_names import name_for_selection
 
 
-ENCOUNTERS = {"practice": 15, "succession": 16, "timing": 17, "stock": 18, "present": 19, "continued": 20}
+ENCOUNTERS = {"practice": 15, "succession": 16, "timing": 17, "stock": 18, "present": 19, "continued": 20, "exchange": 21}
 
 
 def paths(parser, *names, options=False):
