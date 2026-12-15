@@ -17,3 +17,18 @@ After a complete run use `python -m empirical_lawhood.api.path_ensembles export
 --workspace "$WORKSPACE" --output-directory "$EMPTY"` in the same environment.
 The export checks original receipts and arrays and recomputes responses. The
 evidence is development-visible with disjoint evaluation. It is non-promotable.
+
+To generate the offline tables from that verified export, select a fresh
+destination and run the following command from the project root.
+
+```sh
+uv run --no-sync python -m empirical_lawhood.domains.matrix.cc1_response.readout "$EMPTY" "$TABLES"
+```
+
+Keep the export and the tables together. The first-step file separates zero
+innovation from the noise average. The native flag records numerical resolution
+of the deterministic subtraction. Each ordinary pair supplies one row for the
+direction test. The transformed companion contributes only to the covariance
+check. Complex entries in the JSON issues are pairs of real and imaginary values.
+For an incomplete census the offline tables stop and leave the original failure
+records as the source for attrition reporting.

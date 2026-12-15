@@ -24,3 +24,20 @@ fixed, and service for V versus S. Use the adjusted interval within this family
 of six and require both grids for each prediction claim. The bootstrap resamples
 roots within preparation temperature and request sign. Formulae, held outcomes
 and optional moving frames are distinct. Retain negative panel products.
+
+The [offline command](a-guide.md) also handles the paired export. In the
+B tables, each product uses separate two-tape means. Magnitudes are taken
+before averaging. The signed local approximations also have a descriptive
+absolute forecast, which can differ from expected magnitude. Compare moving
+receivers with LabMatched rows. Count the frame exclusions separately.
+The four terminal flags are identified, instantaneous admission, causal
+admission and alignment ambiguity.
+
+C distinguishes an eligible arm, its delivered increment, a differential
+pass and final service. The two grid and two panel checks must hold together
+for one arm. Each point in the scatter uses the smallest signed gain and
+largest absolute disturbance from those checks. The shaded region belongs
+to the differential test. A decline supplies zero service. The service bounds
+in the descriptive summary reflect missing outcomes only. Sampling uncertainty
+is in the verified comparisons. Raw values, including negative losses and
+full precision thresholds, determine every test.

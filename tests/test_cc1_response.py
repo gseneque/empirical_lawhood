@@ -275,3 +275,79 @@ def test_bad_coefficients_and_bridges():
     for altered in (r["zero"][0], r["mean"][0] * 2, 2 * r["mean"][0] - r["zero"][0]):
         with pytest.raises(ArithmeticError):
             fixture.compare(fixture.arb(altered), fixture.arb(r["mean"][0]))
+
+
+def test_conventional_basis_and_energy():
+    from empirical_lawhood.domains.matrix.cc1_response.readout import manufactured_state
+
+    x = np.array([[0, 1], [1, 0]])
+    y = np.array([[0, -1j], [1j, 0]])
+    z = np.diag([1, -1])
+    for left, right in zip(
+        (dy.B, dy.R, dy.V),
+        (np.kron(z, np.eye(2)), np.kron(y, y), np.kron(x, z)),
+        strict=True,
+    ):
+        np.testing.assert_array_equal(2 * left, right)
+    a = {"start": np.array([[dy.pack(dy.manufactured(s)) for s in (1, -1, -1)]])}
+    results = manufactured_state(a)
+    assert all(v["kinetic"] == 0.5 and v["hermiticity"] == 0 for v in results)
+    q = np.linalg.qr(d.rng(274, "test_rotation").normal(size=(3, 3)))[0]
+    u = ft.coords(dy.LEFT)
+    p = u.T @ u
+    v = q @ u
+    op = ft.derivative(dy.LEFT, dy.RIGHT)
+    np.testing.assert_allclose(
+        ft.components(op, p), ft.components(op, v.T @ v), atol=1e-14
+    )
+
+
+def test_retrospective_menu_and_masks(monkeypatch):
+    from empirical_lawhood.domains.matrix.cc1_response.readout import (
+        classify,
+        margins,
+        menu_status,
+        losses,
+    )
+
+    def forbidden(*args, **kwargs):
+        raise AssertionError("simulation from reducer")
+
+    monkeypatch.setattr(ex, "run", forbidden)
+    assert classify(True, 0, [1, 1]) == (-1, 0)
+    assert classify(True, -1, [1, 1]) == (-1, -1)
+    assert classify(True, 1, [1, -1]) == (-1, -1)
+    assert classify(True, 1, [-1, 0]) == (0, 0)
+    assert classify(False, 0, []) == (-2, -2)
+    assert menu_status([0, -1, 0, -2]) == "unknown"
+    assert menu_status([0] * 6) == "infeasible"
+    assert menu_status([-2, 0, 0, 1]) == "feasible"
+    m = 8e-8
+    for s in (1, -1):
+        for b in (-4e-8, 4e-8):
+            for r in (m - 4e-8, m + 4e-8):
+                assert margins((b, s * r), (0, 0), s, m) == (0, 0)
+    panel = np.zeros((1, 2, 6, 2, 2))
+    ok = np.ones((1, 6), bool)
+    shifts = np.zeros((6, 2))
+    issue = (
+        shifts.tobytes(),
+        tuple(policy.choose(1, shifts, ok[0], 1, m) for _ in range(2)),
+    )
+    assert issue[1] == (-1, -1)
+
+    def assess():
+        return policy.outcomes(panel, np.ones(1), m, ok)[1][0]
+
+    for j in (2, 5):
+        panel.fill(0)
+        panel[:, :, j, :, 1] = m
+        assert np.flatnonzero(assess()).tolist() == [j]
+        assert issue == (
+            shifts.tobytes(),
+            tuple(policy.choose(1, shifts, ok[0], 1, m) for _ in range(2)),
+        )
+    panel.fill(0)
+    panel[:, 0, 1, :, 1] = panel[:, 1, 2, :, 1] = m
+    assert not assess().any()
+    assert losses(np.array([0]), np.array([[-1, -1, 2, 2]])).item() == -2
