@@ -177,10 +177,54 @@ def expiry(rows):
     )
 
 
-def relay(rows):
-    from empirical_lawhood.adapters.quake.relay_design import ARMS
+def crossed_grid(grid):
+    from empirical_lawhood.adapters.quake.relay_design import REDRAW, signs
 
-    grid = roster(rows, product(ARMS, range(8)), lambda r: (r["arm"], r["repeat"]))
+    block = grid["S", 0]["prefix_block"]
+    ties = {}
+    for (a, k), r in grid.items():
+        d = k % 8 // 4
+        if (
+            r.get("prefix_block") != block
+            or r.get("context") != d
+            or tuple(r[x] for x in ("a", "b", "z")) != signs(block, d)
+            or r["coupled"] != (a not in REDRAW)
+        ):
+            raise ValueError("changed prefix or coupling")
+        tie = r["decision"]["tie"]
+        if ties.setdefault(d, tie) != tie:
+            raise ValueError("policy tie identifies a subset")
+        if k >= 8:
+            original = grid[a, k - 8]
+            if (r["first"], r["second"], r["later"]) != (
+                original["first"],
+                original["second"],
+                1 - original["later"],
+            ):
+                raise ValueError("unmatched complementary redraw")
+    for d in (0, 1):
+        if {
+            (grid["S", k]["first"], grid["S", k]["second"])
+            for k in range(4 * d, 4 * d + 4)
+        } != set(product(range(2), repeat=2)):
+            raise ValueError("missing within-prefix setting")
+
+
+def relay(rows):
+    from empirical_lawhood.adapters.quake.relay_design import ARMS, REDRAW
+
+    crossed = any("prefix_block" in r for r in rows)
+
+    def repeats(arm):
+        return range(16 if crossed and arm in REDRAW else 8)
+
+    grid = roster(
+        rows,
+        ((a, k) for a in ARMS for k in repeats(a)),
+        lambda r: (r["arm"], r["repeat"]),
+    )
+    if crossed:
+        crossed_grid(grid)
     for k in range(8):
         if (
             len(
@@ -204,7 +248,7 @@ def relay(rows):
         raise ValueError("missing physical stratum")
 
     def score(a, field="Y2"):
-        return average(read(grid[a, k], field) for k in range(8))
+        return average(read(grid[a, k], field) for k in repeats(a))
 
     def difference(a, b, field="Y2"):
         return score(a, field) - score(b, field)
@@ -277,7 +321,7 @@ def mismatch(study, rows):
     else:
         raise ValueError("unknown series")
     ix = {(r["arm"], pair(r)): r[col] for r in rows}
-    keys = {pair(r) for r in rows}
+    keys = {pair(r) for r in rows if study != "relay" or r["arm"] == base}
     return dict(
         sham=any_difference((ix[base, k], ix[sham, k]) for k in keys),
         restore=any_difference(

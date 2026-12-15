@@ -151,6 +151,10 @@ def prepare(a, root):
             or not read(a.cal / "summary.json").get("model")
         ):
             raise ValueError("unverified scheduled practice")
+        if assignment.get("prefix_block") is not None:
+            from .relay import require_crossed
+
+            require_crossed(assignment, a.cal)
     if a.mode == "admit":
         from .production import preflight
 

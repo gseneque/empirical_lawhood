@@ -9,7 +9,7 @@ from .inquiry_readout import verify, events, native, integration, ordinary
 from .practice_custody import read, atomic
 from .relay_design import design
 from .relay_live import PULSES
-from empirical_lawhood.methods import relay_igus as method
+from empirical_lawhood.methods import exchange_igus, relay_igus as method
 
 
 def one(rows):
@@ -104,6 +104,23 @@ def pulse(key, part, level, trace, mech, client, logs, uid, q):
     return detail
 
 
+def check_prefix(row, trace, sender_seed):
+    """Reconstruct the common tie and the information used before contact."""
+    tie = exchange_igus.index(sender_seed, "exchange", row["context"], "held")
+    for name in ("report_choice", "power_choice", "route_choice"):
+        if one([e for e in trace if e["event"] == name])["tie"] != tie:
+            raise ValueError("different exchange tie")
+    decision = row["decision"]
+    comparison = one([e for e in trace if e["event"] == "comparison"])
+    if (
+        decision["tie"] != tie
+        or decision["letter"] != comparison["view"]["letter"]
+        or decision["level"] != comparison["view"]["level"]
+        or comparison["ns"] >= one([e for e in trace if e["event"] == "consult"])["ns"]
+    ):
+        raise ValueError("changed prefix or policy tie")
+
+
 def world(root, job, model, frozen, founder=None):
     d = verify(root, job["tag"])
     trace = events(d)
@@ -121,6 +138,10 @@ def world(root, job, model, frozen, founder=None):
         mech = [x for x in times if int(x["epoch"]) == slot]
         q = one([x for x in t if x["event"] == "questions"])
         decision = one([x for x in t if x["event"] == "consult"])
+        if "prefix_block" in r:
+            check_prefix(r, t, frozen[0]["A"]["seed"])
+            if decision["arm"] != r["arm"] or q["ns"] >= r["reset_ns"]:
+                raise ValueError("changed intervention or late registration")
         if not (
             len(set(q["ids"])) == 2
             and q["role"] == "B"
@@ -243,7 +264,7 @@ def world(root, job, model, frozen, founder=None):
     return rows
 
 
-def summary(root):
+def summary(root, *, persist=True):
     cfg = read(root / "allocation.json")
     q = cfg["qualification"]
     if (
@@ -265,13 +286,19 @@ def summary(root):
             else seal(q["seals"]),
         )
         rows.extend(batch)
+        if job["tag"] == "check1" and q.get("prefix_block") is not None:
+            model = method.fit([r["observations"] for r in rows])
         if job["tag"] == "practice":
             model = method.fit([r["observations"] for r in batch])
 
     ids = [key for r in rows for key in r["ids"]]
     if len(ids) != len(set(ids)):
         raise ValueError("duplicate question")
-    if cfg["mode"] == "calibration" and q.get("practice_access") == "scheduled":
+    if (
+        cfg["mode"] == "calibration"
+        and q.get("practice_access") == "scheduled"
+        and q.get("prefix_block") is None
+    ):
         model = method.fit([r["observations"] for r in rows])
 
     def counts(seq):
@@ -295,7 +322,8 @@ def summary(root):
             for arm in sorted({r["arm"] for r in rows})
         },
     )
-    atomic(root / "summary.json", result)
+    if persist:
+        atomic(root / "summary.json", result)
     return result
 
 

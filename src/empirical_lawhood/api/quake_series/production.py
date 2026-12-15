@@ -78,14 +78,9 @@ def bind(
             or not read(cal / "summary.json").get("model")
         ):
             raise ValueError("missing scheduled instrument calibration")
-        for path in (cal, rehearsal):
-            if (
-                read(path / "allocation.json")
-                .get("qualification", {})
-                .get("practice_access")
-                != "scheduled"
-            ):
-                raise ValueError("different calibration design")
+        from .relay import require_crossed
+
+        require_crossed(assignment, cal, rehearsal)
     if study in ("relay", "exchange") and assignment and "parent" in assignment:
         trained = Path(assignment["parent"])
         state = status(trained)

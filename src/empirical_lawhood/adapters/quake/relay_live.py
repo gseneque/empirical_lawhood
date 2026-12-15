@@ -3,6 +3,7 @@
 
 from pathlib import Path
 from .inquiry_live import Session
+from .relay_design import exchange_inputs
 from .exchange_live import Slot, history, seal
 from .exchange_controls import inherited, restore
 from .present_live import plain
@@ -22,7 +23,8 @@ class Instrument:
         self.p = session.players["B"]
         self.body = self.p.body
         self.model = model
-        self.cfg = cfg
+        self.arm = cfg["arm"]
+        self.calibration_drive = cfg["calibration_drive"]
         self.record = {}
         self.index = {}
         self.qids = [
@@ -96,9 +98,9 @@ class Instrument:
             belief = method.posterior(self.record["first"], self.model.get("first"))
             self.s.event("inference", ids=self.qids, index="first", belief=belief)
         if n == 21:
-            arm = self.cfg["arm"]
-            if self.cfg["calibration_drive"] is not None:
-                decision = dict(drive=self.cfg["calibration_drive"])
+            arm = self.arm
+            if self.calibration_drive is not None:
+                decision = dict(drive=self.calibration_drive)
             else:
                 stages = method.retention(self.record["first"], self.model, arm)
                 for index, reading in enumerate(stages):
@@ -135,18 +137,21 @@ def record(d, socket_dir, spec, cfg):
         raise ValueError("different inherited histories")
     frozen = [history(Path(q["parent"]), f"h{h}con")["people"] for h in (0, 1)]
     tag = spec["tag"]
-    model = (
-        method.fit(history(root, "practice")["observations"])
-        if tag.startswith("test")
-        else {}
-    )
+    model = {}
+    if tag.startswith("test"):
+        model = method.fit(history(root, "practice")["observations"])
+    elif tag.startswith("guard"):
+        model = method.fit(
+            history(root, "check0")["observations"]
+            + history(root, "check1")["observations"]
+        )
     session = Session(d, socket_dir, tag, "AB", spec["tie"], cfg["floor"])
     observations = []
     try:
         session.start()
         for idx, c in enumerate(spec["slots"], 1):
             session.slot = idx
-            actor = Slot(session, c, restore(frozen, c), None)
+            actor = Slot(session, exchange_inputs(c), restore(frozen, c), None)
             actor.instrument = Instrument(session, c, model, seal(q["seals"]))
             actor.run()
             observations.append(actor.instrument.record)
