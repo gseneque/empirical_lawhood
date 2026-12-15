@@ -8,6 +8,10 @@ def assigned(study, seed, assignment):
     if study == "continued":
         return qualification(seed, **assignment)
     if study == "exchange":
+        if assignment == {"purpose": "relay-acquisition"}:
+            from empirical_lawhood.adapters.quake.exchange_design import lineage
+
+            return [j for j in lineage(seed) if not j["tag"].startswith("held")]
         from empirical_lawhood.adapters.quake.exchange_controls import control_jobs
 
         return control_jobs(seed, **assignment)

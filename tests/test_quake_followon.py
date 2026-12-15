@@ -21,3 +21,12 @@ def test_isolated_dictionary():
                 assert replies[0]["common"] == level ^ (key == "cross")
         s["B"]["dictionary"] = states[0]["B"]["dictionary"]
         assert s == states[0]
+
+
+def test_relay_inherits_an_unexposed_prefix():
+    from empirical_lawhood.api.quake_series.qualification import assigned
+
+    q = assigned("exchange", 22, {"purpose": "relay-acquisition"})
+    assert len(q) == 6
+    assert sum(len(j["slots"]) for j in q) == 176
+    assert not any(r["phase"] == "held" for j in q for r in j["slots"])

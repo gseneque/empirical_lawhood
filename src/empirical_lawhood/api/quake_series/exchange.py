@@ -10,7 +10,15 @@ def verify_lineage(root):
     if read(root / "allocation.json").get("qualification"):
         from empirical_lawhood.adapters.quake.exchange_controls import assess
 
-        result = assess(root)
+        if (
+            read(root / "allocation.json")["qualification"].get("purpose")
+            == "relay-acquisition"
+        ):
+            from empirical_lawhood.adapters.quake.exchange_controls import acquisition
+
+            result = acquisition(root)
+        else:
+            result = assess(root)
         atomic(root / "summary.json", result)
         return result
     result = summary(root)

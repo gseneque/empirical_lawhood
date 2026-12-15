@@ -132,3 +132,28 @@ def assess(root):
         },
         rows=rows,
     )
+
+
+def acquisition(root):
+    """Verify the complete E21 learning prefix before handing it to another series."""
+    from .exchange_readout import check_history, fit_external
+    from .exchange_design import lineage
+
+    config = read(root / "allocation.json")
+    jobs = [j for j in lineage(config["seed"]) if not j["tag"].startswith("held")]
+    if jobs != config["jobs"]:
+        raise ValueError("incomplete personal histories")
+    rows = [r for job in jobs for r in read_world(root, job)]
+    fits = []
+    for h in (0, 1):
+        prior = [r for r in rows if r["i"] == h]
+        check_history(root, h, prior)
+        fits.append(fit_external([r for r in prior if r["phase"] == "verification"]))
+    return dict(
+        scope="EXPOSED_ACQUISITION",
+        production=False,
+        total=tally(rows),
+        seals=inherited(root),
+        fits=fits,
+        rows=rows,
+    )
