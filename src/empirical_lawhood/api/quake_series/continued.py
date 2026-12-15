@@ -31,6 +31,43 @@ def sources():
     }
 
 
+def jobs_for(study, mode, seed, assignment):
+    import json
+
+    if study == "expiry":
+        from empirical_lawhood.adapters.quake.expiry_design import design
+
+        jobs = design(seed, mode == "calibration")
+    elif study == "relay":
+        from empirical_lawhood.adapters.quake.relay_design import design
+
+        if not assignment:
+            raise ValueError("verified histories required")
+        jobs = design(seed, **assignment, calibration=mode == "calibration")
+    elif assignment is not None:
+        from .qualification import assigned
+
+        if mode not in ("rehearsal", "admit"):
+            raise ValueError("qualification requires rehearsal")
+        jobs = assigned(study, seed, assignment)
+    elif study == "continued":
+        jobs = block(seed, mode == "calibration")
+    elif study == "exchange":
+        from empirical_lawhood.adapters.quake.exchange_design import lineage
+
+        jobs = lineage(seed, mode == "calibration")
+        if mode == "admit":
+            for job in jobs:
+                for row in job["slots"]:
+                    if row["phase"] == "held":
+                        row["z"] = row["b"] ^ row["repeat"]
+    else:
+        raise ValueError("unregistered series")
+    if len(set(j["tag"] for j in jobs)) != len(jobs):
+        raise ValueError("duplicate assigned world")
+    return json.loads(json.dumps(jobs))
+
+
 def launch(
     study,
     mode,
@@ -41,6 +78,7 @@ def launch(
     *,
     prepare_only=False,
     assignment=None,
+    admission=None,
 ):
     root, native = Path(root).resolve(), Path(native).resolve()
     parent = read(native / "manifest.json")
@@ -52,13 +90,17 @@ def launch(
     for k, v in parent["files"].items():
         if digest(native / k) != v:
             raise ValueError("native installation drifted")
-    if mode not in ("calibration", "rehearsal"):
+    if mode not in ("calibration", "rehearsal") and not (
+        mode == "admit" and admission and prepare_only
+    ):
         raise ValueError("only exposed follow-on stages are open")
     root.mkdir(mode=0o700, parents=True, exist_ok=False)
-    seed = secrets.randbits(60)
+    from empirical_lawhood.api.inquiry_guard import identity
+
+    seed = admission["seed"] if admission else secrets.randbits(60)
     config = dict(
         study=study,
-        id=secrets.token_hex(4),
+        id=identity(admission)[:16] if admission else secrets.token_hex(4),
         prefix="follow",
         port=port,
         mode=mode,
@@ -71,36 +113,15 @@ def launch(
             ["git", "-C", str(project), "rev-parse", "HEAD"], text=True
         ).strip(),
     )
-    if study == "expiry":
-        from empirical_lawhood.adapters.quake.expiry_design import design
-
-        jobs = design(seed, mode == "calibration")
-    elif study == "relay":
-        from empirical_lawhood.adapters.quake.relay_design import design
-
-        if not assignment:
-            raise ValueError("verified histories required")
-        jobs = design(seed, **assignment, calibration=mode == "calibration")
+    config["jobs"] = jobs_for(study, mode, seed, assignment)
+    if assignment is not None:
         config["qualification"] = assignment
-    elif study == "continued":
-        jobs = block(seed, mode == "calibration")
+    if study == "continued":
         config["latency"] = (
             [30]
             if mode == "calibration"
             else read(Path(calibration) / "summary.json")["latencies"]
         )
-    else:
-        from empirical_lawhood.adapters.quake.exchange_design import lineage
-
-        jobs = lineage(seed, mode == "calibration")
-    if assignment is not None and study != "relay":
-        if mode != "rehearsal":
-            raise ValueError("qualification requires rehearsal")
-        from .qualification import assigned
-
-        jobs = assigned(study, seed, assignment)
-        config["qualification"] = assignment
-    config["jobs"] = jobs
     atomic(root / "allocation.json", config)
     if prepare_only:
         return
@@ -156,7 +177,15 @@ def role(root, name):
     with (root / (name + ".owner")).open("x") as owner:
         owner.write(str(os.getpid()))
     cfg = read(root / "allocation.json")
-    if cfg["source"] != sources() or cfg["mode"] not in ("calibration", "rehearsal"):
+    if cfg["mode"] == "admit":
+        from .production import authorize
+
+        binding = authorize(root, cfg, read(root / "stage.json"))
+    if cfg["source"] != sources() or cfg["mode"] not in (
+        "calibration",
+        "rehearsal",
+        "admit",
+    ):
         raise ValueError("changed source or stage")
     jobs = [(s["tag"], s["kind"], s) for s in cfg["jobs"]]
     native = Path(cfg["native"])
@@ -181,6 +210,12 @@ def role(root, name):
         ):
             raise ValueError("allocation or storage changed")
         print(tag, "open", time.time(), flush=True)
+        if cfg["mode"] == "admit":
+            from .retention import confirm
+            from .production import authority
+
+            authority(read(root / "admission.json"))
+            confirm(binding["targets"], binding["needed"])
         result = record(d, original["socket_dir"], spec, cfg)
         atomic(d / "recorded.json", result)
         for peer in ("client", "server"):
@@ -202,6 +237,11 @@ def role(root, name):
             d / "sealed.json",
             dict(sha=digest(root / "originals" / tag / "manifest.json")),
         )
+        if cfg["mode"] == "admit":
+            from .retention import retain
+
+            archived = retain(root, binding["targets"], [tag])
+            atomic(d / "archived.json", archived)
         print(
             tag,
             "sealed",

@@ -283,7 +283,7 @@ def summary(root):
     report = dict(
         rows=rows, scope="EXPOSED_REHEARSAL", production=False, total=tally(rows)
     )
-    if cfg["mode"] == "rehearsal":
+    if cfg["mode"] in ("rehearsal","admit"):
         report.update(interpret(root, rows))
     atomic(root / "summary.json", report)
     return report

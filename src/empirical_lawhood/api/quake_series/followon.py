@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MPL-2.0
-"""A local rehearsal is exposed work. This operator has no live production route."""
+"""Isolated calibration, exposed rehearsal and explicitly authorized fresh live units."""
 
 import json, os, shlex, shutil, subprocess, sys
 from pathlib import Path
@@ -102,6 +102,15 @@ def status(root):
         mode=cfg["mode"],
         study=cfg["study"],
         assigned=len(cfg["jobs"]),
+        release=read(root / "stage.json")["release"]
+        if (root / "stage.json").exists()
+        else None,
+        last_seal=digest(root / "worlds" / closed[-1] / "sealed.json")
+        if closed
+        else None,
+        archived=[
+            s for s in closed if (root / "worlds" / s / "archived.json").is_file()
+        ],
         closed=closed,
         next_tag=next_tag,
         interrupted=(root / "abort.json").exists(),
@@ -112,8 +121,9 @@ def status(root):
 
 
 def prepare(a, root):
-    if a.mode == "admit":
-        raise ValueError("live production is outside the rehearsal allocation")
+    signed = None
+    if a.mode == "admit" and not (a.auto and a.cal and a.release):
+        raise PermissionError("signed admission and predecessors required")
     if a.mode == "freeze":
         return seal(a.study, root, a.native)
     release = a.release.resolve()
@@ -126,6 +136,14 @@ def prepare(a, root):
             or read(a.cal / "allocation.json")["study"] != a.study
         ):
             raise ValueError("verified calibration required")
+    assignment = read(a.assignment) if getattr(a, "assignment", None) else None
+    if a.mode == "admit":
+        from .production import preflight
+
+        document = read(a.auto)
+        signed = preflight(
+            document, root, a.study, release, a.cal.resolve(), a.port, assignment
+        )
     launch(
         a.study,
         a.mode,
@@ -134,8 +152,11 @@ def prepare(a, root):
         a.port,
         a.cal,
         prepare_only=True,
-        assignment=read(a.assignment) if getattr(a, "assignment", None) else None,
+        assignment=assignment,
+        admission=signed,
     )
+    if signed:
+        atomic(root / "admission.json", document)
     q = shlex.quote
     atomic(
         root / "stage.json",
@@ -144,6 +165,7 @@ def prepare(a, root):
             allocation=digest(root / "allocation.json"),
             binding=digest(release / "binding.json"),
             device=os.stat(root).st_dev,
+            admission=digest(root / "admission.json") if signed else None,
             calibration=digest(a.cal / "summary.json") if a.cal else None,
         ),
     )
@@ -180,18 +202,18 @@ def operate(a):
     if a.action == "run":
         if (root / "worlds").exists() or not (root / "stage.json").exists():
             raise ValueError("a prepared, uncontacted stage is required")
+        cfg = validate_stage(root)
+        if cfg["mode"] == "admit":
+            from .production import authorize
+
+            authorize(root, cfg, read(root / "stage.json"))
         supervise(root)
         return 0
     info = status(root)
     if a.action == "recover":
-        if any(o["active"] for o in info["owners"].values()):
-            raise ValueError("active recorder")
-        # Never rerun an interrupted contact or select a replacement.
-        info["next_untouched"] = [
-            s["tag"]
-            for s in read(root / "allocation.json")["jobs"]
-            if not (root / "worlds" / s["tag"]).exists()
-        ]
+        from .retention import interrupted
+
+        info["reconciliation"] = interrupted(root, info)
     elif a.action in ("verify", "export"):
         if info["next_tag"]:
             raise ValueError("partial, use status or recover")
@@ -204,6 +226,9 @@ def operate(a):
         else:
             from .exchange import verify_lineage as summary
         result = summary(root)
+        from .production import reader_scope
+
+        result = reader_scope(root, result)
         if a.action == "export":
             dest = a.output_directory
             dest.mkdir(exist_ok=False, parents=True)
