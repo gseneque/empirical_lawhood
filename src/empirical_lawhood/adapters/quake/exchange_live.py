@@ -1,7 +1,6 @@
 # SPDX-License-Identifier: MPL-2.0
 """An explicit pair of ordinary histories and their checkpointed live exchanges."""
 
-from copy import deepcopy
 from collections import deque
 from hashlib import sha256
 import random
@@ -173,6 +172,7 @@ class Slot:
                         cfg["b"],
                         cfg["z"],
                         int(self.channel == "reversed"),
+                        cfg.get("cut", 0),
                     ),
                 )
             )
@@ -348,16 +348,17 @@ class Slot:
         )
 
 
-def donors(root, spec):
+def donors(root, spec, parent=None):
+    parent = parent or root
     # Consume verified, distinct ordinary forward transmissions only.
     allocation = read(root / "allocation.json")
     plan = {}
     for h in (0, 1):
         tag = f"h{h}ver"
-        old = history(root, tag)
+        old = history(parent, tag)
         from .exchange_readout import verified_prints
 
-        proofs = verified_prints(verify(root, tag))
+        proofs = verified_prints(verify(parent, tag))
         pools = {k: [] for k in "qx"}
         for row in old["slots"]:
             k = row["source"]
@@ -375,7 +376,7 @@ def donors(root, spec):
                         slot=row["slot"],
                         seq=row["seq"],
                         letter=k,
-                        seal=digest(root / "originals" / tag / "manifest.json"),
+                        seal=digest(parent / "originals" / tag / "manifest.json"),
                     )
                 )
         rng = random.Random(f"donors/{spec['tie']}/{h}")
@@ -406,11 +407,18 @@ def record(d, socket_dir, spec, cfg):
     tag = spec["tag"]
     frozen = {}
     if tag.startswith("held"):
+        from pathlib import Path
+        from .exchange_controls import inherited, restore
+
+        q = cfg.get("qualification", {})
+        parent = Path(q.get("parent", root))
+        if "seals" in q and inherited(parent) != q["seals"]:
+            raise ValueError("inherited state drift")
         for h in (0, 1):
-            frozen[h] = history(root, f"h{h}con")["people"]
+            frozen[h] = history(parent, f"h{h}con")["people"]
         path = root / "donors.json"
         if not path.exists():
-            atomic(path, donors(root, spec))
+            atomic(path, donors(root, spec, parent))
         plan = read(path)
     elif tag.endswith("ver"):
         people = history(root, tag[:2] + "con")["people"]
@@ -426,10 +434,12 @@ def record(d, socket_dir, spec, cfg):
             session.slot = i
             donor = None
             if tag.startswith("held"):
-                people = {
-                    k: deepcopy(frozen[h][k])
-                    for k, h in zip("AB", (slot["i"], slot["j"]), strict=True)
-                }
+                people = restore(frozen, slot)
+                session.event(
+                    "handling",
+                    access=slot.get("dictionary", "original"),
+                    state=seal(people),
+                )
                 donor = plan.get(f"{tag}/{i}")
             answers.append(Slot(session, slot, people, donor).run())
         if tag.endswith("con"):

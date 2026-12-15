@@ -8,6 +8,7 @@
 static gedict_t *plate[2], *pin[2], *body[2];
 static FILE *logfile;
 static char control[1024];
+static int interrupt_power;
 static int side, epoch, setting, a, b, z, reverse, fast_refresh;
 static int stage, powered, stroke, attempted, checked, carried, shutter[2], closed;
 static double due, power_until, travel;
@@ -92,7 +93,12 @@ void EL_InquiryContact(gedict_t *p)
         checked=1;record("check",r,setting,0);expose(1,setting);return;
     }
     if(op==182 && !r && !powered && ((elapsed>=2.52 && elapsed<2.88) || (elapsed>=4.44 && elapsed<4.91))){
+        if(interrupt_power==1) {
+            record("interrupted",r,elapsed>4,0);
+            return;
+        }
         power_until=t+1.48;powered=++stroke;
+        if(interrupt_power==2)record("restored",r,elapsed>4,stroke);
         record("power",r,elapsed>4,stroke);return;
     }
     if(op>=183 && r && !attempted && ((elapsed>=3.16 && elapsed<3.52) || (elapsed>=5.08 && elapsed<5.48))){
@@ -123,10 +129,13 @@ void EL_GalleryFrame(void)
     if(f){
         int e,x,y,w,v;
         if(fscanf(f,"%d%d%d%d%d",&e,&x,&y,&w,&v)!=5) G_Error("E19c slot file");
+        int cut=0;
+        if(fscanf(f,"%d",&cut)!=1) cut=0;
+        if(cut<0 || cut>2) G_Error("invalid supply intervention");
         fclose(f);
         if(e!=epoch){
             if(e!=epoch+1 || (epoch&&!closed) || (x|y|w|v)>1 || x<0||y<0||w<0||v<0) G_Error("E19c invalid transition");
-            epoch=e;a=x;b=y;z=w;reverse=v;
+            interrupt_power=cut;epoch=e;a=x;b=y;z=w;reverse=v;
             fast_refresh=(a!=b)^reverse;
             stage=powered=attempted=checked=carried=closed=0;
             travel=power_until=0;

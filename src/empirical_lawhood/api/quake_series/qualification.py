@@ -7,4 +7,8 @@ from empirical_lawhood.adapters.quake.continued_design import qualification
 def assigned(study, seed, assignment):
     if study == "continued":
         return qualification(seed, **assignment)
+    if study == "exchange":
+        from empirical_lawhood.adapters.quake.exchange_controls import control_jobs
+
+        return control_jobs(seed, **assignment)
     raise ValueError("unknown qualification")
