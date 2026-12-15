@@ -192,12 +192,24 @@ def world(root, job, model, frozen, founder=None):
                 second=load["value"],
             ),
         )
+        if q["ns"] >= decision["ns"] or q["ns"] >= probe.get("commit", decision["ns"]):
+            raise ValueError("late question")
         if drive.get("commit", decision["ns"] + 1) < decision["ns"]:
             raise ValueError("drive before consultation")
         for k, key, item in ((1, "first", probe), (2, "second", load)):
             inference = one(
                 [x for x in t if x["event"] == "inference" and x["index"] == key]
             )
+            sample = one(
+                [
+                    x
+                    for x in t
+                    if x["event"] == "observation"
+                    and x["index"] == ("probe" if k == 1 else "load")
+                ]
+            )
+            if sample["ns"] > inference["ns"] or inference["ns"] < q["ns"]:
+                raise ValueError("unobserved or premature response")
             belief = method.posterior(item["value"], model.get(key))
             if (
                 belief != inference["belief"]
@@ -248,11 +260,19 @@ def summary(root):
             job,
             model,
             frozen,
-            None if cfg["mode"] == "calibration" else seal(q["seals"]),
+            None
+            if cfg["mode"] == "calibration" and q.get("practice_access") is None
+            else seal(q["seals"]),
         )
         rows.extend(batch)
         if job["tag"] == "practice":
             model = method.fit([r["observations"] for r in batch])
+
+    ids = [key for r in rows for key in r["ids"]]
+    if len(ids) != len(set(ids)):
+        raise ValueError("duplicate question")
+    if cfg["mode"] == "calibration" and q.get("practice_access") == "scheduled":
+        model = method.fit([r["observations"] for r in rows])
 
     def counts(seq):
         return dict(

@@ -80,3 +80,17 @@ def test_foreign_rider():
     assert not same_rider(
         contact, [start, dict(event="tick", ns="42", bbody="4"), contact]
     )
+
+
+def test_practice_access_only(monkeypatch):
+    monkeypatch.setattr(relay_design, "inherited", lambda p: {})
+    old = relay_design.design(567, "", {}, 0)
+    new = relay_design.design(567, "", {}, 0, practice_access="scheduled")
+    assert old[1:] == new[1:]
+    assert len(new[0]["slots"]) == 16
+    for oldrow, newrow in zip(old[0]["slots"], new[0]["slots"], strict=True):
+        assert newrow == dict(oldrow, channel="fast")
+        assert newrow["a"] == newrow["b"] == newrow["z"]
+    assert all(row["channel"] == "intact" for j in new[1:] for row in j["slots"])
+    with pytest.raises(ValueError):
+        relay_design.design(12, "", {}, 1, practice_access="forced")

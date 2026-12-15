@@ -8,9 +8,11 @@ from .exchange_controls import inherited
 ARMS = ("O", "S", "M", "F", "R", "X", "N", "B0", "B1", "L", "H", "S′", "M′")
 
 
-def design(seed, parent, seals, side, *, calibration=False):
+def design(seed, parent, seals, side, *, calibration=False, practice_access="learned"):
     if inherited(parent) != seals or side not in (0, 1):
         raise ValueError("unbound learning histories")
+    if practice_access not in ("learned", "scheduled"):
+        raise ValueError("unregistered practice access")
     rng = random.Random(f"instrument-order/{seed}")
     tie = random.Random(f"agent/{seed}").getrandbits(60)
 
@@ -22,7 +24,11 @@ def design(seed, parent, seals, side, *, calibration=False):
             a=a,
             b=b,
             z=z,
-            channel="intact",
+            # Let the operator align the power window in practice only. The
+            # test arms still inherit the full upstream behaviour and failures.
+            channel="fast"
+            if arm == "practice" and practice_access == "scheduled"
+            else "intact",
             arm=arm,
             dictionary={"X": "cross", "N": "absent"}.get(arm, "sham"),
             cut={"B0": 1, "B1": 2}.get(arm, 0),
