@@ -210,3 +210,53 @@ def relay(rows):
         decoupled=difference("S′", "M′"),
     )
     return result
+
+
+def any_difference(pairs):
+    pairs = list(pairs)
+    if not pairs or any(a is None or b is None for a, b in pairs):
+        return None
+    return any(a != b for a, b in pairs)
+
+
+def mismatch(study, rows):
+    """Count cancellations too. The guard uses one event per complete unit."""
+    if study == "continued":
+        continued(rows)
+        g = {(r["rule"], r["arm"]): r["y"] for r in rows}
+        return {
+            "sham_" + rule: any_difference([(g[rule, "sham"], g[rule, "retained"])])
+            for rule in ("current", "joint")
+        }
+    if study == "exchange":
+        exchange(rows)
+        col, base, sham, restore, pair = (
+            "y",
+            "00",
+            "sham",
+            "restore",
+            lambda r: (r["cell"], r["repeat"]),
+        )
+    elif study == "expiry":
+        expiry(rows)
+        rows = [r for r in rows if r["delay"] == 1]
+        col, base, sham, restore, pair = (
+            "y",
+            "original",
+            "sham",
+            "restore",
+            lambda r: r["pair"],
+        )
+    elif study == "relay":
+        relay(rows)
+        col, base, sham, restore, pair = "Y2", "O", "S", "R", lambda r: r["repeat"]
+    else:
+        raise ValueError("unknown series")
+    ix = {(r["arm"], pair(r)): r[col] for r in rows}
+    keys = {pair(r) for r in rows}
+    return dict(
+        sham=any_difference((ix[base, k], ix[sham, k]) for k in keys),
+        restore=any_difference(
+            (ix[base if study == "exchange" else sham, k], ix[restore, k]) for k in keys
+        ),
+    )
