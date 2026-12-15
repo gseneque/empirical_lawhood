@@ -17,7 +17,7 @@ PULSES = {
 
 
 class Instrument:
-    def __init__(self, session, cfg, model):
+    def __init__(self, session, cfg, model, founder):
         self.s = session
         self.p = session.players["B"]
         self.body = self.p.body
@@ -26,7 +26,8 @@ class Instrument:
         self.record = {}
         self.index = {}
         self.qids = [
-            f"{self.p.person}.{session.slot}.{k}" for k in ("carriage", "load")
+            f"{founder}.{self.p.person}.{session.slot}.{k}"
+            for k in ("carriage", "load")
         ]
         self.s.event(
             "questions",
@@ -34,6 +35,9 @@ class Instrument:
             body=self.body,
             role="B",
             pulses=PULSES,
+            repeat=cfg["repeat"],
+            tolerances=dict(age=0.065, band=0.5, dwell_ms=90, dose=0.001),
+            required=["raised", "docked"],
             model=seal(model),
             bands=[model.get(k) for k in ("first", "second")],
             priors=[0.5, 0.5],
@@ -96,7 +100,10 @@ class Instrument:
             if self.cfg["calibration_drive"] is not None:
                 decision = dict(drive=self.cfg["calibration_drive"])
             else:
-                reading = method.intervention(self.record["first"], self.model, arm)
+                stages = method.retention(self.record["first"], self.model, arm)
+                for index, reading in enumerate(stages):
+                    self.s.event("retention", ids=self.qids, step=index, record=reading)
+                reading = stages[-1]
                 decision = method.consult(reading, self.model, slot.tie)
                 if arm in ("L", "H"):
                     decision = dict(drive=2 if arm == "L" else 4)
@@ -140,7 +147,7 @@ def record(d, socket_dir, spec, cfg):
         for idx, c in enumerate(spec["slots"], 1):
             session.slot = idx
             actor = Slot(session, c, restore(frozen, c), None)
-            actor.instrument = Instrument(session, c, model)
+            actor.instrument = Instrument(session, c, model, seal(q["seals"]))
             actor.run()
             observations.append(actor.instrument.record)
         return dict(observations=observations, model=model)

@@ -104,7 +104,7 @@ def pulse(key, part, level, trace, mech, client, logs, uid, q):
     return detail
 
 
-def world(root, job, model, frozen):
+def world(root, job, model, frozen, founder=None):
     d = verify(root, job["tag"])
     trace = events(d)
     times = native(d)
@@ -131,12 +131,37 @@ def world(root, job, model, frozen):
             and q["priors"] == [0.5, 0.5]
         ):
             raise ValueError("question not open before exchange")
+        if founder is not None:
+            expected = [
+                f"{founder}.{job['tag']}-B.{slot}.{k}" for k in ("carriage", "load")
+            ]
+            if (
+                q["ids"] != expected
+                or q["repeat"] != r["repeat"]
+                or q["bands"] != [model.get(k) for k in ("first", "second")]
+                or q["pulses"] != {k: list(v) for k, v in PULSES.items()}
+                or q["required"] != ["raised", "docked"]
+                or q["tolerances"] != dict(age=0.065, band=0.5, dwell_ms=90, dose=0.001)
+            ):
+                raise ValueError("changed question or pre-observation commitment")
         probe = pulse("probe", 1, 1, t, mech, client, logs, uid, q)
         arm = r["arm"]
         old = probe["value"]
         choice = decision["decision"]
         if model:
-            reading = method.intervention(old, model, arm)
+            steps = [x for x in t if x["event"] == "retention"]
+            expected = method.retention(old, model, arm)
+            initial = one(
+                [x for x in t if x["event"] == "inference" and x["index"] == "first"]
+            )
+            if [x["record"] for x in steps] != expected or any(
+                x["step"] != i
+                or x["ids"] != q["ids"]
+                or not initial["ns"] < x["ns"] < decision["ns"]
+                for i, x in enumerate(steps)
+            ):
+                raise ValueError("unverified change to first answer")
+            reading = steps[-1]["record"]
             chosen = method.consult(reading, model, r["decision"]["tie"])
             if arm in ("L", "H"):
                 chosen = {"drive": 2 if arm == "L" else 4}
@@ -185,7 +210,7 @@ def world(root, job, model, frozen):
                 and r["rider"]
                 and (k == 1 or (bool(dock) and drive["covered"]))
             )
-            y = item["covered"] if required else False
+            y = None if required is None else (item["covered"] if required else False)
             r[f"Y{k}"] = None if y is None else int(y)
             r[f"D{k}"] = (
                 None if y is None or not model else int(y and belief["mode"] == r[key])
@@ -218,7 +243,13 @@ def summary(root):
     model = {}
     rows = []
     for job in cfg["jobs"]:
-        batch = world(root, job, model, frozen)
+        batch = world(
+            root,
+            job,
+            model,
+            frozen,
+            None if cfg["mode"] == "calibration" else seal(q["seals"]),
+        )
         rows.extend(batch)
         if job["tag"] == "practice":
             model = method.fit([r["observations"] for r in batch])

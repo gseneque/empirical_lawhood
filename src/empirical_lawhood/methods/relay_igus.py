@@ -69,13 +69,19 @@ def consult(value, model, tie):
     )
 
 
-def intervention(value, model, arm):
-    if arm in ("M", "M′", "R"):
-        stored = None
-        if arm == "R":
-            stored = value
-        return stored
+def retention(value, model, arm):
+    """Successive contents of the single answer field, ending at consultation."""
+    if arm in ("M", "M′"):
+        return [value, None]
+    if arm == "R":
+        return [value, None, value]
     if arm == "F":
         k = classify(value, model["first"])
-        return None if k is None else model["first"][1 - k]
-    return value
+        return [value, None if k is None else model["first"][1 - k]]
+    if arm in ("S", "S′"):
+        return [value, value]
+    return [value]
+
+
+def intervention(value, model, arm):
+    return retention(value, model, arm)[-1]
