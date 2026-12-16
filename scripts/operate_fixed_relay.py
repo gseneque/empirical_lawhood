@@ -13,6 +13,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
     cmd = parser.add_subparsers(dest="command", required=True)
+    cmd.add_parser("analyse")
     cmd.add_parser("commit-stream").add_argument("selection", type=Path)
     for name in ("issue", "preflight"):
         cmd.add_parser(name).add_argument("author", type=Path)
@@ -21,6 +22,10 @@ def main():
     run.add_argument("--reconcile", action="store_true")
     a = parser.parse_args()
     root = a.root.resolve(strict=True)
+    if a.command == "analyse":
+        from empirical_lawhood.api.quake_series.fixed import closeout
+
+        closeout.run(root)
     if a.command == "commit-stream":
         commission.commit(root, a.selection)
     if a.command == "issue":
