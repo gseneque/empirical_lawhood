@@ -9,7 +9,7 @@
   "volume_mount": "/el-persistent",
   "remote_payload": "/el-persistent/inputs/el-gpu-control",
   "remote_output": "/el-persistent/outputs/el-gpu-control",
-  "source_wheel": "empirical_lawhood-1.0.0-py3-none-any.whl",
+  "source_wheel": "empirical_lawhood-1.0.1-py3-none-any.whl",
   "operational_config": "operational.json",
   "arguments": [
     "campaign", "rc-ladder-native-check",
