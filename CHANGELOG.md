@@ -2,6 +2,12 @@
 
 SPDX-License-Identifier: CC-BY-4.0
 
+## 1.0.1
+
+- Added paired CC1 forecasts and physical interventions with separate author-operated and protected evidence paths.
+- Added E17c, E19c, E19d and expiry procedures, original-record checks, and a fixed two-batch operator with offline analysis. [Study and release notes](docs/release/1.0.1.md)
+- Preserved the published 1.0.0 manuscript, its inputs and previous readers.
+
 ## 1.0.0
 
 ### Paper and reviewer evidence

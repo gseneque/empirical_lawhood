@@ -90,3 +90,5 @@ prefixes and their timing from the packets, then score prediction from those
 prefixes on a different founder. A known shortcut or substituted instrument
 blocks an inference of new information. No number of within-founder repeats
 estimates the frequency of success across founders.
+
+For a separately authorised local replication, follow the [fixed two-batch procedure](fixed-relay.md). The procedure retains all founders and keeps the protected study separate.

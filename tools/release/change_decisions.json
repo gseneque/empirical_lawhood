@@ -661,6 +661,27 @@
       "reason": "V1 responsibility/import migration or verification-purpose declaration: retain complete owning-profile execution before accepting these exact changed test bytes.",
       "sha256": "213a9565bdad1a0aa5fbfe91716b7cc9db5e26fb7e08d01075454bd4073eecbb"
     },
+    "tests/test_cc1_matched.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "acf5017df9b2028e8ad1f647f7e008b24bf17a398ade111ede65f0b5bd60d054"
+    },
+    "tests/test_cc1_protected.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "e7845e0529ddafb6201c975381e699feaac402643d70f233ad86b7a59bf3b7ee"
+    },
+    "tests/test_cc1_response.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "b80e65106d7ed18e7911bc6d4fad0e31d0b87ab58fb55668c569a56478a3a52f"
+    },
     "tests/test_changed_test_acceptance.py": {
       "exclusions": {
         "native": {
@@ -1009,6 +1030,27 @@
       "profile": "integration",
       "reason": "V1 responsibility/import migration or verification-purpose declaration: retain complete owning-profile execution before accepting these exact changed test bytes.",
       "sha256": "33d689a0e1a4ade5b9789ea638e47b2de085350a6dd0adb6b59948544c2f8fdd"
+    },
+    "tests/test_inquiry_crossed_price.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "8ba2062e9c97cc81b96bfeaf702390d37416fa57c230ac28adb81d728dcff389"
+    },
+    "tests/test_inquiry_guard.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "785ae019ab7ac926ce553ad09bf2460b7817276dafa4874fe415ddd05f79a8dd"
+    },
+    "tests/test_inquiry_precision.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "87df0780f54e6d993c6f620590654e6e25dd4e1d696e084ecfda069a28f6a6a9"
     },
     "tests/test_inquiry_successor_compilation.py": {
       "exclusions": {},
@@ -2291,12 +2333,75 @@
       "reason": "Throughput/progress remediation: focused software and refusal controls are retained in the handoff; the owning complete profile remains an in-repository acceptance gate. Large observed-byte fixtures stay in scale; bounded progress and reader-lifetime controls stay in CI.",
       "sha256": "cf4097a4642ea8c507a237289c482e8ea7ddde47b0bd4991747c32d1b5f7203e"
     },
+    "tests/test_quake_continued.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "287629cf22bafe8b670c75f5bad7f0bab7b266951fefcb90c3831bc048aabf45"
+    },
+    "tests/test_quake_exchange.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "14e07c5f9ca2601921dd20a6ab1641a84f90be54196f36051bc91b7644bbba1f"
+    },
     "tests/test_quake_experimental_inheritance.py": {
       "exclusions": {},
       "policy": "bounded",
       "profile": "integration",
       "reason": "Checks E15 native record handling and experimental inheritance using local records.",
       "sha256": "c5e8ae2f92ce46196d5c295f2e35a6edee2cb9a492dadbc8bf3b4c584d2e9b95"
+    },
+    "tests/test_quake_expiry.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "5d4b8592db912d5bdd43e0127a1a196d5cb565496987ed697ca9761f14fd4475"
+    },
+    "tests/test_quake_fixed.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "ee5fd60016b03511a5504c6b977600590ab1ed1f5bc766309e5ec67de8c9412b"
+    },
+    "tests/test_quake_fixed_analysis.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "5f75ca8f637a38cb387ebdc3129ef6532c8f781c026739c0af81887a119ebbb9"
+    },
+    "tests/test_quake_fixed_screens.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "7cbb139d1ad019999f2cfc7e04a718321bcafeafab5126ed727b3fdebc689757"
+    },
+    "tests/test_quake_fixed_spectral.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "43e5cadea7a0568b87c88f214c0a832dfeab7d9e9f11c80f5a49afb96ed05abd"
+    },
+    "tests/test_quake_fixed_tables.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "0124d5931deaf84ffb08c470b20039e398ab7a6b912e6b0f7b4e8b14b20ee32a"
+    },
+    "tests/test_quake_followon.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "feac69f7f6c40384ff58a5f8a280a9e866dc7b5313892124fe1b23596fe6aa2b"
     },
     "tests/test_quake_gallery.py": {
       "exclusions": {},
@@ -2305,12 +2410,33 @@
       "reason": "Checks the gallery preparation, paired encounter and its recorded evidence on local fixtures.",
       "sha256": "ef3c2282906b73fee624f4615f7158820283caf6937991fb169b7276ef2a8583"
     },
+    "tests/test_quake_operator.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "ci",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "bd738344d6269b820760013abbf7d8f7960b0a0d089ec0a6252e6cb946bb4ba4"
+    },
     "tests/test_quake_present.py": {
       "exclusions": {},
       "policy": "bounded",
       "profile": "integration",
       "reason": "Checks the E19 allocations, evidence access, dependence and incomplete outcomes on synthetic records.",
       "sha256": "737d3ea14183fe6e51ad82665b99385784861ece774a727a415e9f30d4da2ffb"
+    },
+    "tests/test_quake_relay.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "a20b0e8e1da2b74d1fdfb7ca7325b16a1a1c049ba3e328fc52372d88a2572b9d"
+    },
+    "tests/test_quake_relay_crossing.py": {
+      "exclusions": {},
+      "policy": "bounded",
+      "profile": "integration",
+      "reason": "Small deterministic fixtures exercise the CC1 and inquiry changes without scientific acquisition or protected data.",
+      "sha256": "53da4b7ac3c7938222db3d807d2391995d7fb931c0ee348b13b8c37979ddfadb"
     },
     "tests/test_quake_rolling.py": {
       "exclusions": {},
