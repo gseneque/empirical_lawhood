@@ -17,11 +17,13 @@ from .design import (
     LABEL,
     STUDIES,
     canonical,
+    files,
     identity,
-    issue,
     persist,
     require,
     schedule,
+    verify_document,
+    verify_roster,
 )
 from .operate import path_info
 from .replay import from_copy
@@ -119,6 +121,15 @@ def secondary(rows, intervals):
 
 def reduce_unit(unit, parent, relay, location, states):
     original = parent["rows"]
+    for r in original:
+        if r["route_ns"] is None:
+            trace = [
+                e
+                for e in o.events(o.verify(location.parent / "exchange", r["tag"]))
+                if e["slot"] == r["slot"]
+            ]
+            (closed,) = [e for e in trace if e["event"] == "close"]
+            o.no_route(r, trace, closed["ns"])
     observed = {(x["tag"], x["slot"]): x for x in original}
     require(len(original) == len(observed), "duplicate E21")
     exchange = []
@@ -175,9 +186,51 @@ def save(path, data):
     return digest(path)
 
 
+def closed_issue(root):
+    """Read only. The signing and launch paths still require the exact issuing code."""
+    p = root / "ledger"
+    profile = read(p / "public.json")
+    b = verify_document(read(p / "issue.json"), "issue", profile, historical=True)
+    verify_roster(b)
+    require(
+        b["root"] == str(root.resolve())
+        and b["inputs"] == {k: digest(p / k) for k in b["inputs"]},
+        "changed historical issue",
+    )
+    require(b["operator"] == files(root / "software/fixed"), "missing issuing source")
+    check_reader(b["operator"], files(Path(__file__).resolve().parent))
+    launch = verify_document(
+        read(p / "launch.json"), "launch", profile, historical=True
+    )
+    require(
+        launch
+        == dict(
+            label=LABEL,
+            issue=identity(b),
+            checks=digest(p / "preflight.json"),
+            approved=True,
+        ),
+        "unverified historical launch",
+    )
+    return b
+
+
+def check_reader(original, current):
+    if current == original:
+        return
+    require(
+        identity(original)
+        == "64bf4cb25063e874ff6d620aa62cf3afe94f5bfd8bc3d1db6bcdf1bfa4ddc288"
+        and set(original) == set(current)
+        and {k for k in original if original[k] != current[k]}
+        == {"observations.py", "spectral.py", "closeout.py"},
+        "unsupported historical reader",
+    )
+
+
 def run(root):
     start = time.monotonic()
-    b = issue(root, historical=True)
+    b = closed_issue(root)
     retention.confirm(b["targets"], 0)
     receipts = reconcile(root, b)
     dest = root / "results"
@@ -231,6 +284,7 @@ def run(root):
         issue=identity(b),
         receipts=identity(receipts),
         results=hashes,
+        reader=files(Path(__file__).resolve().parent),
         assigned=len(records),
         coverage=dict(counts),
     )

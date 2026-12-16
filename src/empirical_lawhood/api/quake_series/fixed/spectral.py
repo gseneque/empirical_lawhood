@@ -138,10 +138,22 @@ def sample(task, r):
         if task == "prefix":
             bits.append(r["check"])
             y = [r["first"], r["second"]]
-        require(r["comparison_ns"] < r["route_ns"], "late comparison")
+        # No-contact rows retain their empty route stamp. The original choice
+        # and issue times are checked directly against events before this fit.
+        route = r["route_ns"]
+        if route is None:
+            require(
+                not r["contact"]
+                and not r["lift"]
+                and not r["powered"]
+                and r["reset_ns"] < r["comparison_ns"] < r["power_ns"],
+                "unverified route loss",
+            )
+        else:
+            require(r["comparison_ns"] < route, "late comparison")
         if r["study"] == "relay":
             require(
-                max(r["comparison_ns"], r["route_ns"])
+                max(r["comparison_ns"], r["power_ns"] if route is None else route)
                 < r["probe"].get("commit", r["consult_ns"]),
                 "future prefix",
             )

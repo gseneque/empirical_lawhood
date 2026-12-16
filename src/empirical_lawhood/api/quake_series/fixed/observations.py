@@ -154,6 +154,35 @@ def value(v):
     return "qx".index(v) if type(v) == str else float(v)
 
 
+def no_route(r, trace, end):
+    """An observed decision can precede a command that never made physical contact."""
+
+    def one(name):
+        (e,) = [e for e in trace if e["event"] == name]
+        return e
+
+    choice = one("route_choice")
+    (command,) = [e for e in trace if e["event"] == "issue" and e["kind"] == "route"]
+    require(
+        r["route_ns"] is None
+        and r["contact"] is False
+        and not r["lift"]
+        and not r["powered"]
+        and r["setting"] is None
+        and one("close")["contact"] is False
+        and r["selected"] == choice["choice"]
+        and r["reset_ns"]
+        < r["comparison_ns"]
+        < choice["ns"]
+        <= command["commit"]
+        <= command["ns"]
+        < end
+        and one("checked")["ns"] < end
+        and r["power_ns"] < end,
+        "unverified route absence or late choice",
+    )
+
+
 def window(r, start, end, states, packets):
     require(start < end, "invalid external window")
     cut = [(t, x) for t, x in states if start + 1700000000 <= t < end]
@@ -168,7 +197,12 @@ def window(r, start, end, states, packets):
     traffic = [(s, n) for t, s, n in packets if start + 1700000000 <= t < end]
     clocks = [r[k] for k in ("comparison_ns", "report_ns", "power_ns")]
     require(
-        all(t is None or start < t < end for t in clocks) and r["route_ns"] < end,
+        all(t is None or start < t < end for t in clocks)
+        and (
+            r["route_ns"] < end
+            if r["route_ns"] is not None
+            else not r["contact"] and not r["lift"]
+        ),
         "future input",
     )
     times = [None if t is None else (t - start) * 1e-6 for t in clocks]
@@ -273,6 +307,14 @@ def annotate(path, rows, model):
                 supplied=m.classify(r["choice"].get("record"), model.get("first")),
                 views={},
             )
+            if r["route_ns"] is None:
+                no_route(
+                    r,
+                    events_here,
+                    min(
+                        start + 7700000000, decision, r["probe"].get("commit", decision)
+                    ),
+                )
             if practice:
                 continue
             r["views"]["permitted"] = [r["decision"]["tie"] % 2, r["supplied"]]

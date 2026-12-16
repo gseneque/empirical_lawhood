@@ -68,3 +68,45 @@ def test_cutoffs_and_privileged_variables():
     with pytest.raises(ValueError, match="future input"):
         o.window(r, 0, 1900000000, [(1800000000, x)], [])
     assert o.window(r, 0, 1900000000, [(1900000000, x)], []) is None
+
+
+def test_route_issue_without_native_contact():
+    from empirical_lawhood.api.quake_series.fixed import closeout, spectral
+
+    r = dict(
+        route_ns=None,
+        contact=False,
+        lift=False,
+        powered=False,
+        reset_ns=1,
+        comparison_ns=2,
+        power_ns=3,
+        setting=None,
+        selected=1,
+        decision=dict(level=0, letter="q", expected=1, common=1),
+        study="exchange",
+        y=0,
+    )
+    events = [
+        dict(event="route_choice", ns=5, choice=1),
+        dict(event="issue", kind="route", ns=7, commit=6),
+        dict(event="checked", ns=8),
+        dict(event="close", ns=15, contact=False),
+    ]
+    o.no_route(r, events, 10)
+    assert spectral.sample("exchange", r)["y"] == [0, 0]
+    assert r["route_ns"] is None
+    for case in (
+        dict(r, lift=True),
+        dict(r, contact=True),
+        dict(r, selected=0),
+        dict(r, route_ns=7),
+    ):
+        with pytest.raises(ValueError):
+            o.no_route(case, events, 10)
+    with pytest.raises(ValueError):
+        o.no_route(r, events, 8)
+    with pytest.raises(ValueError):
+        o.no_route(r, events[1:], 10)
+    with pytest.raises(ValueError):
+        closeout.check_reader({"x": "1"}, {"x": "2"})
