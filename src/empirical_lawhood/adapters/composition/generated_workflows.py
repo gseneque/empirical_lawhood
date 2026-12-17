@@ -4447,6 +4447,117 @@ WORKFLOW_DECLARATIONS = (WorkflowDeclaration(workflow=Workflow(workflow_id='matr
                      descriptor_version='1.0.0',
                      operations_available=True,
                      catalogue_order=91),
+ WorkflowDeclaration(workflow=Workflow(workflow_id='matrix-cc1-symmetry',
+                                       title='CC1 paired transverse symmetry',
+                                       kind='recursive numerical path experiment',
+                                       substrates=('Independent q2 innovation histories on one manufactured '
+                                                   'pair',),
+                                       methods=('Predeclared finite path ensemble with independent physical '
+                                                'references.',),
+                                       environment='matrix-cc1-symmetry',
+                                       operations=(WorkflowOperation(command='campaign experiment-prepare',
+                                                                     boundary='Validate the original '
+                                                                              'allocation',
+                                                                     inputs=('programmes/foundations/emergent-structure/workflows/matrix-cc1-response/a.json',
+                                                                             'programmes/foundations/emergent-structure/workflows/matrix-cc1-response/a-smoke.json')),
+                                                   WorkflowOperation(command='campaign experiment-author',
+                                                                     boundary='Freeze the source and causal '
+                                                                              'stages',
+                                                                     inputs=('programmes/foundations/emergent-structure/workflows/matrix-cc1-response/a.json',
+                                                                             'programmes/foundations/emergent-structure/workflows/matrix-cc1-response/a-smoke.json')),
+                                                   WorkflowOperation(command='campaign experiment-run',
+                                                                     boundary='Acquire path families and '
+                                                                              'assess their laws',
+                                                                     inputs=('programmes/foundations/emergent-structure/workflows/matrix-cc1-response/a.json',
+                                                                             'programmes/foundations/emergent-structure/workflows/matrix-cc1-response/a-smoke.json')),
+                                                   WorkflowOperation(command='campaign experiment-read',
+                                                                     boundary='Read original receipts and '
+                                                                              'scientific results',
+                                                                     inputs=('programmes/foundations/emergent-structure/workflows/matrix-cc1-response/a.json',
+                                                                             'programmes/foundations/emergent-structure/workflows/matrix-cc1-response/a-smoke.json')),
+                                                   WorkflowOperation(command='campaign experiment-recover',
+                                                                     boundary='Recover settled original work',
+                                                                     inputs=('programmes/foundations/emergent-structure/workflows/matrix-cc1-response/a.json',
+                                                                             'programmes/foundations/emergent-structure/workflows/matrix-cc1-response/a-smoke.json'))),
+                                       inputs=(WorkflowInput(path='programmes/foundations/emergent-structure/workflows/matrix-cc1-response/a.json',
+                                                             role='Full CC1 roster',
+                                                             schema_id='matrix-cc1-symmetry.definition.v1'),
+                                               WorkflowInput(path='programmes/foundations/emergent-structure/workflows/matrix-cc1-response/a-smoke.json',
+                                                             role='Exposed route check',
+                                                             schema_id='matrix-cc1-symmetry.definition.v1')),
+                                       input_availability='Select one numerical recipe and a new external '
+                                                          'workspace.',
+                                       scientific_ceiling='Source-bound numerical evidence under the '
+                                                          'declared observer and clock.',
+                                       first_missing_prerequisite='Select the locked numerical environment '
+                                                                  'and storage.',
+                                       guide='programmes/foundations/emergent-structure/workflows/matrix-cc1-response/a-guide.md',
+                                       verification_owners=('tests/test_path_ensembles.py',),
+                                       output_retention="See each command's current effects and guide for "
+                                                        'explicit development export or closed authoring '
+                                                        'outputs. Discovery writes nothing.',
+                                       resources='Guide and input paths belong to the selected source '
+                                                 'checkout/distribution, not the installed wheel. No current '
+                                                 'directory is assumed.'),
+                     display_state='Independent numerical benchmark and held-out path assessment',
+                     descriptor_version='1.0.0',
+                     operations_available=True,
+                     catalogue_order=96),
+ WorkflowDeclaration(workflow=Workflow(workflow_id='matrix-cc1-response',
+                                       title='CC1 prediction and impulse choice',
+                                       kind='recursive numerical path experiment',
+                                       substrates=('Paired q2 preparations with independent future panels',),
+                                       methods=('Predeclared finite path ensemble with independent physical '
+                                                'references.',),
+                                       environment='matrix-cc1-response',
+                                       operations=(WorkflowOperation(command='campaign experiment-prepare',
+                                                                     boundary='Validate the original '
+                                                                              'allocation',
+                                                                     inputs=('programmes/foundations/emergent-structure/workflows/matrix-cc1-response/bc.json',
+                                                                             'programmes/foundations/emergent-structure/workflows/matrix-cc1-response/bc-smoke.json')),
+                                                   WorkflowOperation(command='campaign experiment-author',
+                                                                     boundary='Freeze the source and causal '
+                                                                              'stages',
+                                                                     inputs=('programmes/foundations/emergent-structure/workflows/matrix-cc1-response/bc.json',
+                                                                             'programmes/foundations/emergent-structure/workflows/matrix-cc1-response/bc-smoke.json')),
+                                                   WorkflowOperation(command='campaign experiment-run',
+                                                                     boundary='Acquire path families and '
+                                                                              'assess their laws',
+                                                                     inputs=('programmes/foundations/emergent-structure/workflows/matrix-cc1-response/bc.json',
+                                                                             'programmes/foundations/emergent-structure/workflows/matrix-cc1-response/bc-smoke.json')),
+                                                   WorkflowOperation(command='campaign experiment-read',
+                                                                     boundary='Read original receipts and '
+                                                                              'scientific results',
+                                                                     inputs=('programmes/foundations/emergent-structure/workflows/matrix-cc1-response/bc.json',
+                                                                             'programmes/foundations/emergent-structure/workflows/matrix-cc1-response/bc-smoke.json')),
+                                                   WorkflowOperation(command='campaign experiment-recover',
+                                                                     boundary='Recover settled original work',
+                                                                     inputs=('programmes/foundations/emergent-structure/workflows/matrix-cc1-response/bc.json',
+                                                                             'programmes/foundations/emergent-structure/workflows/matrix-cc1-response/bc-smoke.json'))),
+                                       inputs=(WorkflowInput(path='programmes/foundations/emergent-structure/workflows/matrix-cc1-response/bc.json',
+                                                             role='Full CC1 roster',
+                                                             schema_id='matrix-cc1-response.definition.v1'),
+                                               WorkflowInput(path='programmes/foundations/emergent-structure/workflows/matrix-cc1-response/bc-smoke.json',
+                                                             role='Exposed route check',
+                                                             schema_id='matrix-cc1-response.definition.v1')),
+                                       input_availability='Select one numerical recipe and a new external '
+                                                          'workspace.',
+                                       scientific_ceiling='Source-bound numerical evidence under the '
+                                                          'declared observer and clock.',
+                                       first_missing_prerequisite='Select the locked numerical environment '
+                                                                  'and storage.',
+                                       guide='programmes/foundations/emergent-structure/workflows/matrix-cc1-response/bc-guide.md',
+                                       verification_owners=('tests/test_path_ensembles.py',),
+                                       output_retention="See each command's current effects and guide for "
+                                                        'explicit development export or closed authoring '
+                                                        'outputs. Discovery writes nothing.',
+                                       resources='Guide and input paths belong to the selected source '
+                                                 'checkout/distribution, not the installed wheel. No current '
+                                                 'directory is assumed.'),
+                     display_state='Independent numerical benchmark and held-out path assessment',
+                     descriptor_version='1.0.0',
+                     operations_available=True,
+                     catalogue_order=97),
  WorkflowDeclaration(workflow=Workflow(workflow_id='isolated-native-starter',
                                        title='Editable isolated native development starter',
                                        kind='bounded exposed isolated calculation',

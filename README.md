@@ -10,8 +10,8 @@ The framework prepares and executes the work, retains its evidence and makes ass
 
 [Read the 1.0.0 paper (PDF)](paper/v1.0.0/manuscript.pdf) · [Reproduce the 16 paper studies](paper/v1.0.0/reproduce.md) · [Explore the study results by programme](programmes/README.md)
 
-**Empirical Lawhood 1.0.0**
-[Release notes](docs/release/1.0.0.md) · [Migration guide](docs/v1.0/migration.md) · [Earlier RC1 tag](https://github.com/gseneque/empirical_lawhood/tree/1.0.0-RC1)
+**Empirical Lawhood 1.0.1**
+[Release notes](docs/release/1.0.1.md) · [1.0.0 release notes](docs/release/1.0.0.md) · [Migration guide](docs/v1.0/migration.md) · [Earlier RC1 tag](https://github.com/gseneque/empirical_lawhood/tree/1.0.0-RC1)
 
 [Joint descriptions (R01–R22)](programmes/shared-records/joint-description-results.md) · [Preparation and reuse (R23–R27)](programmes/foundations/emergent-structure/records/preparation-and-reuse-results.md) · [Foundations synthesis (Studies 1–5)](programmes/foundations/README.md#foundations-synthesis-studies)
 

@@ -6,7 +6,7 @@
       "orcid": "0009-0003-3046-6899"
     }
   ],
-  "description": "Empirical Lawhood 1.0.0 supplies a recursive workflow for defining investigations, contributing reusable methods and integrating scientific domains. It declares 22 preprint-inspired experiments with independent units, causal forecasts and a common format for retained results. The release evidence records which software checks and scientific studies have completed. Software uses MPL-2.0, project-authored documentation and figures use CC-BY-4.0, and project-generated evidence and data use CC0-1.0 unless a file states otherwise. Third-party material retains its own terms. The licensing guide identifies file scopes. Scientific archives have their own custody and access conditions. The source includes The conditional structure of empirical lawhood (DOI 10.5281/zenodo.25075522), its supplements, and public instructions for its 16 studies. The October paper Empirical Lawhood has its own DOI, 10.5281/zenodo.23083988.",
+  "description": "Empirical Lawhood 1.0.1 adds paired Matrix response experiments and native tests of how a participant obtains and uses a measurement. It supplies a recursive workflow for defining investigations, contributing reusable methods and integrating scientific domains. It declares 22 preprint-inspired experiments with independent units, causal forecasts and a common format for retained results. The release evidence records which software checks and scientific studies have completed. Software uses MPL-2.0, project-authored documentation and figures use CC-BY-4.0, and project-generated evidence and data use CC0-1.0 unless a file states otherwise. Third-party material retains its own terms. The licensing guide identifies file scopes. Scientific archives have their own custody and access conditions. The source includes The conditional structure of empirical lawhood (DOI 10.5281/zenodo.25075522), its supplements, and public instructions for its 16 studies. The October paper Empirical Lawhood has its own DOI, 10.5281/zenodo.23083988.",
   "keywords": [
     "empirical lawhood",
     "response laws",
@@ -18,7 +18,7 @@
   "license": "other-open",
   "title": "Empirical Lawhood",
   "upload_type": "software",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "language": "eng",
   "related_identifiers": [
     {

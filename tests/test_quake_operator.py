@@ -116,5 +116,7 @@ def test_scientific_names_select_the_original_quake_series_operands():
     assert set(names.values()) == set(ENCOUNTERS)
     for public, native in names.items():
         operands = ["build", "directory"] if native == "practice" else ["build"]
+        if native in ("continued", "exchange", "relay", "expiry"):
+            operands.extend(["--parent", "original", "--ktx", "source", "--destination", "separate"])
         assert parser.parse_args(["series", public, *operands]) == parser.parse_args(["series", native, *operands])
     assert parser.parse_args(["series", "quake-common-present", "prepare", "admit", "fresh"]).study == "present"

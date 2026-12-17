@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "empirical-lawhood"
-version = "1.0.0"
+version = "1.0.1"
 description = "Auditable empirical response-law research software"
 readme = "README.md"
 requires-python = ">=3.11,<3.12"

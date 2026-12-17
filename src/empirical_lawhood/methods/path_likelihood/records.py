@@ -65,6 +65,7 @@ class PathSpecification(CanonicalRecord):
     design: PathDesign
     FAMILY: ClassVar[str]
     ISSUED_FORECAST: ClassVar[bool] = False
+    SEPARATE_SHOOT: ClassVar[bool] = False
     FITTED_FORECAST: ClassVar[bool] = True
 
     @classmethod
@@ -110,9 +111,11 @@ class PathOperation(CanonicalRecord):
                 "prefix",
                 "observe",
                 "predict",
+                "shoot",
                 "evaluate",
                 "assess",
             )
+            or (self.phase == "shoot" and self.design.family != "matrix-cc1-response")
             or self.count < 1
         ):
             raise ValueError("invalid finite path operation")
@@ -132,7 +135,7 @@ class PathOperation(CanonicalRecord):
 
     @property
     def acquires(self):
-        return self.phase in ("develop", "prefix", "observe", "predict", "evaluate")
+        return self.phase in ("develop", "prefix", "observe", "predict", "shoot", "evaluate")
 
 
 @dataclass(frozen=True, slots=True)
@@ -186,7 +189,7 @@ def operations(spec):
         configs.extend(
             PathOperation(d, ident, phase, i, min(first + count - i, d.batch_size))
             for i in range(first, first + count, d.batch_size)
-            for phase in ("prefix", "observe", "predict")
+            for phase in (("prefix", "observe", "predict", "shoot") if spec.SEPARATE_SHOOT else ("prefix", "observe", "predict"))
         )
     configs.extend(
         PathOperation(d, ident, phase, first, n)
@@ -199,6 +202,9 @@ def operations(spec):
 
 
 def required_parents(config, configs):
+    separate = config.design.family == "matrix-cc1-response"
+    if separate and (config not in configs or any(c.specification!=config.specification for c in configs)):
+        raise ValueError("foreign path operation")
     if any(c.phase == "predict" for c in configs):
         whole, matched = {
             "develop": ((), ()),
@@ -206,7 +212,8 @@ def required_parents(config, configs):
             "prefix": (("freeze",), ()),
             "observe": ((), ("prefix",)),
             "predict": (("freeze",), ("observe",)),
-            "evaluate": ((), ("prefix", "predict")),
+            "shoot": ((), ("prefix", "predict")),
+            "evaluate": ((), ("prefix", "predict", "shoot") if separate else ("prefix", "predict")),
             "assess": (("freeze", "evaluate"), ()),
         }[config.phase]
         return tuple(

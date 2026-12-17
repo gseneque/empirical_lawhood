@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Cite the software tag or commit you used. The references identify the accompanying 1.0.0 paper and the earlier October paper."
 title: "Empirical Lawhood"
 type: software
-version: "1.0.0"
+version: "1.0.1"
 # Software DOI and publication date are supplied by the actual release record.
 authors:
   - family-names: "Seneque"

@@ -87,7 +87,7 @@ wheels = [
 
 [[package]]
 name = "empirical-lawhood"
-version = "1.0.0"
+version = "1.0.1"
 source = { directory = "../../../" }
 dependencies = [
     { name = "alembic" },
@@ -169,11 +169,18 @@ paper = [
     { name = "pymupdf", specifier = "==1.28.2" },
     { name = "pypandoc-binary", specifier = "==1.17" },
 ]
+quake-reel = [{ name = "pillow", specifier = "==12.3.0" }]
 reaction-response-simulators = [
     { name = "cantera", specifier = "==3.2.0" },
     { name = "fipy", specifier = "==4.0.3" },
 ]
 reactor-example = [{ name = "numpy", specifier = "==2.4.6" }]
+rubisco-construction = [
+    { name = "numpy", specifier = "==2.4.6" },
+    { name = "openmm", specifier = "==8.3.1" },
+    { name = "pdbfixer", git = "https://github.com/openmm/pdbfixer.git?rev=199f03df6c50f7cf6120de766f4ccce426fda4e9" },
+    { name = "scipy", specifier = "==1.17.1" },
+]
 rubisco-electronic = [
     { name = "h5py", specifier = "==3.14.0" },
     { name = "numpy", specifier = "==2.4.6" },

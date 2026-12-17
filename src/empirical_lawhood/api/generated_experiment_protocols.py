@@ -13,58 +13,62 @@ from empirical_lawhood.domains.circuits.thermal_rc.response.extension import EXT
 _protocols_048 = _protocols_048_owner.protocols
 from empirical_lawhood.domains.kinetics.precursor_fate.extension import EXTENSION as _protocols_049_owner
 _protocols_049 = _protocols_049_owner.protocols
-from empirical_lawhood.domains.matrix.classical_series.extension import EXTENSION as _protocols_055_owner
+from empirical_lawhood.domains.matrix.cc1_response.extension import EXTENSION as _protocols_055_owner
 _protocols_055 = _protocols_055_owner.protocols
-from empirical_lawhood.domains.matrix.matrix_equilibrium_bridge.extension import EXTENSION as _protocols_061_owner
-_protocols_061 = _protocols_061_owner.protocols
-from empirical_lawhood.domains.matrix.matrix_experimental_programme.extension import EXTENSION as _protocols_062_owner
-_protocols_062 = _protocols_062_owner.protocols
-from empirical_lawhood.domains.matrix.matrix_factor_confirmation.compact.extension import EXTENSION as _protocols_063_owner
+from empirical_lawhood.domains.matrix.cc1_response.symmetry.extension import EXTENSION as _protocols_056_owner
+_protocols_056 = _protocols_056_owner.protocols
+from empirical_lawhood.domains.matrix.classical_series.extension import EXTENSION as _protocols_057_owner
+_protocols_057 = _protocols_057_owner.protocols
+from empirical_lawhood.domains.matrix.matrix_equilibrium_bridge.extension import EXTENSION as _protocols_063_owner
 _protocols_063 = _protocols_063_owner.protocols
-from empirical_lawhood.domains.matrix.matrix_factor_confirmation.extension import EXTENSION as _protocols_064_owner
+from empirical_lawhood.domains.matrix.matrix_experimental_programme.extension import EXTENSION as _protocols_064_owner
 _protocols_064 = _protocols_064_owner.protocols
-from empirical_lawhood.domains.matrix.matrix_factor_response.extension import EXTENSION as _protocols_065_owner
+from empirical_lawhood.domains.matrix.matrix_factor_confirmation.compact.extension import EXTENSION as _protocols_065_owner
 _protocols_065 = _protocols_065_owner.protocols
-from empirical_lawhood.domains.matrix.matrix_history_analysis.extension import EXTENSION as _protocols_066_owner
+from empirical_lawhood.domains.matrix.matrix_factor_confirmation.extension import EXTENSION as _protocols_066_owner
 _protocols_066 = _protocols_066_owner.protocols
-from empirical_lawhood.domains.matrix.matrix_researcher_programme.extension import EXTENSION as _protocols_072_owner
-_protocols_072 = _protocols_072_owner.protocols
-from empirical_lawhood.domains.matrix.matrix_scheduled_programme.extension import EXTENSION as _protocols_075_owner
-_protocols_075 = _protocols_075_owner.protocols
-from empirical_lawhood.domains.matrix.model_free.extension import EXTENSION as _protocols_076_owner
-_protocols_076 = _protocols_076_owner.protocols
-from empirical_lawhood.domains.matrix.orientation_response.extension import EXTENSION as _protocols_077_owner
+from empirical_lawhood.domains.matrix.matrix_factor_response.extension import EXTENSION as _protocols_067_owner
+_protocols_067 = _protocols_067_owner.protocols
+from empirical_lawhood.domains.matrix.matrix_history_analysis.extension import EXTENSION as _protocols_068_owner
+_protocols_068 = _protocols_068_owner.protocols
+from empirical_lawhood.domains.matrix.matrix_researcher_programme.extension import EXTENSION as _protocols_074_owner
+_protocols_074 = _protocols_074_owner.protocols
+from empirical_lawhood.domains.matrix.matrix_scheduled_programme.extension import EXTENSION as _protocols_077_owner
 _protocols_077 = _protocols_077_owner.protocols
-from empirical_lawhood.domains.matrix.path_thermodynamics.extension import EXTENSION as _protocols_078_owner
+from empirical_lawhood.domains.matrix.model_free.extension import EXTENSION as _protocols_078_owner
 _protocols_078 = _protocols_078_owner.protocols
-from empirical_lawhood.domains.matrix.projected_memory.extension import EXTENSION as _protocols_081_owner
-_protocols_081 = _protocols_081_owner.protocols
-from empirical_lawhood.domains.matrix.waveform_preparation.extension import EXTENSION as _protocols_085_owner
-_protocols_085 = _protocols_085_owner.protocols
-from empirical_lawhood.domains.mechanics.driven_rotor.extension import EXTENSION as _protocols_086_owner
-_protocols_086 = _protocols_086_owner.protocols
-from empirical_lawhood.domains.mechanics.driven_rotor.history.extension import EXTENSION as _protocols_087_owner
+from empirical_lawhood.domains.matrix.orientation_response.extension import EXTENSION as _protocols_079_owner
+_protocols_079 = _protocols_079_owner.protocols
+from empirical_lawhood.domains.matrix.path_thermodynamics.extension import EXTENSION as _protocols_080_owner
+_protocols_080 = _protocols_080_owner.protocols
+from empirical_lawhood.domains.matrix.projected_memory.extension import EXTENSION as _protocols_083_owner
+_protocols_083 = _protocols_083_owner.protocols
+from empirical_lawhood.domains.matrix.waveform_preparation.extension import EXTENSION as _protocols_087_owner
 _protocols_087 = _protocols_087_owner.protocols
-from empirical_lawhood.domains.quantum.marked_event_response.extension import EXTENSION as _protocols_088_owner
+from empirical_lawhood.domains.mechanics.driven_rotor.extension import EXTENSION as _protocols_088_owner
 _protocols_088 = _protocols_088_owner.protocols
-from empirical_lawhood.domains.rubisco.rubisco_boundary.extension import EXTENSION as _protocols_102_owner
-_protocols_102 = _protocols_102_owner.protocols
-from empirical_lawhood.domains.rubisco.rubisco_foundations.extension import EXTENSION as _protocols_107_owner
-_protocols_107 = _protocols_107_owner.protocols
-from empirical_lawhood.domains.rubisco.rubisco_prediction.kinetic_join.extension import EXTENSION as _protocols_118_owner
-_protocols_118 = _protocols_118_owner.protocols
-from empirical_lawhood.domains.rubisco.rubisco_prediction.kinetic_join.hidden_response.extension import EXTENSION as _protocols_119_owner
-_protocols_119 = _protocols_119_owner.protocols
-from empirical_lawhood.domains.rubisco.rubisco_response.extension import EXTENSION as _protocols_121_owner
+from empirical_lawhood.domains.mechanics.driven_rotor.history.extension import EXTENSION as _protocols_089_owner
+_protocols_089 = _protocols_089_owner.protocols
+from empirical_lawhood.domains.quantum.marked_event_response.extension import EXTENSION as _protocols_090_owner
+_protocols_090 = _protocols_090_owner.protocols
+from empirical_lawhood.domains.rubisco.rubisco_boundary.extension import EXTENSION as _protocols_104_owner
+_protocols_104 = _protocols_104_owner.protocols
+from empirical_lawhood.domains.rubisco.rubisco_foundations.extension import EXTENSION as _protocols_109_owner
+_protocols_109 = _protocols_109_owner.protocols
+from empirical_lawhood.domains.rubisco.rubisco_prediction.kinetic_join.extension import EXTENSION as _protocols_120_owner
+_protocols_120 = _protocols_120_owner.protocols
+from empirical_lawhood.domains.rubisco.rubisco_prediction.kinetic_join.hidden_response.extension import EXTENSION as _protocols_121_owner
 _protocols_121 = _protocols_121_owner.protocols
-from empirical_lawhood.methods.doob_response.marked_control.extension import EXTENSION as _protocols_130_owner
-_protocols_130 = _protocols_130_owner.protocols
-from empirical_lawhood.methods.equal_service.extension import EXTENSION as _protocols_131_owner
-_protocols_131 = _protocols_131_owner.protocols
-from empirical_lawhood.methods.mass_balance_revision.extension import EXTENSION as _protocols_132_owner
+from empirical_lawhood.domains.rubisco.rubisco_response.extension import EXTENSION as _protocols_123_owner
+_protocols_123 = _protocols_123_owner.protocols
+from empirical_lawhood.methods.doob_response.marked_control.extension import EXTENSION as _protocols_132_owner
 _protocols_132 = _protocols_132_owner.protocols
-from empirical_lawhood.methods.mass_balance_starter.extension import EXTENSION as _protocols_133_owner
+from empirical_lawhood.methods.equal_service.extension import EXTENSION as _protocols_133_owner
 _protocols_133 = _protocols_133_owner.protocols
+from empirical_lawhood.methods.mass_balance_revision.extension import EXTENSION as _protocols_134_owner
+_protocols_134 = _protocols_134_owner.protocols
+from empirical_lawhood.methods.mass_balance_starter.extension import EXTENSION as _protocols_135_owner
+_protocols_135 = _protocols_135_owner.protocols
 
 EXPERIMENT_PROTOCOL_DECLARATIONS = tuple(sorted((
     *_protocols_000,
@@ -75,29 +79,31 @@ EXPERIMENT_PROTOCOL_DECLARATIONS = tuple(sorted((
     *_protocols_048,
     *_protocols_049,
     *_protocols_055,
-    *_protocols_061,
-    *_protocols_062,
+    *_protocols_056,
+    *_protocols_057,
     *_protocols_063,
     *_protocols_064,
     *_protocols_065,
     *_protocols_066,
-    *_protocols_072,
-    *_protocols_075,
-    *_protocols_076,
+    *_protocols_067,
+    *_protocols_068,
+    *_protocols_074,
     *_protocols_077,
     *_protocols_078,
-    *_protocols_081,
-    *_protocols_085,
-    *_protocols_086,
+    *_protocols_079,
+    *_protocols_080,
+    *_protocols_083,
     *_protocols_087,
     *_protocols_088,
-    *_protocols_102,
-    *_protocols_107,
-    *_protocols_118,
-    *_protocols_119,
+    *_protocols_089,
+    *_protocols_090,
+    *_protocols_104,
+    *_protocols_109,
+    *_protocols_120,
     *_protocols_121,
-    *_protocols_130,
-    *_protocols_131,
+    *_protocols_123,
     *_protocols_132,
     *_protocols_133,
+    *_protocols_134,
+    *_protocols_135,
 ), key=lambda declaration: declaration.protocol_id))

@@ -119,9 +119,9 @@ def server(cfg, root, native, jobs=None, health=None, native_setup=None):
             )
         spec = {"tag": tag, "arm": arm, "entry": entry, "socket_dir": str(sockdir)}
         atomic(d / "spec.json", spec)
-        if arm == "timing":
+        if arm in ("timing", "continued20"):
             (d / "instrument.txt").write_text(entry["instrument"])
-        elif arm not in ("stock18", "present19"):
+        elif arm not in ("stock18", "present19", "exchange21"):
             instruction(d / "control", 1, False, False, entry["initial"])
         env = {
             **os.environ,
@@ -132,7 +132,7 @@ def server(cfg, root, native, jobs=None, health=None, native_setup=None):
         }
         if arm == "stock18":
             env.update(EL_STOCK_DIR=str(d), EL_STOCK_MODE=entry["mode"])
-        if arm == "present19":
+        if arm in ("present19","exchange21"):
             env["EL16_WORLD"] = str(d)
         if cfg.get("succession"):
             env["EL16_WORLD"] = str(d)

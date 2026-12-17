@@ -1,0 +1,15 @@
+{
+  "schema": "matrix-cc1-symmetry.definition.v1",
+  "first_root": 701001000,
+  "development_roots": 2,
+  "evaluation_roots": 64,
+  "batch_size": 1,
+  "parameters": {
+    "alpha_x": "0.6666666666666666666666666667",
+    "alpha_y": "7.333333333333333333333333334",
+    "timestep": "0.001",
+    "pulse": "0.01",
+    "nominal": "37828bbe1f0e322cabf1fd723f33b80c60c0a3e0cd6409e3f56ff242abe90896",
+    "held": 64
+  }
+}

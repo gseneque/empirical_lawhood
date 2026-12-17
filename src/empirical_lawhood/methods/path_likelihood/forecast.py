@@ -106,6 +106,12 @@ def batch(phase, options, first, count, parents, frozen, *, source):
                         np.random.default_rng(np.random.SeedSequence([root, 930163])),
                     )
                 values = timed("issue_prediction", source.predict, *args)
+            elif phase in ("shoot", "evaluate") and getattr(source, "SEPARATE_SHOOT", False):
+                expected = {"prefix", "predict"} | ({"shoot"} if phase=="evaluate" else set())
+                if set(original) != expected:
+                    raise ValueError("missing original issue or private prefix")
+                values, n = timed("native_" + phase, getattr(source,phase), root, original, options)
+                updates += n
             elif phase == "evaluate":
                 truth, n = timed(
                     "native_reference",

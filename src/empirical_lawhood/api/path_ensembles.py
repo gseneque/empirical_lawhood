@@ -48,9 +48,7 @@ def create_inputs(*, definition_path, project_root, output_directory):
         raise ValueError("path recipe requires the complete frozen selection")
     types = (p.specification_type for p in EXPERIMENT_PROTOCOL_DECLARATIONS)
     cls = {
-        t.definition_schema_id(): t
-        for t in types
-        if issubclass(t, PathSpecification)
+        t.definition_schema_id(): t for t in types if issubclass(t, PathSpecification)
     }[original["schema"]]
     spec = cls(
         PathDesign(
@@ -282,7 +280,7 @@ def portable_readout(report):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "operation", choices=("prepare", "run", "read", "recover", "diagnose")
+        "operation", choices=("prepare", "run", "read", "recover", "diagnose", "export")
     )
     parser.add_argument("--workspace", required=True, type=Path)
     parser.add_argument("--definition", type=Path)
@@ -296,7 +294,11 @@ def main():
         action="store_true",
         help="publish the complete scientific result and original receipt identities",
     )
+    parser.add_argument("--output-directory", type=Path)
     args = parser.parse_args()
+    if args.operation == "export" and (args.partial or not args.output_directory):
+        parser.error("CC1 export requires a full read and an empty --output-directory")
+
     if args.portable and (args.operation != "read" or args.partial):
         parser.error("--portable requires a complete read")
     workspace = args.workspace.absolute()
@@ -332,10 +334,34 @@ def main():
             raise ValueError(str(prep.dependencies))
         service.author(preparation=prep, output_dir=authored)
         print(spec.specification_id, authored, flush=True)
+    elif args.operation == "diagnose" and args.partial:
+        report = service.read(directory=authored, allow_partial=True)
+        print(
+            numerical_json(
+                {
+                    k: report.get(k)
+                    for k in (
+                        "run_id",
+                        "status",
+                        "operational_census",
+                        "failure_diagnostics",
+                        "new_native_contact_count",
+                    )
+                }
+            )
+        )
     elif args.operation == "diagnose":
         from .path_ensemble_diagnostics import read_diagnostics
 
         print(numerical_json(read_diagnostics(service, authored)))
+    elif args.operation == "export":
+        from empirical_lawhood.api.cc1_export import export
+        from empirical_lawhood.domains.matrix.cc1_response.analysis import assess
+
+        report = portable_readout(service.read(directory=authored, allow_partial=False))
+        costs = export(workspace, report, args.output_directory)
+        assess(args.output_directory)
+        print(numerical_json(costs))
     elif args.operation == "read":
         result = service.read(directory=authored, allow_partial=args.partial)
         if args.portable:
